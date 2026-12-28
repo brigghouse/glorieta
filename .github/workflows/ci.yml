@@ -97,11 +97,21 @@ jobs:
         run: |
           xcrun simctl bootstatus "$UDID" -b >/dev/null
           set +e
+          probar() {
           xcodebuild test-without-building -xctestrun "$XCTESTRUN" \
             -destination "platform=iOS Simulator,id=$UDID" \
             -resultBundlePath "$RUNNER_TEMP/Glorieta.xcresult" \
             2>&1 | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "^(Test |\s*Executed|.*error:|\*\* )"
-          exit "${PIPESTATUS[0]}"
+          return "${PIPESTATUS[0]}"
+          }
+          probar; R=$?
+          # El simulador a veces no llega a arrancar las pruebas de interfaz. No es un fallo de la app: se repite una vez.
+          if [ $R -ne 0 ] && grep -q "failed to initialize for UI testing" "$RUNNER_TEMP/xcodebuild.log"; then
+            echo "::warning::el simulador no arrancó a tiempo; se repite"
+            mv "$RUNNER_TEMP/Glorieta.xcresult" "$RUNNER_TEMP/primer-intento.xcresult"
+            sleep 30; probar; R=$?
+          fi
+          exit $R
 
       # Con esto, otro commit con el mismo código no vuelve a pedir un Mac.
       - name: Apuntar que este código pasa las pruebas

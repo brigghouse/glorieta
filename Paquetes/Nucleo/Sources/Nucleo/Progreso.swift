@@ -7,12 +7,16 @@ public struct Ficha: Codable, Sendable, Equatable {
     public var caja = 0
     public var ultima = Date.distantPast
     public var toca = Date.distantPast
+    /// Cuándo se contestó por primera vez y si se acertó: es lo que más se parece al examen.
+    public var estreno: Date?
+    public var primera: Bool?
     public init() {}
 
     static let dias: [Double] = [0, 1, 3, 7, 16, 35]
     public static let cajaDominada = 2
 
     public mutating func anotar(acierto: Bool, ahora: Date) {
+        if aciertos + fallos == 0 { estreno = ahora; primera = acierto }
         ultima = ahora
         if acierto {
             aciertos += 1
@@ -36,10 +40,12 @@ public struct Simulacro: Codable, Sendable, Identifiable, Equatable {
     /// Opción elegida de cada pregunta, en el orden original; -1 si quedó en blanco.
     public var elegidas: [Int]
     public var fallos: Int
+    /// El de preguntas difíciles y menos tiempo. No cuenta para saber si se está listo.
+    public var exigente: Bool?
 
-    public init(id: UUID = UUID(), fecha: Date, segundos: Int, preguntas: [String], elegidas: [Int], fallos: Int) {
+    public init(id: UUID = UUID(), fecha: Date, segundos: Int, preguntas: [String], elegidas: [Int], fallos: Int, exigente: Bool? = nil) {
         self.id = id; self.fecha = fecha; self.segundos = segundos
-        self.preguntas = preguntas; self.elegidas = elegidas; self.fallos = fallos
+        self.preguntas = preguntas; self.elegidas = elegidas; self.fallos = fallos; self.exigente = exigente
     }
     public var apto: Bool { fallos <= Examen.fallosMaximos }
 }
@@ -51,6 +57,11 @@ public struct Progreso: Codable, Sendable, Equatable {
     public var fechaExamen: Date?
     /// Días con algo de estudio, como «2026-12-28».
     public var dias: Set<String> = []
+    // Lo añadido después de la 1.0 es opcional: así se sigue leyendo el progreso de versiones anteriores.
+    /// Preguntas que se guardan para volver a ellas.
+    public var guardadas: Set<String>?
+    /// Más aciertos seguidos en «Sin fallar».
+    public var record: Int?
     public init() {}
 
     public mutating func anotar(_ id: String, acierto: Bool, ahora: Date, calendario: Calendar = .current) {
@@ -92,6 +103,17 @@ public struct Progreso: Codable, Sendable, Equatable {
             }
     }
 
+    /// Los que imitan el examen: 30 preguntas de todo y 30 minutos.
+    public var oficiales: [Simulacro] { simulacros.filter { $0.exigente != true } }
+
+    public func guardada(_ id: String) -> Bool { guardadas?.contains(id) ?? false }
+
+    public mutating func alternarGuardada(_ id: String) {
+        var g = guardadas ?? []
+        if g.remove(id) == nil { g.insert(id) }
+        guardadas = g.isEmpty ? nil : g
+    }
+
     /// Simulacros aprobados seguidos, desde el último hacia atrás.
-    public var aptosSeguidos: Int { simulacros.sorted { $0.fecha > $1.fecha }.prefix { $0.apto }.count }
+    public var aptosSeguidos: Int { oficiales.sorted { $0.fecha > $1.fecha }.prefix { $0.apto }.count }
 }

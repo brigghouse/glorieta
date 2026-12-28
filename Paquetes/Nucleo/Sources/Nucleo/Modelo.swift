@@ -6,6 +6,8 @@ public struct Contenido: Codable, Sendable {
     public var temas: [Tema]
     public var senales: [Senal]
     public var articulos: [String: Articulo]
+    /// Grupos de señales que se confunden entre sí.
+    public var parecidas: [[String]]?
 }
 
 public struct Tema: Codable, Sendable, Identifiable, Hashable {
@@ -60,6 +62,10 @@ public struct Pregunta: Codable, Sendable, Identifiable, Hashable {
     public var imagen: String?
     /// Qué se ve en la imagen, para VoiceOver. No descubre la respuesta.
     public var descripcion: String?
+
+    public var dificil: Bool { dificultad >= 3 }
+    /// Se decide por un número: velocidades, distancias, tasas, plazos o puntos.
+    public var esDeCifras: Bool { opciones.allSatisfy { $0.contains(where: \.isNumber) } }
 }
 
 public struct Senal: Codable, Sendable, Identifiable, Hashable {
