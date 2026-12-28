@@ -108,7 +108,7 @@ struct TemaVista: View {
                         HStack {
                             Text(a.titulo)
                             Spacer()
-                            if estudio.leido(tema, a) { Image(systemName: "checkmark").font(.footnote.weight(.semibold)).foregroundStyle(.green).accessibilityLabel("Leído") }
+                            if estudio.leido(tema, a) { Image(systemName: "checkmark").font(.footnote.weight(.semibold)).foregroundStyle(.bien).accessibilityLabel("Leído") }
                         }
                     }
                     .accessibilityIdentifier("apartado.\(i + 1)")

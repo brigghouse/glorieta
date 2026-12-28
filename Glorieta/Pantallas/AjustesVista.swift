@@ -42,7 +42,7 @@ struct AjustesVista: View {
             List {
                 Section {
                     Toggle("Tengo fecha de examen", isOn: Binding(get: { estudio.progreso.fechaExamen != nil }, set: { estudio.ponerFecha($0 ? Calendar.current.date(byAdding: .day, value: 30, to: .now) : nil) }))
-                        .tint(.green).accessibilityIdentifier("ajustes.fecha")
+                        .tint(.bien).accessibilityIdentifier("ajustes.fecha")
                     if let f = estudio.progreso.fechaExamen {
                         DatePicker("Día", selection: Binding(get: { f }, set: { estudio.ponerFecha($0) }), in: Calendar.current.startOfDay(for: min(f, .now))..., displayedComponents: .date)
                     }

@@ -182,7 +182,7 @@ struct TestSenalesVista: View {
                         VStack(spacing: 10) {
                             ForEach(Array(q.opciones.enumerated()), id: \.element.codigo) { n, s in
                                 OpcionVista(letra: ["A", "B", "C"][n], texto: s.nombre, estado: estado(s, q)) { elegir(s, q, lector) }
-                                    .disabled(elegida != nil).accessibilityIdentifier("senales.opcion.\(n)")
+                                    .accessibilityIdentifier("senales.opcion.\(n)")
                             }
                         }
                     } else {
@@ -194,7 +194,7 @@ struct TestSenalesVista: View {
                     }
                     if let e = elegida {
                         VStack(alignment: .leading, spacing: 8) {
-                            Text(e == q.senal.codigo ? "Correcto" : "No es esa").font(.headline).foregroundStyle(e == q.senal.codigo ? .green : .red)
+                            Text(e == q.senal.codigo ? "Correcto" : "No es esa").font(.headline).foregroundStyle(e == q.senal.codigo ? .bien : .red)
                             Text(q.senal.definicion).fixedSize(horizontal: false, vertical: true)
                         }
                         .id("explica")
@@ -220,13 +220,13 @@ struct TestSenalesVista: View {
         return Button { elegir(s, q, lector) } label: {
             PlacaSenal(codigo: s.codigo, lado: 120).frame(maxWidth: .infinity).padding(.vertical, 12)
                 .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(e == .bien ? Color.green : e == .mal ? .red : .clear, lineWidth: 3))
+                .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(e == .bien ? Color.bien : e == .mal ? .red : .clear, lineWidth: 3))
                 .overlay(alignment: .topTrailing) {
-                    if e == .bien || e == .mal { Image(systemName: e == .bien ? "checkmark.circle.fill" : "xmark.circle.fill").font(.title2).foregroundStyle(e == .bien ? .green : .red).padding(8) }
+                    if e == .bien || e == .mal { Image(systemName: e == .bien ? "checkmark.circle.fill" : "xmark.circle.fill").font(.title2).foregroundStyle(e == .bien ? .bien : .red).padding(8) }
                 }
                 .opacity(e == .apagada ? 0.5 : 1)
         }
-        .buttonStyle(.plain).disabled(elegida != nil)
+        .buttonStyle(.plain)
         .accessibilityLabel("Señal \(s.codigo)").accessibilityIdentifier("senales.dibujo.\(n)")
     }
 

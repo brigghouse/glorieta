@@ -162,7 +162,6 @@ struct PreguntaVista: View {
             VStack(spacing: 10) {
                 ForEach(Array(orden.enumerated()), id: \.element) { i, o in
                     OpcionVista(letra: ["A", "B", "C", "D"][i], texto: pregunta.opciones[o], estado: estado(o)) { elegir(o) }
-                        .disabled(corregida)
                         .accessibilityIdentifier("test.opcion.\(i)")
                 }
             }
@@ -210,9 +209,9 @@ struct OpcionVista: View {
         .accessibilityAddTraits(estado == .elegida ? .isSelected : [])
     }
 
-    private var color: Color { estado == .bien ? .green : estado == .mal ? .red : estado == .elegida ? .tinta : .secondary }
-    private var borde: Color { estado == .bien ? .green : estado == .mal ? .red : estado == .elegida ? .tinta : .clear }
-    private var fondo: Color { estado == .bien ? .green.opacity(0.1) : estado == .mal ? .red.opacity(0.1) : Color(.secondarySystemBackground) }
+    private var color: Color { estado == .bien ? .bien : estado == .mal ? .red : estado == .elegida ? .tinta : .secondary }
+    private var borde: Color { estado == .bien ? .bien : estado == .mal ? .red : estado == .elegida ? .tinta : .clear }
+    private var fondo: Color { estado == .bien ? .bien.opacity(0.1) : estado == .mal ? .red.opacity(0.1) : Color(.secondarySystemBackground) }
 }
 
 struct ExplicaVista: View {
@@ -221,7 +220,7 @@ struct ExplicaVista: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            if let a = acierto { Text(a ? "Correcto" : "No es esa").font(.headline).foregroundStyle(a ? .green : .red).accessibilityIdentifier("test.veredicto") }
+            if let a = acierto { Text(a ? "Correcto" : "No es esa").font(.headline).foregroundStyle(a ? .bien : .red).accessibilityIdentifier("test.veredicto") }
             Text(pregunta.explica).fixedSize(horizontal: false, vertical: true)
             BotonesLey(ley: pregunta.ley, fuente: pregunta.fuente)
             if let u = correo {
@@ -307,7 +306,7 @@ struct FallaVista: View {
             if let e = elegida, e != pregunta.correcta {
                 Label(e < 0 ? "En blanco" : pregunta.opciones[e], systemImage: "xmark").foregroundStyle(.red).accessibilityLabel(e < 0 ? "En blanco" : "Contestaste: \(pregunta.opciones[e])")
             }
-            Label(pregunta.opciones[pregunta.correcta], systemImage: "checkmark").foregroundStyle(.green).accessibilityLabel("Correcta: \(pregunta.opciones[pregunta.correcta])")
+            Label(pregunta.opciones[pregunta.correcta], systemImage: "checkmark").foregroundStyle(.bien).accessibilityLabel("Correcta: \(pregunta.opciones[pregunta.correcta])")
             ExplicaVista(pregunta: pregunta)
         }
         .tarjeta()
@@ -325,7 +324,7 @@ struct ResultadoVista: View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 18) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(simulacro.apto ? "Apto" : "No apto").font(.system(size: 52, weight: .bold, design: .rounded)).foregroundStyle(simulacro.apto ? .green : .red).minimumScaleFactor(0.5)
+                    Text(simulacro.apto ? "Apto" : "No apto").font(.system(size: 52, weight: .bold, design: .rounded)).foregroundStyle(simulacro.apto ? .bien : .red).minimumScaleFactor(0.5)
                         .accessibilityIdentifier("resultado.veredicto")
                     Text(simulacro.fallos == 0 ? "Sin fallos" : simulacro.fallos == 1 ? "1 fallo" : "\(simulacro.fallos) fallos").font(.title3.weight(.semibold))
                     Text("Se aprueba con 3 fallos o menos. Has tardado \(max(1, simulacro.segundos / 60)) min.").foregroundStyle(.secondary)

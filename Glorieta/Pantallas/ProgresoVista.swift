@@ -27,7 +27,7 @@ struct ProgresoVista: View {
                     Section("Fallos en cada simulacro") {
                         Chart(Array(ultimos.enumerated()), id: \.element.id) { i, s in
                             BarMark(x: .value("Simulacro", "\(i + 1)"), y: .value("Fallos", s.fallos), width: .fixed(16))
-                                .foregroundStyle(s.apto ? Color.green : Color.red)
+                                .foregroundStyle(s.apto ? Color.bien : Color.red)
                                 .annotation(position: .top) { Text("\(s.fallos)").font(.caption2).foregroundStyle(.secondary) }
                             RuleMark(y: .value("Límite", 3)).lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3])).foregroundStyle(.secondary)
                         }
@@ -50,7 +50,7 @@ struct ProgresoVista: View {
                             PlacaSenal(codigo: t.senal, lado: 36)
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(t.titulo).font(.subheadline)
-                                ProgressView(value: Double(n), total: Double(max(1, t.preguntas.count))).tint(n == t.preguntas.count ? .green : .tinta)
+                                ProgressView(value: Double(n), total: Double(max(1, t.preguntas.count))).tint(n == t.preguntas.count ? .bien : .tinta)
                             }
                             Text("\(n)").font(.subheadline).monospacedDigit().foregroundStyle(.secondary).frame(minWidth: 24, alignment: .trailing)
                         }

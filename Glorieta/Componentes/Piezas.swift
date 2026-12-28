@@ -68,8 +68,8 @@ struct Anillo: View {
     var body: some View {
         ZStack {
             Circle().stroke(Color(.systemFill), lineWidth: grosor)
-            Circle().trim(from: 0, to: valor).stroke(valor >= 1 ? Color.green : .tinta, style: StrokeStyle(lineWidth: grosor, lineCap: .round)).rotationEffect(.degrees(-90))
-            if valor >= 1 { Image(systemName: "checkmark").font(.system(size: lado * 0.4, weight: .bold)).foregroundStyle(.green) }
+            Circle().trim(from: 0, to: valor).stroke(valor >= 1 ? Color.bien : .tinta, style: StrokeStyle(lineWidth: grosor, lineCap: .round)).rotationEffect(.degrees(-90))
+            if valor >= 1 { Image(systemName: "checkmark").font(.system(size: lado * 0.4, weight: .bold)).foregroundStyle(.bien) }
         }
         .frame(width: lado, height: lado)
         .accessibilityHidden(true)
@@ -187,5 +187,12 @@ struct ArticuloVista: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Cerrar") { cerrar() }.accessibilityIdentifier("ley.cerrar") } }
         }
         .presentationDetents([.medium, .large])
+    }
+}
+
+extension ShapeStyle where Self == Color {
+    /// Verde de acierto. El del sistema apenas se lee sobre blanco.
+    static var bien: Color {
+        Color(uiColor: UIColor { $0.userInterfaceStyle == .dark ? .systemGreen : UIColor(red: 0.05, green: 0.48, blue: 0.22, alpha: 1) })
     }
 }
