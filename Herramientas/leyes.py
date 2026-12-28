@@ -6,6 +6,7 @@ Deja Contenido/leyes/<ley>.txt (para leer y buscar) y <ley>.json {id: {titulo, d
 """
 import datetime
 import json
+import re
 import sys
 import xml.etree.ElementTree as E
 from pathlib import Path
@@ -37,11 +38,18 @@ def parrafos(v):
                 yield t
 
 
-for ley in ("rgc", "ltsv", "rgcond", "rgv"):
+# Del Código Penal solo interesan la seguridad vial y la omisión de socorro.
+SOLO = {"penal": {"a195", "a379", "a380", "a381", "a382", "a382bis", "a383", "a384", "a385", "a385bis", "a385ter"}}
+for ley in ("rgc", "ltsv", "rgcond", "rgv", "itv", "seguro", "zbe", "penal"):
+    if not (L / f"{ley}-texto.xml").exists():
+        print(ley, "sin XML, se deja como está")
+        continue
     r = E.parse(L / f"{ley}-texto.xml").getroot()
     sal, txt = {}, []
     for b in r.findall(".//bloque"):
         vs = [v for v in b.findall("version") if (v.get("fecha_vigencia") or "0") <= HOY]
+        if ley in SOLO and re.sub(r"[^a-z0-9]", "", b.get("id")) not in SOLO[ley]:
+            continue
         if (b.get("fecha_caducidad") or "99999999") <= HOY:
             continue  # precepto derogado
         if not vs or b.get("tipo") in ("preambulo", "firma"):
