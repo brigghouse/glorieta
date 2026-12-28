@@ -142,4 +142,34 @@ final class RecorridoUITests: XCTestCase {
         toca(app, "ajustes.fuentes")
         foto("43-oscuro-fuentes")
     }
+
+    /// Solo desde `capturas.yml`: en la integración continua no aporta nada.
+    @MainActor
+    func testTienda() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["CAPTURAS_TIENDA"] == "1", "Solo para la ficha")
+        let app = lanzar(["-pruebasUI", "-reiniciar", "-sembrar"])
+        toca(app, "tema.6")
+        toca(app, "apartado.4")
+        foto("tienda-2-apuntes")
+        toca(app, "apartado.comprobar")
+        ve(app, "test.enunciado")
+        for t in ["Esperas a que pase B", "Dejas pasar a los dos"] {
+            let b = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'test.opcion.' AND label CONTAINS %@", t)).firstMatch
+            if b.waitForExistence(timeout: 3) { b.tap(); break }
+        }
+        ve(app, "test.veredicto")
+        foto("tienda-1-pregunta")
+        app.terminate()
+
+        let otra = lanzar(["-pruebasUI", "-reiniciar", "-sembrar"])
+        toca(otra, "estudiar.novedades")
+        foto("tienda-6-novedades")
+        otra.tabBars.buttons["Señales"].tap()
+        toca(otra, "familia.peligro")
+        foto("tienda-4-senales")
+        otra.tabBars.buttons["Progreso"].tap()
+        foto("tienda-5-progreso")
+        otra.tabBars.buttons["Practicar"].tap()
+        foto("tienda-3-practicar")
+    }
 }
