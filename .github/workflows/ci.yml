@@ -13,7 +13,7 @@ on:
       - ".github/workflows/capturas.yml"
   workflow_dispatch:
     inputs:
-      mac: { description: "macos-15, macos-26 o macos-26-intel", default: "macos-15" }
+      mac: { description: "macos-15, macos-26 o macos-26-intel", default: "macos-26-intel" }
 
 permissions:
   contents: read
@@ -45,7 +45,7 @@ jobs:
           ! grep -rnE "URLSession|NWConnection|WKWebView|CFSocket" --include=*.swift Glorieta Paquetes/Nucleo/Sources
 
   pruebas:
-    runs-on: ${{ inputs.mac || 'macos-15' }}   # chip de Apple y casi sin cola; trae Xcode 26
+    runs-on: ${{ inputs.mac || 'macos-26-intel' }}   # chip de Apple y casi sin cola; trae Xcode 26
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4

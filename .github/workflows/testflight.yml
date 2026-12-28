@@ -102,8 +102,8 @@ jobs:
 
   subir:
     needs: comprobar
-    runs-on: macos-26
-    timeout-minutes: 45
+    runs-on: macos-26-intel   # medido: casi nunca falta
+    timeout-minutes: 90
     env:
       VERSION: ${{ inputs.version }}
       COMPILACION: ${{ needs.comprobar.outputs.compilacion }}

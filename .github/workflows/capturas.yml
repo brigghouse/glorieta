@@ -8,7 +8,7 @@ name: capturas
 on:
   workflow_dispatch:
     inputs:
-      mac: { description: "macos-15, macos-26 o macos-26-intel (lento, casi sin cola)", default: "macos-15" }
+      mac: { description: "macos-15, macos-26 o macos-26-intel (lento, casi sin cola)", default: "macos-26-intel" }
 
 permissions:
   contents: read
