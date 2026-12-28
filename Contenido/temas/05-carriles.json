@@ -41,6 +41,10 @@
     {
      "t": "ojo",
      "v": "Circular en sentido contrario al establecido es infracción muy grave."
+    },
+    {
+     "t": "texto",
+     "v": "Una señal con dos flechas (R-401c) deja pasar el obstáculo por cualquiera de los dos lados."
     }
    ]
   },
@@ -101,6 +105,10 @@
     {
      "t": "clave",
      "v": "Para contar carriles no valen los reservados a ciertos vehículos o maniobras."
+    },
+    {
+     "t": "texto",
+     "v": "Si una señal pone una velocidad mínima sobre un carril, solo puedes usarlo a esa velocidad o más. Aun así, si se puede, circula por el derecho."
     }
    ]
   },
@@ -167,6 +175,14 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026 basta la tarjeta de estacionamiento para personas con discapacidad para usar el VAO viajando solo. Antes solo valía la señal V-15."
+    },
+    {
+     "t": "texto",
+     "v": "Si la línea que separa el carril bus es **continua**, no puedes cruzarla, ni siquiera para girar."
+    },
+    {
+     "t": "texto",
+     "v": "La señal S-66 indica un carril para ciclos en sentido contrario al tuyo."
     }
    ]
   },
@@ -199,7 +215,7 @@
     },
     {
      "t": "texto",
-     "v": "Si el carril se habilita por **obras**, pueden usarlo todos los vehículos autorizados en esa vía."
+     "v": "Si el carril se habilita por **obras**, pueden usarlo todos los vehículos autorizados en esa vía, salvo prohibición expresa."
     },
     {
      "t": "escena",
@@ -1073,6 +1089,534 @@
    "ap": "fin",
    "imagen": {
     "senal": "S-52c"
+   }
+  },
+  {
+   "id": "carriles-31",
+   "p": "En medio de la calzada hay un obstáculo con esta señal. ¿Por dónde lo pasas?",
+   "o": [
+    "Solo por el lado derecho",
+    "Por cualquiera de los dos lados",
+    "Solo por el lado izquierdo"
+   ],
+   "c": 1,
+   "explica": "Las dos flechas indican que puedes pasar por un lado o por el otro. Si solo se pudiera por uno, la señal tendría una única flecha.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "derecha",
+   "imagen": {
+    "senal": "R-401c"
+   }
+  },
+  {
+   "id": "carriles-32",
+   "p": "En una carretera estrecha de doble sentido viene un autobús de frente. ¿Cómo te colocas para cruzarte con él?",
+   "o": [
+    "Cerca del centro, para que sea él quien se aparte a tiempo",
+    "En el centro de mi carril, sin moverme",
+    "Cerca del borde derecho, dejando separación lateral"
+   ],
+   "c": 2,
+   "explica": "Se circula por la derecha y lo más cerca posible del borde, con separación suficiente para cruzarse con seguridad. Acercarte al centro reduce el hueco entre los dos.",
+   "ley": [
+    "rgc:a29",
+    "ltsv:a15"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "derecha"
+  },
+  {
+   "id": "carriles-33",
+   "p": "Tú eres A, en una autovía. El carril derecho va lleno de camiones lentos. ¿Puedes ir un tiempo por el izquierdo?",
+   "o": [
+    "Sí, si no estorbo a quien me sigue",
+    "No, el izquierdo está siempre prohibido",
+    "Sí, sin fijarme en quién me sigue"
+   ],
+   "c": 0,
+   "explica": "Lo normal es ir por la derecha, pero puedes usar otro carril de tu sentido cuando el tráfico lo aconseja. La condición es no entorpecer al que viene detrás.",
+   "ley": [
+    "rgc:a31"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.22,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.75,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "carriles-34",
+   "p": "Vas por una carretera con un carril por sentido y encuentras esta señal. ¿Por dónde circulas normalmente después?",
+   "o": [
+    "Por el carril derecho",
+    "Por cualquiera de los dos",
+    "Por el carril izquierdo"
+   ],
+   "c": 0,
+   "explica": "La señal avisa de que vas a tener dos carriles en tu sentido. Fuera de poblado se circula normalmente por el de más a la derecha, y el otro te sirve para adelantar.",
+   "ley": [
+    "rgc:a31",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera",
+   "imagen": {
+    "senal": "S-53"
+   }
+  },
+  {
+   "id": "carriles-35",
+   "p": "Vas a 90 km/h por el carril central tras esta señal. El derecho está libre. ¿Por cuál debes circular?",
+   "o": [
+    "Por el central, porque supero los 70 km/h",
+    "Por el derecho, si las circunstancias lo permiten",
+    "Por el izquierdo, porque voy más rápido"
+   ],
+   "c": 1,
+   "explica": "Los 70 km/h son la mínima para usar esos carriles, no una obligación de quedarse en ellos. Si se puede, hay que circular por el derecho.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera",
+   "imagen": {
+    "senal": "S-50e"
+   }
+  },
+  {
+   "id": "carriles-36",
+   "p": "Una autovía de tres carriles por sentido cruza tu ciudad. ¿Vale allí la regla de elegir el carril que más convenga a tu destino?",
+   "o": [
+    "No, esa regla excluye las autovías",
+    "Sí, porque la autovía está en poblado",
+    "Sí, si vas a menos de 50 km/h"
+   ],
+   "c": 0,
+   "explica": "En poblado puedes elegir carril según tu destino, pero la norma excluye las autopistas y las autovías. Que la vía esté dentro de la ciudad no cambia esa excepción.",
+   "ley": [
+    "rgc:a33"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "carriles-37",
+   "p": "Tú eres A. Circulas despacio buscando una calle y B y C se acumulan detrás. El carril derecho está libre. ¿Qué haces?",
+   "o": [
+    "Pasar al derecho para no estorbar",
+    "Frenar más para que me adelanten",
+    "Seguir igual, en poblado elijo carril"
+   ],
+   "c": 0,
+   "explica": "En poblado eliges el carril que convenga a tu destino, pero sin ser un obstáculo para los demás. Si frenas la marcha del resto, debes dejar libre ese carril.",
+   "ley": [
+    "rgc:a33",
+    "rgc:a49"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "poblado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.78
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.42
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.06
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "carriles-38",
+   "p": "Tú eres A y B va por el carril bus. Quieres girar a la derecha en la próxima calle. ¿Puedes meterte ya en su carril?",
+   "o": [
+    "Sí, porque lo uso solo para girar",
+    "Sí, si dejo pasar antes a B",
+    "No, la línea que lo separa es continua"
+   ],
+   "c": 2,
+   "explica": "Una línea continua no se puede atravesar. Para usar el carril bus al girar, la línea que lo separa tiene que ser discontinua, y siempre cediendo a los autorizados.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "reservados",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.2,
+       "flecha": "recto"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "bus"
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "carriles-39",
+   "p": "Vais tres personas en una furgoneta y encontráis un carril con esta señal. ¿Podéis usarlo?",
+   "o": [
+    "Sí, si la furgoneta va sin carga",
+    "Sí, porque superáis los ocupantes exigidos",
+    "No, las furgonetas no pueden usarlo"
+   ],
+   "c": 2,
+   "explica": "El carril para alta ocupación es para motocicletas, turismos y vehículos mixtos adaptables. Una furgoneta queda fuera, por muchas personas que lleve.",
+   "ley": [
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "reservados",
+   "imagen": {
+    "senal": "S-51b"
+   }
+  },
+  {
+   "id": "carriles-40",
+   "p": "Junto a tu carril hay otro con esta señal. ¿Qué te puedes encontrar en él?",
+   "o": [
+    "Bicicletas que vienen en sentido contrario",
+    "Motos que vienen en sentido contrario",
+    "Bicicletas que van en mi mismo sentido"
+   ],
+   "c": 0,
+   "explica": "La señal indica un carril obligatorio para ciclos, con sentido opuesto al del carril de al lado. Antes de girar y cruzarlo, mira también hacia delante.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "reservados",
+   "imagen": {
+    "senal": "S-66"
+   }
+  },
+  {
+   "id": "carriles-41",
+   "p": "Llegas a un carril reversible. ¿Cómo sabes si en ese momento puedes circular por él en tu sentido?",
+   "o": [
+    "Por los semáforos de carril u otros medios",
+    "Por el sentido del último coche que ha pasado",
+    "Por la hora: de día es para salir"
+   ],
+   "c": 0,
+   "explica": "En un carril reversible, los semáforos de carril u otros medios indican qué sentido está abierto. Guiarte por la hora o por otro coche puede llevarte a un choque frontal.",
+   "ley": [
+    "rgc:a40"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "cambiantes"
+  },
+  {
+   "id": "carriles-42",
+   "p": "Por el exceso de tráfico se habilita un carril en sentido contrario al habitual. Llevas un turismo con remolque. ¿Puedes usarlo?",
+   "o": [
+    "Sí, siempre que no pase de 80 km/h por él",
+    "No, los turismos con remolque no pueden",
+    "Sí, si llevo la luz de cruce"
+   ],
+   "c": 1,
+   "explica": "Cuando se abre para dar fluidez, ese carril es solo para motos y turismos sin remolque. Las luces y la velocidad son condiciones para quienes sí pueden usarlo.",
+   "ley": [
+    "rgc:a41"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cambiantes"
+  },
+  {
+   "id": "carriles-43",
+   "p": "Unas obras en la autovía desvían el tráfico por un carril en sentido contrario al habitual. Llevas remolque y ninguna señal lo prohíbe. ¿Puedes pasar?",
+   "o": [
+    "Sí, por obras pasan todos los autorizados en la vía",
+    "No, solo pueden pasar turismos y motos",
+    "No, ese carril nunca admite remolques"
+   ],
+   "c": 0,
+   "explica": "Si el carril se habilita por obras, lo usan todos los vehículos que pueden circular por esa vía, salvo prohibición expresa. La limitación a motos y turismos es para cuando se abre por fluidez.",
+   "ley": [
+    "rgc:a41"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cambiantes"
+  },
+  {
+   "id": "carriles-44",
+   "p": "Llevas un ciclomotor por una carretera convencional. El arcén derecho es ancho y está en buen estado. ¿Por dónde vas?",
+   "o": [
+    "Por el centro del carril",
+    "Por el arcén izquierdo",
+    "Por el arcén derecho"
+   ],
+   "c": 2,
+   "explica": "Los ciclomotores circulan por el arcén de su derecha si es transitable y suficiente y no tienen una vía propia. Si no lo es, usan la parte imprescindible de la calzada.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "arcen"
+  },
+  {
+   "id": "carriles-45",
+   "p": "Un tramo de arcén está señalizado para que lo usen las motos. El tráfico circula con normalidad. ¿Puede ir por él una moto?",
+   "o": [
+    "Sí, siempre que no pase de 30 km/h por él",
+    "No, solo cuando el tráfico está detenido",
+    "Sí, para adelantar a los coches"
+   ],
+   "c": 1,
+   "explica": "Ese uso solo está permitido cuando la circulación de los carriles está detenida por congestión. Los 30 km/h son otra condición, que se suma a la anterior.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "arcen"
+  },
+  {
+   "id": "carriles-46",
+   "p": "El tráfico de la autovía se detiene por una retención. No oyes ninguna sirena. ¿Cuándo debes dejar el carril de emergencia?",
+   "o": [
+    "Cuando me lo ordene un agente",
+    "Cuando oiga una sirena por detrás de mí",
+    "Ya, al ir a paso de peatón o parar"
+   ],
+   "c": 2,
+   "explica": "Hay que abrir el hueco cuando la retención os hace ir a paso de peatón o pararos. Si esperas a la sirena, los coches ya no tienen sitio para moverse.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "emergencia"
+  },
+  {
+   "id": "carriles-47",
+   "p": "Tú eres A. En una retención en autovía, los coches han dejado un hueco entre los dos carriles. Tienes prisa. ¿Puedes avanzar por él?",
+   "o": [
+    "Sí, si mi salida está cerca",
+    "No, es para los vehículos de emergencia",
+    "Sí, si voy despacio y con cuidado"
+   ],
+   "c": 1,
+   "explica": "Ese hueco es el carril de emergencia y se deja libre para que pasen los vehículos prioritarios. Si lo ocupas, retrasas a una ambulancia o a los bomberos.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "emergencia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.12,
+       "lado": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.2,
+       "lado": "der"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.62,
+       "lado": "izq"
+      },
+      {
+       "id": "D",
+       "carril": 2,
+       "pos": 0.72,
+       "lado": "der"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "carriles-48",
+   "p": "La nieve dificulta la circulación en una autovía de tres carriles por sentido. ¿Qué carril debe quedar libre?",
+   "o": [
+    "El derecho",
+    "El central",
+    "El izquierdo"
+   ],
+   "c": 2,
+   "explica": "Se circula por el derecho y se puede usar también el contiguo. El izquierdo queda libre para las quitanieves y los vehículos de emergencia.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "emergencia"
+  },
+  {
+   "id": "carriles-49",
+   "p": "Circulas por una carretera de doble sentido con dos carriles en el tuyo y ves esta señal. ¿Qué carril va a desaparecer?",
+   "o": [
+    "El derecho de los dos míos",
+    "El izquierdo de los dos míos",
+    "El del sentido contrario"
+   ],
+   "c": 1,
+   "explica": "La señal muestra que el carril izquierdo de tu sentido se une al derecho. Si vas por el izquierdo, prepárate para cambiar cediendo a quien ya va por el otro.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fin",
+   "imagen": {
+    "senal": "S-52b"
+   }
+  },
+  {
+   "id": "carriles-50",
+   "p": "Tú eres A. El carril de B se acaba y quiere entrar en el tuyo. ¿Quién tiene prioridad?",
+   "o": [
+    "B, porque su carril se termina antes",
+    "Yo, porque ya voy por este carril",
+    "El que vaya más rápido de los dos"
+   ],
+   "c": 1,
+   "explica": "Quien cambia de carril respeta la prioridad del que ya circula por el que quiere ocupar. Dejarle entrar es un buen gesto, pero que su carril termine no le da preferencia.",
+   "ley": [
+    "rgc:a74",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fin",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.15,
+       "flecha": "recto"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.3,
+       "flecha": "izq"
+      }
+     ],
+     "senal": "S-52c"
+    }
    }
   }
  ]

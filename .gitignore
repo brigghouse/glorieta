@@ -6,3 +6,4 @@ Contenido/leyes/*.xml
 .DS_Store
 __pycache__/
 Contenido/escenas/
+tmp/

@@ -31,6 +31,10 @@
     {
      "t": "texto",
      "v": "Como usuario de la vía, no puedes entorpecer la circulación ni causar peligro, daños o molestias innecesarias."
+    },
+    {
+     "t": "texto",
+     "v": "Está prohibido tirar objetos a la vía o a sus alrededores."
     }
    ]
   },
@@ -101,6 +105,10 @@
     {
      "t": "texto",
      "v": "La **carretera 2+1** tiene tres carriles y doble sentido. El central sirve para adelantar y se reserva por turnos a un sentido y al otro."
+    },
+    {
+     "t": "texto",
+     "v": "La señal S-4, igual que la S-3 pero con una franja roja, marca el final de la vía para automóviles."
     }
    ]
   },
@@ -277,6 +285,10 @@
       "**Pista-bici**: separada del tráfico, con trazado propio.",
       "**Senda ciclable**: para peatones y ciclos, por parques, bosques o espacios abiertos."
      ]
+    },
+    {
+     "t": "texto",
+     "v": "Una franja roja sobre la señal indica el fin de la zona: vuelven las normas generales."
     }
    ]
   },
@@ -336,6 +348,10 @@
     {
      "t": "texto",
      "v": "**Remolque ligero** es el que no pasa de 750 kg de masa máxima autorizada. No se cuentan los agrícolas."
+    },
+    {
+     "t": "texto",
+     "v": "Si un vehículo de dos ruedas con motor, sin pedaleo, pasa de 45 km/h por construcción, es una motocicleta, también si es eléctrico."
     }
    ]
   },
@@ -987,6 +1003,399 @@
    ],
    "fuente": null,
    "dif": 1,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-31",
+   "p": "Un camino está dentro de una finca vallada, cerrada al público, y solo lo usan sus dueños. ¿Rigen allí las normas de tráfico?",
+   "o": [
+    "No, porque está cerrado al uso público",
+    "Sí, porque rigen en cualquier camino",
+    "Sí, siempre que el camino esté asfaltado"
+   ],
+   "c": 0,
+   "explica": "Quedan fuera los caminos y garajes de fincas privadas cerrados al público y de uso exclusivo de sus dueños. Que haya asfalto no cambia nada: cuenta quién lo usa.",
+   "ley": [
+    "rgc:a1"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambito"
+  },
+  {
+   "id": "vias-32",
+   "p": "Viajas en el asiento trasero de un coche que no es tuyo. ¿Te obligan las normas de tráfico?",
+   "o": [
+    "No, solo obligan al conductor",
+    "Sí, también obligan a los pasajeros",
+    "No, solo al conductor y al titular"
+   ],
+   "c": 1,
+   "explica": "Las normas obligan a todos los usuarios de la vía: conductores, ocupantes, peatones y titulares. Por eso un pasajero también debe cumplir las que le tocan, como usar el cinturón.",
+   "ley": [
+    "ltsv:a2",
+    "rgc:a1"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ambito"
+  },
+  {
+   "id": "vias-33",
+   "p": "Un pasajero quiere tirar una botella vacía por la ventanilla. No viene nadie detrás. ¿Puede hacerlo?",
+   "o": [
+    "No, está prohibido en cualquier caso",
+    "Sí, siempre que la botella sea de plástico",
+    "Sí, si cae fuera de la calzada"
+   ],
+   "c": 0,
+   "explica": "Está prohibido arrojar a la vía o a sus alrededores objetos que puedan estorbar, causar un accidente o un incendio. Que la botella caiga fuera de la calzada no evita ese peligro.",
+   "ley": [
+    "rgc:a4",
+    "ltsv:a76",
+    "ltsv:a77"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ambito"
+  },
+  {
+   "id": "vias-34",
+   "p": "Pasas esta señal con tu coche. ¿Qué vehículo puedes encontrar desde aquí que antes no podía circular?",
+   "o": [
+    "Una motocicleta",
+    "Un camión",
+    "Un ciclomotor"
+   ],
+   "c": 2,
+   "explica": "La señal marca el fin de una vía reservada a los automóviles. El ciclomotor no es un automóvil y antes no podía entrar. La motocicleta y el camión sí lo son.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-4"
+   }
+  },
+  {
+   "id": "vias-35",
+   "p": "Circulas por la vía que empieza en esta señal. ¿Puedes encontrar un cruce al mismo nivel con otra carretera?",
+   "o": [
+    "Sí, pero solo con caminos agrícolas",
+    "Sí, si lo regula un semáforo",
+    "No, esta vía no tiene cruces a nivel"
+   ],
+   "c": 2,
+   "explica": "Una autovía no cruza al mismo nivel ninguna otra vía, senda, tren ni tranvía. Las demás vías pasan por encima o por debajo, incluidos los caminos.",
+   "ley": [
+    "ltsv:ani",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "vias-36",
+   "p": "Ves varias casas junto a la carretera, pero aún no has pasado la señal de entrada a poblado. ¿Estás ya en poblado?",
+   "o": [
+    "Sí, desde el momento en que hay aceras",
+    "No, el poblado empieza en su señal",
+    "Sí, desde la primera casa"
+   ],
+   "c": 1,
+   "explica": "La ley define el poblado por sus edificios y también por las señales de entrada y salida. Hasta que pases la de entrada, sigues con las normas de fuera de poblado.",
+   "ley": [
+    "ltsv:ani",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "poblado"
+  },
+  {
+   "id": "vias-37",
+   "p": "Un pueblo tiene una calle local y una travesía, las dos entre casas. ¿Cuál es vía urbana según la ley?",
+   "o": [
+    "Las dos por igual",
+    "Solo la calle local",
+    "Solo la travesía"
+   ],
+   "c": 1,
+   "explica": "Vía urbana es la vía pública situada dentro de poblado, excepto las travesías. La travesía es un tramo de carretera, aunque pase entre casas.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "vias-38",
+   "p": "Una calle de sentido único no tiene líneas pintadas, pero en ella caben de sobra dos filas de coches. ¿Puede tener dos carriles?",
+   "o": [
+    "No, sin líneas no hay carriles",
+    "No, sin líneas solo hay un carril",
+    "Sí, un carril puede no estar pintado"
+   ],
+   "c": 2,
+   "explica": "Un carril es una franja con anchura para una fila de automóviles que no sean motos, esté o no delimitada por marcas. La pintura ayuda a verlo, pero no es obligatoria.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes"
+  },
+  {
+   "id": "vias-39",
+   "p": "Tú eres A y te acercas a este cruce. ¿Lo considera la ley una intersección?",
+   "o": [
+    "No, porque se circula en círculo",
+    "Sí, la glorieta es un tipo de intersección",
+    "No, salvo que tenga semáforos"
+   ],
+   "c": 1,
+   "explica": "La ley define la glorieta como un tipo especial de intersección, con un anillo alrededor de una isleta central. No necesita semáforos para serlo.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes",
+   "imagen": {
+    "escena": {
+     "tipo": "glorieta",
+     "carriles": 1,
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "dentro": "E",
+       "carril": 1,
+       "va": "O"
+      }
+     ],
+     "senales": {
+      "S": "R-1"
+     }
+    }
+   }
+  },
+  {
+   "id": "vias-40",
+   "p": "Unos niños juegan a la pelota en la calzada de una zona con esta señal. ¿Pueden hacerlo?",
+   "o": [
+    "Sí, en esta zona se permite jugar",
+    "No, solo pueden jugar en la acera",
+    "No, los juegos están prohibidos"
+   ],
+   "c": 0,
+   "explica": "En la zona de estancia y juego están autorizados los juegos y los deportes, también en la calzada. Donde no se permiten es en la zona de coexistencia, que tiene otra señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-28"
+   }
+  },
+  {
+   "id": "vias-41",
+   "p": "Sales con tu coche de una zona y pasas esta señal. ¿Qué ocurre a partir de aquí?",
+   "o": [
+    "Empieza una zona de prioridad para peatones",
+    "Los peatones pasan a tener prohibido el paso",
+    "Vuelven las normas generales de circulación"
+   ],
+   "c": 2,
+   "explica": "La franja roja indica el fin de la zona de estancia y juego. Desde aquí se aplican otra vez las normas generales, así que tienes que fijarte en el límite de la nueva vía.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-29"
+   }
+  },
+  {
+   "id": "vias-42",
+   "p": "¿Quién puede usar la vía que indica esta señal?",
+   "o": [
+    "Solo ciclos, junto a los coches",
+    "Peatones, ciclos y ciclomotores",
+    "Peatones y ciclos, separados del tráfico de motor"
+   ],
+   "c": 2,
+   "explica": "Es una senda para peatones y ciclos, separada del tráfico motorizado. Suele ir por parques, bosques o espacios abiertos. El ciclomotor no puede entrar.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-33"
+   }
+  },
+  {
+   "id": "vias-43",
+   "p": "Un vehículo para llevar personas tiene 12 plazas, contando la del conductor. ¿Qué es según la ley?",
+   "o": [
+    "Un vehículo mixto adaptable",
+    "Un autobús",
+    "Un turismo"
+   ],
+   "c": 1,
+   "explica": "Con más de nueve plazas, incluida la del conductor, es un autobús, aunque sea pequeño. El turismo y el mixto adaptable llegan a nueve como máximo.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-44",
+   "p": "El motor de tu bici, de 250 W, solo ayuda si pedaleas y se corta antes de los 25 km/h. ¿Qué es para la ley?",
+   "o": [
+    "Un ciclo",
+    "Un vehículo de movilidad personal",
+    "Un ciclomotor"
+   ],
+   "c": 0,
+   "explica": "La bici de pedaleo asistido sigue siendo un ciclo, porque te mueves sobre todo con tus piernas. El vehículo de movilidad personal, como el patinete, va solo con motor eléctrico.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-45",
+   "p": "Un vehículo eléctrico de dos ruedas, sin pedales, puede alcanzar por construcción los 90 km/h. ¿Qué es según la ley?",
+   "o": [
+    "Una motocicleta",
+    "Un vehículo de movilidad personal",
+    "Un ciclomotor"
+   ],
+   "c": 0,
+   "explica": "Al superar los 45 km/h por construcción, es una motocicleta, aunque no tenga cilindrada. El ciclomotor no pasa de 45 km/h y el vehículo de movilidad personal, de 25.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-46",
+   "p": "Tu furgoneta tiene una MMA de 3.500 kg. Hoy va vacía y pesa 2.100 kg. ¿Cuál es su MMA en este viaje?",
+   "o": [
+    "1.400 kg",
+    "3.500 kg",
+    "2.100 kg"
+   ],
+   "c": 1,
+   "explica": "La MMA es un máximo fijo del vehículo y no cambia con lo que lleves. Los 2.100 kg son lo que pesa hoy, y los 1.400, lo que podrías añadir.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:A1-5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-47",
+   "p": "Tu coche tiene 1.300 kg de tara y 1.800 de MMA. Los ocupantes pesan 300 kg y el equipaje, 250. ¿Puedes circular así?",
+   "o": [
+    "No, os pasáis 50 kg de la MMA",
+    "Sí, aún quedan 200 kg libres",
+    "Sí, el equipaje no se cuenta"
+   ],
+   "c": 0,
+   "explica": "Suma tara, personas y equipaje: 1.300 más 300 más 250 son 1.850 kg, 50 más que la MMA. Si olvidas el equipaje, parece que sobran 200.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:A1-5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-48",
+   "p": "Un ciclista adulto quiere ir por el arcén de la vía que empieza aquí. ¿Puede?",
+   "o": [
+    "No, las bicis no pueden ir por autopistas",
+    "Sí, porque es mayor de 14 años",
+    "Sí, si el arcén es ancho y está en buen estado"
+   ],
+   "c": 0,
+   "explica": "La señal es de autopista, donde las bicicletas están prohibidas. El permiso para ir por el arcén desde los 14 años es solo para las autovías.",
+   "ley": [
+    "rgc:a38",
+    "ltsv:a20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "usuarios",
+   "imagen": {
+    "senal": "S-1"
+   }
+  },
+  {
+   "id": "vias-49",
+   "p": "Una persona en patinete eléctrico quiere cruzar un pueblo por la travesía. ¿Puede circular por ella?",
+   "o": [
+    "Sí, arrimada a la derecha",
+    "No, los patinetes lo tienen prohibido",
+    "Sí, siempre que no pase de 25 km/h"
+   ],
+   "c": 1,
+   "explica": "Los vehículos de movilidad personal tienen prohibido circular por travesías, a cualquier velocidad. Debe ir por las vías que autorice el ayuntamiento.",
+   "ley": [
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-50",
+   "p": "Una pista-bici une dos pueblos y ninguna señal prohíbe los patinetes eléctricos. ¿Pueden circular por ella?",
+   "o": [
+    "No, porque la pista está fuera de poblado",
+    "No, solo entran las bicicletas",
+    "Sí, las vías ciclistas son una excepción"
+   ],
+   "c": 2,
+   "explica": "Los vehículos de movilidad personal no van por vías interurbanas, salvo que sean vías ciclistas o estén cerradas al motor. Una pista-bici cumple esa excepción si ninguna señal lo impide.",
+   "ley": [
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
    "ap": "usuarios"
   }
  ]

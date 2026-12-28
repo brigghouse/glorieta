@@ -903,6 +903,493 @@
    "fuente": null,
    "dif": 3,
    "ap": "averia"
+  },
+  {
+   "id": "luces-31",
+   "p": "Un coche lleva todos los intermitentes encendidos a la vez. ¿Qué está avisando?",
+   "o": [
+    "Que es un peligro temporal para los demás",
+    "Que va a cambiar de dirección en el próximo cruce",
+    "Que tiene prioridad de paso"
+   ],
+   "c": 0,
+   "explica": "Es la señal de emergencia: advierte de que el vehículo representa un peligro durante un tiempo. No da prioridad ni permite parar en un sitio prohibido.",
+   "ley": [
+    "rgv:A1-6"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-32",
+   "p": "¿De qué color es la luz antiniebla trasera?",
+   "o": [
+    "Roja",
+    "Blanca",
+    "Amarilla"
+   ],
+   "c": 0,
+   "explica": "La antiniebla trasera es roja, como las demás luces que se ven por detrás para señalar tu presencia. La delantera puede ser blanca o amarilla.",
+   "ley": [
+    "rgv:A2-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-33",
+   "p": "¿Para qué sirven las luces de posición?",
+   "o": [
+    "Para alumbrar la vía sin deslumbrar",
+    "Para indicar que estoy ahí y mi anchura",
+    "Para avisar de que voy a parar"
+   ],
+   "c": 1,
+   "explica": "Hacen que los demás te vean y calculen lo ancho que es tu coche. No alumbran la vía: para eso están la de cruce y la de carretera.",
+   "ley": [
+    "rgv:A1-6"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-34",
+   "p": "De noche vas a 80 km/h por una carretera fuera de poblado, bien iluminada por farolas. ¿Qué luz te corresponde?",
+   "o": [
+    "La de cruce",
+    "La de carretera",
+    "Solo la de posición"
+   ],
+   "c": 0,
+   "explica": "En una vía bien iluminada se lleva la de cruce, además de la de posición, también fuera de poblado. La de carretera es para vías mal iluminadas.",
+   "ley": [
+    "rgc:a101",
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-35",
+   "p": "De noche vas a 35 km/h por una carretera oscura, fuera de poblado. No hay nadie. ¿Qué luz tienes que llevar como mínimo?",
+   "o": [
+    "La de carretera",
+    "La de cruce",
+    "La de posición"
+   ],
+   "c": 1,
+   "explica": "La de carretera es obligatoria en vías mal iluminadas cuando pasas de 40 km/h. A 40 o menos basta con la de cruce, siempre junto a las de posición.",
+   "ley": [
+    "rgc:a101"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-36",
+   "p": "Es de noche. Vas (A) con la luz de carretera por una autovía con mediana y B viene por la otra calzada. ¿Qué haces?",
+   "o": [
+    "Sigo igual, porque la mediana evita el deslumbramiento",
+    "Cambio a la de cruce solo si B lo hace antes",
+    "Cambio a la de cruce si puedo deslumbrar a B"
+   ],
+   "c": 2,
+   "explica": "Quitas la luz de carretera en cuanto puedas deslumbrar a otro usuario, vaya por tu vía o por otra. Una mediana no siempre tapa la luz.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "deslumbrar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 2,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.85
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "luces-37",
+   "p": "¿Para cuál de estas cosas puedes usar destellos con las luces?",
+   "o": [
+    "Para que el de delante corra más",
+    "Para saludar a un conocido",
+    "Para evitar un posible accidente"
+   ],
+   "c": 2,
+   "explica": "Los destellos sustituyen al claxon para dar un aviso necesario, como evitar un accidente. Han de ser muy cortos y sin deslumbrar. Para otros fines están prohibidos.",
+   "ley": [
+    "rgc:a100",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-38",
+   "p": "De noche, por una carretera sin farolas, vas (A) con la luz de carretera. B viene de frente en bicicleta. ¿Qué haces?",
+   "o": [
+    "Dejo la de carretera para verlo mejor desde lejos",
+    "Pongo la de cruce para no deslumbrarlo",
+    "Apago las luces hasta que nos crucemos"
+   ],
+   "c": 1,
+   "explica": "La regla protege a todos los usuarios, también a los ciclistas. Un ciclista deslumbrado puede salirse de la vía o caerse.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "deslumbrar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.85,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "luces-39",
+   "p": "Es mediodía. Vas por un carril normal, pegado a otro habilitado en sentido contrario al habitual. ¿Qué luz llevas?",
+   "o": [
+    "Al menos la de cruce",
+    "Ninguna, porque es de día",
+    "Solo las de posición"
+   ],
+   "c": 0,
+   "explica": "Quien va por el carril contiguo al habilitado en sentido contrario lleva también la luz de cruce, de día y de noche. No es solo para los del carril especial.",
+   "ley": [
+    "rgc:a41",
+    "rgc:a104"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-40",
+   "p": "Es de día y vas (A) a 60 km/h por este túnel mal iluminado. B viene de frente. ¿Qué luz llevas?",
+   "o": [
+    "La de carretera, porque paso de 40 km/h",
+    "Solo la de posición, porque es de día",
+    "La de cruce, para no deslumbrar a B"
+   ],
+   "c": 2,
+   "explica": "En un túnel mal iluminado, a más de 40 km/h, toca la de carretera. Pero si puedes deslumbrar a alguien, la cambias por la de cruce.",
+   "ley": [
+    "rgc:a101",
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.8
+      }
+     ],
+     "senal": "S-5"
+    }
+   }
+  },
+  {
+   "id": "luces-41",
+   "p": "Conduces un turismo al mediodía, con sol, por una carretera normal y sin señales sobre luces. ¿Es obligatoria la luz de cruce?",
+   "o": [
+    "Sí, en cualquier carretera",
+    "No, con buena visibilidad no lo es",
+    "Sí, si paso de 80 km/h"
+   ],
+   "c": 1,
+   "explica": "De día y con buena visibilidad, un turismo no está obligado en una vía normal. Sí lo están las motos, y todos en túneles, en ciertos carriles o donde lo diga una señal.",
+   "ley": [
+    "rgc:a98",
+    "rgc:a101",
+    "rgc:a104"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-42",
+   "p": "Hay niebla y ya llevas encendida la antiniebla delantera. ¿Puedes llevar a la vez la luz de cruce?",
+   "o": [
+    "Sí, se pueden usar juntas",
+    "No, hay que elegir una de las dos",
+    "Solo si circulo fuera de poblado"
+   ],
+   "c": 0,
+   "explica": "La antiniebla delantera puede ir sola, con la de cruce o con la de carretera. Lo que nunca sirve es llevar solo las de posición.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-43",
+   "p": "Había niebla espesa y llevas puesta la antiniebla trasera. Ahora se ve bien. ¿Qué haces con ella?",
+   "o": [
+    "La apago",
+    "La dejo hasta que me detenga",
+    "La dejo si sigue siendo de noche"
+   ],
+   "c": 0,
+   "explica": "Solo se lleva con condiciones especialmente malas, como la niebla espesa. Con buena visibilidad molesta a los que van detrás.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-44",
+   "p": "En invierno pasas esta señal y notas placas de hielo. ¿Qué haces con la distancia al coche de delante?",
+   "o": [
+    "La mantengo, si respeto el límite de velocidad",
+    "La reduzco, para seguir sus huellas",
+    "La aumento, porque tardaré más en frenar"
+   ],
+   "c": 2,
+   "explica": "La distancia de seguridad depende de la velocidad y de la adherencia. Con hielo hay muy poca, así que necesitas muchos más metros para detenerte.",
+   "ley": [
+    "rgc:a54",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "P-34"
+   }
+  },
+  {
+   "id": "luces-45",
+   "p": "Llevas neumáticos normales y las cadenas ya montadas. ¿Puedes seguir más allá de esta señal?",
+   "o": [
+    "Sí, las cadenas sirven igual",
+    "Sí, si no paso de 50 km/h",
+    "No, exige neumáticos de invierno"
+   ],
+   "c": 2,
+   "explica": "Esta señal pide neumáticos especiales de invierno y no admite cadenas en su lugar. La que permite elegir entre cadenas y neumáticos es la de cadenas para nieve.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "R-412b"
+   }
+  },
+  {
+   "id": "luces-46",
+   "p": "La nieve dificulta la circulación en esta autovía de tres carriles por sentido. ¿Por cuáles puedes circular (A)?",
+   "o": [
+    "Solo por el derecho",
+    "Por el derecho y por el central",
+    "Por cualquiera de los tres"
+   ],
+   "c": 1,
+   "explica": "Con nieve vas por el derecho y, si hay tres o más carriles, puedes usar también el contiguo. El resto queda libre para emergencias y quitanieves.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tiempo",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "luces-47",
+   "p": "Ha llovido, hay charcos junto a la acera y varias personas caminan por ella. ¿Qué haces?",
+   "o": [
+    "Acelero para pasar los charcos cuanto antes",
+    "Reduzco la velocidad para no salpicarlas",
+    "Mantengo la velocidad y toco el claxon"
+   ],
+   "c": 1,
+   "explica": "Hay que moderar la velocidad cuando puedes salpicar o lanzar agua, gravilla u otras cosas a los demás. En los charcos, además, pierdes adherencia.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tiempo"
+  },
+  {
+   "id": "luces-48",
+   "p": "De noche, tu coche se avería y queda en el arcén de una carretera. Además de señalizarlo, ¿qué luces deben seguir encendidas?",
+   "o": [
+    "Las de posición",
+    "Las de cruce",
+    "Las antiniebla traseras"
+   ],
+   "c": 0,
+   "explica": "Un vehículo inmovilizado de noche en la calzada o el arcén lleva encendidas las luces de posición, para que los demás lo vean. Las de cruce sirven para circular.",
+   "ley": [
+    "rgc:a105"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-49",
+   "p": "Estacionas de noche en una calle de ciudad que no es travesía. Con las farolas, tu coche se ve bien desde lejos. ¿Qué luces dejas?",
+   "o": [
+    "Las de posición, siempre de noche",
+    "Las de emergencia, por seguridad",
+    "Ninguna, no son obligatorias"
+   ],
+   "c": 2,
+   "explica": "En calles que no son travesías no hacen falta luces si te distinguen a distancia suficiente. En una travesía mal iluminada sí dejas las de posición.",
+   "ley": [
+    "rgc:a105"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-50",
+   "p": "De día, tu coche (A) se avería y lo dejas en el arcén de la autovía. ¿Qué luces enciendes para señalar tu presencia?",
+   "o": [
+    "Las de carretera",
+    "Las de cruce",
+    "Las de emergencia"
+   ],
+   "c": 2,
+   "explica": "Si quedas inmovilizado en una autopista o autovía, avisas con las luces de emergencia, también de día. Las de carretera están prohibidas con el coche parado.",
+   "ley": [
+    "rgc:a109",
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "averia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": "arcen",
+       "pos": 0.6
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.05
+      }
+     ]
+    }
+   }
   }
  ]
 }

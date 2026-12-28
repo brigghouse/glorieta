@@ -92,7 +92,8 @@
    "titulo": "Niños en el coche",
    "ley": [
     "rgc:a117",
-    "rgc:a119"
+    "rgc:a119",
+    "ltsv:a104"
    ],
    "bloques": [
     {
@@ -126,6 +127,10 @@
     {
      "t": "texto",
      "v": "Con más de 135 cm, el menor usa el cinturón como los adultos. En un autobús, desde los 3 años, si no hay silla se usa el cinturón cuando sea adecuado a su talla y peso."
+    },
+    {
+     "t": "ojo",
+     "v": "La excepción del taxi es solo para el tráfico urbano. En carretera hace falta la silla. Y si un menor viaja sin la suya, el agente puede **inmovilizar** el vehículo."
     }
    ]
   },
@@ -177,6 +182,10 @@
     {
      "t": "clave",
      "v": "Mayores de 7 años: solo si conduce su padre, madre o tutor, o una persona mayor de edad autorizada por ellos."
+    },
+    {
+     "t": "texto",
+     "v": "Quien **trabaja** circulando en moto, ciclomotor, bici o patinete lleva puesto un chaleco reflectante en todas las vías. El pasajero nunca va entre el conductor y el manillar."
     }
    ]
   },
@@ -186,7 +195,8 @@
    "ley": [
     "rgc:a9",
     "rgc:a10",
-    "rgc:a18"
+    "rgc:a18",
+    "ltsv:a104"
    ],
    "bloques": [
     {
@@ -208,6 +218,14 @@
     {
      "t": "texto",
      "v": "Un objeto suelto sale lanzado en un frenazo. Lleva el equipaje pesado en el maletero, abajo y pegado al respaldo."
+    },
+    {
+     "t": "texto",
+     "v": "Si llevas un 50 % más de pasajeros que plazas, sin contar la del conductor, el agente puede **inmovilizar** el vehículo."
+    },
+    {
+     "t": "texto",
+     "v": "Los objetos tampoco pueden taparte la vista."
     }
    ]
   },
@@ -217,7 +235,9 @@
    "ley": [
     "rgc:a14",
     "rgc:a16",
-    "rgc:a13"
+    "rgc:a13",
+    "rgc:a130",
+    "rgc:a5"
    ],
    "bloques": [
     {
@@ -248,6 +268,10 @@
     {
      "t": "texto",
      "v": "Se carga y descarga fuera de la vía. Si no hay más remedio que hacerlo en ella, por el lado más cercano al borde, rápido y sin dejar cosas en la calzada, el arcén o la acera."
+    },
+    {
+     "t": "texto",
+     "v": "Si se te **cae la carga**, señalízala y haz que se retire cuanto antes."
     }
    ]
   },
@@ -305,7 +329,8 @@
     "rgcond:a4",
     "rgcond:a5",
     "rgv:A4-3",
-    "rgv:a9"
+    "rgv:a9",
+    "rgc:A5"
    ],
    "bloques": [
     {
@@ -350,6 +375,16 @@
     {
      "t": "texto",
      "v": "Esa señal prohíbe el paso con remolque, salvo si es de un solo eje. Si lleva una cifra, solo afecta a los remolques cuya MMA la supere."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-880b"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Este panel limita la señal que tiene encima a los vehículos con remolque, menos los de un solo eje."
     }
    ]
   }
@@ -882,6 +917,418 @@
    "ap": "remolque",
    "imagen": {
     "senal": "R-112"
+   }
+  },
+  {
+   "id": "proteccion-31",
+   "p": "Conduces un coche antiguo que se fabricó sin cinturones y no los tiene instalados. Vas solo. ¿Puedes circular?",
+   "o": [
+    "No, hay que instalarlos para circular",
+    "Sí, la obligación no se aplica a ese coche",
+    "Sí, pero solo por dentro de poblado"
+   ],
+   "c": 1,
+   "explica": "El cinturón no es exigible en los vehículos que no lo tienen instalado, por cualquier vía. En los demás, es obligatorio.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-32",
+   "p": "Subes a un taxi en la ciudad. ¿Tiene que llevar el cinturón el taxista mientras te lleva?",
+   "o": [
+    "No, solo si circula por carretera",
+    "Sí, igual que los demás conductores",
+    "No, los taxistas están exentos en ciudad"
+   ],
+   "c": 1,
+   "explica": "Desde el 01/10/2026 la lista de exenciones ya no incluye a los taxistas. Antes sí podían ir sin él en poblado.",
+   "ley": [
+    "rgc:a119",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-33",
+   "p": "Un agente te para y tu hijo, de 120 cm, viaja sin silla infantil. ¿Qué puede hacer con tu coche?",
+   "o": [
+    "Llevárselo al depósito un mes",
+    "Nada, solo puede ponerte la multa",
+    "Inmovilizarlo hasta que se corrija"
+   ],
+   "c": 2,
+   "explica": "No usar la silla infantil cuando es obligatoria permite inmovilizar el vehículo. La medida se levanta cuando cesa la causa.",
+   "ley": [
+    "ltsv:a104",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-34",
+   "p": "Tu furgoneta solo tiene asientos delanteros. ¿Puedes llevar en ella a un niño de 120 cm?",
+   "o": [
+    "Sí, delante y solo con el cinturón",
+    "No, los niños deben ir siempre detrás",
+    "Sí, delante y con su silla infantil"
+   ],
+   "c": 2,
+   "explica": "Si el vehículo no tiene asientos traseros, puede ir delante, pero con una silla homologada adaptada a su talla y peso.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-35",
+   "p": "Tu hija de 5 años viaja en un autocar sin sillas infantiles. El cinturón es adecuado para su talla. ¿Cómo va?",
+   "o": [
+    "Con el cinturón abrochado",
+    "En brazos de un adulto sujeto",
+    "Sin nada, porque no hay silla"
+   ],
+   "c": 0,
+   "explica": "En vehículos de más de nueve plazas, desde los 3 años, si no hay silla se usa el cinturón cuando es adecuado a su talla y peso.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-36",
+   "p": "Un taxi os lleva a otra ciudad por la vía que empieza en esta señal. Tu hijo mide 110 cm. ¿Cómo viaja?",
+   "o": [
+    "Detrás y solo con el cinturón",
+    "Detrás y con silla infantil",
+    "Delante y solo con el cinturón"
+   ],
+   "c": 1,
+   "explica": "La excepción que permite ir sin silla en un taxi solo vale en el tráfico urbano. En una autovía entre ciudades hace falta la silla.",
+   "ley": [
+    "rgc:a119",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "proteccion-37",
+   "p": "Tu hija, de 8 años, quiere ir en tu moto sentada entre tú y el manillar, con casco. ¿Puede?",
+   "o": [
+    "No, tiene que ir en el asiento de detrás",
+    "Sí, si solo vais por calles de tu ciudad",
+    "Sí, así la sujetas mejor con los brazos"
+   ],
+   "c": 0,
+   "explica": "El pasajero nunca puede ir entre el conductor y el manillar. Va detrás, a horcajadas y con los pies en los reposapiés.",
+   "ley": [
+    "rgc:a12"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-38",
+   "p": "Vas en ciclomotor por el pueblo con casco y calzado cerrado. Pasas esta señal y sigues por carretera. ¿Qué te falta?",
+   "o": [
+    "Los guantes de protección",
+    "El chaleco reflectante puesto",
+    "Nada, llevas todo lo obligatorio"
+   ],
+   "c": 0,
+   "explica": "Los guantes son obligatorios en vías interurbanas, también en ciclomotor. En el pueblo bastaban el casco y el calzado cerrado.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moto",
+   "imagen": {
+    "senal": "S-510"
+   }
+  },
+  {
+   "id": "proteccion-39",
+   "p": "Tu moto tiene estructura de protección y cinturón, y así consta en su ficha técnica. ¿Qué es obligatorio?",
+   "o": [
+    "Llevar el casco y los guantes",
+    "Abrocharte el cinturón",
+    "Llevar el casco y el cinturón"
+   ],
+   "c": 1,
+   "explica": "En esos vehículos el conductor y el pasajero quedan exentos de casco, guantes y calzado cerrado, pero tienen que usar el cinturón.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-40",
+   "p": "Trabajas repartiendo comida en moto por la ciudad. ¿Cuándo debes llevar puesto el chaleco reflectante?",
+   "o": [
+    "Siempre que circules trabajando",
+    "Solo de noche o si llueve mucho",
+    "Solo cuando te bajes de la moto"
+   ],
+   "c": 0,
+   "explica": "Desde el 01/10/2026, quien trabaja circulando en moto, ciclomotor, bici o patinete lleva el chaleco en todo tipo de vías.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-41",
+   "p": "Un agente para tu turismo de cinco plazas y ve que viajáis siete personas. ¿Qué puede hacer con el coche?",
+   "o": [
+    "Inmovilizarlo",
+    "Dejarte seguir despacio",
+    "Exigirte otra ITV"
+   ],
+   "c": 0,
+   "explica": "Sin contar al conductor hay cuatro plazas y las ocupan seis personas, un 50 % más. Ese exceso permite inmovilizar el vehículo.",
+   "ley": [
+    "ltsv:a104",
+    "rgc:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-42",
+   "p": "Sois cinco en un coche de cinco plazas, pero con las maletas superáis su MMA. ¿Puedes salir?",
+   "o": [
+    "Sí, porque no sobra nadie",
+    "Sí, las maletas no cuentan",
+    "No, tienes que quitar peso"
+   ],
+   "c": 2,
+   "explica": "No basta con respetar las plazas: personas y equipaje juntos no pueden pasar de la masa máxima autorizada.",
+   "ley": [
+    "rgc:a9"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-43",
+   "p": "Unas cajas en el asiento del acompañante te tapan la vista hacia la derecha. ¿Qué haces?",
+   "o": [
+    "Las colocas en otro sitio antes de salir",
+    "Sales y conduces mirando al frente",
+    "Sales, si el trayecto es muy corto"
+   ],
+   "c": 0,
+   "explica": "El conductor tiene que mantener el campo de visión necesario y colocar bien los objetos para que no le estorben.",
+   "ley": [
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-44",
+   "p": "Eres A y no hay otro sitio donde descargar un mueble. ¿Por qué lado del coche lo haces, si puedes?",
+   "o": [
+    "Por cualquiera de los dos",
+    "Por el lado de la acera",
+    "Por el lado del tráfico"
+   ],
+   "c": 1,
+   "explica": "Si hay que descargar en la vía, se hace en lo posible por el lado más cercano al borde de la calzada, rápido y sin crear peligro.",
+   "ley": [
+    "rgc:a16"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carga",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.45,
+       "lado": "der"
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.6
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "proteccion-45",
+   "p": "Tu coche mide 4,4 metros y lleva enganchada una caravana de 6,3 metros. ¿Puedes pasar por aquí?",
+   "o": [
+    "Sí, esta señal es solo para camiones",
+    "Sí, el coche mide menos de 10 metros",
+    "No, el conjunto mide más de 10 metros"
+   ],
+   "c": 2,
+   "explica": "La señal limita la longitud del vehículo o del conjunto, con la carga incluida. Aquí se suman el coche y la caravana.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carga",
+   "imagen": {
+    "senal": "R-203"
+   }
+  },
+  {
+   "id": "proteccion-46",
+   "p": "Eres A. Se te ha caído un colchón en tu carril y ya has parado en el arcén. ¿Qué te corresponde hacer?",
+   "o": [
+    "Dejarlo para el servicio de carreteras",
+    "Señalizarlo y hacer que se retire pronto",
+    "Seguir y avisar cuando llegues a casa"
+   ],
+   "c": 1,
+   "explica": "Quien crea un obstáculo tiene que señalizarlo y hacerlo desaparecer lo antes posible. Entre tanto, los demás deben poder verlo.",
+   "ley": [
+    "rgc:a130",
+    "rgc:a5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carga",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": "arcen",
+       "pos": 0.65
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.05
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "proteccion-47",
+   "p": "Tu turismo mide 5 metros y llevas varias cajas, una carga que se puede repartir. ¿Cuánto puede sobresalir por detrás?",
+   "o": [
+    "1 metro",
+    "75 centímetros",
+    "50 centímetros"
+   ],
+   "c": 2,
+   "explica": "Si la carga se puede dividir, el máximo es el 10 % de la longitud del vehículo. El 15 %, aquí 75 cm, es para cargas indivisibles.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-48",
+   "p": "Llevas un armario que sobresale por detrás y ocupa todo el ancho del coche. ¿Cómo lo señalizas?",
+   "o": [
+    "Con dos paneles V-20, uno a cada lado",
+    "Con una luz roja en lugar del panel",
+    "Con un solo panel V-20 en el centro"
+   ],
+   "c": 0,
+   "explica": "Cuando la carga sobresale a todo lo ancho se ponen dos paneles, uno en cada extremo, en forma de V invertida.",
+   "ley": [
+    "rgc:a15",
+    "rgv:v-20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-49",
+   "p": "La tara de tu coche es de 1.200 kg. ¿Qué masa puede tener, como máximo, un remolque sin freno?",
+   "o": [
+    "750 kg",
+    "600 kg",
+    "675 kg"
+   ],
+   "c": 2,
+   "explica": "Es la mitad de la tara más 75 kg: 600 más 75. Los 750 kg son el tope que nunca se puede pasar, aunque la cuenta dé más.",
+   "ley": [
+    "rgv:A4-3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-50",
+   "p": "Este panel está bajo un límite de velocidad. Tu coche arrastra un remolque de un solo eje. ¿Te afecta ese límite?",
+   "o": [
+    "Sí, si no pasas de 3.500 kg",
+    "No, los de un solo eje quedan fuera",
+    "Sí, afecta a cualquier remolque"
+   ],
+   "c": 1,
+   "explica": "El panel limita la señal a los vehículos con remolque, menos los de un solo eje. A ti se te aplica el límite que corresponda a tu conjunto.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque",
+   "imagen": {
+    "senal": "S-880b"
    }
   }
  ]

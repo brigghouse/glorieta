@@ -55,7 +55,8 @@
    "ley": [
     "rgv:a12",
     "rgc:a18",
-    "ltsv:a13"
+    "ltsv:a13",
+    "rgv:v2-3"
    ],
    "bloques": [
     {
@@ -108,6 +109,10 @@
     {
      "t": "clave",
      "v": "Las ayudas no conducen por ti. La atención y el control del vehículo siguen siendo tuyos."
+    },
+    {
+     "t": "texto",
+     "v": "**Triángulo virtual (V-27)**: algunos coches conectados lo muestran en su pantalla cuando hay un peligro cercano en la vía."
     }
    ]
   },
@@ -116,7 +121,8 @@
    "titulo": "La ITV",
    "ley": [
     "rgv:a10",
-    "rgv:v-19"
+    "rgv:v-19",
+    "rgv:a32"
    ],
    "bloques": [
     {
@@ -176,6 +182,20 @@
     {
      "t": "ojo",
      "v": "Estos plazos son del turismo particular. Las furgonetas pasan la ITV con más frecuencia."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-102"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal indica una estación de ITV. El distintivo V-19 dice cuándo toca la próxima inspección."
+    },
+    {
+     "t": "texto",
+     "v": "Si compras un coche con la **ITV caducada**, no te renuevan el permiso de circulación hasta que la pase."
     }
    ]
   },
@@ -185,7 +205,9 @@
    "ley": [
     "rgv:v2",
     "rgv:ie",
-    "rgc:a1-10"
+    "rgc:a1-10",
+    "rgc:a7",
+    "rgc:a142"
    ],
    "bloques": [
     {
@@ -234,6 +256,10 @@
     {
      "t": "texto",
      "v": "**Para gastar menos**: usa la marcha más larga que el motor admita sin forzarlo, mantén una velocidad constante y anticípate. Ante un semáforo en rojo, levanta el pie del acelerador con la marcha puesta."
+    },
+    {
+     "t": "texto",
+     "v": "Está prohibido circular **sin silenciador** en el escape. Y si un panel limita la velocidad por contaminación, ese límite es obligatorio."
     }
    ]
   },
@@ -244,7 +270,8 @@
     "rgc:a130",
     "rgc:a118",
     "rgc:a109",
-    "rgc:a5"
+    "rgc:a5",
+    "rgc:a97"
    ],
    "bloques": [
     {
@@ -276,6 +303,22 @@
     {
      "t": "texto",
      "v": "Esa señal lleva al poste o puesto de socorro más próximo."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-32",
+      "S-34a",
+      "S-990a"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Coche volcado**: puede haber un vehículo que obstruye la calzada.",
+      "**En un túnel**, si el coche aún anda, sigue hasta la salida o hasta un apartadero.",
+      "Si queda inmovilizado en el túnel, pide auxilio y ve a la **salida de emergencia** o al refugio más próximo."
+     ]
     }
    ]
   },
@@ -314,6 +357,10 @@
     {
      "t": "ojo",
      "v": "La nota del Gobierno sobre la V-16 aclara que no transmite datos personales ni registra la velocidad."
+    },
+    {
+     "t": "texto",
+     "v": "La baliza va enviando la posición del coche hasta que la **desactivas**."
     }
    ]
   },
@@ -347,12 +394,17 @@
      "v": [
       "Con heridos o muertos, avisa a la autoridad y quédate hasta que llegue. No hace falta si solo hay heridas claramente leves, la vía ya es segura y ningún implicado lo pide.",
       "Con heridos graves o muertos, o si ya se ha avisado a los agentes, no cambies nada de sitio, salvo por la seguridad de los heridos o del tráfico.",
-      "Da tu identidad y los datos del vehículo a los implicados que los pidan.", "Si solo hay daños y el afectado no está, hazle llegar cuanto antes tu nombre y dirección, tú mismo o por medio de los agentes."
+      "Da tu identidad y los datos del vehículo a los implicados que los pidan.",
+      "Si solo hay daños y el afectado no está, hazle llegar cuanto antes tu nombre y dirección, tú mismo o por medio de los agentes."
      ]
     },
     {
      "t": "ojo",
      "v": "El parte no se rellena en la calzada ni en el arcén. Se hace en un lugar seguro fuera de la vía."
+    },
+    {
+     "t": "texto",
+     "v": "Si los coches cortan la calzada, no hay heridos graves y nadie ha avisado a los agentes, sácalos de ella cuanto antes. Si los agentes ya atienden el accidente y no estás implicado, sigue sin pararte."
     }
    ]
   },
@@ -965,6 +1017,394 @@
    },
    "dif": 2,
    "ap": "socorrer"
+  },
+  {
+   "id": "coche-31",
+   "p": "El dibujo de un neumático se ha gastado hasta la altura de los indicadores de desgaste. ¿Qué significa?",
+   "o": [
+    "Que le falta presión de aire",
+    "Que está a la mitad de su vida",
+    "Que ha llegado al mínimo legal"
+   ],
+   "c": 2,
+   "explica": "Los indicadores señalan que las ranuras principales han llegado a la profundidad mínima: 1,6 mm en un turismo.",
+   "ley": [
+    "rgv:anvii"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "coche-32",
+   "p": "Hay restricción por nieve. Tu turismo lleva neumáticos 3PMSF solo en el eje delantero y no tienes cadenas. ¿Cumples?",
+   "o": [
+    "Sí, si detrás hay buen dibujo",
+    "Sí, si la tracción es delantera",
+    "No, deben ir en todos los ejes"
+   ],
+   "c": 2,
+   "explica": "Desde el 30/05/2026, los vehículos de hasta 3.500 kg necesitan neumáticos 3PMSF en todos los ejes para cumplir la restricción.",
+   "ley": [
+    "rgv:anvii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "coche-33",
+   "p": "Tu coche conectado muestra en su pantalla la señal «triángulo virtual». ¿De qué te avisa?",
+   "o": [
+    "De una avería en tu propio coche",
+    "De un peligro próximo en la vía",
+    "De que tu V-16 está encendida"
+   ],
+   "c": 1,
+   "explica": "Es la señal V-27: aparece en el vehículo cuando alguien ha informado de un peligro cercano a la plataforma de la DGT.",
+   "ley": [
+    "rgv:v2-3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ayudas"
+  },
+  {
+   "id": "coche-34",
+   "p": "¿Qué información te da el distintivo de la ITV pegado en el parabrisas?",
+   "o": [
+    "Los defectos leves que tiene el coche",
+    "La fecha de la próxima inspección",
+    "La categoría ambiental del coche"
+   ],
+   "c": 1,
+   "explica": "El V-19 indica que el vehículo ha superado la inspección y cuándo debe pasar la siguiente. La categoría ambiental va en otro distintivo.",
+   "ley": [
+    "rgv:v-19"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-35",
+   "p": "¿Qué servicio encontrarás en el lugar que indica esta señal?",
+   "o": [
+    "Inspección técnica de vehículos",
+    "Reparación de coches averiados",
+    "Información turística de la zona"
+   ],
+   "c": 0,
+   "explica": "Indica una estación de ITV. Allí se revisa el vehículo, pero no se repara: para eso está el taller.",
+   "ley": [
+    "rgc:A5",
+    "rgv:a10"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "itv",
+   "imagen": {
+    "senal": "S-102"
+   }
+  },
+  {
+   "id": "coche-36",
+   "p": "Compras un coche usado con la ITV caducada y pides el cambio de titular. ¿Qué pasa con el permiso de circulación?",
+   "o": [
+    "No se renueva hasta que pase la ITV",
+    "Se renueva sin más requisitos",
+    "Se renueva solo por dos meses"
+   ],
+   "c": 0,
+   "explica": "Tráfico anota el cambio de titular, pero no renueva el permiso de circulación hasta que se acredite una inspección favorable.",
+   "ley": [
+    "rgv:a32"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-37",
+   "p": "Tu híbrido enchufable es de gasolina, Euro 6, y tiene 30 km de autonomía eléctrica. ¿Qué distintivo le corresponde?",
+   "o": [
+    "0 emisiones",
+    "C",
+    "ECO"
+   ],
+   "c": 2,
+   "explica": "Para el de 0 emisiones, un enchufable necesita al menos 40 km de autonomía. Con menos, y si cumple los criterios de la C, es ECO.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-38",
+   "p": "Tu turismo es diésel Euro 3. ¿Qué distintivo ambiental le corresponde?",
+   "o": [
+    "Ninguno",
+    "El C",
+    "El B"
+   ],
+   "c": 0,
+   "explica": "El B exige, en diésel, Euro 4 o 5. Tu coche es de categoría A, que no tiene distintivo. Con gasolina, un Euro 3 sí sería B.",
+   "ley": [
+    "rgv:ie",
+    "rgv:v2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-39",
+   "p": "Tu ciudad obliga a llevar puesto el distintivo ambiental. ¿Dónde lo colocas en tu turismo?",
+   "o": [
+    "En el parabrisas, abajo a la derecha",
+    "En el parabrisas, arriba a la derecha",
+    "En la luna trasera, a la izquierda"
+   ],
+   "c": 0,
+   "explica": "Va por dentro, en el ángulo inferior derecho del parabrisas. El superior derecho es el sitio del distintivo de la ITV.",
+   "ley": [
+    "rgv:v2"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-40",
+   "p": "El silenciador del escape se ha caído y tu coche hace muchísimo ruido. ¿Puedes seguir usándolo así?",
+   "o": [
+    "Sí, si no entras en ciudad",
+    "Sí, hasta la próxima ITV",
+    "No, está prohibido circular así"
+   ],
+   "c": 2,
+   "explica": "Está prohibido circular sin silenciador eficaz, en vías urbanas e interurbanas. Si superas el ruido permitido, pueden inmovilizarte el coche.",
+   "ley": [
+    "rgc:a7"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-41",
+   "p": "Por un episodio de contaminación, un panel luminoso muestra esta señal. ¿Tienes que cumplir el límite?",
+   "o": [
+    "No, si tu coche tiene distintivo C",
+    "Sí, obliga como cualquier otro",
+    "No, es solo una recomendación"
+   ],
+   "c": 1,
+   "explica": "La señalización circunstancial también puede dar órdenes obligatorias, y la contaminación es uno de los motivos previstos para limitar la velocidad.",
+   "ley": [
+    "rgc:a142",
+    "rgc:A2"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambiente",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "coche-42",
+   "p": "Tu coche falla dentro de un túnel. Aún se mueve, pero no llegarás a la salida. ¿Qué haces al ver esta señal?",
+   "o": [
+    "Llevarlo hasta ese apartadero",
+    "Parar ahí mismo, en tu carril",
+    "Dar la vuelta hacia la entrada"
+   ],
+   "c": 0,
+   "explica": "Si no puedes llegar a la salida, sigues hasta una zona reservada para emergencias. Esta tiene además teléfono para pedir ayuda.",
+   "ley": [
+    "rgc:a97",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia",
+   "imagen": {
+    "senal": "S-34a"
+   }
+  },
+  {
+   "id": "coche-43",
+   "p": "Tu coche queda inmovilizado en un túnel y ya has pedido auxilio. ¿Qué te dice esta señal?",
+   "o": [
+    "Dónde hay un teléfono y un extintor",
+    "Hacia dónde está la salida de emergencia",
+    "Cuánto queda para el final del túnel"
+   ],
+   "c": 1,
+   "explica": "Indica la dirección y los metros hasta la salida de emergencia más cercana. Los ocupantes dejan el coche y van a la salida o refugio más próximo.",
+   "ley": [
+    "rgc:a97",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia",
+   "imagen": {
+    "senal": "S-990a"
+   }
+  },
+  {
+   "id": "coche-44",
+   "p": "¿Qué te puedes encontrar en la calzada después de esta señal?",
+   "o": [
+    "Un tramo de asfalto en mal estado",
+    "Un coche averiado o accidentado",
+    "Una pendiente lateral muy fuerte"
+   ],
+   "c": 1,
+   "explica": "Avisa de un lugar donde hay vehículos que obstruyen la calzada por avería, accidente u otra causa. Reduce y prepárate para parar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia",
+   "imagen": {
+    "senal": "P-32"
+   }
+  },
+  {
+   "id": "coche-45",
+   "p": "Has activado la V-16 tras una avería. ¿Hasta cuándo envía la posición de tu coche?",
+   "o": [
+    "Hasta que llega la grúa",
+    "Hasta pasados 30 minutos",
+    "Hasta que la desactivas"
+   ],
+   "c": 2,
+   "explica": "Envía la ubicación cada 100 segundos y deja de hacerlo cuando comunica que se ha desactivado. Por eso hay que apagarla al terminar.",
+   "ley": [
+    "rgv:v-16"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-46",
+   "p": "Tu baliza V-16 es antigua: da luz, pero no envía ningún aviso a la DGT. ¿Te sirve hoy para cumplir la norma?",
+   "o": [
+    "Sí, mientras dé una luz amarilla",
+    "Sí, si además llamas al 112",
+    "No, tiene que comunicar su posición"
+   ],
+   "c": 2,
+   "explica": "La V-16 debe comunicar en todo caso su activación y dónde está el vehículo. Una que solo da luz no cumple.",
+   "ley": [
+    "rgv:v-16",
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-47",
+   "p": "Tu turismo trae un kit para pinchazos en vez de rueda de repuesto. ¿Puedes circular con esa dotación?",
+   "o": [
+    "Sí, si te permite seguir la marcha",
+    "No, la rueda de repuesto es obligatoria",
+    "Sí, pero solo por vías urbanas"
+   ],
+   "c": 0,
+   "explica": "Se admite un sistema alternativo al cambio de rueda que garantice la movilidad del vehículo. Al usarlo, respeta sus limitaciones.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-48",
+   "p": "Pasas junto a un accidente que no has visto ocurrir. Los agentes ya lo atienden. ¿Qué haces?",
+   "o": [
+    "Sigues con precaución, sin pararte",
+    "Paras, porque ayudar es obligatorio",
+    "Paras detrás para dar tus datos"
+   ],
+   "c": 0,
+   "explica": "Quien no está implicado debe colaborar, salvo que no haga falta o que los agentes ya estén allí. Pararse a mirar crea otro peligro.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-49",
+   "p": "Un choque deja un herido claramente leve. La vía ya es segura y nadie pide avisar. ¿Es obligatorio llamar a los agentes?",
+   "o": [
+    "Sí, salvo que firméis el parte",
+    "No, en este caso no hace falta",
+    "Sí, siempre que haya un herido"
+   ],
+   "c": 1,
+   "explica": "Con heridas claramente leves, la seguridad restablecida y ningún implicado que lo pida, no es necesario avisar ni quedarse.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-50",
+   "p": "Eres A y chocas con B: un golpe leve, sin heridos. Los coches se mueven, pero cortan el carril. ¿Qué hacéis?",
+   "o": [
+    "Los dejáis así y rellenáis allí el parte",
+    "Los dejáis así hasta que venga la grúa",
+    "Los apartáis de la calzada cuanto antes"
+   ],
+   "c": 2,
+   "explica": "Si el vehículo obstaculiza la calzada, hay que señalizarlo y sacarlo de ella lo antes posible. El parte se rellena en un lugar seguro.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "accidente",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.35
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.64
+      }
+     ],
+     "poblado": true
+    }
+   }
   }
  ]
 }
