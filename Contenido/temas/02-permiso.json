@@ -53,6 +53,10 @@
     {
      "t": "ojo",
      "v": "Hasta los 21 años no puedes llevar triciclos de motor de más de 15 kW."
+    },
+    {
+     "t": "texto",
+     "v": "Si tu B tiene restricciones, Tráfico debe anotar en él las que correspondan antes de que puedas llevar motos del A1."
     }
    ]
   },
@@ -100,6 +104,10 @@
     {
      "t": "clave",
      "v": "Con un remolque de hasta 750 kg te basta el B, aunque el coche llegue a 3.500 kg."
+    },
+    {
+     "t": "ojo",
+     "v": "Suma las MMA, no lo que pesan hoy el coche y el remolque."
     }
    ]
   },
@@ -156,6 +164,10 @@
     {
      "t": "texto",
      "v": "Si te intervienen el permiso, el año de la placa L se detiene y luego sigue por donde iba."
+    },
+    {
+     "t": "texto",
+     "v": "Con menos de dos años de permiso, dar más de 0,15 y hasta 0,30 mg/l en aire quita 4 puntos. Más de 0,30 quita 6."
     }
    ]
   },
@@ -371,6 +383,18 @@
     {
      "t": "texto",
      "v": "En una vía de 40, el radar te multa desde 41 km/h, pero los puntos empiezan en 61 km/h."
+    },
+    {
+     "t": "texto",
+     "v": "El ciclomotor exige permiso, así que con él sí pierdes puntos. El patinete eléctrico no lo exige: multa sin puntos."
+    },
+    {
+     "t": "ojo",
+     "v": "El tope de 8 puntos al día no salva a un novel: 8 son todos los que tiene."
+    },
+    {
+     "t": "texto",
+     "v": "Con límite de 40, el radar quita 2 puntos de 61 a 70 km/h, 4 de 71 a 80 y 6 desde 81. En una vía de 120, desde 191 km/h son 600 € y 6 puntos."
     }
    ]
   },
@@ -407,6 +431,69 @@
     {
      "t": "clave",
      "v": "Conductores profesionales: 3 meses la primera vez y 6 la segunda. Para el curso parcial, una vez al año."
+    },
+    {
+     "t": "texto",
+     "v": "Al recuperar el permiso empiezas con 8 puntos, pero conservas la antigüedad. Si ya lo tuviste al menos un año, no vuelves a llevar la L."
+    },
+    {
+     "t": "texto",
+     "v": "Si un **juez** te condena a no conducir hasta dos años, al terminar necesitas solo el curso. Si son más de dos años, curso y examen, y vuelves con 8 puntos."
+    }
+   ]
+  },
+  {
+   "id": "delitos",
+   "titulo": "Cuándo es delito",
+   "ley": [
+    "penal:a384",
+    "penal:a379",
+    "penal:a383",
+    "ltsv:a76",
+    "ltsv:a77",
+    "ltsv:anii",
+    "rgcond:a39"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Conducir un coche o un ciclomotor **sin permiso** es delito en tres casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Nunca has obtenido un permiso o una licencia.",
+      "Has perdido el permiso por quedarte sin puntos.",
+      "Un juez te lo ha retirado, aunque sea de forma provisional."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La pena es prisión de **3 a 6 meses**, o multa de 12 a 24 meses, o trabajos en beneficio de la comunidad de 31 a 90 días. No hace falta que haya accidente."
+    },
+    {
+     "t": "texto",
+     "v": "Otros casos no son ese delito, pero sí una infracción:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Conducir con el permiso **caducado**: es infracción y te lo intervienen.",
+      "Conducir con un permiso de **otra clase**, por ejemplo una moto grande con el B: infracción muy grave y 4 puntos.",
+      "Conducir con el permiso **suspendido por Tráfico**, sin juez: infracción grave y 4 puntos."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Lo que cambia todo es quién te lo retira: si es un juez, conducir es delito; si es una suspensión de Tráfico, es infracción."
+    },
+    {
+     "t": "texto",
+     "v": "La **velocidad** también es delito si pasas el límite en más de **60 km/h en vía urbana** o en más de **80 km/h en vía interurbana**."
+    },
+    {
+     "t": "texto",
+     "v": "Negarse a las pruebas de alcohol o drogas es delito: prisión de 6 meses a 1 año y pérdida del derecho a conducir de más de 1 y hasta 4 años."
     }
    ]
   }
@@ -1338,6 +1425,390 @@
    "fuente": null,
    "dif": 3,
    "ap": "recuperar"
+  },
+  {
+   "id": "permiso-51",
+   "p": "Alguien que nunca ha tenido permiso conduce un coche. Lo paran en un control, sin accidente ni peligro. ¿Qué ha cometido?",
+   "o": [
+    "Un delito, aunque no haya pasado nada",
+    "Una infracción muy grave, castigada solo con multa",
+    "Un delito solo si vuelve a hacerlo"
+   ],
+   "c": 0,
+   "explica": "Conducir sin haber obtenido nunca un permiso es delito desde la primera vez. No hace falta un accidente ni que nadie corra peligro.",
+   "ley": [
+    "penal:a384"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-52",
+   "p": "Tráfico te notificó la pérdida del permiso por quedarte sin puntos, y conduces. ¿Qué pena de prisión prevé el Código Penal?",
+   "o": [
+    "De seis meses a un año",
+    "De tres a seis meses, o multa o trabajos",
+    "Ninguna, solo cabe una multa"
+   ],
+   "c": 1,
+   "explica": "El juez puede imponer prisión de tres a seis meses, multa o trabajos en beneficio de la comunidad. De seis meses a un año es la pena por negarse a las pruebas de alcohol o drogas.",
+   "ley": [
+    "penal:a384",
+    "penal:a383"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-53",
+   "p": "Tu permiso caducó hace dos meses. Conservas tus puntos y ningún juez te ha retirado el permiso. Si conduces, ¿qué cometes?",
+   "o": [
+    "Un delito, como quien no tiene permiso",
+    "Nada, hay tres meses de margen",
+    "Una infracción, pero no un delito"
+   ],
+   "c": 2,
+   "explica": "El delito es para quien nunca tuvo permiso, perdió todos los puntos o fue privado de él por un juez. Con el permiso caducado no puedes conducir: es infracción y te lo intervienen.",
+   "ley": [
+    "penal:a384",
+    "rgcond:a12",
+    "ltsv:a76"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-54",
+   "p": "Solo tienes el permiso B, desde hace seis años, y conduces una moto de 600 cm³. ¿A qué te expones?",
+   "o": [
+    "A una multa y a perder 4 puntos",
+    "A nada, con más de tres años de B",
+    "A una condena por no tener permiso"
+   ],
+   "c": 0,
+   "explica": "Tu B no habilita para esa moto: es una infracción con 4 puntos. Los tres años de B solo abren las motos del A1. El delito es para quien nunca obtuvo permiso alguno.",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:a77",
+    "rgcond:a4",
+    "penal:a384"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-55",
+   "p": "Un juez te prohíbe conducir durante ocho meses. En el sexto mes coges un ciclomotor. ¿Qué has cometido?",
+   "o": [
+    "Una infracción con pérdida de 4 puntos",
+    "Un delito, también con ciclomotor",
+    "Nada, el ciclomotor no es vehículo de motor"
+   ],
+   "c": 1,
+   "explica": "Conducir cuando un juez te ha privado del permiso es delito, y el Código Penal incluye los ciclomotores. Los 4 puntos son para quien conduce con el permiso suspendido por Tráfico.",
+   "ley": [
+    "penal:a384",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-56",
+   "p": "Tráfico, sin intervenir un juez, te suspende el permiso como medida cautelar por un problema de vista. Aun así conduces. ¿Qué cometes?",
+   "o": [
+    "Un delito contra la seguridad vial",
+    "Una infracción leve, sin puntos",
+    "Una infracción grave, con 4 puntos"
+   ],
+   "c": 2,
+   "explica": "Conducir con el permiso suspendido por Tráfico es una infracción grave y quita 4 puntos. Sería delito si la retirada la hubiera decidido un juez.",
+   "ley": [
+    "ltsv:a76",
+    "ltsv:anii",
+    "rgcond:a39",
+    "penal:a384"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "permiso-57",
+   "p": "En una calle con esta señal circulas a 105 km/h, sin causar daños. ¿Qué consecuencia tiene?",
+   "o": [
+    "Es delito, por pasar en más de 60",
+    "Solo 600 € y 6 puntos",
+    "Solo es delito si hay heridos"
+   ],
+   "c": 0,
+   "explica": "En vía urbana es delito superar en más de 60 km/h el límite. Con 40, el delito empieza por encima de 100 km/h. No hace falta que haya daños ni heridos.",
+   "ley": [
+    "penal:a379"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "permiso-58",
+   "p": "Conduces un turismo por la vía que empieza aquí, sin otros límites señalizados. El radar te capta a 195 km/h. ¿Qué corresponde?",
+   "o": [
+    "Un delito, por pasar en más de 60",
+    "600 € y 6 puntos, sin llegar a delito",
+    "500 € y 6 puntos, sin llegar a delito"
+   ],
+   "c": 1,
+   "explica": "El límite es 120 y lo superas en 75 km/h. Fuera de ciudad el delito exige pasarse en más de 80; los 60 son para vía urbana. Desde 191 km/h son 600 € y 6 puntos.",
+   "ley": [
+    "penal:a379",
+    "ltsv:aniv"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos",
+   "imagen": {
+    "senal": "S-1"
+   }
+  },
+  {
+   "id": "permiso-59",
+   "p": "Un juez te condenó a 18 meses sin conducir y ya los has cumplido. ¿Qué necesitas para volver a conducir?",
+   "o": [
+    "Superar un curso y un examen teórico",
+    "Nada más, basta con cumplir la condena",
+    "Superar un curso de reeducación vial"
+   ],
+   "c": 2,
+   "explica": "Con condenas de hasta dos años solo se exige el curso de sensibilización y reeducación vial. El examen se añade cuando la condena pasa de dos años.",
+   "ley": [
+    "ltsv:a73"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-60",
+   "p": "Eres taxista. Hace dos años recuperaste el permiso tras quedarte sin puntos y vuelves a perderlos todos. ¿Cuánto esperas?",
+   "o": [
+    "6 meses",
+    "3 meses",
+    "12 meses"
+   ],
+   "c": 0,
+   "explica": "Es la segunda vez en menos de tres años: 12 meses en general, pero 6 para conductores profesionales. Los 3 meses son para el profesional que los pierde por primera vez.",
+   "ley": [
+    "ltsv:a71",
+    "rgcond:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-61",
+   "p": "Tenías el B desde hace diez años, lo perdiste por puntos y lo has recuperado. ¿Cómo vuelves a conducir?",
+   "o": [
+    "Con 8 puntos y la placa L un año",
+    "Con 8 puntos y sin placa L",
+    "Con 12 puntos y sin placa L"
+   ],
+   "c": 1,
+   "explica": "Quien recupera el permiso empieza con 8 puntos. No lleva la L, porque es para quien obtiene un permiso por primera vez y tú conservas la antigüedad anterior.",
+   "ley": [
+    "ltsv:a63",
+    "ltsv:a64",
+    "rgcond:a38",
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-62",
+   "p": "El B es tu primer permiso y lo tienes desde hace 18 meses. En un control das 0,20 mg/l en aire. ¿Pierdes puntos?",
+   "o": [
+    "No, porque no llegas a 0,25",
+    "No, porque ya no llevas la L",
+    "Sí, pierdes 4 puntos"
+   ],
+   "c": 2,
+   "explica": "Durante los dos primeros años tu máximo es 0,15 mg/l, y de ahí a 0,30 se pierden 4 puntos. Los 0,25 son la tasa general, y quitar la L al año no cambia la tuya.",
+   "ley": [
+    "ltsv:anii",
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-63",
+   "p": "Tienes el permiso A1 desde hace cuatro años y hoy obtienes el B. ¿Te corresponde el saldo inicial de 8 puntos?",
+   "o": [
+    "No, porque tu A1 pasa de tres años",
+    "Sí, porque el B es nuevo",
+    "Sí, pero solo cuando conduces el coche"
+   ],
+   "c": 0,
+   "explica": "El saldo de 8 no se aplica a quien ya tenía otro permiso con más de tres años. Además, el saldo es único: no hay uno para la moto y otro para el coche.",
+   "ley": [
+    "ltsv:a63"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-64",
+   "p": "Eres novel con 8 puntos. Te sancionan por usar el móvil en la mano y, el mismo día, por no llevar cinturón. ¿Cuántos conservas?",
+   "o": [
+    "2 puntos",
+    "0 puntos",
+    "4 puntos"
+   ],
+   "c": 1,
+   "explica": "Son 6 puntos por el móvil y 4 por el cinturón: 10. El tope diario es de 8, justo los que tienes, así que pierdes el permiso. El tope no protege a un novel.",
+   "ley": [
+    "ltsv:a63",
+    "ltsv:a64",
+    "ltsv:anii",
+    "ltsv:a71"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-65",
+   "p": "Tu coche tiene 2.100 kg de MMA. La caravana pesa hoy 700, pero su MMA es de 1.600. ¿Te basta el B?",
+   "o": [
+    "Sí, la caravana pesa menos de 750 kg",
+    "Sí, el conjunto pesa hoy menos de 3.500 kg",
+    "No, hace falta una prueba o formación"
+   ],
+   "c": 2,
+   "explica": "Cuentan las MMA, no lo que pesa hoy. La caravana pasa de 750 kg y el conjunto suma 3.700: entre 3.500 y 4.250 hace falta la prueba o la formación.",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-66",
+   "p": "Tu coche tiene 2.500 kg de MMA y el remolque, 2.000. ¿Qué permiso necesitas como mínimo?",
+   "o": [
+    "El B+E",
+    "El B con una prueba o formación",
+    "El C1+E"
+   ],
+   "c": 0,
+   "explica": "El conjunto suma 4.500 kg y el B con prueba o formación llega solo a 4.250. El B+E admite remolques de hasta 3.500 kg; el C1+E sería para remolques mayores.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-67",
+   "p": "Tu B, de hace cinco años, te limita a coches automáticos. ¿Qué falta para llevar en España una moto de 125 cm³ del A1?",
+   "o": [
+    "Nada, basta con tener más de tres años",
+    "Que Tráfico anote antes las limitaciones que correspondan",
+    "Aprobar el examen práctico del A1"
+   ],
+   "c": 1,
+   "explica": "Si tu B tiene restricciones, Tráfico debe anotar en él las que correspondan antes de que lleves motos del A1. Los tres años bastan solo cuando el B no tiene limitaciones.",
+   "ley": [
+    "rgcond:a5",
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-68",
+   "p": "Conduces un ciclomotor y te sancionan por no detenerte ante esta señal. ¿Pierdes puntos?",
+   "o": [
+    "No, el ciclomotor no quita puntos",
+    "Sí, pero solo 2 puntos",
+    "Sí, 4 puntos"
+   ],
+   "c": 2,
+   "explica": "Los puntos se pierden con cualquier vehículo que exija permiso o licencia, y el ciclomotor lo exige. Saltarse el stop quita 4. En bicicleta no perderías ninguno.",
+   "ley": [
+    "ltsv:a65",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder",
+   "imagen": {
+    "senal": "R-2"
+   }
+  },
+  {
+   "id": "permiso-69",
+   "p": "Vas en patinete eléctrico, el semáforo está así y pasas. También tienes el permiso B. ¿Qué pierdes si te sancionan?",
+   "o": [
+    "Dinero, pero ningún punto",
+    "Dinero y 4 puntos",
+    "Dinero y 2 puntos"
+   ],
+   "c": 0,
+   "explica": "El patinete no exige permiso ni licencia, así que la sanción no toca tus puntos. En coche o en ciclomotor, no respetar esa luz quita 4.",
+   "ley": [
+    "ltsv:a65",
+    "ltsv:a59",
+    "ltsv:anii",
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "roja"
+    }
+   }
+  },
+  {
+   "id": "permiso-70",
+   "p": "Eres novel con 8 puntos. En un tramo con esta señal, un radar te capta a 85 km/h y te sancionan. ¿Cuántos puntos te quedan?",
+   "o": [
+    "4 puntos",
+    "2 puntos",
+    "6 puntos"
+   ],
+   "c": 1,
+   "explica": "Con límite de 40, entre 81 y 90 km/h se pierden 6 puntos y la multa es de 500 €. De 8 quedan 2. Perderías solo 4 entre 71 y 80 km/h.",
+   "ley": [
+    "ltsv:aniv",
+    "ltsv:a63"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder",
+   "imagen": {
+    "senal": "R-301"
+   }
   }
  ]
 }

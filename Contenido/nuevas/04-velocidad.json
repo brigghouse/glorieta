@@ -1,0 +1,516 @@
+{
+ "apartados": [
+  {
+   "id": "adherencia",
+   "titulo": "Perder el agarre y frenar de emergencia",
+   "ley": [
+    "rgc:a45",
+    "rgc:a46"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Aquaplaning**: el neumático flota sobre el agua y pierde el contacto con el suelo. Influyen la velocidad, el dibujo gastado, la presión incorrecta y la cantidad de agua."
+    },
+    {
+     "t": "clave",
+     "v": "En aquaplaning: levanta el pie del acelerador y mantén el volante firme y recto. No frenes ni gires hasta recuperar el contacto."
+    },
+    {
+     "t": "texto",
+     "v": "En una curva, el coche puede perder agarre de dos formas:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Qué pasa",
+      "Qué haces"
+     ],
+     "filas": [
+      [
+       "Subviraje: gira menos y se va hacia fuera de la curva",
+       "Levantar el acelerador con suavidad y no girar más"
+      ],
+      [
+       "Sobreviraje: derrapa la parte trasera",
+       "Mirar a donde quieres ir, girar hacia el lado del derrape y levantar el acelerador con suavidad"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Frenada de emergencia**: freno a fondo y sin aflojar. Con cambio manual, pisa también el embrague."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**ABS**: evita que las ruedas se bloqueen y te deja dirigir el coche mientras frenas.",
+      "**ESP**: corrige la trayectoria frenando ruedas por separado."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Ninguna ayuda anula las leyes físicas. Con lluvia, menos velocidad y más distancia, aunque el coche las lleve."
+    }
+   ]
+  }
+ ],
+ "bloques": {
+  "fuera": [
+   {
+    "t": "texto",
+    "v": "El límite de **100** en una convencional con separación física es solo para turismos, motos y autocaravanas de hasta 3.500 kg. Los demás siguen con el suyo."
+   },
+   {
+    "t": "texto",
+    "v": "**Patinete eléctrico (VMP)**: por diseño no pasa de 25 km/h. Si puede correr más, no es un VMP."
+   },
+   {
+    "t": "ojo",
+    "v": "Superar el límite en más de **60 km/h en vía urbana** o en más de **80 km/h en vía interurbana** es delito."
+   }
+  ],
+  "minimos": [
+   {
+    "t": "texto",
+    "v": "La velocidad **aconsejada** va en un cuadrado azul. Recomienda, no cambia tu límite legal."
+   },
+   {
+    "t": "senales",
+    "v": [
+     "S-7"
+    ]
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "velocidad-51",
+   "p": "Una autocaravana de 4.200 kg de MMA circula por una autovía sin señales de velocidad. ¿Cuál es su máxima?",
+   "o": [
+    "120 km/h",
+    "90 km/h",
+    "100 km/h"
+   ],
+   "c": 1,
+   "explica": "Las autocaravanas de más de 3.500 kg van como los camiones: 90 en autovía. Los 120 km/h son para las de hasta 3.500 kg, y los 100, para los autobuses.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-52",
+   "p": "Esta autovía no tiene señales de velocidad. En C todos van sentados y con cinturón. ¿Qué máximas tienen B y C?",
+   "o": [
+    "B, 90 km/h; C, 100 km/h",
+    "B, 80 km/h; C, 90 km/h",
+    "B, 100 km/h; C, 90 km/h"
+   ],
+   "c": 0,
+   "explica": "En autovía el camión no pasa de 90 y el autobús, de 100. Los 80 y 90 son sus límites en carretera convencional.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 2,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.13
+      },
+      {
+       "id": "B",
+       "carril": 4,
+       "pos": 0.68,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": 3,
+       "pos": 0.45,
+       "v": "bus"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-53",
+   "p": "Un autobús autorizado a llevar viajeros de pie circula con varios de pie por una autovía. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "100 km/h",
+    "90 km/h",
+    "80 km/h"
+   ],
+   "c": 2,
+   "explica": "Con pasajeros de pie, el autobús no pasa de 80 km/h en ninguna vía fuera de poblado. Los 100 km/h son para el que lleva a todos sentados y con cinturones.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-54",
+   "p": "Un autobús hace transporte escolar por una autovía, con todos sentados y con cinturón. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "90 km/h",
+    "100 km/h",
+    "80 km/h"
+   ],
+   "c": 0,
+   "explica": "El transporte escolar va 10 km/h por debajo del límite de su vehículo: 100 menos 10. Los 80 serían para un autobús sin cinturones o con viajeros de pie.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-55",
+   "p": "Llevas una caravana enganchada a tu turismo y pasas esta señal. Hay buen tiempo y poco tráfico. ¿Entre qué velocidades debes circular?",
+   "o": [
+    "Entre 40 y 80 km/h",
+    "Entre 60 y 120 km/h",
+    "Entre 60 y 90 km/h"
+   ],
+   "c": 2,
+   "explica": "Empieza una autovía: la mínima es 60 para cualquier vehículo de motor y la máxima con remolque, 90. Los 120 son del turismo solo; 40 y 80, del conjunto en convencional.",
+   "ley": [
+    "rgc:a48",
+    "rgc:a49"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "minimos",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "velocidad-56",
+   "p": "Una convencional con separación física entre sentidos está señalizada a 100 km/h para turismos. Tú conduces una furgoneta. ¿Cuál es tu máxima?",
+   "o": [
+    "100 km/h",
+    "80 km/h",
+    "90 km/h"
+   ],
+   "c": 1,
+   "explica": "Ese aumento solo vale para turismos, motos y autocaravanas de hasta 3.500 kg. La furgoneta sigue con su límite en convencional: 80 km/h.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-57",
+   "p": "Arrastras una caravana con tu turismo por una carretera convencional y pasas esta señal. ¿Cuál es tu velocidad máxima legal?",
+   "o": [
+    "80 km/h",
+    "70 km/h",
+    "90 km/h"
+   ],
+   "c": 0,
+   "explica": "El cuadrado azul solo aconseja, así que rige tu límite genérico: con remolque, 80 en convencional. Los 90 son para el turismo sin remolque.",
+   "ley": [
+    "rgc:a48",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "minimos",
+   "imagen": {
+    "senal": "S-7"
+   }
+  },
+  {
+   "id": "velocidad-58",
+   "p": "Hay niebla muy densa, solo ves unos 15 metros y pasas esta señal. ¿Cómo circulas?",
+   "o": [
+    "A la velocidad de la señal, como mínimo",
+    "A la velocidad de la señal, como máximo",
+    "Más despacio que la señal, para poder parar"
+   ],
+   "c": 2,
+   "explica": "La señal marca una mínima de 40, pero puedes bajar de ella si no es seguro mantenerla. Tienes que poder parar dentro de lo que ves, y a 40 necesitas más de 15 metros.",
+   "ley": [
+    "rgc:a45",
+    "rgc:a49",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "minimos",
+   "imagen": {
+    "senal": "R-411"
+   }
+  },
+  {
+   "id": "velocidad-60",
+   "p": "Compras un patinete eléctrico diseñado para alcanzar 40 km/h. ¿Puedes usarlo en la calle como vehículo de movilidad personal?",
+   "o": [
+    "Sí, si respetas el límite de la calle",
+    "Sí, pero solo en calles de 50 km/h",
+    "No, corre demasiado por diseño"
+   ],
+   "c": 2,
+   "explica": "Un VMP tiene una máxima por diseño de 25 km/h. Si puede alcanzar 40, ya no lo es, aunque tú vayas más despacio.",
+   "ley": [
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-61",
+   "p": "A 60 km/h tu coche necesita 20 metros de frenado. ¿Cuántos necesitará a 90 km/h, en el mismo suelo?",
+   "o": [
+    "45 metros",
+    "30 metros",
+    "80 metros"
+   ],
+   "c": 0,
+   "explica": "El frenado crece con el cuadrado de la velocidad: 1,5 veces más rápido son 2,25 veces más metros. Los 30 metros saldrían si creciera igual que la velocidad.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-62",
+   "p": "A 90 km/h (25 m/s), reaccionas en 1 segundo y frenas en 45 metros. Hay un obstáculo a 60 metros. ¿Te detienes a tiempo?",
+   "o": [
+    "Sí, te sobran 15 metros",
+    "No, te faltan 10 metros",
+    "Sí, te sobran 35 metros"
+   ],
+   "c": 1,
+   "explica": "La detención suma reacción y frenado: 25 más 45 son 70 metros. Quien cree que le sobran 15 olvida lo que avanza antes de pisar el freno.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-63",
+   "p": "Tu turismo (A) con remolque mide 12 metros. Fuera de poblado sigues a B, sin intención de adelantar. ¿Debes dejar al menos 50 metros?",
+   "o": [
+    "Sí, porque el conjunto pasa de 10 metros",
+    "Sí, porque vas fuera de poblado",
+    "No, porque hay otro carril en tu sentido"
+   ],
+   "c": 2,
+   "explica": "Los 50 metros de los conjuntos de más de 10 no se exigen con más de un carril en tu sentido. Sí debes dejar espacio para parar sin chocar.",
+   "ley": [
+    "rgc:a54"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguridad",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 2,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 4,
+       "pos": 0.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-64",
+   "p": "Una autocaravana de 4.200 kg de MMA entra en un tramo con esta señal y no va a adelantar. ¿Qué separación mínima deja?",
+   "o": [
+    "150 metros o 6 segundos",
+    "100 metros o 4 segundos",
+    "50 metros o 2 segundos"
+   ],
+   "c": 0,
+   "explica": "Dentro de un túnel, los vehículos de más de 3.500 kg dejan 150 metros o 6 segundos. Los 100 metros o 4 segundos son para los de hasta 3.500 kg.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguridad",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "velocidad-65",
+   "p": "Llueve mucho y, al pisar un charco grande en recta, el coche flota y no responde. ¿Qué haces?",
+   "o": [
+    "Frenar a fondo, porque llevas ABS",
+    "Levantar el acelerador y sujetar el volante recto",
+    "Girar el volante hasta notar agarre"
+   ],
+   "c": 1,
+   "explica": "Es aquaplaning: las ruedas no tocan el suelo. No se frena ni se gira hasta recuperar el contacto. Tener ABS no cambia eso: no anula las leyes físicas.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": {
+    "nombre": "Consejos de la DGT en Autopista",
+    "url": "https://www.autopista.es/noticias-motor/el-impactante-video-con-el-que-la-dgt-avisa-de-los-peligros-del-aquaplaning_156852_102.html"
+   },
+   "dif": 2,
+   "ap": "adherencia"
+  },
+  {
+   "id": "velocidad-66",
+   "p": "En la curva que anuncia esta señal, el coche gira menos de lo que pides. ¿Hacia dónde se va y qué haces?",
+   "o": [
+    "A la izquierda; levanto el acelerador con suavidad",
+    "A la derecha; levanto el acelerador con suavidad",
+    "A la izquierda; giro más el volante"
+   ],
+   "c": 0,
+   "explica": "Es subviraje: el coche se va hacia fuera, y en una curva a la derecha eso es la izquierda. Girar más el volante no lo corrige: se levanta el acelerador.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia",
+   "imagen": {
+    "senal": "P-13a"
+   }
+  },
+  {
+   "id": "velocidad-67",
+   "p": "En una curva a la izquierda, la parte trasera del coche derrapa hacia la derecha. ¿Qué haces con el volante?",
+   "o": [
+    "Girarlo más a la izquierda, para seguir la curva",
+    "Dejarlo recto y pisar el freno a fondo",
+    "Girarlo a la derecha, hacia el lado del derrape"
+   ],
+   "c": 2,
+   "explica": "Es sobreviraje: se gira hacia el lado del derrape, mirando a donde quieres ir, y se levanta el acelerador con suavidad. Girar más hacia la curva es justo lo contrario.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia"
+  },
+  {
+   "id": "velocidad-68",
+   "p": "Tu coche es de cambio manual y tiene ABS. Un camión se cruza y debes frenar de emergencia. ¿Qué haces con los pies?",
+   "o": [
+    "Piso el freno a golpes cortos",
+    "Piso a fondo el freno y el embrague",
+    "Piso el freno a fondo y lo aflojo si vibra"
+   ],
+   "c": 1,
+   "explica": "Se pisa el freno a fondo, sin aflojar, junto con el embrague. La vibración es el ABS trabajando, no un fallo: no hay que aflojar ni frenar a golpes.",
+   "ley": [
+    "rgc:a53"
+   ],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "adherencia"
+  },
+  {
+   "id": "velocidad-69",
+   "p": "Frenas a fondo con ABS, no vas a parar a tiempo y hay un hueco libre al lado. ¿Puedes dirigir el coche hacia él?",
+   "o": [
+    "Sí, sin soltar el freno",
+    "Sí, pero antes suelto el freno",
+    "No, el volante no responde al frenar"
+   ],
+   "c": 0,
+   "explica": "El ABS evita que las ruedas se bloqueen, y por eso puedes frenar a fondo y girar a la vez. Soltar el freno solo te haría llegar más rápido.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia"
+  },
+  {
+   "id": "velocidad-70",
+   "p": "Tu coche tiene ABS y ESP y empieza a llover. ¿Qué cambia en tu forma de conducir?",
+   "o": [
+    "Nada, porque los sistemas compensan la lluvia",
+    "Solo la distancia de seguridad, no la velocidad",
+    "Bajo la velocidad y dejo más distancia"
+   ],
+   "c": 2,
+   "explica": "Las ayudas no anulan las leyes físicas: con el suelo mojado hay menos agarre y frenas en más metros. Tienes que adaptar la velocidad y la distancia.",
+   "ley": [
+    "rgc:a45",
+    "rgc:a54"
+   ],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "adherencia"
+  }
+ ]
+}

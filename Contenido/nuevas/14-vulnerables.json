@@ -1,0 +1,581 @@
+{
+ "apartados": [
+  {
+   "id": "patinete-papeles",
+   "titulo": "Papeles y seguro del patinete",
+   "ley": [
+    "rgv:a2-2",
+    "rgv:ax-2",
+    "seguro:a1-2",
+    "seguro:a2"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Un VMP no necesita permiso de circulación, como un coche. Para circular tiene que tener:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Certificado de circulación**: acredita que cumple los requisitos técnicos.",
+      "**Inscripción** en el Registro Nacional de Vehículos.",
+      "**Etiqueta identificativa**, detrás, con su número, y la placa del fabricante."
+     ]
+    },
+    {
+     "t": "nuevo",
+     "v": "El registro y la etiqueta están en el reglamento desde el 30/01/2026."
+    },
+    {
+     "t": "texto",
+     "v": "Para la ley del seguro es **vehículo a motor**, y hay que asegurarlo, el que cumple una de estas dos condiciones:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "De fábrica pasa de **25 km/h**.",
+      "Pesa más de **25 kg** y de fábrica pasa de **14 km/h**."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Los que no llegan a esos límites se llaman **vehículos personales ligeros** y también necesitan un seguro de responsabilidad civil, propio para ellos. Lo creó la Ley 5/2025."
+    }
+   ]
+  }
+ ],
+ "bloques": {
+  "peatones": [
+   {
+    "t": "texto",
+    "v": "Junto al autobús, la prioridad llega solo hasta la **acera o el refugio más cercano**. Quien cruza hacia el otro lado sin paso ya no la tiene, pero tú moderas la velocidad."
+   },
+   {
+    "t": "texto",
+    "v": "Un semáforo **verde** no cambia la regla del giro: cedes a quien cruza la calle en la que entras."
+   }
+  ],
+  "zonas": [
+   {
+    "t": "texto",
+    "v": "En la senda, quien camina también tiene un deber: **facilitar el paso** a las bicis."
+   }
+  ],
+  "acercarse": [
+   {
+    "t": "texto",
+    "v": "Los **5 metros** en ciudad valen también detrás de un patinete eléctrico."
+   },
+   {
+    "t": "texto",
+    "v": "El metro y medio obliga también a las **motos** que adelantan a una bici, en ciudad y en carretera."
+   },
+   {
+    "t": "texto",
+    "v": "En las intersecciones está prohibido adelantar, salvo excepciones. Una es adelantar a un vehículo de **dos ruedas**."
+   }
+  ],
+  "bicis": [
+   {
+    "t": "texto",
+    "v": "El asiento infantil de una bici de una plaza admite niños de hasta **22 kg** que se sienten solos. En un remolque de bici pueden ir animales de hasta 15 kg."
+   },
+   {
+    "t": "texto",
+    "v": "Si una bici viene de frente con permiso y no puedes apartarte, tiene prioridad quien va en el **sentido propio** de la calle."
+   },
+   {
+    "t": "texto",
+    "v": "Quien **trabaja** en bici lleva, además del casco, un chaleco reflectante en todas las vías."
+   }
+  ],
+  "patinetes": [
+   {
+    "t": "senales",
+    "v": [
+     "R-114"
+    ]
+   },
+   {
+    "t": "texto",
+    "v": "Esa señal prohíbe el paso a las **bicis**. No incluye a los patinetes, que tienen las suyas: R-118 y R-119."
+   },
+   {
+    "t": "texto",
+    "v": "Una persona con **movilidad reducida** que va en un VMP al paso de una persona se considera peatón."
+   }
+  ],
+  "motos": [
+   {
+    "t": "texto",
+    "v": "Si en ese arcén hay una bici, la moto no puede ponerla en riesgo y **sale del arcén** si hace falta."
+   }
+  ],
+  "andando": [
+   {
+    "t": "texto",
+    "v": "De noche o con mala visibilidad, un **grupo** a pie lleva además luces en el lado del tráfico: blancas o amarillas hacia delante y rojas hacia atrás."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "vulnerables-51",
+   "p": "Un monitor dirige a veinte excursionistas por el arcén de una carretera sin zona peatonal. ¿Por qué lado deben ir?",
+   "o": [
+    "Por el izquierdo, de cara al tráfico",
+    "Por el derecho",
+    "Por el que decida el monitor"
+   ],
+   "c": 1,
+   "explica": "Un grupo de peatones dirigido por una persona va siempre por la derecha. El arcén izquierdo es la norma para quien camina por su cuenta.",
+   "ley": [
+    "rgc:a122"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "andando"
+  },
+  {
+   "id": "vulnerables-52",
+   "p": "Un grupo camina de noche por el arcén de una carretera. Además de los reflectantes, ¿qué luces lleva en el lado del tráfico?",
+   "o": [
+    "Roja hacia delante y blanca hacia atrás",
+    "Ninguna, si cada persona lleva su reflectante",
+    "Blanca o amarilla hacia delante y roja hacia atrás"
+   ],
+   "c": 2,
+   "explica": "El grupo tiene que marcar su posición y su tamaño: blanco o amarillo delante y rojo detrás, como un vehículo. El reflectante de cada persona no basta.",
+   "ley": [
+    "rgc:a123"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "andando"
+  },
+  {
+   "id": "vulnerables-53",
+   "p": "Es mediodía y hay niebla densa. Caminas por el arcén de una carretera, fuera de poblado. ¿Qué es obligatorio?",
+   "o": [
+    "Un elemento luminoso o reflectante visible a 150 metros",
+    "Un elemento luminoso o reflectante visible a 50 metros",
+    "Nada, porque solo se exige de noche"
+   ],
+   "c": 0,
+   "explica": "La obligación vale de noche y también de día cuando la visibilidad baja mucho. La distancia mínima a la que debe verse es de 150 metros.",
+   "ley": [
+    "rgc:a123"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "andando"
+  },
+  {
+   "id": "vulnerables-54",
+   "p": "Unos niños juegan al balón en mitad de una calle de esta zona. ¿Qué dice la norma?",
+   "o": [
+    "Pueden jugar aquí y además tienen prioridad",
+    "Aquí no se puede jugar, pero tienen prioridad",
+    "Aquí no se puede jugar y la prioridad es tuya"
+   ],
+   "c": 1,
+   "explica": "En la zona de coexistencia no se permite jugar; en la de estancia y juego, sí. Aun así, en las dos el peatón tiene prioridad y tú les dejas pasar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zonas",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "vulnerables-55",
+   "p": "Vas andando por una vía con esta señal y se acerca una bici. ¿Qué le toca a cada uno?",
+   "o": [
+    "La bici tiene prioridad y tú sales de la senda",
+    "Tú sigues igual y la bici espera siempre detrás",
+    "La bici baja la velocidad y tú le facilitas el paso"
+   ],
+   "c": 2,
+   "explica": "En la senda ciclopeatonal el deber es de los dos: la bici reduce la velocidad si hay gente andando y quien camina le facilita el paso.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zonas",
+   "imagen": {
+    "senal": "S-33"
+   }
+  },
+  {
+   "id": "vulnerables-56",
+   "p": "Dos pasajeros bajan del autobús y cruzan la calzada hacia la acera de enfrente, por donde no hay paso. ¿Quién tiene prioridad?",
+   "o": [
+    "Tú, aunque debes moderar la velocidad",
+    "Ellos, porque acaban de bajar del autobús",
+    "Ellos, porque la parada está señalizada"
+   ],
+   "c": 0,
+   "explica": "La prioridad junto al autobús solo cubre el tramo entre el vehículo y la acera o el refugio más cercano. Al cruzar al otro lado no la tienen, pero tú moderas y evitas el riesgo.",
+   "ley": [
+    "rgc:a65",
+    "rgc:a64",
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "peatones"
+  },
+  {
+   "id": "vulnerables-57",
+   "p": "Eres A, tu semáforo está verde y vas a girar a la derecha. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque tienes el semáforo en verde",
+    "La persona que cruza",
+    "Tú, si ya has empezado a girar"
+   ],
+   "c": 1,
+   "explica": "El verde te deja entrar en el cruce, pero al girar cedes a quien cruza la calle en la que entras. Haber empezado el giro no te da prioridad.",
+   "ley": [
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peatones",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "E"
+      }
+     ],
+     "senales": {},
+     "semaforos": {
+      "S": "verde"
+     },
+     "peatones": [
+      "E"
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "vulnerables-58",
+   "p": "Sigues en coche a un patinete eléctrico por una calle donde pueden circular, en su mismo carril. ¿Qué separación mínima dejas?",
+   "o": [
+    "5 metros",
+    "1,5 metros",
+    "3 metros"
+   ],
+   "c": 0,
+   "explica": "Detrás de un patinete se aplica la misma regla que detrás de una bici: 5 metros como mínimo. El metro y medio es la separación lateral al adelantar.",
+   "ley": [
+    "rgc:a1-8",
+    "rgc:a1-6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "acercarse"
+  },
+  {
+   "id": "vulnerables-59",
+   "p": "Vas en moto por una calle con un carril por sentido y adelantas a un ciclista. ¿Qué separación lateral mínima dejas?",
+   "o": [
+    "Ninguna fija, porque estás en poblado",
+    "1 metro, porque tu moto es estrecha",
+    "1,5 metros"
+   ],
+   "c": 2,
+   "explica": "A un ciclista se le dejan 1,5 metros en ciudad y en carretera, también si adelantas en moto. Lo que solo rige fuera de poblado es ese espacio al adelantar a otro vehículo cualquiera.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "acercarse"
+  },
+  {
+   "id": "vulnerables-60",
+   "p": "Cerca de una intersección alcanzas a una bici lenta. No hay pasos de peatones ni vías ciclistas. ¿Te prohíbe la norma adelantarla allí?",
+   "o": [
+    "Sí, en las intersecciones se prohíbe siempre",
+    "No, si puedes hacerlo con seguridad",
+    "Sí, salvo que tengas prioridad en el cruce"
+   ],
+   "c": 1,
+   "explica": "La prohibición de adelantar en las intersecciones tiene una excepción para los vehículos de dos ruedas. Sigues obligado a dejar 1,5 metros y a no crear peligro.",
+   "ley": [
+    "rgc:a87",
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "acercarse"
+  },
+  {
+   "id": "vulnerables-61",
+   "p": "Eres A. Es de noche y las bicis B y C circulan así por una carretera sin arcén. ¿Lo hacen bien?",
+   "o": [
+    "No, a esta hora deben ir en hilera",
+    "Sí, siempre pueden ir de dos en dos",
+    "No, sin arcén no pueden usar la calzada"
+   ],
+   "c": 0,
+   "explica": "Por la calzada pueden ir de dos en dos, pero de noche se colocan en hilera. Sin arcén sí pueden usar la parte imprescindible de la calzada.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.65,
+       "v": "bici",
+       "lado": "izq"
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.65,
+       "v": "bici",
+       "lado": "der"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vulnerables-62",
+   "p": "Un chico de 13 años quiere ir en bici con su padre por el arcén de la vía que empieza aquí. ¿Puede?",
+   "o": [
+    "Sí, porque lo acompaña un adulto",
+    "Sí, si los dos llevan casco",
+    "No, por su edad"
+   ],
+   "c": 2,
+   "explica": "Por el arcén de una autovía solo pueden ir ciclistas mayores de 14 años, si ninguna señal lo prohíbe. Ir con un adulto o con casco no cambia la edad exigida.",
+   "ley": [
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "vulnerables-63",
+   "p": "Tienes 30 años y repartes comida en bici por la ciudad, de día. ¿Qué debes llevar puesto?",
+   "o": [
+    "Solo el casco",
+    "Casco y chaleco reflectante",
+    "Nada, porque eres mayor de 16 años"
+   ],
+   "c": 1,
+   "explica": "Quien trabaja circulando en bici lleva casco también en ciudad y chaleco reflectante en todas las vías. La regla de los 16 años es para quien no va trabajando.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-64",
+   "p": "Eres mayor de edad y tu bici es de una sola plaza. ¿Cuánto puede pesar, como máximo, el niño que llevas en un asiento adicional?",
+   "o": [
+    "15 kg",
+    "25 kg",
+    "22 kg"
+   ],
+   "c": 2,
+   "explica": "En el asiento adicional pueden ir menores de hasta 22 kg que se sienten por sí solos. Los 15 kg son el límite para llevar animales en un remolque de bici.",
+   "ley": [
+    "rgc:a1-7"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-65",
+   "p": "En una calle de un carril, una bici viene de frente, autorizada por una señal. No tienes sitio para apartarte. ¿Quién tiene prioridad?",
+   "o": [
+    "Tú, que vas en el sentido propio de la vía",
+    "La bici, porque es más vulnerable",
+    "La bici, porque la señal la autoriza"
+   ],
+   "c": 0,
+   "explica": "Lo normal es arrimarte a la derecha para que pase. Si no es posible, tiene prioridad quien circula en el sentido propio de la calle. La señal permite pasar a la bici, no le da preferencia.",
+   "ley": [
+    "rgc:a1-6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-66",
+   "p": "¿A quién prohíbe entrar esta señal?",
+   "o": [
+    "A bicis y patinetes eléctricos",
+    "A las bicis, no a los patinetes eléctricos",
+    "A cualquier vehículo de dos ruedas"
+   ],
+   "c": 1,
+   "explica": "Prohíbe el paso a los ciclos. Un patinete eléctrico no es un ciclo, sino un VMP, y tiene su propia señal, la R-118. La que prohíbe a los dos es la R-119.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinetes",
+   "imagen": {
+    "senal": "R-114"
+   }
+  },
+  {
+   "id": "vulnerables-67",
+   "p": "Vas a estrenar un patinete eléctrico recién comprado. ¿Qué necesita para poder circular?",
+   "o": [
+    "Permiso de circulación y placa de matrícula",
+    "Solo el certificado de circulación del modelo",
+    "Certificado, inscripción en el registro y etiqueta identificativa"
+   ],
+   "c": 2,
+   "explica": "Un VMP necesita certificado de circulación, inscripción en el Registro Nacional de Vehículos y etiqueta con su número. No necesita permiso de circulación, como un coche o una moto.",
+   "ley": [
+    "rgv:a2-2",
+    "rgv:ax-2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-68",
+   "p": "Tu patinete eléctrico pesa 30 kg y alcanza 20 km/h de fábrica. ¿Lo trata la ley del seguro como un vehículo a motor?",
+   "o": [
+    "Sí, y su dueño tiene que asegurarlo",
+    "No, porque no pasa de 25 km/h",
+    "No, porque no lleva matrícula"
+   ],
+   "c": 0,
+   "explica": "Hay dos caminos: pasar de 25 km/h, o pesar más de 25 kg y pasar de 14 km/h. El tuyo cumple el segundo, así que necesita seguro obligatorio.",
+   "ley": [
+    "seguro:a1-2",
+    "seguro:a2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-69",
+   "p": "Una mujer con movilidad reducida va en un patinete eléctrico por la acera, al paso de una persona. ¿Puede hacerlo?",
+   "o": [
+    "No, los patinetes tienen prohibidas las aceras",
+    "Sí, porque se la considera peatón",
+    "No, salvo que se baje y lo empuje"
+   ],
+   "c": 1,
+   "explica": "Quien tiene movilidad reducida y va en un VMP al paso de una persona se considera peatón, y puede usar la acera. La prohibición vale para los demás conductores de patinete.",
+   "ley": [
+    "rgc:a1-8",
+    "rgc:a1-5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinetes"
+  },
+  {
+   "id": "vulnerables-70",
+   "p": "Hay atasco y el arcén está habilitado para motos. La moto B alcanza a la bici C. ¿Qué debe hacer B?",
+   "o": [
+    "Pedirle paso, porque el arcén es para las motos",
+    "Adelantarla sin pasar de 50 km/h",
+    "No ponerla en riesgo y dejar el arcén si hace falta"
+   ],
+   "c": 2,
+   "explica": "El uso por motos es excepcional. No pueden poner en riesgo a quien está obligado a ir por el arcén, como la bici, y lo abandonan si es preciso. Además, su máximo es 30 km/h.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "motos",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "D",
+       "carril": 2,
+       "pos": 0.5
+      },
+      {
+       "id": "E",
+       "carril": 2,
+       "pos": 0.8
+      },
+      {
+       "id": "B",
+       "carril": "arcen",
+       "pos": 0.3,
+       "v": "moto"
+      },
+      {
+       "id": "C",
+       "carril": "arcen",
+       "pos": 0.7,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

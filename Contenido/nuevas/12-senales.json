@@ -1,0 +1,503 @@
+{
+ "apartados": [],
+ "bloques": {
+  "peligro": [
+   {
+    "t": "senales",
+    "v": [
+     "P-1c",
+     "P-1e"
+    ]
+   },
+   {
+    "t": "lista",
+    "v": [
+     "**Flecha gruesa con una rama inclinada**: se incorporan por ese lado y te ceden el paso.",
+     "**Ramas a distinta altura**: vienen varios accesos directos, y los que salen de ellos te ceden."
+    ]
+   },
+   {
+    "t": "senales",
+    "v": [
+     "P-20a",
+     "P-20b"
+    ]
+   },
+   {
+    "t": "lista",
+    "v": [
+     "**Peatón sobre franjas**, en triángulo rojo: más adelante hay un paso. El cuadrado azul marca el lugar exacto.",
+     "**Peatón sin franjas**: zona con muchos peatones, aunque no haya paso."
+    ]
+   }
+  ],
+  "prioridad": [
+   {
+    "t": "texto",
+    "v": "En el paso estrecho sin prioridad no cuenta quién llega antes: no entras si obligas a **detenerse** al que viene de frente."
+   }
+  ],
+  "prohibicion": [
+   {
+    "t": "ojo",
+    "v": "La **barra blanca** prohíbe entrar por ese lado, pero por ahí pueden salir vehículos."
+   },
+   {
+    "t": "lista",
+    "v": [
+     "**Donde solo se puede parar**: si bajas del coche y te vas, ya es estacionar, aunque tardes un minuto.",
+     "**Desde dónde rige**: la prohibición de parar o estacionar empieza en la vertical de la señal, salvo que se indique otra cosa."
+    ]
+   },
+   {
+    "t": "senales",
+    "v": [
+     "R-300",
+     "R-200"
+    ]
+   },
+   {
+    "t": "lista",
+    "v": [
+     "**Metros entre dos coches**: separación mínima. No se aplica mientras vas a adelantar.",
+     "**Barra negra**: paras en la aduana, el peaje o el control, y sigues cuando hayas cumplido lo que pide."
+    ]
+   }
+  ],
+  "obligacion": [
+   {
+    "t": "texto",
+    "v": "El fin de la limitación de velocidad solo acaba con ese **límite**. Una prohibición de adelantar anterior sigue en vigor."
+   }
+  ],
+  "indicacion": [
+   {
+    "t": "senales",
+    "v": [
+     "S-3",
+     "S-9"
+    ]
+   },
+   {
+    "t": "lista",
+    "v": [
+     "**Coche en rectángulo azul**: vía reservada para automóviles. No obliga a usarla; la redonda azul, sí.",
+     "**Dos velocidades en azul**: intervalo aconsejado, no obligatorio."
+    ]
+   },
+   {
+    "t": "texto",
+    "v": "En las zonas de estancia y juego y de coexistencia, las bicicletas pueden circular en **los dos sentidos**, salvo que la autoridad diga otra cosa."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "senales-51",
+   "p": "Llegas tú primero y el paso está vacío, pero si entras harás frenar hasta parar a un camión que viene de frente. ¿Qué haces?",
+   "o": [
+    "Entro, porque he llegado antes",
+    "Espero a que pase el camión",
+    "Entro, si acelero para salir pronto"
+   ],
+   "c": 1,
+   "explica": "La señal prohíbe entrar si obligas a detenerse a quien viene de frente. Llegar antes solo decide en un paso estrecho sin señalizar.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a60"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prioridad",
+   "imagen": {
+    "senal": "R-5"
+   }
+  },
+  {
+   "id": "senales-52",
+   "p": "Ves esta señal y un coche se acerca al paso estrecho desde el otro lado. ¿Qué le indica a él su señal?",
+   "o": [
+    "Que también tiene prioridad",
+    "Que tiene prohibido pasar por ahí",
+    "Que espere si me obliga a parar"
+   ],
+   "c": 2,
+   "explica": "Tú tienes prioridad. A él le corresponde la señal redonda de prioridad del sentido contrario: puede pasar, pero no si te obliga a detenerte.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prioridad",
+   "imagen": {
+    "senal": "R-6"
+   }
+  },
+  {
+   "id": "senales-53",
+   "p": "Esta señal está en un extremo de la calle. ¿Puedes recorrerla en coche si entras por el otro extremo?",
+   "o": [
+    "No, está prohibida en ambos sentidos",
+    "Sí, solo prohíbe entrar por este lado",
+    "Sí, si circulo en sentido contrario"
+   ],
+   "c": 0,
+   "explica": "Prohíbe circular a toda clase de vehículos en ambos sentidos. La que solo impide el acceso por el lado donde está es la de entrada prohibida, con la barra blanca.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-100"
+   }
+  },
+  {
+   "id": "senales-54",
+   "p": "Pasas por delante de una calle que tiene esta señal en su entrada. ¿Pueden salir coches por ahí?",
+   "o": [
+    "No, en esa calle no circula nadie",
+    "Solo los de residentes y servicios",
+    "Sí, solo impide entrar por este lado"
+   ],
+   "c": 2,
+   "explica": "Prohíbe el acceso a quien se la encuentra de frente, no la circulación en toda la calle. La que cierra la calle en los dos sentidos es el círculo vacío.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a145"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-101"
+   }
+  },
+  {
+   "id": "senales-55",
+   "p": "Dejas el coche en marcha junto a esta señal y entras un minuto en una tienda. ¿Está permitido?",
+   "o": [
+    "Sí, porque tardo menos de dos minutos",
+    "No, si dejo el coche ya es estacionar",
+    "Sí, si dejo puestas las luces de emergencia"
+   ],
+   "c": 1,
+   "explica": "La señal permite parar, pero la parada exige menos de dos minutos y que el conductor no abandone el vehículo. Si te vas a la tienda, estacionas aunque tardes poco.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-308"
+   }
+  },
+  {
+   "id": "senales-56",
+   "p": "La calle no tiene más señales ni marcas. ¿Puedes parar un minuto diez metros antes de llegar a esta señal?",
+   "o": [
+    "Sí, la prohibición empieza en la señal",
+    "No, afecta a los dos lados de la señal",
+    "No, afecta a la calle desde el cruce anterior"
+   ],
+   "c": 0,
+   "explica": "Salvo indicación en contrario, prohíbe desde su vertical hasta la intersección más próxima en tu sentido. Para afectar a ambos lados lleva dos flechas dibujadas.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-307"
+   }
+  },
+  {
+   "id": "senales-57",
+   "p": "Ves esta señal en una carretera, pero a su altura no hay ningún paso. ¿Qué te indica?",
+   "o": [
+    "Que los peatones cruzan por cualquier punto",
+    "Que han quitado el paso que había ahí",
+    "Que hay un paso para peatones más adelante"
+   ],
+   "c": 2,
+   "explica": "Es una señal de peligro y avisa con antelación de que se acerca un paso. El lugar exacto lo marca el cuadrado azul con el mismo dibujo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a144"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-20a"
+   }
+  },
+  {
+   "id": "senales-58",
+   "p": "Circulas por una travesía y ves esta señal. ¿De qué te avisa?",
+   "o": [
+    "De un paso para peatones próximo",
+    "De un tramo con muchos peatones",
+    "De un camino obligatorio para peatones"
+   ],
+   "c": 1,
+   "explica": "Anuncia un lugar con elevado tránsito de peatones, haya o no paso. La que avisa de un paso para peatones lleva además las franjas dibujadas.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-20b"
+   }
+  },
+  {
+   "id": "senales-59",
+   "p": "Vas a 60 km/h por una carretera con límite de 90 y encuentras esta señal. ¿Estás obligado a acelerar hasta 70?",
+   "o": [
+    "No, es un intervalo aconsejado",
+    "Sí, 70 es la velocidad mínima",
+    "Sí, salvo que llueva o haya niebla"
+   ],
+   "c": 0,
+   "explica": "El rectángulo azul recomienda mantenerse entre esas velocidades si las condiciones son favorables. La velocidad mínima obligatoria va en un círculo azul.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-9"
+   }
+  },
+  {
+   "id": "senales-60",
+   "p": "Vas por una vía sin prioridad con esta señal. Sales de un cruce con una vía prioritaria y sigues de frente. ¿Continúa ese límite?",
+   "o": [
+    "Sí, hasta la señal de fin de limitación",
+    "Sí, hasta que cambie el tipo de vía",
+    "No, terminó al salir de esa intersección"
+   ],
+   "c": 2,
+   "explica": "En una vía sin prioridad, el límite deja de regir al salir de una intersección con una vía con prioridad. En este caso no hace falta una señal de fin de limitación.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "senales-61",
+   "p": "Hay dos calzadas hacia tu destino y esta señal está al principio de una. Vas en turismo. ¿Tienes que ir por ella?",
+   "o": [
+    "Sí, es obligatoria para los turismos",
+    "No, puedo usarla, pero no me obliga",
+    "No, la tengo prohibida con el turismo"
+   ],
+   "c": 1,
+   "explica": "Indica una vía reservada para automóviles: tu turismo puede usarla. La que obliga a ir por esa calzada es redonda, con el mismo coche blanco sobre azul.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-3"
+   }
+  },
+  {
+   "id": "senales-62",
+   "p": "Tras esta señal, un coche quiere entrar en tu carretera. ¿Por dónde llega y quién cede?",
+   "o": [
+    "Por la derecha, y cede él",
+    "Por la derecha, y cedo yo",
+    "Por la izquierda, y cede él"
+   ],
+   "c": 0,
+   "explica": "Avisa de una incorporación por la derecha cuyos usuarios deben ceder el paso. La regla de ceder a quien viene por la derecha vale solo cuando no hay señal que diga otra cosa.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-1c"
+   }
+  },
+  {
+   "id": "senales-63",
+   "p": "Circulas por una carretera y ves esta señal. ¿Qué tramo te anuncia?",
+   "o": [
+    "Un solo cruce, en el que cedo yo",
+    "Dos calles sin salida, una a cada lado",
+    "Varios accesos directos, que me ceden"
+   ],
+   "c": 2,
+   "explica": "Señala un tramo con varios accesos directos a la vía, cuyos usuarios ceden el paso. Un solo cruce con prioridad se dibuja con las dos ramas a la misma altura.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-1e"
+   }
+  },
+  {
+   "id": "senales-64",
+   "p": "Tu turismo tiene distintivo C. El panel de esta señal dice: «Excepto ECO y 0 emisiones». ¿Puedes entrar?",
+   "o": [
+    "Sí, cualquier distintivo permite entrar",
+    "No, mi distintivo no está entre los exceptuados",
+    "Sí, solo afecta a los vehículos de mercancías"
+   ],
+   "c": 1,
+   "explica": "El panel concreta quién puede entrar, y solo exceptúa ECO y 0 emisiones. Tener un distintivo no basta: tiene que ser uno de los que admite el panel.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a137"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-120"
+   }
+  },
+  {
+   "id": "senales-65",
+   "p": "En esta zona encuentras un hueco amplio que no molesta a nadie, sin señal ni marca de aparcamiento. ¿Puedes estacionar?",
+   "o": [
+    "No, solo donde lo indiquen señales o marcas",
+    "Sí, porque no hay ninguna prohibición",
+    "Sí, si dejo libre el paso a los peatones"
+   ],
+   "c": 0,
+   "explica": "En la zona de coexistencia solo se estaciona en los lugares señalados o marcados. Al revés que en una calle normal, que no haya prohibición no basta.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "senales-66",
+   "p": "Entras en coche en una calle con esta señal y viene una bicicleta de frente. No hay más señales. ¿Puede circular así?",
+   "o": [
+    "No, va en sentido contrario al mío",
+    "Solo si el ciclista se baja y camina",
+    "Sí, los ciclos pueden ir en ambos sentidos"
+   ],
+   "c": 2,
+   "explica": "En la zona de estancia y juego los ciclos pueden circular en ambos sentidos, salvo que la autoridad establezca lo contrario. No hace falta que el ciclista desmonte.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-28"
+   }
+  },
+  {
+   "id": "senales-67",
+   "p": "Vas a adelantar al coche de delante y ya estás a 50 metros de él. ¿Incumples esta señal?",
+   "o": [
+    "Sí, obliga en cualquier maniobra",
+    "No, no se aplica si voy a adelantar",
+    "No, solo aconseja una distancia"
+   ],
+   "c": 1,
+   "explica": "Es una prohibición: hay que dejar al menos la distancia indicada, salvo cuando se vaya a adelantar. Si solo sigues al coche de delante, 50 metros no bastan.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-300"
+   }
+  },
+  {
+   "id": "senales-68",
+   "p": "Conduces una motocicleta de dos ruedas. ¿Puedes entrar en una calle con esta señal?",
+   "o": [
+    "No, prohíbe todos los vehículos de motor",
+    "Sí, las motos de dos ruedas se libran",
+    "Sí, solo impide el paso a los coches"
+   ],
+   "c": 0,
+   "explica": "Prohíbe el acceso a los vehículos de motor, y la motocicleta lo es. La señal que deja pasar a las motos de dos ruedas lleva dibujado solo el coche.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-102"
+   }
+  },
+  {
+   "id": "senales-69",
+   "p": "Llegas a un puesto de control con esta señal. La barrera está levantada y no hay cola. ¿Qué haces?",
+   "o": [
+    "Paso despacio, sin llegar a parar",
+    "Doy la vuelta, porque no se puede entrar",
+    "Me detengo y cumplo lo que se pide"
+   ],
+   "c": 2,
+   "explica": "Prohíbe pasar sin detenerse y no se sigue hasta cumplir lo que la señal establece. No es la de entrada prohibida, que tiene la barra blanca sobre fondo rojo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a132"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-200"
+   }
+  },
+  {
+   "id": "senales-70",
+   "p": "Antes había dos señales: máxima de 70 y adelantamiento prohibido. Ahora pasas esta. ¿Qué sigue vigente?",
+   "o": [
+    "Nada, terminan las dos prohibiciones",
+    "La prohibición de adelantar",
+    "El límite máximo de 70 km/h"
+   ],
+   "c": 1,
+   "explica": "Solo termina la limitación de velocidad. Para acabar con las dos haría falta la señal de fin de prohibiciones, que no lleva ninguna cifra ni dibujo de vehículos.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "obligacion",
+   "imagen": {
+    "senal": "R-501"
+   }
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "apartados": [],
+ "bloques": {
+  "orden": [
+   {
+    "t": "texto",
+    "v": "Si los semáforos están apagados y no hay señales ni agentes, el cruce es un cruce sin señalizar: cedes a quien llega por tu derecha."
+   },
+   {
+    "t": "texto",
+    "v": "Girar a la izquierda con el semáforo en verde no te da preferencia sobre los que vienen de frente ni sobre las personas que cruzan la calle a la que entras."
+   }
+  ],
+  "senales": [
+   {
+    "t": "ojo",
+    "v": "Una calzada con prioridad te da paso sobre los de la otra vía. Si giras a la izquierda, sigues esperando a los que vienen de frente."
+   },
+   {
+    "t": "texto",
+    "v": "No ceder el paso se multa con **200 euros**, además de los 4 puntos."
+   }
+  ],
+  "derecha": [
+   {
+    "t": "texto",
+    "v": "**Con tres vehículos**, compara de dos en dos: mira quién tiene a alguien a su derecha y quién gira a la izquierda. Pasa primero el que no tiene que ceder a nadie."
+   }
+  ],
+  "glorietas": [
+   {
+    "t": "texto",
+    "v": "Al entrar esperas a los que van a pasar por delante de tu entrada. Quien ya la ha dejado atrás no te obliga a esperar."
+   }
+  ],
+  "personas": [
+   {
+    "t": "texto",
+    "v": "Si el grupo de ciclistas todavía no ha empezado a cruzar, valen las reglas normales entre vehículos, como la de la derecha."
+   }
+  ],
+  "estrechos": [
+   {
+    "t": "ojo",
+    "v": "La preferencia del que sube solo decide si no hay señales y la cuesta es del 7 % o más. Con una pendiente menor pasa el que entró primero. En la gran pendiente no importa quién maniobra peor, salvo duda."
+   }
+  ],
+  "urgencias": [
+   {
+    "t": "texto",
+    "v": "Un **coche particular** puede llevar una urgencia muy grave. Avisa con el claxon a golpes y las luces de emergencia, o agitando un pañuelo. Le facilitas el paso igual, pero él tiene que respetar todas las normas."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "prioridad-51",
+   "p": "Cruce sin señales. Tú eres A y giras a la izquierda. B y C siguen recto. Llegáis a la vez. ¿En qué orden pasáis?",
+   "o": [
+    "C, A y B",
+    "B, C y A",
+    "A, C y B"
+   ],
+   "c": 1,
+   "explica": "B no tiene a nadie por su derecha. C cede a B, que le llega por la derecha. Tú cedes a C por la misma regla y a B porque giras a la izquierda.",
+   "ley": [
+    "rgc:a57",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "O"
+      },
+      {
+       "id": "B",
+       "rama": "N",
+       "va": "S"
+      },
+      {
+       "id": "C",
+       "rama": "E",
+       "va": "O"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-52",
+   "p": "Cruce sin señales. Por tu derecha llega un coche y por tu izquierda, un tranvía. Los tres seguís recto. ¿En qué orden pasáis?",
+   "o": [
+    "El coche, tú y el tranvía",
+    "El tranvía, tú y el coche",
+    "El tranvía, el coche y tú"
+   ],
+   "c": 2,
+   "explica": "El tranvía va por raíles y pasa antes que todos, llegue por donde llegue. Entre los otros dos vale la regla de la derecha, así que cedes al coche.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha"
+  },
+  {
+   "id": "prioridad-53",
+   "p": "Tú eres A. No hay señales. La calle por la que llega B es de tierra; las demás están asfaltadas. ¿A quién cedes el paso?",
+   "o": [
+    "Solo a B, que llega por mi derecha",
+    "A B y a C",
+    "A nadie: paso antes que los dos"
+   ],
+   "c": 2,
+   "explica": "La vía pavimentada tiene preferencia sobre la que no lo está, aunque B llegue por tu derecha. C llega por tu izquierda, así que es él quien te cede.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "rama": "E",
+       "va": "O"
+      },
+      {
+       "id": "C",
+       "rama": "O",
+       "va": "E"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-54",
+   "p": "Tú eres A y ves las señales del dibujo. C gira a la izquierda. ¿En qué orden pasáis?",
+   "o": [
+    "B, A y C",
+    "B, C y A",
+    "A, C y B"
+   ],
+   "c": 0,
+   "explica": "B va por la calzada con prioridad y pasa primero. A y C tenéis la misma señal; entre vosotros cede C, porque gira a la izquierda y tú le llegas de frente.",
+   "ley": [
+    "rgc:a56",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "senales",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "rama": "O",
+       "va": "E"
+      },
+      {
+       "id": "C",
+       "rama": "N",
+       "va": "E"
+      }
+     ],
+     "senales": {
+      "S": "R-1",
+      "N": "R-1",
+      "E": "R-3",
+      "O": "R-3"
+     }
+    }
+   }
+  },
+  {
+   "id": "prioridad-55",
+   "p": "Tú eres A y giras a la izquierda con el semáforo en verde. B también lo tiene y ya está cerca. ¿A quién dejas pasar?",
+   "o": [
+    "A nadie, porque tengo el semáforo en verde",
+    "A B y a las personas que cruzan",
+    "Solo a las personas que cruzan"
+   ],
+   "c": 1,
+   "explica": "El verde permite pasar, pero al girar a la izquierda cedes a B, que viene de frente, y después a quien cruza la calle a la que entras.",
+   "ley": [
+    "rgc:a74",
+    "rgc:a65",
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "orden",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "O"
+      },
+      {
+       "id": "B",
+       "rama": "N",
+       "va": "S"
+      }
+     ],
+     "semaforos": {
+      "S": "verde",
+      "N": "verde",
+      "E": "roja",
+      "O": "roja"
+     },
+     "peatones": [
+      "O"
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "prioridad-56",
+   "p": "Un agente detiene en un cruce a una ambulancia que va con luces y sirena, y te da paso a ti. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque la ambulancia también obedece al agente",
+    "La ambulancia, porque va en servicio urgente",
+    "La ambulancia, si antes comprueba que no hay peligro"
+   ],
+   "c": 0,
+   "explica": "Un vehículo prioritario puede saltarse un semáforo si no crea peligro, pero nunca las órdenes de los agentes. Aquí el agente ha decidido quién pasa.",
+   "ley": [
+    "rgc:a68",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "urgencias"
+  },
+  {
+   "id": "prioridad-57",
+   "p": "Cruce sin señales. Tú eres A. La ambulancia B lleva las luces de urgencia, pero no la sirena. ¿Cuándo pasas tú?",
+   "o": [
+    "Antes que B y después de C",
+    "Antes que B y que C",
+    "Cuando hayan pasado B y C"
+   ],
+   "c": 2,
+   "explica": "La ambulancia en servicio urgente puede ir solo con luces y sigue siendo prioritaria, aunque llegue por tu izquierda. A C le cedes porque viene por tu derecha.",
+   "ley": [
+    "rgc:a68",
+    "rgc:a67",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "urgencias",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "rama": "O",
+       "va": "E",
+       "v": "ambulancia"
+      },
+      {
+       "id": "C",
+       "rama": "E",
+       "va": "O"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-58",
+   "p": "Glorieta con semáforos. Tú eres A y vas a entrar. B circula por el anillo y su semáforo está en rojo. ¿Quién pasa primero?",
+   "o": [
+    "B, porque ya está dentro de la glorieta",
+    "Tú, porque tienes el semáforo en verde",
+    "B, porque te llega por la izquierda"
+   ],
+   "c": 1,
+   "explica": "La preferencia de quien está dentro vale cuando no hay señales que digan otra cosa. Aquí deciden los semáforos: el tuyo da paso y el de B lo prohíbe.",
+   "ley": [
+    "rgc:a56",
+    "rgc:A4",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "glorietas",
+   "imagen": {
+    "escena": {
+     "tipo": "glorieta",
+     "carriles": 1,
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "dentro": "O",
+       "carril": 1,
+       "va": "E"
+      }
+     ],
+     "semaforos": {
+      "S": "verde"
+     }
+    }
+   }
+  },
+  {
+   "id": "prioridad-59",
+   "p": "Tú eres A y quieres entrar en la glorieta. B y C ya circulan por dentro. ¿A quién tienes que esperar?",
+   "o": [
+    "Solo a B",
+    "Solo a C",
+    "A los dos"
+   ],
+   "c": 0,
+   "explica": "B va a pasar por delante de tu entrada. C ya la ha dejado atrás y se aleja, así que entrar no le obliga a frenar ni a desviarse.",
+   "ley": [
+    "rgc:a57",
+    "rgc:a58"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "glorietas",
+   "imagen": {
+    "escena": {
+     "tipo": "glorieta",
+     "carriles": 1,
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "dentro": "O",
+       "carril": 1,
+       "va": "E"
+      },
+      {
+       "id": "C",
+       "dentro": "E",
+       "carril": 1,
+       "va": "N"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-60",
+   "p": "Cruce sin señales. Tú eres A. B es el primero de un grupo de ciclistas que aún no ha empezado a cruzar. ¿Quién pasa primero?",
+   "o": [
+    "El grupo, porque los ciclistas van antes que los coches",
+    "El grupo, porque cuenta como un solo vehículo",
+    "Tú, porque llegas por la derecha del grupo"
+   ],
+   "c": 2,
+   "explica": "El grupo entero pasa antes que tú si el primero ya ha iniciado el cruce. Aquí no lo ha hecho, así que valen las normas generales y ellos te tienen a su derecha.",
+   "ley": [
+    "rgc:a64",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "personas",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "rama": "O",
+       "va": "E",
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-61",
+   "p": "Giras a la derecha y un rebaño ya cruza la carretera a la que entras. No hay señal de cañada. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque sin cañada los animales no tienen prioridad",
+    "El rebaño, porque giras para entrar en esa vía",
+    "Tú, porque los vehículos pasan siempre antes que los animales"
+   ],
+   "c": 1,
+   "explica": "Al girar para entrar en otra vía dejas pasar a los animales que la cruzan, aunque no haya paso para ellos. La cañada señalizada es otro caso distinto.",
+   "ley": [
+    "rgc:a66"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "personas"
+  },
+  {
+   "id": "prioridad-62",
+   "p": "Cruce sin señales de prioridad. Tú eres A y giras a la derecha. B y C llegan a la vez. ¿A quién cedes el paso?",
+   "o": [
+    "Solo a las personas que cruzan",
+    "A C y a las personas que cruzan",
+    "A B, a C y a las personas que cruzan"
+   ],
+   "c": 0,
+   "explica": "C te tiene a su derecha y B gira a la izquierda contigo de frente: los dos te ceden. Tú cedes a quien cruza la calle a la que entras.",
+   "ley": [
+    "rgc:a57",
+    "rgc:a74",
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "personas",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "E"
+      },
+      {
+       "id": "B",
+       "rama": "N",
+       "va": "E"
+      },
+      {
+       "id": "C",
+       "rama": "O",
+       "va": "E"
+      }
+     ],
+     "peatones": [
+      "E"
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "prioridad-63",
+   "p": "Cruce en T sin señales. Tú eres A y sigues recto. B gira a la izquierda. Llegáis a la vez. ¿En qué orden pasáis?",
+   "o": [
+    "A y C a la vez, y después B",
+    "B, C y A",
+    "A, B y C"
+   ],
+   "c": 2,
+   "explica": "Tú no tienes a nadie por la derecha. B te cede, porque te tiene a su derecha. C cede a B por lo mismo, aunque siga recto y B gire.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSE",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "N",
+       "va": "S"
+      },
+      {
+       "id": "B",
+       "rama": "E",
+       "va": "S"
+      },
+      {
+       "id": "C",
+       "rama": "S",
+       "va": "N"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prioridad-64",
+   "p": "Subes por un tramo estrecho del 8 % y encuentras esta señal. Baja un coche. No cabéis los dos. ¿Quién pasa primero?",
+   "o": [
+    "Él, porque la señal te hace esperar",
+    "Tú, porque el que sube tiene preferencia",
+    "El que esté más cerca de un apartadero"
+   ],
+   "c": 0,
+   "explica": "La preferencia del que sube vale cuando no hay señales. Esta señal te prohíbe entrar en el paso estrecho si obligas a detenerse a quien viene de frente.",
+   "ley": [
+    "rgc:a63",
+    "rgc:a60",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "estrechos",
+   "imagen": {
+    "senal": "R-5"
+   }
+  },
+  {
+   "id": "prioridad-65",
+   "p": "Subes por un tramo estrecho con una pendiente del 5 %, sin señales. Un turismo que baja ha entrado antes que tú. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque el que sube tiene preferencia",
+    "Él, porque ha entrado primero",
+    "El que tenga que retroceder más metros"
+   ],
+   "c": 1,
+   "explica": "La preferencia del que sube empieza en el 7 %. Con un 5 % vale la regla de los estrechamientos: pasa quien entró primero.",
+   "ley": [
+    "rgc:a60",
+    "rgc:a63"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "estrechos"
+  },
+  {
+   "id": "prioridad-66",
+   "p": "Subes en un turismo por un tramo estrecho del 9 %, sin señales ni apartaderos. Baja un camión. ¿Quién tiene preferencia?",
+   "o": [
+    "El camión, porque maniobra peor que un turismo",
+    "El camión, porque le cuesta más frenar",
+    "Tú, porque circulas cuesta arriba"
+   ],
+   "c": 2,
+   "explica": "En una pendiente del 7 % o más pasa el que sube, sea cual sea el vehículo. El orden según la dificultad de maniobra solo se usa si hay duda.",
+   "ley": [
+    "rgc:a63",
+    "rgc:a62"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "estrechos"
+  },
+  {
+   "id": "prioridad-67",
+   "p": "Entras en una glorieta sin ceder el paso y obligas a frenar a quien circula por dentro. ¿Qué sanción te corresponde?",
+   "o": [
+    "200 euros y 4 puntos",
+    "500 euros y 6 puntos",
+    "200 euros y 3 puntos"
+   ],
+   "c": 0,
+   "explica": "No respetar la preferencia de paso es infracción grave: 200 euros y 4 puntos. Los 500 euros y 6 puntos son para casos como circular en sentido contrario.",
+   "ley": [
+    "rgc:a57",
+    "ltsv:a76",
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "senales"
+  },
+  {
+   "id": "prioridad-68",
+   "p": "Detrás de ti, un coche particular toca el claxon a golpes, con las luces de emergencia, y su acompañante agita un pañuelo. ¿Qué haces?",
+   "o": [
+    "Sigues igual, porque no es un vehículo prioritario",
+    "Le facilitas el paso, como a una ambulancia",
+    "Le facilitas el paso solo si te lo ordena un agente"
+   ],
+   "c": 1,
+   "explica": "Así avisa quien se ve forzado a hacer un servicio urgente con un vehículo no prioritario. Te apartas igual, aunque él no puede saltarse las normas.",
+   "ley": [
+    "rgc:a70",
+    "rgc:a69"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "urgencias"
+  },
+  {
+   "id": "prioridad-69",
+   "p": "Los semáforos están apagados y no hay señales ni agentes. Llegas a la vez que un coche por tu izquierda. ¿Quién pasa primero?",
+   "o": [
+    "Él, porque con los semáforos apagados debes ceder a todos",
+    "El primero que se detenga y mire",
+    "Tú, porque llegas por su derecha"
+   ],
+   "c": 2,
+   "explica": "Con los semáforos apagados y sin más señales, vale la regla de la derecha: cede quien tiene al otro a su derecha, y es él. Comprueba que te deja pasar.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "orden"
+  },
+  {
+   "id": "prioridad-70",
+   "p": "Tú eres A, vas por la calzada con prioridad y giras a la izquierda. B ya está muy cerca. ¿A quién cedes el paso?",
+   "o": [
+    "Solo a B",
+    "A nadie, porque tu calzada tiene prioridad",
+    "A B y a C"
+   ],
+   "c": 0,
+   "explica": "Tu prioridad vale sobre C, que sale de la otra vía y tiene un stop. B va por tu misma calzada, de frente, y al girar a la izquierda lo dejas pasar.",
+   "ley": [
+    "rgc:a56",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "senales",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "O"
+      },
+      {
+       "id": "B",
+       "rama": "N",
+       "va": "S"
+      },
+      {
+       "id": "C",
+       "rama": "E",
+       "va": "O"
+      }
+     ],
+     "senales": {
+      "S": "R-3",
+      "N": "R-3",
+      "E": "R-2",
+      "O": "R-2"
+     }
+    }
+   }
+  }
+ ]
+}

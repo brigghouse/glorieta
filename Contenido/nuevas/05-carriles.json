@@ -1,0 +1,539 @@
+{
+ "apartados": [],
+ "bloques": {
+  "derecha": [
+   {
+    "t": "texto",
+    "v": "La isleta también se puede pasar por cualquier lado si está **dentro de los carriles de tu sentido**, aunque la vía sea de doble sentido."
+   },
+   {
+    "t": "texto",
+    "v": "Si no hay carriles pintados, no eliges sitio: vas cerca del borde derecho, también en una calle ancha de poblado."
+   },
+   {
+    "t": "texto",
+    "v": "Circular en sentido contrario cuesta **500 euros y 6 puntos**. Vale también para recorrer una glorieta al revés."
+   }
+  ],
+  "fuera": [
+   {
+    "t": "ojo",
+    "v": "El límite de 7 metros es del conjunto entero, coche más remolque. Si mide 7 metros o menos, puede usar los mismos carriles que un turismo solo, menos el VAO."
+   }
+  ],
+  "poblado": [
+   {
+    "t": "texto",
+    "v": "Una travesía es un tramo de carretera dentro de un poblado: vale la regla del poblado."
+   }
+  ],
+  "reservados": [
+   {
+    "t": "texto",
+    "v": "El carril VAO está prohibido para ciclomotores y bicicletas, lleven las personas que lleven. La tarjeta de discapacidad no levanta la prohibición del remolque."
+   },
+   {
+    "t": "texto",
+    "v": "Parar o estacionar en el carril bus es infracción **grave**: 200 euros."
+   }
+  ],
+  "cambiantes": [
+   {
+    "t": "texto",
+    "v": "**Si vas por el carril de al lado del habilitado**, en tu sentido normal, también llevas la luz de cruce y no puedes invadirlo. Si solo queda un carril en tu sentido, circulas entre 60 y 80 km/h. Si quedan más, valen los límites normales de la vía."
+   },
+   {
+    "t": "ojo",
+    "v": "La flecha verde hacia abajo solo permite usar el carril. Si hay un stop o un ceda el paso, los cumples."
+   }
+  ],
+  "arcen": [
+   {
+    "t": "texto",
+    "v": "Si una emergencia te obliga a ir muy lento por autopista o autovía, sal por la **primera salida**."
+   },
+   {
+    "t": "texto",
+    "v": "En descensos prolongados con curvas, una bicicleta puede dejar el arcén y usar la parte derecha de la calzada que necesite, si es seguro. En autovía no: sigue por el arcén."
+   }
+  ],
+  "emergencia": [
+   {
+    "t": "texto",
+    "v": "El carril de emergencia solo es obligatorio en autopistas y autovías. En las demás vías te apartas cuando percibes un vehículo prioritario."
+   },
+   {
+    "t": "ojo",
+    "v": "Con nieve, poder usar el carril contiguo no permite adelantar."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "carriles-51",
+   "p": "Tu turismo y su remolque miden juntos 6,5 metros. Vas por una autovía con tres carriles en tu sentido. ¿Puedes adelantar por el izquierdo?",
+   "o": [
+    "No, con remolque solo puedo usar el derecho y el central",
+    "Sí, porque el conjunto no pasa de 7 metros",
+    "No, con remolque solo puedo usar el derecho"
+   ],
+   "c": 1,
+   "explica": "El límite de los dos carriles de la derecha es para conjuntos de más de 7 metros, y el tuyo mide 6,5. Llevar remolque no basta para prohibirte el izquierdo.",
+   "ley": [
+    "rgc:a31"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "carriles-52",
+   "p": "Llevas una caravana (9 metros en total) por una autovía. De los tres carriles de tu sentido, el izquierdo es VAO. ¿Cuáles puedes usar?",
+   "o": [
+    "Los tres, si viajáis al menos dos personas",
+    "Solo el derecho, por la longitud del conjunto",
+    "El derecho y, si el tráfico lo aconseja, el central"
+   ],
+   "c": 2,
+   "explica": "El VAO está prohibido para turismos con remolque, aunque vayan llenos. Quedan los otros dos: normalmente el derecho, y el central si las circunstancias lo aconsejan.",
+   "ley": [
+    "rgc:a35",
+    "rgc:a31",
+    "rgc:a34"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "carriles-53",
+   "p": "Sigues a un camión a 50 km/h. Cuesta arriba, tu coche no pasa de 60. ¿Puedes adelantarlo por el carril de 70 de esta señal?",
+   "o": [
+    "No, para usar ese carril hay que ir al menos a 70 km/h",
+    "Sí, porque la velocidad mínima no cuenta al adelantar",
+    "Sí, porque voy más rápido que el camión"
+   ],
+   "c": 0,
+   "explica": "El carril con la velocidad mínima solo lo usan quienes circulan a esa velocidad o más. No basta con ir más rápido que el camión, y la señal no hace excepción para adelantar.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera",
+   "imagen": {
+    "senal": "S-50d"
+   }
+  },
+  {
+   "id": "carriles-54",
+   "p": "Cruzas un pueblo por una travesía con dos carriles marcados en tu sentido. El derecho está libre. ¿Estás obligado a ir por él?",
+   "o": [
+    "Sí, porque una travesía es una carretera",
+    "Sí, salvo que esté adelantando",
+    "No, puedo ir por el que convenga a mi destino"
+   ],
+   "c": 2,
+   "explica": "La travesía está dentro del poblado, así que eliges el carril que convenga a tu destino, sin estorbar. La obligación de ir normalmente por el derecho es para fuera de poblado.",
+   "ley": [
+    "rgc:a33",
+    "rgc:a31"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "carriles-55",
+   "p": "Calle de sentido único en una ciudad. Es muy ancha, pero no tiene carriles pintados. ¿Por dónde circulas?",
+   "o": [
+    "Por el lado que convenga a mi destino",
+    "Cerca del borde derecho de la calzada",
+    "Por el centro, a igual distancia de los dos bordes"
+   ],
+   "c": 1,
+   "explica": "La libertad de elegir en poblado exige carriles delimitados por marcas. Sin ellas vale la norma general: por la derecha y cerca del borde.",
+   "ley": [
+    "rgc:a29",
+    "rgc:a33"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha"
+  },
+  {
+   "id": "carriles-56",
+   "p": "Tú eres A, en una ciudad, y B va muy lento. El carril derecho es el de la señal. ¿Puedes pasar a B por ahí?",
+   "o": [
+    "No, ese carril no se puede usar para adelantar",
+    "Sí, porque la línea que lo separa es discontinua",
+    "Sí, en poblado se puede adelantar por la derecha"
+   ],
+   "c": 0,
+   "explica": "La línea discontinua deja usar el carril reservado para alguna maniobra, como girar, pero nunca para adelantar. En poblado se adelanta por la derecha entre carriles que puedes usar.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "reservados",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.12
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.62
+      }
+     ],
+     "senal": "S-51a",
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "carriles-57",
+   "p": "Paras un momento en el carril bus para que baje un amigo. No viene ningún autobús. ¿Qué infracción cometes?",
+   "o": [
+    "Leve, con multa de hasta 100 euros",
+    "Ninguna, si no apago el motor ni bajo del coche",
+    "Grave, con multa de 200 euros"
+   ],
+   "c": 2,
+   "explica": "Parar o estacionar en el carril bus es infracción grave, y las graves se multan con 200 euros. Da igual que sea un momento o que no venga ningún autobús.",
+   "ley": [
+    "ltsv:a76",
+    "ltsv:a80"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "reservados"
+  },
+  {
+   "id": "carriles-58",
+   "p": "Los tres vehículos llevan dos personas. ¿Cuál puede circular por un carril con esta señal?",
+   "o": [
+    "Un turismo con remolque",
+    "Una motocicleta",
+    "Un ciclomotor"
+   ],
+   "c": 1,
+   "explica": "El carril VAO es para motocicletas, turismos y vehículos mixtos adaptables con los ocupantes exigidos. Los ciclomotores y los turismos con remolque lo tienen prohibido aunque vayan llenos.",
+   "ley": [
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "reservados",
+   "imagen": {
+    "senal": "S-51b"
+   }
+  },
+  {
+   "id": "carriles-59",
+   "p": "Tu turismo lleva la tarjeta de estacionamiento para personas con discapacidad y arrastra un remolque. Viajas solo. ¿Puedes usar el carril VAO?",
+   "o": [
+    "No, porque arrastro un remolque",
+    "Sí, la tarjeta me permite usarlo",
+    "No, porque viajo solo"
+   ],
+   "c": 0,
+   "explica": "La tarjeta evita el problema de viajar solo, pero solo en los vehículos que pueden usar el VAO. Un turismo con remolque lo tiene prohibido siempre.",
+   "ley": [
+    "rgc:a35"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "reservados"
+  },
+  {
+   "id": "carriles-60",
+   "p": "En la autovía han habilitado en sentido contrario el carril de tu izquierda. En tu sentido queda solo el tuyo. ¿A qué velocidad circulas?",
+   "o": [
+    "Entre 60 y 120 km/h, porque mi carril es el normal",
+    "Entre 60 y 80 km/h, si no se señala otra menor",
+    "Entre 80 y 100 km/h, si no se señala otra menor"
+   ],
+   "c": 1,
+   "explica": "Quien va por el carril contiguo al habilitado, si solo tiene ese en su sentido, circula también entre 60 y 80 km/h. Los límites normales valen cuando quedan dos o más.",
+   "ley": [
+    "rgc:a41"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cambiantes"
+  },
+  {
+   "id": "carriles-61",
+   "p": "Es de día. El carril de tu izquierda está habilitado en sentido contrario y en tu sentido quedan dos carriles. ¿Qué debes cumplir tú?",
+   "o": [
+    "Luz de cruce y 80 km/h como máximo",
+    "Solo los límites normales de la vía, sin encender luces",
+    "Luz de cruce y los límites normales de la vía"
+   ],
+   "c": 2,
+   "explica": "La luz de cruce es obligatoria también en el carril contiguo al habilitado. El máximo de 80 km/h solo te afecta si queda un único carril en tu sentido.",
+   "ley": [
+    "rgc:a41",
+    "rgc:a104"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cambiantes"
+  },
+  {
+   "id": "carriles-62",
+   "p": "Vas por un carril reversible con esta luz encima. Más adelante, ese carril llega a una señal de stop. ¿Qué haces?",
+   "o": [
+    "Me detengo en el stop, porque esta luz no me libra de él",
+    "Sigo sin parar, porque el semáforo manda sobre la señal",
+    "Sigo sin parar si no viene nadie, porque tengo luz verde"
+   ],
+   "c": 0,
+   "explica": "La flecha verde permite usar el carril, pero no exime de las señales que obligan a detenerse o ceder. Es una excepción a la regla de que el semáforo manda sobre la señal.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cambiantes",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "flecha-abajo"
+    }
+   }
+  },
+  {
+   "id": "carriles-63",
+   "p": "Bajas un puerto largo y con curvas por una carretera convencional. Un ciclista deja el arcén, transitable, y va por la calzada. ¿Puede?",
+   "o": [
+    "No, si el arcén es transitable debe seguir en él",
+    "Sí, un ciclista elige siempre entre arcén y calzada",
+    "Sí, en estos descensos puede usar la parte derecha"
+   ],
+   "c": 2,
+   "explica": "En descensos prolongados con curvas, y si es seguro, la bicicleta puede dejar el arcén y ocupar la parte derecha que necesite. Fuera de ese caso, usa el arcén si es transitable y suficiente.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "arcen"
+  },
+  {
+   "id": "carriles-64",
+   "p": "Una avería te deja a 35 km/h en la autovía y estorbas gravemente. El arcén es transitable. Tu salida es la segunda. ¿Qué haces?",
+   "o": [
+    "Voy por el arcén y salgo por la primera salida",
+    "Voy por el arcén hasta la segunda salida",
+    "Voy por el carril derecho y salgo por la primera salida"
+   ],
+   "c": 0,
+   "explica": "A velocidad anormalmente reducida por una emergencia, vas por el arcén derecho y dejas la autovía por la primera salida. Seguir hasta la tuya alarga el peligro.",
+   "ley": [
+    "rgc:a36",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "arcen"
+  },
+  {
+   "id": "carriles-65",
+   "p": "Retención en una autovía de cuatro carriles por sentido. Tú eres A. ¿Dónde debe quedar el carril de emergencia?",
+   "o": [
+    "Entre A y C, en el centro de la calzada",
+    "Entre B y A",
+    "En el arcén, a la derecha de D"
+   ],
+   "c": 1,
+   "explica": "Con tres o más carriles, el hueco va entre el de más a la izquierda y el siguiente. En el centro solo queda cuando hay dos carriles.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "emergencia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.45
+      },
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.3
+      },
+      {
+       "id": "C",
+       "carril": 3,
+       "pos": 0.45
+      },
+      {
+       "id": "D",
+       "carril": 4,
+       "pos": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "carriles-66",
+   "p": "La nieve dificulta la circulación en esta autovía. Tú eres A y B va más lento. ¿Puedes adelantarlo por el carril central?",
+   "o": [
+    "Sí, con tres carriles se puede usar el central",
+    "No, el central queda libre para los quitanieves",
+    "No, puedo usar el central, pero no adelantar"
+   ],
+   "c": 2,
+   "explica": "Con nieve que dificulta circular está prohibido adelantar. Con tres carriles puedes usar el derecho y el contiguo, pero eso no levanta la prohibición. El que queda libre es el izquierdo.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "emergencia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 3,
+       "pos": 0.62
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "carriles-67",
+   "p": "El tráfico se para del todo en una carretera convencional. No se acerca ningún vehículo prioritario. ¿Es obligatorio formar ya el carril de emergencia?",
+   "o": [
+    "Sí, porque el tráfico está detenido del todo",
+    "No, esa obligación es para autopistas y autovías",
+    "Sí, en cualquier vía fuera de poblado"
+   ],
+   "c": 1,
+   "explica": "El carril de emergencia se forma al retenerse el tráfico en autopistas y autovías. En una convencional te apartas y facilitas el paso cuando percibes un vehículo prioritario.",
+   "ley": [
+    "rgc:a32",
+    "rgc:a69"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "emergencia"
+  },
+  {
+   "id": "carriles-68",
+   "p": "Vas por el carril central de una calzada de tres carriles y ves esta señal. ¿Qué debes prever?",
+   "o": [
+    "Que mi carril se acaba y tengo que pasar al izquierdo",
+    "Que los del derecho pasen al mío con prioridad sobre mí",
+    "Que los del derecho quieran pasar al mío, aunque cediéndome"
+   ],
+   "c": 2,
+   "explica": "Desaparece el carril derecho y sus vehículos tienen que pasar al central. Quien cambia de carril respeta la prioridad de quien ya circula por él.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fin",
+   "imagen": {
+    "senal": "S-52"
+   }
+  },
+  {
+   "id": "carriles-69",
+   "p": "Avenida de doble sentido. Dentro de los carriles de tu sentido hay una isleta, sin señales. ¿Por qué lado la pasas?",
+   "o": [
+    "Por cualquiera de los dos",
+    "Solo por la derecha",
+    "Solo por la izquierda"
+   ],
+   "c": 0,
+   "explica": "Si la isleta está dentro de la parte de un solo sentido, puedes pasarla por los dos lados. Pasar solo por la derecha es obligatorio cuando separa los dos sentidos.",
+   "ley": [
+    "rgc:a43"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha"
+  },
+  {
+   "id": "carriles-70",
+   "p": "Un conductor recorre una glorieta al revés, con el centro a su derecha, para llegar antes a su calle. ¿Qué sanción le corresponde?",
+   "o": [
+    "200 euros y 4 puntos",
+    "500 euros y 6 puntos",
+    "200 euros, sin pérdida de puntos"
+   ],
+   "c": 1,
+   "explica": "Es circular en sentido contrario: infracción muy grave, con 500 euros y 6 puntos. Los 200 euros y 4 puntos son, por ejemplo, para quien no cede el paso.",
+   "ley": [
+    "rgc:a43",
+    "ltsv:a77",
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "derecha"
+  }
+ ]
+}

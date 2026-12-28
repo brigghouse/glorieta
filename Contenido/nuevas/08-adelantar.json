@@ -1,0 +1,683 @@
+{
+ "apartados": [],
+ "bloques": {
+  "antes": [
+   {
+    "t": "texto",
+    "v": "**Para avisar al de delante**: fuera de poblado puedes usar el claxon o las luces. En poblado, no uses el claxon para eso: haz destellos muy cortos, sin deslumbrar."
+   },
+   {
+    "t": "texto",
+    "v": "**Tres carriles para los dos sentidos, con líneas discontinuas**: solo sales al central si nadie que venga de frente lo está usando ya para adelantar."
+   },
+   {
+    "t": "texto",
+    "v": "Adelantar a quien ya está adelantando sí se puede si tienes otro carril libre en tu sentido, por ejemplo en una autovía de tres carriles."
+   }
+  ],
+  "lado": [
+   {
+    "t": "ojo",
+    "v": "En poblado, la regla de la derecha exige carriles **pintados**. Que la calle sea ancha no basta."
+   },
+   {
+    "t": "texto",
+    "v": "Ir más rápido por un carril de aceleración, de deceleración o reservado que los coches de al lado **no cuenta como adelantar**."
+   }
+  ],
+  "separacion": [
+   {
+    "t": "texto",
+    "v": "En poblado se mantienen los 1,5 metros, pero no la reducción de 20 km/h. El cambio completo de carril se exige también si el ciclista va por el arcén."
+   }
+  ],
+  "maniobra": [
+   {
+    "t": "texto",
+    "v": "Tampoco puedes superar el límite de tu vehículo. Un turismo con remolque tiene **80 km/h** en una carretera convencional."
+   },
+   {
+    "t": "texto",
+    "v": "**De noche**, detrás de otro coche llevas la luz de cruce, porque la de carretera lo deslumbra por los retrovisores. Puedes ponerla cuando llegues a su altura, si no deslumbras a nadie más."
+   }
+  ],
+  "prohibido": [
+   {
+    "t": "ojo",
+    "v": "La excepción de las dos ruedas vale en las intersecciones, no en los pasos para peatones. Y una moto no entra en la regla de los vehículos muy lentos: esa es para bicis, ciclomotores y otros."
+   },
+   {
+    "t": "texto",
+    "v": "Los 4 puntos por adelantar sin visibilidad se pierden aunque no venga nadie."
+   }
+  ],
+  "senales": [
+   {
+    "t": "texto",
+    "v": "La señal R-500, fin de prohibiciones, también termina la prohibición de adelantar. La R-305 protege a los vehículos **a motor**, y una moto lo es."
+   }
+  ],
+  "adelantado": [
+   {
+    "t": "texto",
+    "v": "Si llevas un vehículo pesado, grande o con un límite propio, como un coche con remolque, y no pueden adelantarte con facilidad, reduces o te apartas al arcén si es practicable."
+   },
+   {
+    "t": "texto",
+    "v": "El conductor de uno de esos vehículos puede poner el **intermitente derecho** para indicar que es posible adelantarlo. Aun así, compruébalo tú."
+   },
+   {
+    "t": "texto",
+    "v": "**De noche**, si te adelantan, quita la luz de carretera en cuanto puedas deslumbrar al otro por sus retrovisores."
+   }
+  ],
+  "inmovilizado": [
+   {
+    "t": "texto",
+    "v": "La regla vale también para un **obstáculo**, como una rama: puedes rebasarlo por el otro sentido si compruebas que no hay peligro."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "adelantar-51",
+   "p": "Tú eres A. B es una moto que va a 60 km/h y no viene nadie. ¿Puedes invadir el otro sentido para adelantarla?",
+   "o": [
+    "No, la moto es un vehículo a motor",
+    "Sí, igual que a una bicicleta",
+    "Sí, si le dejas 1,5 metros"
+   ],
+   "c": 0,
+   "explica": "La señal prohíbe invadir el otro sentido para adelantar a vehículos a motor, y la moto lo es. La excepción para los muy lentos incluye bicis y ciclomotores, no motos.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a88"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "senales",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "moto"
+      }
+     ],
+     "senal": "R-305"
+    }
+   }
+  },
+  {
+   "id": "adelantar-52",
+   "p": "Tú eres A. B conduce un ciclomotor a 25 km/h. Ves bien y no viene nadie. ¿Puedes cruzar esas líneas para adelantarlo?",
+   "o": [
+    "No, la continua está en tu lado",
+    "No, eso solo vale con las bicis",
+    "Sí, si lo haces sin riesgo"
+   ],
+   "c": 2,
+   "explica": "La línea continua de tu lado prohíbe adelantar, pero hay excepción para bicis, ciclomotores y otros usuarios tan lentos que no haya riesgo. No es solo para bicicletas.",
+   "ley": [
+    "rgc:a88",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "inmovilizado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "mixta-izq"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "moto"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-53",
+   "p": "Calle de ciudad con límite de 50 km/h. Tú eres A y adelantas al ciclista B. ¿Estás obligado a ir a 30 km/h como máximo?",
+   "o": [
+    "No, esa reducción es para fuera de poblado",
+    "Sí, 20 menos que el límite, como en carretera",
+    "No, y en ciudad tampoco se exigen 1,5 metros"
+   ],
+   "c": 0,
+   "explica": "Los 20 km/h menos al adelantar a un ciclista se exigen fuera de poblado. Los 1,5 metros sí valen también en la ciudad. Adapta igualmente la velocidad a la situación.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "separacion",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "bici"
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "adelantar-54",
+   "p": "De noche, en una carretera sin farolas, adelantas a un coche. No viene nadie de frente. ¿Cuándo puedes poner la luz de carretera?",
+   "o": [
+    "Al salir al otro carril",
+    "Al llegar a su altura",
+    "Antes de salir, para ver mejor"
+   ],
+   "c": 1,
+   "explica": "Mientras estés detrás, aunque ya hayas cambiado de carril, puedes deslumbrarlo por los retrovisores. A su altura ese riesgo desaparece y la luz larga te ayuda a ver la vía.",
+   "ley": [
+    "rgc:a102",
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "maniobra"
+  },
+  {
+   "id": "adelantar-55",
+   "p": "De noche, en una autovía sin farolas, llevas (A) la luz de carretera y B acaba de rebasarte. ¿Qué haces?",
+   "o": [
+    "Pongo ya la de cruce, para no deslumbrarlo",
+    "Sigo igual, porque B va en mi mismo sentido",
+    "Espero a que B vuelva al carril derecho"
+   ],
+   "c": 0,
+   "explica": "También se deslumbra por el retrovisor a quien va delante en tu mismo sentido. Cambias en cuanto existe esa posibilidad, sin esperar a que B vuelva a su carril.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "adelantado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.25
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.65
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-56",
+   "p": "En ciudad, el coche de delante avisó de que iba a adelantar, pero no sale. ¿Cómo le adviertes que lo adelantas tú?",
+   "o": [
+    "Con un toque de claxon",
+    "Con las luces de emergencia",
+    "Con destellos cortos de luces"
+   ],
+   "c": 2,
+   "explica": "El claxon para avisar de un adelantamiento solo se permite fuera de poblado. En poblado se sustituye por destellos muy cortos, sin deslumbrar.",
+   "ley": [
+    "rgc:a110",
+    "rgc:a109",
+    "rgc:a84"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "antes"
+  },
+  {
+   "id": "adelantar-57",
+   "p": "Calle ancha de ciudad: en tu sentido caben dos coches, pero no hay carriles pintados. ¿Adelantas por la derecha a un coche que sigue recto?",
+   "o": [
+    "Sí, en ciudad está permitido",
+    "No, hacen falta carriles marcados",
+    "Sí, si queda espacio suficiente"
+   ],
+   "c": 1,
+   "explica": "En poblado se puede adelantar por la derecha si hay al menos dos carriles en tu sentido delimitados por marcas. Que quepan dos coches no basta.",
+   "ley": [
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "lado"
+  },
+  {
+   "id": "adelantar-58",
+   "p": "Vas (A) por el carril de aceleración, más rápido que el camión B, que circula por la autovía. ¿Lo estás adelantando por la derecha?",
+   "o": [
+    "Sí, y fuera de poblado está prohibido",
+    "Sí, pero se permite si es un camión",
+    "No, en ese carril no cuenta como adelantar"
+   ],
+   "c": 2,
+   "explica": "Avanzar más rápido por un carril de aceleración o deceleración que por los normales no se considera adelantamiento. Eso sí, para entrar en la autovía cedes el paso.",
+   "ley": [
+    "rgc:a83"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "lado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.25
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.55,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-59",
+   "p": "En un cruce sin señales, el coche de delante avisa y se coloca para girar a la izquierda. A su derecha hay sitio. ¿Puedes adelantarlo?",
+   "o": [
+    "Sí, por la derecha y con precaución",
+    "No, en un cruce sin señales está prohibido",
+    "No, salvo que tu vía tenga prioridad"
+   ],
+   "c": 0,
+   "explica": "En las intersecciones está prohibido adelantar, salvo excepciones. Una es que toque hacerlo por la derecha porque el otro gira a la izquierda. Para esa no necesitas tener prioridad.",
+   "ley": [
+    "rgc:a87",
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-60",
+   "p": "Delante va un coche lento y os acercáis al cruce que anuncia esta señal. Ves bien y no viene nadie. ¿Lo adelantas en él?",
+   "o": [
+    "Sí, esta señal te da la prioridad",
+    "No, ahí tu vía no tiene prioridad",
+    "Sí, porque el cruce está señalizado"
+   ],
+   "c": 1,
+   "explica": "En un cruce solo adelantas a un coche si tu calzada tiene prioridad y una señal lo indica. Esta anuncia prioridad de la derecha: cedes a quien venga por ese lado.",
+   "ley": [
+    "rgc:a87",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido",
+   "imagen": {
+    "senal": "P-2"
+   }
+  },
+  {
+   "id": "adelantar-61",
+   "p": "Una moto lenta va delante de ti cuando llegáis al paso que anuncia esta señal. No hay ningún cruce de vías. ¿Puedes adelantarla en él?",
+   "o": [
+    "Sí, porque es un vehículo de dos ruedas",
+    "Sí, si nadie está cruzando",
+    "No, está prohibido también con motos"
+   ],
+   "c": 2,
+   "explica": "La excepción de las dos ruedas vale para las intersecciones. En un paso para peatones señalizado y cerca de él no puedes adelantar a una moto, aunque no cruce nadie.",
+   "ley": [
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido",
+   "imagen": {
+    "senal": "P-20a"
+   }
+  },
+  {
+   "id": "adelantar-62",
+   "p": "Calzada de doble sentido con tres carriles; el central sirve para adelantar en ambos sentidos. Tú eres A y quieres adelantar a B. ¿Qué haces?",
+   "o": [
+    "Espero a que C deje libre el central",
+    "Salgo al central, porque es de los dos sentidos",
+    "Salgo al central y hago luces a C"
+   ],
+   "c": 0,
+   "explica": "En estas calzadas solo puedes adelantar si nadie que venga de frente ha ocupado ya el carril central para hacerlo. Que el carril sirva a los dos sentidos no permite entrar con C dentro.",
+   "ley": [
+    "rgc:a84",
+    "rgc:a30"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "antes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.05
+      },
+      {
+       "id": "B",
+       "carril": 3,
+       "pos": 0.5,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-63",
+   "p": "Una rama grande ocupa tu carril y la línea central es continua. ¿Puedes pasar por el otro sentido para rebasarla?",
+   "o": [
+    "No, la excepción es solo para vehículos averiados",
+    "Sí, tras comprobar que no hay peligro",
+    "No, la línea continua no se cruza nunca"
+   ],
+   "c": 1,
+   "explica": "Un obstáculo que te obliga a ocupar el otro sentido se trata como un vehículo inmovilizado: puedes rebasarlo si te aseguras de que no hay peligro, aunque la línea sea continua.",
+   "ley": [
+    "rgc:a89",
+    "rgc:a88"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "inmovilizado"
+  },
+  {
+   "id": "adelantar-64",
+   "p": "Tú eres A y vas a pasar al ciclista B, que circula por el arcén. ¿Tienes que cambiar por completo de carril?",
+   "o": [
+    "Sí, hay dos carriles en tu sentido",
+    "No, basta con dejar 1,5 metros",
+    "No, porque B no ocupa tu carril"
+   ],
+   "c": 0,
+   "explica": "Con más de un carril por sentido, para adelantar a un ciclista es obligatorio el cambio completo de carril. Ocupar solo una parte del otro vale cuando hay un carril por sentido.",
+   "ley": [
+    "rgc:a85",
+    "ltsv:a35"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "separacion",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "doble",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": "arcen",
+       "pos": 0.65,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-65",
+   "p": "Invades el otro sentido para adelantar en un cambio de rasante sin visibilidad. No venía nadie. ¿Pierdes puntos si te sancionan?",
+   "o": [
+    "No, porque nadie corrió peligro",
+    "Sí, 6 puntos",
+    "Sí, 4 puntos"
+   ],
+   "c": 2,
+   "explica": "Adelantar con visibilidad reducida quita 4 puntos por sí mismo, venga alguien o no. Los 6 puntos son para quien pone en peligro a ciclistas o no les deja 1,5 metros.",
+   "ley": [
+    "ltsv:anii",
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-66",
+   "p": "Llevas una caravana enganchada por una carretera estrecha con curvas. Detrás hay cola y no pueden adelantarte con seguridad. ¿Qué haces?",
+   "o": [
+    "Sigo igual, porque ya voy a mi velocidad máxima",
+    "Reduzco o me aparto al arcén si se puede",
+    "Acelero hasta el límite de los turismos sin remolque"
+   ],
+   "c": 1,
+   "explica": "Quien lleva un vehículo grande o con un límite propio facilita el paso: reduce o se aparta al arcén si es practicable. Ir a tu máximo no te libra de esa obligación.",
+   "ley": [
+    "rgc:a86",
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "adelantado"
+  },
+  {
+   "id": "adelantar-67",
+   "p": "Un camión lento no puede arrimarse más y pone el intermitente derecho. No hay salidas ni sitio para parar. ¿Qué te indica?",
+   "o": [
+    "Que se le puede adelantar, si tú lo compruebas",
+    "Que debes adelantarlo ya, bajo su responsabilidad",
+    "Que te quedes detrás, porque viene alguien"
+   ],
+   "c": 0,
+   "explica": "Un vehículo pesado que no puede ceñirse del todo indica así que el adelantamiento es posible. No te obliga ni te libra de comprobar que hay espacio y visibilidad.",
+   "ley": [
+    "rgc:a86",
+    "rgc:a84"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "adelantado"
+  },
+  {
+   "id": "adelantar-68",
+   "p": "Autovía de tres carriles por sentido. B está adelantando al camión C. ¿Puedes (A) adelantar a B por el carril izquierdo?",
+   "o": [
+    "No, nunca se adelanta a quien ya adelanta",
+    "No, el izquierdo es solo para emergencias",
+    "Sí, si está libre y no molestas a nadie"
+   ],
+   "c": 2,
+   "explica": "Está prohibido adelantar a quien ya adelanta si para ello invades el sentido contrario. Aquí usas otro carril de tu sentido, así que esa prohibición no se aplica.",
+   "ley": [
+    "rgc:a84"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "antes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.05
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.55
+      },
+      {
+       "id": "C",
+       "carril": 3,
+       "pos": 0.65,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-69",
+   "p": "Venías por un tramo con adelantamiento prohibido por una señal y encuentras esta. La línea es discontinua y ves bien. ¿Puedes adelantar?",
+   "o": [
+    "No, solo termina el límite de velocidad",
+    "Sí, también termina esa prohibición",
+    "No, falta la señal específica de fin"
+   ],
+   "c": 1,
+   "explica": "Esta señal termina todas las prohibiciones que indicaban las señales anteriores para vehículos en movimiento, también la de adelantar. No hace falta además la señal específica.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "senales",
+   "imagen": {
+    "senal": "R-500"
+   }
+  },
+  {
+   "id": "adelantar-70",
+   "p": "Conduces un turismo con remolque por una carretera convencional sin límites señalizados. Delante, un camión va a 78 km/h. ¿Lo adelantas?",
+   "o": [
+    "Sí, puedes ir a 90 km/h, como cualquier turismo",
+    "Sí, puedes subir a 100 km/h mientras adelantas",
+    "No, tu máximo es 80 km/h y tardarías mucho"
+   ],
+   "c": 2,
+   "explica": "Con remolque, tu límite en carretera convencional es 80 km/h. Adelantar exige ir claramente más rápido que el otro, y 2 km/h no bastan. Los 90 son para turismos sin remolque.",
+   "ley": [
+    "rgc:a48",
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "maniobra"
+  }
+ ]
+}

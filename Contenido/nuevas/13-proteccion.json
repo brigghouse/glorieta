@@ -1,0 +1,463 @@
+{
+ "apartados": [],
+ "bloques": {
+  "cinturon": [
+   {
+    "t": "texto",
+    "v": "La marcha atrás y el estacionamiento solo eximen al **conductor**. Los pasajeros siguen abrochados."
+   },
+   {
+    "t": "texto",
+    "v": "Si ir sin cinturón o sin casco **agrava tus lesiones**, tu indemnización se reduce hasta un 75 %, aunque el choque lo cause otro."
+   }
+  ],
+  "ninos": [
+   {
+    "t": "texto",
+    "v": "El límite de 135 cm es solo para **menores de edad**. Un adulto de menos estatura usa el cinturón, delante o detrás."
+   },
+   {
+    "t": "texto",
+    "v": "Si la silla mira **hacia delante**, la norma no obliga a desactivar el airbag."
+   }
+  ],
+  "ocupantes": [
+   {
+    "t": "texto",
+    "v": "Ese 50 % se calcula así: en un coche de cinco plazas hay cuatro sin la del conductor. Dos personas de más ya son la mitad."
+   }
+  ],
+  "carga": [
+   {
+    "t": "senales",
+    "v": [
+     "R-107"
+    ]
+   },
+   {
+    "t": "texto",
+    "v": "Esa señal cuenta la **MMA** de camiones y furgonetas, aunque vayan vacíos. La R-201 cuenta lo que pesa el vehículo en ese momento."
+   },
+   {
+    "t": "texto",
+    "v": "Llevar la carga mal sujeta es infracción grave. Si cae a la vía y crea un **grave peligro**, es muy grave."
+   }
+  ],
+  "sobresale": [
+   {
+    "t": "texto",
+    "v": "En vehículos dedicados **solo a mercancías**, una carga larga indivisible puede sobresalir más:"
+   },
+   {
+    "t": "tabla",
+    "cab": [
+     "Longitud del vehículo",
+     "Por delante",
+     "Por detrás"
+    ],
+    "filas": [
+     [
+      "Más de 5 m",
+      "2 m",
+      "3 m"
+     ],
+     [
+      "5 m o menos",
+      "Un tercio",
+      "Un tercio"
+     ]
+    ]
+   },
+   {
+    "t": "texto",
+    "v": "En esos vehículos, una carga indivisible más ancha puede salir hasta 40 cm por cada lado, sin pasar de 2,55 metros en total. En un turismo, nada."
+   },
+   {
+    "t": "texto",
+    "v": "De noche o con mala visibilidad, lo que sobresale **por delante** se señala con una luz **blanca**."
+   }
+  ],
+  "remolque": [
+   {
+    "t": "texto",
+    "v": "Con solo **freno de inercia**, el remolque no puede pasar de la MMA del coche (1,5 veces si es todoterreno) ni de 3.500 kg."
+   },
+   {
+    "t": "texto",
+    "v": "Un remolque de más de 750 kg de MMA necesita su propio **seguro obligatorio**."
+   },
+   {
+    "t": "texto",
+    "v": "Con remolque, el máximo genérico es **90 km/h** en autopista y autovía y **80** en carretera convencional."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "proteccion-51",
+   "p": "Conduces una ambulancia en servicio de urgencia y sales de la ciudad por la vía que empieza aquí. ¿Quién puede ir sin cinturón?",
+   "o": [
+    "Tú y quien atiende al paciente",
+    "Solo quien atiende detrás al paciente",
+    "Nadie, porque ya no vais por poblado"
+   ],
+   "c": 1,
+   "explica": "Fuera de poblado, el conductor de urgencias pierde la exención. Solo la conserva, en todas las vías, quien va en el habitáculo del paciente para atenderlo.",
+   "ley": [
+    "rgc:a119"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cinturon",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "proteccion-52",
+   "p": "Repartes paquetes en furgoneta por la ciudad y te detienes cada pocos metros. ¿Cuándo puedes conducir sin cinturón?",
+   "o": [
+    "Mientras das marcha atrás o estacionas",
+    "Entre dos paradas muy cercanas",
+    "Durante todo el reparto, si no sales de poblado"
+   ],
+   "c": 0,
+   "explica": "Desde el 01/10/2026 los repartidores no tienen exención propia. Les queda la de cualquier conductor: la marcha atrás y el estacionamiento.",
+   "ley": [
+    "rgc:a119",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-53",
+   "p": "Das marcha atrás para aparcar. Tu acompañante y tú os habéis quitado ya el cinturón. ¿Quién cumple la norma?",
+   "o": [
+    "Los dos, porque estáis aparcando",
+    "Ninguno, el coche aún se mueve",
+    "Solo tú"
+   ],
+   "c": 2,
+   "explica": "La exención de la marcha atrás y del estacionamiento es solo para el conductor. El acompañante sigue abrochado hasta que termine la maniobra.",
+   "ley": [
+    "rgc:a119",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-54",
+   "p": "Viajas sin cinturón y otro conductor provoca un choque. Tus lesiones son peores por no llevarlo. ¿Qué pasa con tu indemnización?",
+   "o": [
+    "La cobras entera, porque la culpa es del otro",
+    "Se reduce, como máximo un 75 %",
+    "La pierdes entera en todos los casos"
+   ],
+   "c": 1,
+   "explica": "Si no usar el cinturón agrava tus lesiones, la ley entiende que has contribuido al daño y reduce la indemnización hasta un 75 %. Que el choque lo cause otro no lo evita.",
+   "ley": [
+    "seguro:a1",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-55",
+   "p": "Tu acompañante tiene 40 años y mide 132 cm. ¿Qué exige la norma cuando viaja en tu turismo?",
+   "o": [
+    "Una silla o un elevador homologado",
+    "El cinturón, pero solo en un asiento trasero",
+    "El cinturón, en cualquier asiento"
+   ],
+   "c": 2,
+   "explica": "El límite de 135 cm solo se aplica a los menores de edad. Una persona adulta usa el cinturón y puede ir delante, mida lo que mida.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-56",
+   "p": "Detrás no caben más sillas. La del bebé va de espaldas a la marcha y el airbag frontal no puede desactivarse. ¿Puede ir delante?",
+   "o": [
+    "No, con ese airbag activo no puede",
+    "Sí, porque detrás no cabe su silla",
+    "Sí, si echas el asiento hacia atrás"
+   ],
+   "c": 0,
+   "explica": "Que no quepan las sillas detrás permite ir delante, pero hay otra condición: de espaldas a la marcha, el airbag frontal tiene que estar desactivado.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-57",
+   "p": "Tu furgoneta solo tiene asientos delanteros, con airbag frontal activo. Llevas a un niño en su silla, orientada hacia delante. ¿Lo permite la norma?",
+   "o": [
+    "No, antes hay que desactivar el airbag",
+    "No, sin asientos traseros no puede viajar",
+    "Sí, puede ir así"
+   ],
+   "c": 2,
+   "explica": "Sin asientos traseros, el niño puede ir delante con su silla. La norma solo exige desactivar el airbag si la silla mira hacia atrás.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-58",
+   "p": "Llevas tu cinturón, pero tu hijo, de 120 cm, va sin silla infantil. Además de la multa, ¿a qué te expones?",
+   "o": [
+    "A perder 3 puntos, sin que inmovilicen el coche",
+    "A perder 4 puntos y a que inmovilicen el coche",
+    "A que inmovilicen el coche, sin perder puntos"
+   ],
+   "c": 1,
+   "explica": "No usar la silla infantil resta 4 puntos, igual que el cinturón, y además permite inmovilizar el vehículo.",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:a104",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-59",
+   "p": "Autorizas a tu hija de 8 años a ir en moto con su primo, de 17, que tiene permiso A1. Lleva casco homologado. ¿Puede ir?",
+   "o": [
+    "No, el conductor autorizado debe ser mayor de edad",
+    "Sí, porque tú la autorizas y lleva casco",
+    "No, hasta los 12 años no puede ir en moto"
+   ],
+   "c": 0,
+   "explica": "Entre 7 y 12 años se puede ir con el padre, la madre, el tutor o una persona mayor de edad autorizada por ellos. Tu permiso no basta si el primo tiene 17.",
+   "ley": [
+    "rgc:a12",
+    "ltsv:a13"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-60",
+   "p": "Una furgoneta tiene nueve plazas, contando la del conductor. ¿Con cuántas personas a bordo, como mínimo, se inmoviliza por exceso de ocupación?",
+   "o": [
+    "Con 10",
+    "Con 14",
+    "Con 13"
+   ],
+   "c": 2,
+   "explica": "Se inmoviliza si las plazas aumentan un 50 %, sin contar la del conductor: 8 más 4 son 12, y con el conductor, 13. Con 10 ya hay infracción, pero no se llega a ese 50 %.",
+   "ley": [
+    "rgc:a9",
+    "ltsv:a104"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-61",
+   "p": "Conduces una furgoneta de mercancías. Su MMA supera la cifra de la señal, pero va vacía y pesa menos. ¿Puedes pasar?",
+   "o": [
+    "Sí, porque vacía no llega a esa cifra",
+    "No, cuenta la MMA aunque vaya vacía",
+    "Sí, la señal es solo para camiones"
+   ],
+   "c": 1,
+   "explica": "Esta señal mira la masa máxima autorizada, no lo que pesas hoy, y afecta también a las furgonetas. La que mira el peso real es la R-201.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "carga",
+   "imagen": {
+    "senal": "R-107"
+   }
+  },
+  {
+   "id": "proteccion-62",
+   "p": "Llevabas la carga mal sujeta, cae a la carretera y crea un grave peligro para los demás. ¿Qué tipo de infracción es?",
+   "o": [
+    "Muy grave",
+    "Grave",
+    "Leve"
+   ],
+   "c": 0,
+   "explica": "Llevar la carga mal acondicionada ya es infracción grave. Si por eso cae a la vía y crea un grave peligro, pasa a ser muy grave.",
+   "ley": [
+    "ltsv:a77",
+    "ltsv:a76"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "carga"
+  },
+  {
+   "id": "proteccion-63",
+   "p": "Una furgoneta dedicada solo a mercancías mide 5,4 metros y lleva tubos indivisibles. ¿Cuánto pueden sobresalir por detrás, como máximo?",
+   "o": [
+    "2 metros",
+    "3 metros",
+    "81 centímetros"
+   ],
+   "c": 1,
+   "explica": "En vehículos solo de mercancías de más de 5 metros, son 3 metros por detrás y 2 por delante. Los 81 cm serían el 15 %, que es la regla del turismo.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-64",
+   "p": "De noche, tu furgoneta, solo de mercancías, lleva unos tubos indivisibles que sobresalen por delante, dentro de lo permitido. ¿Cómo los señalizas?",
+   "o": [
+    "Con un panel V-20",
+    "Con una luz roja",
+    "Con una luz blanca"
+   ],
+   "c": 2,
+   "explica": "Por delante se señaliza con una luz blanca. La luz roja y el panel V-20 son para la carga que sobresale por detrás.",
+   "ley": [
+    "rgc:a15",
+    "rgv:v-20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-65",
+   "p": "En la baca de tu turismo llevas un tablero que sobresale 10 cm por cada lado. ¿Está permitido?",
+   "o": [
+    "Sí, hasta 40 cm por cada lado",
+    "Sí, si lo señalizas por los dos lados",
+    "No, por los lados no puede sobresalir"
+   ],
+   "c": 2,
+   "explica": "En un turismo la carga solo puede sobresalir por detrás. Los 40 cm por lado valen para cargas indivisibles en vehículos dedicados solo a mercancías.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-66",
+   "p": "Coche y remolque miden juntos 9,8 metros y la carga sobresale 40 cm por detrás. ¿Puedes pasar por aquí?",
+   "o": [
+    "No, porque la carga también cuenta",
+    "Sí, porque solo cuentan los vehículos",
+    "Sí, porque la carga está señalizada"
+   ],
+   "c": 0,
+   "explica": "La longitud se mide con la carga: 9,8 más 0,4 son 10,2 metros y el límite es 10. Señalizar la carga con el V-20 no cambia la medida.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale",
+   "imagen": {
+    "senal": "R-203"
+   }
+  },
+  {
+   "id": "proteccion-67",
+   "p": "Tu turismo, que no es todoterreno, tiene una MMA de 1.800 kg. ¿Puede arrastrar un remolque de 2.100 kg con solo freno de inercia?",
+   "o": [
+    "Sí, porque juntos no pasan de 4.250 kg",
+    "No, el remolque pesa más que la MMA del coche",
+    "Sí, porque no pasa de 3.500 kg"
+   ],
+   "c": 1,
+   "explica": "Con freno de inercia, el remolque no puede superar la MMA del coche. Los 4.250 kg dicen qué permiso necesitas, no cuánto puede arrastrar tu coche.",
+   "ley": [
+    "rgv:A4-3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-68",
+   "p": "Compras un remolque de 900 kg de MMA para tu turismo. ¿Necesita su propio seguro obligatorio?",
+   "o": [
+    "No, lo cubre siempre el seguro del coche",
+    "Sí, como cualquier remolque, sea cual sea su masa",
+    "Sí, porque su MMA pasa de 750 kg"
+   ],
+   "c": 2,
+   "explica": "Cada remolque necesita su seguro obligatorio, salvo los que no pasan de 750 kg de MMA. El del coche no sustituye al del remolque.",
+   "ley": [
+    "seguro:a2",
+    "seguro:a1-2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-69",
+   "p": "Tu turismo arrastra un remolque ligero, vacío, y entras en la vía que empieza aquí. ¿Cuál es tu velocidad máxima genérica?",
+   "o": [
+    "90 km/h",
+    "120 km/h",
+    "100 km/h"
+   ],
+   "c": 0,
+   "explica": "En autovía, un automóvil con remolque tiene un máximo de 90 km/h, vaya cargado o vacío. Los 120 son para el turismo solo y los 100, para los autobuses.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "proteccion-70",
+   "p": "Este panel está bajo un límite de velocidad. Tu turismo lleva un remolque de dos ejes y 600 kg de MMA. ¿Te afecta el límite?",
+   "o": [
+    "No, porque el remolque no pasa de 750 kg",
+    "Sí, porque el remolque tiene dos ejes",
+    "No, el panel es solo para camiones con remolque"
+   ],
+   "c": 1,
+   "explica": "El panel se refiere a los vehículos con remolque, menos los de un solo eje. Aquí deciden los ejes: la masa del remolque no cuenta.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque",
+   "imagen": {
+    "senal": "S-880b"
+   }
+  }
+ ]
+}

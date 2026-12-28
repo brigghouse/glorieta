@@ -1,0 +1,786 @@
+{
+ "apartados": [
+  {
+   "id": "efectos",
+   "titulo": "Qué hace el alcohol en ti",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a20"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El alcohol no llega de golpe a la sangre. La tasa más alta aparece entre **30 y 90 minutos** después de dejar de beber."
+    },
+    {
+     "t": "ojo",
+     "v": "Puedes dar una tasa legal al salir del bar y superarla un rato después, sin haber bebido más."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Situación",
+      "Efecto en la tasa"
+     ],
+     "filas": [
+      [
+       "Estómago vacío o bebida con gas",
+       "Sube antes"
+      ],
+      [
+       "Haber comido",
+       "Sube más despacio"
+      ],
+      [
+       "Beber de golpe",
+       "Pico más alto"
+      ],
+      [
+       "Menos peso",
+       "Tasa más alta con lo mismo"
+      ],
+      [
+       "Ser mujer",
+       "Suele dar más tasa"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Se elimina despacio: unos **0,15 g/l de sangre por hora** de media. Con 0,60 g/l se tarda unas 4 horas en llegar a cero."
+    },
+    {
+     "t": "texto",
+     "v": "Es una media. Sirve para entender por qué puedes dar positivo a la mañana siguiente, no para calcular si ya puedes conducir."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Reacción**: con 0,5 g/l pasa de 1 segundo a 1,5. Se alarga la distancia de reacción, no la de frenado.",
+      "**Vista**: ves menos por los lados y tardas más en recuperarte de un deslumbramiento, incluso con poco alcohol.",
+      "**Ánimo**: euforia y falsa seguridad."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "No hay un consumo seguro. Estar por debajo de la tasa evita la sanción por superarla, no los efectos."
+    }
+   ]
+  },
+  {
+   "id": "delitos",
+   "titulo": "Cuándo es delito",
+   "ley": [
+    "penal:a379",
+    "penal:a380",
+    "penal:a383",
+    "ltsv:a65"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Algunas conductas al volante van más allá de la multa: las juzga un juez con el **Código Penal**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Delito",
+      "Desde dónde"
+     ],
+     "filas": [
+      [
+       "Alcohol en aire",
+       "Más de 0,60 mg/l"
+      ],
+      [
+       "Alcohol en sangre",
+       "Más de 1,2 g/l"
+      ],
+      [
+       "Velocidad en vía urbana",
+       "Más de 60 km/h sobre el límite"
+      ],
+      [
+       "Velocidad en vía interurbana",
+       "Más de 80 km/h sobre el límite"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Con una tasa menor también es delito si conduces **bajo la influencia** del alcohol o de las drogas. No hace falta causar un accidente."
+    },
+    {
+     "t": "texto",
+     "v": "Pena: prisión de 3 a 6 meses, multa o trabajos en beneficio de la comunidad. Y siempre, perder el derecho a conducir **más de 1 año y hasta 4**."
+    },
+    {
+     "t": "clave",
+     "v": "El conductor que se niega a las pruebas de alcohol o drogas comete delito: prisión de **6 meses a 1 año** y más de 1 año y hasta 4 sin poder conducir."
+    },
+    {
+     "t": "texto",
+     "v": "**Conducción temeraria** con peligro concreto para las personas: prisión de 6 meses a 2 años y más de 1 año y hasta 6 sin conducir. Se considera temerario juntar esa velocidad y esa tasa."
+    },
+    {
+     "t": "texto",
+     "v": "Estos límites penales de alcohol y velocidad son para vehículos de motor y ciclomotores. Un ciclista o un peatón puede llevarse una multa de 1.000 €, pero no pierde puntos: solo se pierden al conducir un vehículo que exige permiso."
+    }
+   ]
+  },
+  {
+   "id": "fatiga",
+   "titulo": "Reconocer la fatiga y el sueño",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a17"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "La fatiga avisa antes que el sueño. Estos son sus síntomas:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Vista borrosa, parpadeo y pesadez.",
+      "Dolor de nuca, hormigueos y cambios continuos de postura.",
+      "Movimientos lentos o imprecisos e irritabilidad.",
+      "Conducir en automático y reaccionar más tarde."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Hay una fase de **falsa recuperación**: te notas mejor sin haber descansado. Sigues cansado."
+    },
+    {
+     "t": "texto",
+     "v": "La agravan el tráfico denso, la noche, la lluvia, la niebla, la monotonía, la prisa, una mala postura y conducir con hambre o tras una comida copiosa."
+    },
+    {
+     "t": "clave",
+     "v": "Pausa cada **2 horas o 200 km**, de 20 a 30 minutos. Si aparecen síntomas, para antes."
+    },
+    {
+     "t": "texto",
+     "v": "El sueño aprieta más de **3 a 5** de la madrugada y de **14 a 16**, aunque hayas dormido. El calor y el humo lo favorecen."
+    },
+    {
+     "t": "texto",
+     "v": "Un **microsueño** dura unos segundos y no te das cuenta. A 90 km/h el coche avanza 25 metros cada segundo, sin nadie que lo controle."
+    },
+    {
+     "t": "texto",
+     "v": "Si te entra sueño, para en un lugar seguro y duerme un rato."
+    }
+   ]
+  }
+ ],
+ "bloques": {
+  "drogas": [
+   {
+    "t": "texto",
+    "v": "**Pictograma del envase**: un coche dentro de un triángulo rojo. No prohíbe conducir. Avisa de que leas en el prospecto «Conducción y uso de máquinas»."
+   },
+   {
+    "t": "lista",
+    "v": [
+     "Pueden afectarte los de alergia, gripe, dolor, sueño, ansiedad, depresión o epilepsia, y algunos colirios. Algunos se venden **sin receta**.",
+     "Más cuidado al **empezar**, al **cambiar la dosis** y al tomar varios.",
+     "**Nunca con alcohol**."
+    ]
+   },
+   {
+    "t": "ojo",
+    "v": "No dejes un tratamiento por tu cuenta para poder conducir. Pregunta al médico o al farmacéutico."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "conductor-51",
+   "p": "Acabas tu última copa, soplas en un etilómetro y das 0,22 mg/l. Tu límite es 0,25. ¿Qué puede pasar 45 minutos después?",
+   "o": [
+    "Que des menos, porque ya lo estás eliminando",
+    "Que des lo mismo si no bebes más",
+    "Que superes tu límite sin beber más"
+   ],
+   "c": 2,
+   "explica": "La tasa más alta llega entre 30 y 90 minutos después de dejar de beber. El cuerpo elimina el alcohol, pero despacio, y al principio todavía lo está absorbiendo.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": {
+    "nombre": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/lesiones/seguridadVial/documentosTecnicos/docs/modulo2.pdf"
+   },
+   "dif": 3,
+   "ap": "efectos"
+  },
+  {
+   "id": "conductor-54",
+   "p": "Vas a 90 km/h (25 metros por segundo) con 0,5 g/l de alcohol en sangre. ¿Qué le ocurre a tu distancia de detención?",
+   "o": [
+    "Crece unos 12 metros, porque el coche frena peor",
+    "No cambia, porque no superas la tasa general",
+    "Crece unos 12 metros, porque reaccionas más tarde"
+   ],
+   "c": 2,
+   "explica": "Con 0,5 g/l la reacción pasa de 1 segundo a 1,5: medio segundo más a 25 m/s son 12,5 metros. El alcohol alarga la reacción; los frenos funcionan igual.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/lesiones/seguridadVial/documentosTecnicos/docs/modulo2.pdf"
+   },
+   "dif": 3,
+   "ap": "efectos"
+  },
+  {
+   "id": "conductor-55",
+   "p": "Ana pesa 55 kg y Luis, 90. Cenan igual y beben lo mismo, a la vez. ¿Quién dará probablemente la tasa más alta?",
+   "o": [
+    "Los dos igual, porque beben lo mismo",
+    "Ana, porque pesa menos",
+    "Luis, porque pesa más"
+   ],
+   "c": 1,
+   "explica": "Con la misma cantidad, más peso da menos tasa, y las mujeres suelen alcanzar más. Por eso no sirve compararse con lo que bebe otra persona.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/lesiones/seguridadVial/documentosTecnicos/docs/modulo2.pdf"
+   },
+   "dif": 2,
+   "ap": "efectos"
+  },
+  {
+   "id": "conductor-56",
+   "p": "Has comido bien antes de beber. ¿Qué efecto tiene la comida sobre el alcohol?",
+   "o": [
+    "Hace que se absorba más despacio",
+    "Evita que pase a la sangre",
+    "Hace que lo elimines antes"
+   ],
+   "c": 0,
+   "explica": "La comida retrasa la absorción, pero el alcohol acaba llegando a la sangre. La idea de que comer mucho evita el positivo es falsa.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/lesiones/seguridadVial/documentosTecnicos/docs/modulo2.pdf"
+   },
+   "dif": 2,
+   "ap": "efectos"
+  },
+  {
+   "id": "conductor-57",
+   "p": "De noche, con algo de alcohol pero por debajo de tu tasa, te deslumbra un coche. ¿En qué se nota el alcohol?",
+   "o": [
+    "En nada, porque no superas la tasa",
+    "En que tardas más en volver a ver bien",
+    "En que ves mejor lo que hay a los lados"
+   ],
+   "c": 1,
+   "explica": "Incluso con poca cantidad cuesta más recuperarse de un deslumbramiento, y el campo visual se reduce. Cumplir la tasa no quita los efectos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/lesiones/seguridadVial/documentosTecnicos/docs/modulo2.pdf"
+   },
+   "dif": 3,
+   "ap": "efectos"
+  },
+  {
+   "id": "conductor-58",
+   "p": "Los tres conductores, con diez años de permiso, dan 0,20 mg/l en aire. La MMA de B pasa de 3.500 kg. ¿Quién supera su tasa?",
+   "o": [
+    "Solo B",
+    "B y C",
+    "Ninguno de los tres"
+   ],
+   "c": 0,
+   "explica": "El límite de un camión de más de 3.500 kg es 0,15 mg/l. El turismo A y la bicicleta C tienen el general, 0,25, así que con 0,20 no lo superan.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tasas",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.3
+      },
+      {
+       "id": "B",
+       "carril": 3,
+       "pos": 0.72,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": "arcen",
+       "pos": 0.2,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "conductor-59",
+   "p": "En un control preventivo nocturno, un agente te hace esta señal con una luz. Conduces bien y no tienes síntomas. ¿Qué haces?",
+   "o": [
+    "Reduzco y sigo, porque no he cometido infracciones",
+    "Paro, pero puedo negarme a soplar",
+    "Paro y hago la prueba si me la pide"
+   ],
+   "c": 2,
+   "explica": "La luz roja o amarilla que se balancea obliga a detenerse. Todo conductor debe hacer la prueba, también en un control preventivo y sin haber cometido una infracción.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a21",
+    "rgc:A1"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "pruebas",
+   "imagen": {
+    "agente": "luz-balanceo"
+   }
+  },
+  {
+   "id": "conductor-60",
+   "p": "A y B chocan en este cruce. ¿Quién está obligado a hacer la prueba de alcohol si se la piden?",
+   "o": [
+    "Solo A, porque tenía que ceder el paso",
+    "A y B, tenga la culpa quien la tenga",
+    "Solo quien muestre síntomas de haber bebido"
+   ],
+   "c": 1,
+   "explica": "La obligación es de todo conductor, sin mirar quién causó el choque ni si tiene síntomas. Que A tuviera la señal no libra a B.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a21"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "pruebas",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      },
+      {
+       "id": "B",
+       "rama": "O",
+       "va": "E"
+      }
+     ],
+     "senales": {
+      "S": "R-1"
+     }
+    }
+   }
+  },
+  {
+   "id": "conductor-61",
+   "p": "Con seis años de permiso, das 0,10 mg/l en aire, pero el análisis de saliva confirma cocaína. No notas ningún efecto. ¿Qué sanción administrativa corresponde?",
+   "o": [
+    "500 € y 4 puntos",
+    "1.000 € y 6 puntos",
+    "Ninguna, porque no superas la tasa ni notas efectos"
+   ],
+   "c": 1,
+   "explica": "Con las drogas basta su presencia: 1.000 € y 6 puntos, aunque te notes bien. Los 0,10 mg/l son legales, pero solo responden por el alcohol.",
+   "ley": [
+    "ltsv:a14",
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-62",
+   "p": "Obtuviste tu primer permiso hace un año y das 0,40 mg/l sin mostrar síntomas. Nunca te han sancionado. ¿Qué te corresponde?",
+   "o": [
+    "1.000 € y 6 puntos",
+    "500 € y 4 puntos",
+    "500 € y 6 puntos"
+   ],
+   "c": 0,
+   "explica": "Tu límite es 0,15 mg/l y 0,40 supera el doble (0,30): 1.000 € y 6 puntos. Con más de dos años de permiso serían 500 € y 4 puntos.",
+   "ley": [
+    "rgc:a20",
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-63",
+   "p": "Das 0,65 mg/l en aire en un control, conduciendo tu turismo. No has tenido ningún accidente. ¿Cómo lo trata la ley?",
+   "o": [
+    "Como una infracción de 1.000 € y 6 puntos",
+    "Como delito solo si pusiste a alguien en peligro",
+    "Como delito, aunque no haya pasado nada"
+   ],
+   "c": 2,
+   "explica": "Por encima de 0,60 mg/l en aire hay delito en todo caso, sin necesidad de accidente ni de peligro concreto. Los 1.000 € y 6 puntos son para tasas que no llegan a delito.",
+   "ley": [
+    "penal:a379"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-64",
+   "p": "Tres conductores de turismo se hacen un análisis de sangre. ¿Con cuál de estas tasas hay delito en todo caso?",
+   "o": [
+    "0,8 g/l",
+    "1,3 g/l",
+    "1,1 g/l"
+   ],
+   "c": 1,
+   "explica": "En sangre, el delito es automático por encima de 1,2 g/l. La cifra de 0,60 es para el aire, en mg/l. Con 0,8 o 1,1 depende de si conducía bajo la influencia del alcohol.",
+   "ley": [
+    "penal:a379"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-65",
+   "p": "Das 0,45 mg/l en aire. Conducías haciendo eses y el agente anota síntomas claros de embriaguez. ¿Puede ser delito?",
+   "o": [
+    "No, el delito empieza por encima de 0,60 mg/l",
+    "No, salvo que haya un accidente",
+    "Sí, por conducir bajo la influencia del alcohol"
+   ],
+   "c": 2,
+   "explica": "Conducir bajo la influencia del alcohol es delito con cualquier tasa. Pasar de 0,60 mg/l solo significa que ya no hace falta demostrar esa influencia.",
+   "ley": [
+    "penal:a379"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-66",
+   "p": "Un agente te para mientras conduces y te niegas a soplar. ¿Qué pena prevé el Código Penal?",
+   "o": [
+    "Prisión y pérdida del derecho a conducir",
+    "Solo una multa, sin prisión",
+    "Ninguna, si no muestras síntomas"
+   ],
+   "c": 0,
+   "explica": "Negarse es delito por sí mismo: prisión de 6 meses a 1 año y más de 1 año y hasta 4 sin conducir. No hace falta tener síntomas ni haber bebido.",
+   "ley": [
+    "penal:a383"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-67",
+   "p": "Te condenan por conducir tu coche con 0,70 mg/l en aire. ¿Cuánto tiempo puedes quedarte sin derecho a conducir?",
+   "o": [
+    "De 3 a 6 meses",
+    "Más de 1 año y hasta 4",
+    "Más de 1 año y hasta 6"
+   ],
+   "c": 1,
+   "explica": "Para este delito es más de 1 año y hasta 4. De 3 a 6 meses es la pena de prisión, y el máximo de 6 años corresponde a la conducción temeraria.",
+   "ley": [
+    "penal:a379",
+    "penal:a380"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-68",
+   "p": "Vas a pie, te ves implicado en un accidente de tráfico y rechazas la prueba de alcohol. Tienes permiso B. ¿Qué te corresponde?",
+   "o": [
+    "Una multa, sin perder puntos",
+    "Una multa y 6 puntos menos",
+    "Nada, porque un peatón puede negarse"
+   ],
+   "c": 0,
+   "explica": "Un peatón implicado en un accidente está obligado y la multa es de 1.000 €. Los puntos solo se pierden al conducir un vehículo que exige permiso o licencia.",
+   "ley": [
+    "ltsv:a14",
+    "ltsv:a80",
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-69",
+   "p": "Con diez años de permiso B, das 0,70 mg/l montando en bicicleta. No has causado ningún daño. ¿Qué te corresponde?",
+   "o": [
+    "Una condena por delito de alcoholemia",
+    "Una multa y 6 puntos menos",
+    "Una multa, sin perder puntos"
+   ],
+   "c": 2,
+   "explica": "El delito de alcoholemia exige un vehículo de motor o un ciclomotor. En bici es una multa de 1.000 €, y no quita puntos porque no se necesita permiso para llevarla.",
+   "ley": [
+    "penal:a379",
+    "ltsv:a80",
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-70",
+   "p": "Das 0,80 mg/l tras ir a 130 km/h por una avenida de 50 y casi atropellas a varias personas. ¿Cómo se considera?",
+   "o": [
+    "Conducción temeraria, un delito con más pena",
+    "Dos infracciones muy graves, sin delito",
+    "Solo un delito de alcoholemia"
+   ],
+   "c": 0,
+   "explica": "Pasar de 0,60 mg/l y superar en más de 60 km/h el límite urbano se considera temeridad manifiesta. Con peligro concreto, la prisión es de 6 meses a 2 años.",
+   "ley": [
+    "penal:a379",
+    "penal:a380"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-71",
+   "p": "¿Cuál de estas velocidades es delito por sí sola?",
+   "o": [
+    "165 km/h en una carretera con límite de 90",
+    "195 km/h en una autovía con límite de 120",
+    "115 km/h en una calle con límite de 50"
+   ],
+   "c": 2,
+   "explica": "En vía urbana es delito superar el límite en más de 60 km/h: aquí son 65. Fuera de ella hacen falta más de 80, y los otros dos excesos son de 75.",
+   "ley": [
+    "penal:a379"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "delitos"
+  },
+  {
+   "id": "conductor-72",
+   "p": "Llevas un rato con pesadez y la vista borrosa. De pronto te notas despejado, aunque no has parado. ¿Qué haces?",
+   "o": [
+    "Seguir, porque ya te has recuperado",
+    "Parar a descansar igualmente",
+    "Seguir y parar si vuelven los síntomas"
+   ],
+   "c": 1,
+   "explica": "La fatiga tiene una fase de falsa recuperación: te notas mejor, pero sigues cansado. Se para en cuanto aparecen los síntomas, sin esperar a que vuelvan.",
+   "ley": [
+    "ltsv:a13"
+   ],
+   "fuente": {
+    "nombre": "DGT, la fatiga",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/educacion-vial/adultos/no-formal/fatiga.pdf"
+   },
+   "dif": 3,
+   "ap": "fatiga"
+  },
+  {
+   "id": "conductor-73",
+   "p": "Llevas 1 hora y 50 minutos al volante y te notas bien. Tras esta señal no habrá otro sitio igual en 90 km. ¿Qué haces?",
+   "o": [
+    "Paro aquí unos 20 o 30 minutos",
+    "Sigo hasta el próximo, porque no he llegado a 2 horas",
+    "Paro aquí 5 minutos y sigo"
+   ],
+   "c": 0,
+   "explica": "La pausa se hace cada 2 horas o 200 km y dura de 20 a 30 minutos. Si dejas pasar esta área de descanso, pasarás mucho de las 2 horas.",
+   "ley": [
+    "rgc:a17"
+   ],
+   "fuente": {
+    "nombre": "DGT, conducir con sueño",
+    "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio"
+   },
+   "dif": 3,
+   "ap": "fatiga",
+   "imagen": {
+    "senal": "S-123"
+   }
+  },
+  {
+   "id": "conductor-74",
+   "p": "Vas a 90 km/h y tienes un microsueño de 3 segundos. ¿Cuántos metros recorre el coche sin control?",
+   "o": [
+    "Unos 25 metros",
+    "Unos 270 metros",
+    "Unos 75 metros"
+   ],
+   "c": 2,
+   "explica": "A 90 km/h se avanzan 25 metros por segundo; en 3 segundos, 75. En un microsueño no percibes el tráfico y puedes no darte ni cuenta.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, conducir con sueño",
+    "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio"
+   },
+   "dif": 3,
+   "ap": "fatiga"
+  },
+  {
+   "id": "conductor-75",
+   "p": "Has dormido ocho horas. ¿A cuál de estas horas es más probable que te entre sueño al volante?",
+   "o": [
+    "A las 11:30",
+    "A las 15:00",
+    "A las 18:30"
+   ],
+   "c": 1,
+   "explica": "Las horas de más sueño son de 14 a 16 y de 3 a 5 de la madrugada, aunque hayas dormido. Haber descansado ayuda, pero no elimina ese bajón.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, conducir con sueño",
+    "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio"
+   },
+   "dif": 2,
+   "ap": "fatiga"
+  },
+  {
+   "id": "conductor-76",
+   "p": "Cambias de postura sin parar, notas hormigueos y te irritan los demás conductores. No tienes sueño. ¿Qué indica?",
+   "o": [
+    "Fatiga: debes parar a descansar",
+    "Estrés: basta con ir más despacio",
+    "Una mala postura: basta con ajustar el asiento"
+   ],
+   "c": 0,
+   "explica": "Los hormigueos, los cambios de postura y la irritabilidad son síntomas de fatiga, que puede llegar antes que el sueño. Ir más despacio o mover el asiento no te descansa.",
+   "ley": [
+    "ltsv:a13"
+   ],
+   "fuente": {
+    "nombre": "DGT, la fatiga",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/educacion-vial/adultos/no-formal/fatiga.pdf"
+   },
+   "dif": 3,
+   "ap": "fatiga"
+  },
+  {
+   "id": "conductor-77",
+   "p": "Conduces por una autovía, te entra sueño y ves esta señal. La salida siguiente está a 40 km. ¿Qué haces?",
+   "o": [
+    "Parar en el arcén en cuanto pueda",
+    "Seguir hasta la otra salida con la ventanilla abierta",
+    "Salir en 300 metros y buscar dónde descansar"
+   ],
+   "c": 2,
+   "explica": "El panel anuncia una salida a unos 300 metros. Con sueño hay que parar pronto y en un lugar seguro. El arcén no lo es, y en 40 km puedes dormirte.",
+   "ley": [
+    "rgc:a17",
+    "rgc:A5"
+   ],
+   "fuente": {
+    "nombre": "DGT, conducir con sueño",
+    "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio"
+   },
+   "dif": 3,
+   "ap": "fatiga",
+   "imagen": {
+    "senal": "S-26a"
+   }
+  },
+  {
+   "id": "conductor-78",
+   "p": "En la caja de tu medicamento hay un coche dentro de un triángulo rojo. ¿Qué te indica?",
+   "o": [
+    "Que no puedes conducir mientras lo tomes",
+    "Que leas el prospecto antes de conducir",
+    "Que darás positivo en la prueba de drogas"
+   ],
+   "c": 1,
+   "explica": "El pictograma avisa de que el medicamento puede afectar a la conducción y te envía al prospecto. No es una prohibición: depende de cómo te afecte.",
+   "ley": [
+    "rgc:a27"
+   ],
+   "fuente": {
+    "nombre": "DGT, medicamentos y conducción",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/evita-conductas-riesgo/Medicamentos_conduccion_PoblacionGeneral.pdf"
+   },
+   "dif": 2,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-79",
+   "p": "Tomas un medicamento desde hace meses sin notar nada. Ayer el médico te dobló la dosis. ¿Qué haces antes de conducir?",
+   "o": [
+    "Conducir como siempre, porque es el mismo medicamento",
+    "Saltarte la dosis los días que conduzcas",
+    "Comprobar otra vez cómo te afecta"
+   ],
+   "c": 2,
+   "explica": "Al cambiar la dosis hace falta el mismo cuidado que al empezar. Tolerar bien la anterior no garantiza nada, y saltarse tomas por tu cuenta tampoco es la solución.",
+   "ley": [
+    "rgc:a27"
+   ],
+   "fuente": {
+    "nombre": "DGT, medicamentos y conducción",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/evita-conductas-riesgo/Medicamentos_conduccion_PoblacionGeneral.pdf"
+   },
+   "dif": 3,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-80",
+   "p": "Tomas un antihistamínico sin receta y bebes una cerveza. Das 0,12 mg/l y tu límite es 0,25. ¿Puedes conducir?",
+   "o": [
+    "No, si la mezcla altera tu estado",
+    "Sí, porque no superas tu tasa",
+    "Sí, porque se vende sin receta"
+   ],
+   "c": 0,
+   "explica": "Está prohibido conducir bajo el efecto de medicamentos que alteren tu estado, y nunca deben mezclarse con alcohol. La tasa solo mide el alcohol, no lo que hace la mezcla.",
+   "ley": [
+    "rgc:a27"
+   ],
+   "fuente": {
+    "nombre": "DGT, medicamentos y conducción",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/evita-conductas-riesgo/Medicamentos_conduccion_PoblacionGeneral.pdf"
+   },
+   "dif": 3,
+   "ap": "drogas"
+  }
+ ]
+}

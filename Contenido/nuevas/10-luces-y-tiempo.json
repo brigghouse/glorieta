@@ -1,0 +1,475 @@
+{
+ "apartados": [],
+ "bloques": {
+  "noche": [
+   {
+    "t": "ojo",
+    "v": "En una autovía **dentro de poblado** también es cruce, aunque no tenga farolas y vayas a 80 km/h."
+   },
+   {
+    "t": "texto",
+    "v": "Circular sin las luces obligatorias es infracción grave: 200 euros, sin pérdida de puntos."
+   }
+  ],
+  "deslumbrar": [
+   {
+    "t": "texto",
+    "v": "La regla protege también a quien va por **otra vía de comunicación**, como el maquinista de un tren."
+   },
+   {
+    "t": "texto",
+    "v": "El testigo **azul** del cuadro indica que llevas la luz de carretera."
+   },
+   {
+    "t": "texto",
+    "v": "Con destellos muy cortos también puedes avisar, fuera de poblado, de que vas a adelantar. No valen para avisar de un control ni para saludar."
+   }
+  ],
+  "dia": [
+   {
+    "t": "ojo",
+    "v": "La señal de fin de obligación de luz de cruce no cambia nada para las **motos**: la llevan siempre."
+   }
+  ],
+  "niebla": [
+   {
+    "t": "texto",
+    "v": "Una sola curva señalizada no permite la antiniebla delantera: la señal tiene que anunciar varias curvas seguidas."
+   }
+  ],
+  "tiempo": [
+   {
+    "t": "texto",
+    "v": "Si casi no se ve la vía, en una intersección señalizada no pasas de **50 km/h**, aunque el límite sea mayor."
+   },
+   {
+    "t": "senales",
+    "v": [
+     "S-992e"
+    ]
+   },
+   {
+    "t": "texto",
+    "v": "**Aquaplaning**: con mucha agua, las ruedas flotan y pierden el contacto con el suelo. Levanta el pie del acelerador y sujeta el volante recto, sin frenar ni girar."
+   },
+   {
+    "t": "texto",
+    "v": "Los neumáticos de nieve llevan la marca M+S **y** el dibujo de una montaña de tres picos con un copo. Solo M+S no basta. La tracción a las cuatro ruedas tampoco sustituye a las cadenas."
+   }
+  ],
+  "averia": [
+   {
+    "t": "texto",
+    "v": "Con niebla, lluvia intensa o nieve, estas luces también son obligatorias **de día**."
+   },
+   {
+    "t": "ojo",
+    "v": "Dejar solo las luces de un lado vale únicamente si aparcas en línea. En batería, no."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "luces-51",
+   "p": "Llueve con muchísima fuerza y apenas te ven. Llevas la antiniebla delantera, sin la de cruce. ¿Puedes encender la trasera?",
+   "o": [
+    "No, antes tienes que poner la de cruce",
+    "No, la trasera es solo para la niebla",
+    "Sí, con la delantera encendida basta"
+   ],
+   "c": 2,
+   "explica": "La trasera se usa también con lluvia muy intensa y se puede encender con la de cruce, la de carretera o la antiniebla delantera. No hace falta que sea la de cruce.",
+   "ley": [
+    "rgv:a15",
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-52",
+   "p": "No hay niebla. La calzada mide 7 metros de ancho y ves esta señal. ¿Puedes llevar la antiniebla delantera?",
+   "o": [
+    "No, la calzada es demasiado ancha",
+    "Sí, porque hay varias curvas seguidas",
+    "Sí, si llevas también la de cruce"
+   ],
+   "c": 0,
+   "explica": "Sin mal tiempo hacen falta dos condiciones: señal de curvas próximas entre sí y calzada de 6,50 metros o menos. Aquí falla la anchura.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "niebla",
+   "imagen": {
+    "senal": "P-14b"
+   }
+  },
+  {
+   "id": "luces-53",
+   "p": "No hay niebla. La calzada mide 6 metros de ancho y ves esta señal. ¿Puedes llevar la antiniebla delantera?",
+   "o": [
+    "Sí, la calzada es bastante estrecha",
+    "No, la señal anuncia una sola curva",
+    "Sí, pero solo durante la noche"
+   ],
+   "c": 1,
+   "explica": "La anchura cumple, pero la señal tiene que anunciar una sucesión de curvas próximas entre sí. Una curva aislada no convierte la vía en estrecha con muchas curvas.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "niebla",
+   "imagen": {
+    "senal": "P-13a"
+   }
+  },
+  {
+   "id": "luces-54",
+   "p": "Noche despejada en ciudad. Quieres sumar la antiniebla delantera a la de cruce para ver mejor. ¿Puedes?",
+   "o": [
+    "Sí, si la calle tiene poca luz",
+    "Sí, siempre que lleves la de cruce",
+    "No, solo con mal tiempo o muchas curvas"
+   ],
+   "c": 2,
+   "explica": "Solo se permite si algo reduce mucho la visibilidad, como niebla o lluvia intensa, o en vías estrechas con muchas curvas. La falta de farolas no es motivo.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-55",
+   "p": "De noche, tu carretera va pegada a la vía del tren y uno viene de frente. Llevas la luz de carretera. ¿Qué haces?",
+   "o": [
+    "La mantengo, porque el tren va por otra vía",
+    "Pongo la de cruce si puedo deslumbrar al maquinista",
+    "La mantengo, salvo que él me haga destellos"
+   ],
+   "c": 1,
+   "explica": "No se puede deslumbrar a usuarios de la misma vía ni de cualquier otra vía de comunicación. Que el tren vaya por sus raíles no cambia nada.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-56",
+   "p": "Vas a adelantar en una carretera, fuera de poblado. ¿Puedes avisar al de delante con destellos muy cortos, sin deslumbrarlo?",
+   "o": [
+    "Sí, está permitido avisar así",
+    "No, los destellos están siempre prohibidos",
+    "No, solo se puede avisar con el claxon"
+   ],
+   "c": 0,
+   "explica": "Fuera de poblado puedes avisar de que vas a adelantar, y las luces pueden sustituir al claxon. Lo prohibido es usar destellos para otros fines.",
+   "ley": [
+    "rgc:a109",
+    "rgc:a110"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-57",
+   "p": "Pasas un control de velocidad. ¿Puedes avisar con destellos a los que vienen de frente?",
+   "o": [
+    "Sí, si los destellos son muy cortos",
+    "Sí, porque así reducen la velocidad",
+    "No, no es un uso permitido"
+   ],
+   "c": 2,
+   "explica": "Los destellos solo se admiten para los fines del reglamento, como evitar un posible accidente. Avisar de un control no está entre ellos, aunque sean cortos.",
+   "ley": [
+    "rgc:a100",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-58",
+   "p": "De noche se avería tu luz de carretera y la de cruce alumbra unos 40 metros. El límite es 90. ¿A qué velocidad sigues?",
+   "o": [
+    "A la que me permita parar en 40 metros",
+    "A 40 km/h, por llevar la de cruce",
+    "A 90 km/h, si no viene nadie"
+   ],
+   "c": 0,
+   "explica": "Con una luz menos intensa debes poder detenerte dentro de la zona iluminada. Los 40 km/h son de otra regla: la que dice cuándo toca la luz de carretera.",
+   "ley": [
+    "rgc:a107"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-59",
+   "p": "Es mediodía y hace sol. Vas en moto y pasas esta señal. ¿Puedes apagar la luz de cruce?",
+   "o": [
+    "Sí, porque termina la obligación",
+    "No, en moto es siempre obligatoria",
+    "Sí, si dejas las de posición"
+   ],
+   "c": 1,
+   "explica": "La señal deja apagarla solo si ninguna otra norma la exige. Las motos llevan la de cruce de día en cualquier vía. Un turismo sí podría apagarla.",
+   "ley": [
+    "rgc:a104",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dia",
+   "imagen": {
+    "senal": "S-24"
+   }
+  },
+  {
+   "id": "luces-60",
+   "p": "A mediodía, con niebla densa, tu coche queda averiado en el arcén. Además de la V-16, ¿qué luces enciendes?",
+   "o": [
+    "Solo las de emergencia, porque es de día",
+    "Las de cruce y la antiniebla trasera",
+    "Las de emergencia y las de posición"
+   ],
+   "c": 2,
+   "explica": "Un vehículo inmovilizado en calzada o arcén lleva las de posición de noche y también con niebla, aunque sea de día. Se suman a las de emergencia.",
+   "ley": [
+    "rgc:a105",
+    "rgc:a106",
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-61",
+   "p": "Aparcas en batería, de noche, en una travesía mal iluminada. ¿Basta con las dos luces de posición de un lado?",
+   "o": [
+    "No, eso solo vale al aparcar en línea",
+    "Sí, si son las del lado de la calzada",
+    "No, hay que dejar puestas las de cruce"
+   ],
+   "c": 0,
+   "explica": "Puedes dejar solo las del lado de la calzada si estacionas en línea. En batería van todas las de posición, o las de estacionamiento.",
+   "ley": [
+    "rgc:a105"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-62",
+   "p": "Te paran de noche por circular con todas las luces apagadas. ¿Qué sanción corresponde, en principio?",
+   "o": [
+    "100 euros, sin pérdida de puntos",
+    "200 euros y 3 puntos",
+    "200 euros, sin pérdida de puntos"
+   ],
+   "c": 2,
+   "explica": "Circular sin el alumbrado obligatorio es infracción grave, de 200 euros. No figura en la lista de infracciones que quitan puntos: que sea grave no significa que los quite.",
+   "ley": [
+    "rgc:a99",
+    "ltsv:a76",
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-63",
+   "p": "Llueve mucho y notas que el coche flota sobre el agua y no responde al volante. ¿Qué haces?",
+   "o": [
+    "Freno a fondo y sujeto el volante",
+    "Suelto el acelerador y mantengo el volante recto",
+    "Giro hacia el arcén y acelero un poco"
+   ],
+   "c": 1,
+   "explica": "Las ruedas han perdido el contacto con el suelo. Se levanta el pie del acelerador y se espera a recuperarlo. Hasta entonces, ni se frena ni se gira.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Consejos de la DGT en Autopista",
+    "url": "https://www.autopista.es/noticias-motor/el-impactante-video-con-el-que-la-dgt-avisa-de-los-peligros-del-aquaplaning_156852_102.html"
+   },
+   "dif": 2,
+   "ap": "tiempo"
+  },
+  {
+   "id": "luces-64",
+   "p": "Tus neumáticos llevan solo la marca M+S, sin ningún otro símbolo. No tienes cadenas ni nada parecido. ¿Puedes seguir más allá de esta señal?",
+   "o": [
+    "Sí, M+S identifica los de nieve",
+    "No, falta la montaña con el copo",
+    "Sí, si el dibujo supera 1,6 mm"
+   ],
+   "c": 1,
+   "explica": "Los neumáticos especiales de nieve llevan M+S junto al dibujo de la montaña de tres picos con un copo. La marca M+S sola no basta.",
+   "ley": [
+    "rgc:A5",
+    "rgv:anvii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "R-412"
+   }
+  },
+  {
+   "id": "luces-65",
+   "p": "Conduces un 4x4 con neumáticos normales, sin cadenas ni nada parecido. ¿Puedes seguir más allá de esta señal?",
+   "o": [
+    "No, la tracción total no sustituye a las cadenas",
+    "Sí, porque tiene cuatro ruedas motrices",
+    "Sí, si conectas la tracción total antes"
+   ],
+   "c": 0,
+   "explica": "La señal pide cadenas, otro dispositivo antideslizante autorizado o neumáticos de nieve. No hay excepción para los 4x4.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "R-412"
+   }
+  },
+  {
+   "id": "luces-66",
+   "p": "La nieve dificulta la circulación en esta autovía. Vas (A) por el carril central y B circula más despacio. ¿Puedes adelantarlo?",
+   "o": [
+    "Sí, porque puedo usar el carril central",
+    "Sí, pero solo por el carril izquierdo",
+    "No, aunque pueda usar el central"
+   ],
+   "c": 2,
+   "explica": "Con tres carriles puedes ir por el derecho y por el contiguo, pero adelantar está prohibido en toda la calzada. El izquierdo queda libre para quitanieves y emergencias.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 3,
+       "pos": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "luces-67",
+   "p": "Entras con niebla en un tramo con este cartel. ¿Qué distancia dejas con el coche de delante?",
+   "o": [
+    "Al menos 100 metros",
+    "Al menos dos balizas luminosas",
+    "Al menos el largo de dos coches"
+   ],
+   "c": 1,
+   "explica": "El cartel dice cuántas balizas luminosas debe haber entre tu coche y el de delante. Los 100 metros son la distancia mínima en túneles.",
+   "ley": [
+    "rgc:A5",
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "S-992e"
+   }
+  },
+  {
+   "id": "luces-68",
+   "p": "Carretera limitada a 90, con niebla tan espesa que casi no se ve. Llegas a una intersección señalizada. ¿Qué velocidad no debes superar?",
+   "o": [
+    "50 km/h",
+    "70 km/h",
+    "80 km/h"
+   ],
+   "c": 0,
+   "explica": "Con visibilidad prácticamente nula, en una intersección señalizada no se pasa de 50 km/h. Es un tope: si no puedes parar en lo que ves, ve más despacio.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo"
+  },
+  {
+   "id": "luces-69",
+   "p": "De noche, vas a 80 km/h por una autovía sin farolas que atraviesa una ciudad, dentro de poblado. ¿Qué luz llevas?",
+   "o": [
+    "La de carretera, porque está oscura",
+    "La de carretera, por pasar de 40 km/h",
+    "La de cruce, por estar en poblado"
+   ],
+   "c": 2,
+   "explica": "La luz de carretera es para vías mal iluminadas fuera de poblado. Dentro de poblado corresponde la de cruce, aunque la vía esté oscura y vayas a más de 40 km/h.",
+   "ley": [
+    "rgc:a101",
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-70",
+   "p": "De noche, ves un testigo azul encendido en el cuadro y un coche viene de frente. ¿Qué haces?",
+   "o": [
+    "Nada, el azul indica la de cruce",
+    "Cambio a la luz de cruce",
+    "Paro, porque avisa de una avería"
+   ],
+   "c": 1,
+   "explica": "El testigo azul indica que llevas la luz de carretera, y con ella puedes deslumbrar al que viene. La de cruce no lo enciende y las averías graves salen en rojo.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 2,
+   "ap": "deslumbrar"
+  }
+ ]
+}

@@ -45,6 +45,14 @@
     {
      "t": "texto",
      "v": "Los semáforos y señales que te obligan son los que están justo a tu derecha, encima de la calzada o encima de tu carril. Si ahí no hay ninguno, para seguir de frente o girar a la izquierda obedeces los de tu izquierda."
+    },
+    {
+     "t": "ojo",
+     "v": "La más restrictiva solo gana entre señales **del mismo tipo**. Entre tipos distintos cuenta el orden: un panel variable que obliga a no pasar de 100 manda sobre una señal fija de 80."
+    },
+    {
+     "t": "texto",
+     "v": "Si el semáforo está **apagado**, no da ninguna orden: obedeces las señales verticales y, si no hay, la norma general de prioridad."
     }
    ]
   },
@@ -227,6 +235,13 @@
       "Si estás en el carril reservado para la dirección de una **flecha verde**, tienes que avanzar en esa dirección.",
       "**Peatón verde que parpadea**: queda poco tiempo para terminar de cruzar."
      ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Silueta de bicicleta iluminada**: ese semáforo es solo para ciclos.",
+      "**Dos luces juntas, una con flecha negra**: si vas hacia donde apunta la flecha, cuenta la de la flecha."
+     ]
     }
    ]
   },
@@ -265,6 +280,10 @@
     {
      "t": "clave",
      "v": "La flecha verde de carril no te libra de parar ante un semáforo circular en rojo, un STOP o un ceda el paso."
+    },
+    {
+     "t": "texto",
+     "v": "Al dejar tu carril, cedes el paso a quien ya circula por el carril al que entras."
     }
    ]
   },
@@ -354,6 +373,16 @@
       "La línea continua tampoco se cruza entre dos carriles del **mismo sentido**.",
       "Una **flecha de frente** no impide cambiar de carril si la línea es discontinua."
      ]
+    },
+    {
+     "t": "ojo",
+     "v": "Una **motocicleta** lenta no está en esa lista: con línea continua no la adelantas si tienes que cruzarla."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Línea continua del borde**: puedes cruzarla si necesitas usar el arcén por una emergencia."
+     ]
     }
    ]
   },
@@ -415,6 +444,14 @@
     {
      "t": "texto",
      "v": "En la zona de frenado de emergencia no se puede parar ni estacionar por otro motivo."
+    },
+    {
+     "t": "texto",
+     "v": "Si en una obra las marcas amarillas llevan por otro sitio que las blancas antiguas, sigues las **amarillas**."
+    },
+    {
+     "t": "texto",
+     "v": "Las líneas amarillas del borde solo afectan a **su lado** de la calzada. Si una señal fija un horario, solo prohíben en ese horario."
     }
    ]
   },
@@ -1600,6 +1637,425 @@
    "fuente": null,
    "dif": 1,
    "ap": "balizas"
+  },
+  {
+   "id": "agentes-51",
+   "p": "Estás parado por esta señal. El agente baja los brazos sin cambiar de posición y tu semáforo se pone en verde. ¿Qué haces?",
+   "o": [
+    "Arranco, porque ahora manda el semáforo",
+    "Sigo parado hasta que haga otra señal",
+    "Arranco despacio y cedo a los demás"
+   ],
+   "c": 1,
+   "explica": "La orden sigue en vigor aunque baje los brazos, mientras no cambie de posición ni haga otra señal. El verde no la anula, porque el agente manda sobre el semáforo.",
+   "ley": [
+    "rgc:A1",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "agentes",
+   "imagen": {
+    "agente": "brazos-extendidos"
+   }
+  },
+  {
+   "id": "agentes-52",
+   "p": "Tienes esta luz, pero una fila de luces rojas fijas corta por obras la calle a la que ibas. ¿Entras en ella?",
+   "o": [
+    "Sí, el semáforo manda sobre las obras",
+    "Sí, si paso despacio y con cuidado",
+    "No, esa calzada está totalmente cerrada"
+   ],
+   "c": 2,
+   "explica": "La luz roja fija de balizamiento indica que la calzada está cerrada del todo. El balizamiento de obras va por delante del semáforo: el verde no te deja entrar ahí.",
+   "ley": [
+    "rgc:a133",
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "orden",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "verde"
+    }
+   }
+  },
+  {
+   "id": "agentes-53",
+   "p": "En una obra se ven aún las líneas blancas antiguas, pero otras amarillas te llevan por un camino distinto. ¿Cuáles sigues?",
+   "o": [
+    "Las amarillas",
+    "Las blancas",
+    "Las que estén mejor pintadas"
+   ],
+   "c": 0,
+   "explica": "Las marcas nuevas de una obra son amarillas y cambian de forma temporal el uso de la vía. Esa señalización circunstancial va por delante de las marcas blancas habituales.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "colores"
+  },
+  {
+   "id": "agentes-54",
+   "p": "En un cruce con obras, tu semáforo está en verde, pero un operario que regula el paso te enseña la paleta de stop. ¿Qué haces?",
+   "o": [
+    "Paso, porque el operario no es un agente",
+    "Me detengo y espero su indicación",
+    "Paso, si no veo venir a nadie"
+   ],
+   "c": 1,
+   "explica": "Hay que seguir las indicaciones del personal que regula el paso en las obras. No es un agente de tráfico, pero su señal es circunstancial y va por delante del semáforo.",
+   "ley": [
+    "rgc:a60",
+    "rgc:a133",
+    "rgc:a141"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "orden"
+  },
+  {
+   "id": "agentes-55",
+   "p": "Vas en turismo por una autovía. La señal fija limita a 80 y el panel variable de ese tramo, a 100. ¿Cuál es tu máxima?",
+   "o": [
+    "120 km/h",
+    "80 km/h",
+    "100 km/h"
+   ],
+   "c": 2,
+   "explica": "El panel variable es señalización circunstancial y manda sobre la señal vertical fija. Elegir la más restrictiva solo vale entre señales del mismo tipo, y estas no lo son.",
+   "ley": [
+    "rgc:a133",
+    "rgc:a142"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "orden"
+  },
+  {
+   "id": "agentes-56",
+   "p": "El semáforo del cruce está apagado y encuentras esta señal. No viene nadie. ¿Qué haces?",
+   "o": [
+    "Me detengo y después sigo",
+    "Paso sin parar, con precaución",
+    "Espero a que el semáforo funcione"
+   ],
+   "c": 0,
+   "explica": "Un semáforo apagado no da órdenes, así que cuenta la señal vertical, que obliga a detenerse siempre. Pasar con precaución sin parar no la cumple.",
+   "ley": [
+    "rgc:a133",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "orden",
+   "imagen": {
+    "senal": "R-2"
+   }
+  },
+  {
+   "id": "agentes-57",
+   "p": "Vas en turismo por un carril normal, junto a un carril bus. Tu semáforo circular está en rojo y se enciende esta luz. ¿Pasas?",
+   "o": [
+    "Sí, esta luz permite seguir de frente",
+    "Sí, si no viene ningún autobús",
+    "No, sigo parado ante mi luz roja"
+   ],
+   "c": 2,
+   "explica": "Habiendo carril bus, esta luz solo se dirige a quien circula por él. Sí permite seguir de frente, pero no a ti: tu semáforo es el circular.",
+   "ley": [
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "semaforos",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "bus-vertical"
+    }
+   }
+  },
+  {
+   "id": "agentes-58",
+   "p": "Esta luz se enciende sobre tu carril. Tu salida está a 500 metros y se toma desde ese mismo carril. ¿Qué haces?",
+   "o": [
+    "Sigo por él hasta llegar a la salida",
+    "Lo dejo en cuanto pueda con seguridad",
+    "Me detengo en él hasta que se apague"
+   ],
+   "c": 1,
+   "explica": "El carril ya no se puede ocupar y hay que abandonarlo en el menor tiempo posible. Que tu salida esté cerca no te permite seguir por él.",
+   "ley": [
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "carril",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "aspa"
+    }
+   }
+  },
+  {
+   "id": "agentes-59",
+   "p": "Junto a esta luz hay otra circular en verde, sin flecha. Vas a girar a la izquierda. ¿Puedes pasar?",
+   "o": [
+    "No, el rojo con flecha afecta a mi giro",
+    "Sí, la luz verde vale para todos",
+    "Sí, si cedo a los que vienen de frente"
+   ],
+   "c": 0,
+   "explica": "La flecha negra limita la luz roja al movimiento que señala, que es justo el tuyo. El verde sirve a los demás movimientos, no a este giro.",
+   "ley": [
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "semaforos",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "flecha-negra-roja-izq"
+    }
+   }
+  },
+  {
+   "id": "agentes-60",
+   "p": "Giras con esta luz y un peatón ya está cruzando la calle en la que entras. ¿Quién pasa primero?",
+   "o": [
+    "Yo, porque la flecha me da prioridad",
+    "Yo, si toco antes el claxon",
+    "El peatón, y yo espero"
+   ],
+   "c": 2,
+   "explica": "La flecha permite el giro, pero con precaución y sin poner en peligro a quien esté cruzando. No da prioridad como el verde circular.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "semaforos",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "flecha-verde-der"
+    }
+   }
+  },
+  {
+   "id": "agentes-61",
+   "p": "En tu turismo ves dos semáforos: uno con una bicicleta iluminada en rojo y otro circular en verde. ¿Qué haces?",
+   "o": [
+    "Me detengo, porque cuenta el más restrictivo",
+    "Sigo, porque el rojo es solo para ciclos",
+    "Me detengo, salvo que no haya ciclistas"
+   ],
+   "c": 1,
+   "explica": "La luz con silueta de ciclo se refiere solo a los ciclos. A tu turismo le afecta el circular, así que no hay dos órdenes que se contradigan.",
+   "ley": [
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "semaforos"
+  },
+  {
+   "id": "agentes-62",
+   "p": "Tu carril tiene esta luz y, más adelante, un ceda el paso pintado en el suelo. ¿Tienes que ceder?",
+   "o": [
+    "Sí, esta luz no me libra de ceder",
+    "No, el semáforo manda sobre las marcas",
+    "No, salvo que haya también señal vertical"
+   ],
+   "c": 0,
+   "explica": "Es una excepción: normalmente el semáforo manda sobre las marcas, pero esta flecha solo permite usar el carril. Sigues obligado a ceder o a parar donde lo indiquen señales o marcas.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "carril",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "flecha-abajo"
+    }
+   }
+  },
+  {
+   "id": "agentes-63",
+   "p": "Tienes esta luz encima y por el carril al que apunta viene un coche a tu altura. ¿Cómo cambias de carril?",
+   "o": [
+    "Entro yo, porque la luz me obliga a cambiar",
+    "Entro yo, si pongo antes el intermitente",
+    "Le dejo pasar y entro después"
+   ],
+   "c": 2,
+   "explica": "La luz te pide pasar a ese carril en condiciones de seguridad, no te da prioridad. En un cambio de carril pasa primero quien ya circula por él.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carril",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "flecha-oblicua"
+    }
+   }
+  },
+  {
+   "id": "agentes-64",
+   "p": "Junto al bordillo hay una línea amarilla discontinua y una señal: «laborables de 8 a 20 h». Es domingo. ¿Puedes estacionar?",
+   "o": [
+    "No, la línea prohíbe estacionar siempre",
+    "Sí, hoy no rige la prohibición",
+    "No, solo puedo parar dos minutos"
+   ],
+   "c": 1,
+   "explica": "La línea amarilla puede indicar una prohibición temporal, con el horario en una señal al principio del tramo. Fuera de ese horario no prohíbe estacionar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "colores"
+  },
+  {
+   "id": "agentes-65",
+   "p": "Eres A. B es una motocicleta que va a 50 en una carretera de 90. ¿Puedes invadir el otro sentido para adelantarla?",
+   "o": [
+    "Sí, porque circula mucho más lenta",
+    "Sí, igual que si fuera un ciclomotor",
+    "No, esa excepción no incluye motocicletas"
+   ],
+   "c": 2,
+   "explica": "Con línea continua se puede adelantar a ciclos, ciclomotores y otros usuarios lentos que cita la norma. La motocicleta no está entre ellos, aunque vaya despacio.",
+   "ley": [
+    "rgc:a88",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "lineas",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "moto"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "agentes-66",
+   "p": "El coche empieza a fallar y necesitas llegar al arcén. La línea del borde de la calzada es continua. ¿Puedes cruzarla?",
+   "o": [
+    "Sí, porque es una emergencia",
+    "No, una línea continua no se cruza",
+    "Solo donde pase a ser discontinua"
+   ],
+   "c": 0,
+   "explica": "La línea de borde no funciona como la que separa carriles: se puede cruzar si hace falta usar el arcén por una emergencia. Que sea continua no cambia eso.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "lineas"
+  },
+  {
+   "id": "agentes-67",
+   "p": "Tu semáforo está en verde. Esta moto acaba de pasar por la calle en la que ibas a entrar. ¿Qué haces?",
+   "o": [
+    "Entro, porque tengo el semáforo en verde",
+    "Espero a que pase la bandera verde",
+    "Entro detrás de ella, sin adelantarla"
+   ],
+   "c": 1,
+   "explica": "Desde que pasa esta moto, la calzada queda cerrada para quien no va escoltado. La bandera verde la abre. La señal del agente manda sobre tu semáforo.",
+   "ley": [
+    "rgc:A1",
+    "rgc:a133"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos",
+   "imagen": {
+    "agente": "moto-bandera-roja"
+   }
+  },
+  {
+   "id": "agentes-68",
+   "p": "El agente hace esta señal cuando estás tan cerca que solo podrías parar con peligro. ¿Qué haces?",
+   "o": [
+    "Sigo la marcha con precaución",
+    "Freno a fondo, porque obliga a todos",
+    "Me paro justo después del agente"
+   ],
+   "c": 0,
+   "explica": "El brazo en alto no obliga a quien no puede detenerse con seguridad suficiente. Frenar a fondo por obedecer crearía el peligro que la norma quiere evitar.",
+   "ley": [
+    "rgc:A1"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "agentes",
+   "imagen": {
+    "agente": "brazo-arriba"
+   }
+  },
+  {
+   "id": "agentes-69",
+   "p": "Llegas por el lado contrario al del brazo que mueve el agente. ¿A quién ordena reducir la velocidad?",
+   "o": [
+    "A todos los que se acercan a él",
+    "A mí y a los que llegan de frente",
+    "A los que llegan por el lado del brazo"
+   ],
+   "c": 2,
+   "explica": "Esta señal obliga solo a quienes se acercan por el lado del brazo que se mueve. El brazo en alto, en cambio, se dirige a todos los que se acercan.",
+   "ley": [
+    "rgc:A1"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "agentes",
+   "imagen": {
+    "agente": "brazo-abajo-arriba"
+   }
   }
  ]
 }

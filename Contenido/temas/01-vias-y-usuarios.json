@@ -35,6 +35,10 @@
     {
      "t": "texto",
      "v": "Está prohibido tirar objetos a la vía o a sus alrededores."
+    },
+    {
+     "t": "texto",
+     "v": "También rigen en las áreas de servicio y de descanso de las carreteras."
     }
    ]
   },
@@ -109,6 +113,14 @@
     {
      "t": "texto",
      "v": "La señal S-4, igual que la S-3 pero con una franja roja, marca el final de la vía para automóviles."
+    },
+    {
+     "t": "ojo",
+     "v": "Los **vehículos especiales**, como el tractor agrícola, no son automóviles. Tampoco la bicicleta: en la vía para automóviles no puede ir ni por el arcén."
+    },
+    {
+     "t": "texto",
+     "v": "Una carretera con calzadas separadas y algún cruce al mismo nivel no es autovía: es convencional."
     }
    ]
   },
@@ -155,6 +167,10 @@
     {
      "t": "ojo",
      "v": "Si hay una variante o un camino alternativo con acceso desde la carretera, el tramo que cruza el poblado no se considera travesía."
+    },
+    {
+     "t": "texto",
+     "v": "En la travesía también rigen las normas de poblado, desde la señal de entrada."
     }
    ]
   },
@@ -352,6 +368,18 @@
     {
      "t": "texto",
      "v": "Si un vehículo de dos ruedas con motor, sin pedaleo, pasa de 45 km/h por construcción, es una motocicleta, también si es eléctrico."
+    },
+    {
+     "t": "texto",
+     "v": "También es ciclomotor el vehículo pequeño de cuatro ruedas de hasta 45 km/h, 350 kg en vacío sin baterías y 4 kW si es eléctrico. Muchos microcoches lo son."
+    },
+    {
+     "t": "texto",
+     "v": "En la bici de pedaleo asistido el motor tiene 250 W como máximo, se corta antes de 25 km/h y se para si dejas de pedalear."
+    },
+    {
+     "t": "texto",
+     "v": "Un VMP solo puede llevar sillín si tiene sistema de autoequilibrado."
     }
    ]
   },
@@ -382,6 +410,10 @@
     {
      "t": "ojo",
      "v": "La MMA no cambia aunque el vehículo vaya vacío. Los permisos se fijan en ella, no en lo que pesa ese día."
+    },
+    {
+     "t": "ojo",
+     "v": "Un remolque es ligero por su MMA, no por lo que pesa vacío."
     }
    ]
   },
@@ -429,6 +461,10 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026, los VMP sí pueden ir por vías interurbanas y túneles urbanos si usan una vía ciclista o una vía sin vehículos de motor, salvo señal en contra. Antes estaba prohibido siempre."
+    },
+    {
+     "t": "texto",
+     "v": "Puedes ser titular de un coche sin tener permiso, pero al matricularlo debes designar un **conductor habitual** que sí lo tenga."
     }
    ]
   }
@@ -1397,6 +1433,413 @@
    "fuente": null,
    "dif": 3,
    "ap": "usuarios"
+  },
+  {
+   "id": "vias-51",
+   "p": "Un tractor agrícola llega a una vía con esta señal. ¿Puede entrar?",
+   "o": [
+    "Sí, porque tiene motor y cuatro ruedas",
+    "No, porque no es un automóvil",
+    "Sí, si circula por el arcén"
+   ],
+   "c": 1,
+   "explica": "La vía se reserva a los automóviles y la ley excluye de ellos a los vehículos especiales, como el tractor agrícola. Tener motor y ruedas no lo convierte en automóvil.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-3"
+   }
+  },
+  {
+   "id": "vias-52",
+   "p": "Una ciclista de 13 años quiere ir por el arcén de la vía que empieza aquí. No hay más señales. ¿Puede?",
+   "o": [
+    "Sí, si la acompaña un adulto",
+    "Sí, el arcén vale para cualquier ciclista",
+    "No, solo pueden los mayores de 14 años"
+   ],
+   "c": 2,
+   "explica": "En autovía las bicis solo van por el arcén, y solo si quien conduce es mayor de 14 años. Ir con un adulto no cambia la edad exigida.",
+   "ley": [
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "usuarios",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "vias-53",
+   "p": "Un túnel urbano solo tiene calzada para coches, sin vía ciclista. ¿Puede cruzarlo un patinete eléctrico?",
+   "o": [
+    "No, está prohibido en ese túnel",
+    "Sí, porque está dentro de la ciudad",
+    "Sí, si lleva las luces encendidas"
+   ],
+   "c": 0,
+   "explica": "Los patinetes tienen prohibidos los túneles urbanos, salvo que usen una vía ciclista o una vía sin vehículos de motor. Llevar luces o estar en ciudad no basta.",
+   "ley": [
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-54",
+   "p": "Entras con el coche en el área de servicio de una autopista para repostar. ¿Rigen allí las normas de tráfico?",
+   "o": [
+    "No, es el recinto privado de una empresa",
+    "Sí, igual que en la autopista",
+    "Solo rigen los límites de velocidad"
+   ],
+   "c": 1,
+   "explica": "El reglamento incluye de forma expresa las áreas de servicio y de descanso de las carreteras. Que las gestione una empresa no las deja fuera.",
+   "ley": [
+    "rgc:a1"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambito"
+  },
+  {
+   "id": "vias-55",
+   "p": "Una carretera tiene calzadas separadas para cada sentido, pero otra carretera la cruza al mismo nivel. ¿Qué es según la ley?",
+   "o": [
+    "Una autovía",
+    "Una vía para automóviles",
+    "Una carretera convencional"
+   ],
+   "c": 2,
+   "explica": "Una autovía no puede tener cruces al mismo nivel, y la vía para automóviles tiene una sola calzada. Lo que no encaja en esos tipos es carretera convencional, aunque tenga calzadas separadas.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tipos"
+  },
+  {
+   "id": "vias-56",
+   "p": "Un ciclista adulto quiere ir por el arcén de la vía que empieza en esta señal. ¿Puede?",
+   "o": [
+    "No, la vía es solo para automóviles",
+    "Sí, porque tiene más de 14 años",
+    "Sí, si el arcén es ancho"
+   ],
+   "c": 0,
+   "explica": "La vía está reservada a los automóviles y la bici no lo es. La excepción del arcén para mayores de 14 años vale solo en autovías.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-3"
+   }
+  },
+  {
+   "id": "vias-57",
+   "p": "Fíjate en esta carretera. ¿Cómo es?",
+   "o": [
+    "Una calzada de cuatro carriles",
+    "Dos calzadas de dos carriles cada una",
+    "Dos calzadas de tres carriles cada una"
+   ],
+   "c": 1,
+   "explica": "La mediana separa dos calzadas, y cada una tiene dos carriles. El arcén está junto a la calzada, pero no es un carril: por eso no salen tres.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 2,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.3
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vias-58",
+   "p": "Una carretera cruza un pueblo y tiene una variante con acceso. ¿Afecta a ese tramo la prohibición de patinetes en travesías?",
+   "o": [
+    "Sí, porque sigue siendo carretera",
+    "Sí, porque atraviesa un poblado",
+    "No, porque ese tramo no es travesía"
+   ],
+   "c": 2,
+   "explica": "Con una variante a la que se tiene acceso, el tramo del pueblo deja de ser travesía, así que esa prohibición no se aplica. Pasar entre casas no basta para serlo.",
+   "ley": [
+    "ltsv:ani",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "vias-59",
+   "p": "Vas a 15 km/h por una zona con esta señal y unos niños juegan al balón en la calzada. ¿Quién cumple las normas?",
+   "o": [
+    "Tú sí; ellos no pueden jugar ahí",
+    "Ellos sí; tú vas demasiado rápido",
+    "Los niños y tú"
+   ],
+   "c": 0,
+   "explica": "En la zona de coexistencia el máximo es 20 km/h y los juegos no están autorizados. En la zona de estancia y juego sería al revés: máximo 10 km/h y juegos permitidos.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "vias-60",
+   "p": "Un vehículo eléctrico de una plaza alcanza 25 km/h. Lleva sillín y no tiene sistema de autoequilibrado. ¿Es un vehículo de movilidad personal?",
+   "o": [
+    "Sí, porque no pasa de 25 km/h",
+    "No, por llevar sillín sin autoequilibrado",
+    "Sí, porque solo tiene una plaza"
+   ],
+   "c": 1,
+   "explica": "Un vehículo de movilidad personal solo puede llevar asiento o sillín si tiene autoequilibrado. Cumplir la velocidad y tener una plaza no es suficiente.",
+   "ley": [
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-62",
+   "p": "El motor de una bici eléctrica la mueve con un acelerador, sin pedalear. ¿Es una bici de pedaleo asistido?",
+   "o": [
+    "No, el motor debe parar si no pedaleas",
+    "Sí, si no pasa de 25 km/h",
+    "Sí, si el motor no pasa de 250 W"
+   ],
+   "c": 0,
+   "explica": "En el pedaleo asistido el motor solo ayuda y se interrumpe cuando dejas de pedalear. Los 250 W y los 25 km/h también se exigen, pero no bastan.",
+   "ley": [
+    "rgv:iia",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-63",
+   "p": "Un remolque no agrícola pesa vacío 500 kg y su MMA es de 900 kg. Hoy va vacío. ¿Es un remolque ligero?",
+   "o": [
+    "Sí, porque hoy pesa menos de 750 kg",
+    "No, porque su MMA pasa de 750 kg",
+    "Sí, mientras no lleves carga"
+   ],
+   "c": 1,
+   "explica": "El remolque ligero se define por su MMA, que no puede pasar de 750 kg. Lo que pese ese día no cambia la clase: con 900 kg de MMA no es ligero.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-64",
+   "p": "Tu coche tiene 1.500 kg de tara y 2.000 de MMA. Llenas el depósito (40 kg) y los ocupantes pesáis 300. ¿Cuánto equipaje cabe?",
+   "o": [
+    "160 kg",
+    "500 kg",
+    "200 kg"
+   ],
+   "c": 2,
+   "explica": "De la tara a la MMA hay 500 kg; quitas los 300 de los ocupantes y quedan 200. El combustible no se resta, porque la tara ya cuenta el depósito lleno.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:A1-5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-65",
+   "p": "Una persona con discapacidad va al paso en una silla de ruedas con motor. ¿Qué es para la ley?",
+   "o": [
+    "Peatón",
+    "Conductor de un ciclomotor",
+    "Conductor de un vehículo de movilidad personal"
+   ],
+   "c": 0,
+   "explica": "Quien tiene una discapacidad y circula al paso en silla de ruedas es peatón, lleve motor o no. El motor de la silla no lo convierte en conductor.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-66",
+   "p": "Compras un coche, pero no tienes ningún permiso de conducir. ¿Qué te exige la ley para matricularlo a tu nombre?",
+   "o": [
+    "Sacarte antes el permiso B",
+    "Designar un conductor habitual",
+    "Ponerlo a nombre de otra persona"
+   ],
+   "c": 1,
+   "explica": "Una persona sin permiso puede ser titular de un coche, pero al matricularlo debe designar un conductor habitual. No hace falta sacarse el permiso ni cambiar de titular.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-67",
+   "p": "¿Cuántos carriles tiene la calzada de esta carretera?",
+   "o": [
+    "2",
+    "4",
+    "3"
+   ],
+   "c": 2,
+   "explica": "La calzada incluye los carriles de los dos sentidos: uno que baja y dos que suben. El arcén no cuenta, y contar solo tu sentido daría dos.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "continua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.3
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vias-68",
+   "p": "Un vehículo para personas tiene nueve asientos de pasajeros, además del asiento del conductor. ¿Qué es según la ley?",
+   "o": [
+    "Un autobús",
+    "Un turismo",
+    "Un vehículo mixto adaptable"
+   ],
+   "c": 0,
+   "explica": "Suma diez plazas y con más de nueve, contando la del conductor, ya es un autobús. El turismo llega a ocho pasajeros más el conductor.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-69",
+   "p": "Un microcoche de cuatro ruedas alcanza 45 km/h, tiene 4 kW y pesa 340 kg sin baterías. ¿Puede entrar en esta vía?",
+   "o": [
+    "Sí, porque tiene cuatro ruedas",
+    "No, para la ley es un ciclomotor",
+    "Sí, si va por el carril derecho"
+   ],
+   "c": 1,
+   "explica": "Con hasta 45 km/h, 4 kW y 350 kg en vacío, un vehículo de cuatro ruedas es un ciclomotor, y los ciclomotores no entran en autovías. Parecer un coche no cambia nada.",
+   "ley": [
+    "ltsv:ani",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "vias-70",
+   "p": "Pasas esta señal y sigues por una travesía, que no es vía urbana según la ley. ¿Qué normas rigen?",
+   "o": [
+    "Las de vía interurbana",
+    "Las de vía interurbana, hasta el primer cruce",
+    "Las de circulación en poblado"
+   ],
+   "c": 2,
+   "explica": "Las normas de poblado rigen desde la señal de entrada, también en la travesía. Que la ley no la llame vía urbana no la convierte en interurbana.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado",
+   "imagen": {
+    "senal": "S-500"
+   }
   }
  ]
 }

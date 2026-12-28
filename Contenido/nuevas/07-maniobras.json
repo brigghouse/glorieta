@@ -1,0 +1,569 @@
+{
+ "apartados": [],
+ "bloques": {
+  "avisar": [
+   {
+    "t": "texto",
+    "v": "En una **glorieta**, mientras sigues el anillo sin cambiar de carril no llevas intermitente: solo se avisan los desplazamientos hacia un lado. Para salir, pon el derecho al pasar la salida anterior a la tuya."
+   },
+   {
+    "t": "texto",
+    "v": "Si quedas parado en autopista o autovía, o donde se ve mal, enciende las luces de **emergencia**. También en un atasco."
+   }
+  ],
+  "incorporarse": [
+   {
+    "t": "texto",
+    "v": "Si para salir de un garaje cruzas la acera, dejas pasar también a los peatones que van por ella."
+   }
+  ],
+  "autopista": [
+   {
+    "t": "texto",
+    "v": "Mira la línea que separa el carril de aceleración o de deceleración. Si es **discontinua**, puedes cruzarla cediendo el paso. Si es **continua**, no la cruces, aunque haya hueco."
+   }
+  ],
+  "girar": [
+   {
+    "t": "texto",
+    "v": "Si llevas un remolque o un vehículo largo y no puedes girar pegado al borde, puedes abrirte lo necesario, con precaución para evitar todo peligro."
+   },
+   {
+    "t": "ojo",
+    "v": "Fuera de poblado, las bicis y los ciclomotores de dos ruedas giran a la izquierda desde la **derecha**, si no hay un carril preparado para ese giro. Esperan fuera de la calzada si es posible."
+   }
+  ],
+  "sentido": [
+   {
+    "t": "texto",
+    "v": "La señal R-304 prohíbe solo cambiar de sentido. No prohíbe girar a la izquierda."
+   },
+   {
+    "t": "texto",
+    "v": "Tampoco cambias de sentido cerca de un paso a nivel, porque ahí está prohibido adelantar. Ni cruzando una línea continua."
+   },
+   {
+    "t": "ojo",
+    "v": "Cambiar de sentido donde está prohibido quita **3 puntos**."
+   }
+  ],
+  "atras": [
+   {
+    "t": "texto",
+    "v": "El límite de 15 metros no se aplica si la vía está cortada y no tienes otra salida. Entonces retrocedes lo mínimo necesario."
+   },
+   {
+    "t": "texto",
+    "v": "Si no tienes luz de marcha atrás, avisa con el brazo horizontal y la palma **hacia atrás**."
+   }
+  ],
+  "tunel": [
+   {
+    "t": "texto",
+    "v": "**Luces si quedas inmovilizado por avería**: emergencia y posición, con el motor apagado. En un atasco, las de emergencia solo se ponen un momento, para avisar a los que llegan."
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "id": "maniobras-51",
+   "p": "Estás (A) en la glorieta y saldrás por donde indica la flecha. ¿Cuándo pones el intermitente derecho?",
+   "o": [
+    "Ya, para avisar cuanto antes",
+    "Al pasar la salida anterior a la mía",
+    "Al girar el volante para salir"
+   ],
+   "c": 1,
+   "explica": "Se avisa con antelación, pero sin confundir. Si lo pones ya, los demás creerán que sales por la primera calle. Si esperas a girar el volante, avisas tarde.",
+   "ley": [
+    "rgc:a109",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "avisar",
+   "imagen": {
+    "escena": {
+     "tipo": "glorieta",
+     "carriles": 1,
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "dentro": "S",
+       "carril": 1,
+       "va": "N"
+      }
+     ],
+     "senales": {}
+    }
+   }
+  },
+  {
+   "id": "maniobras-52",
+   "p": "Entras en una glorieta de un solo carril y sales por la última calle. ¿Qué intermitente llevas mientras sigues el anillo, lejos de tu salida?",
+   "o": [
+    "Ninguno, porque no me desplazo a un lado",
+    "El izquierdo, porque rodeo la isleta central",
+    "El derecho, porque voy a acabar saliendo"
+   ],
+   "c": 0,
+   "explica": "El intermitente avisa solo de un desplazamiento lateral. Mientras sigues por tu carril del anillo no hay ninguno. El izquierdo es una costumbre extendida, pero no anuncia ninguna maniobra tuya.",
+   "ley": [
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "avisar"
+  },
+  {
+   "id": "maniobras-53",
+   "p": "Vas (A) por el carril de aceleración y a tu izquierda hay hueco de sobra. ¿Puedes entrar en la autovía desde este punto?",
+   "o": [
+    "Sí, porque no molesto a nadie al entrar",
+    "Sí, si aviso antes con el intermitente",
+    "No, espero a que la línea sea discontinua"
+   ],
+   "c": 2,
+   "explica": "La línea continua no se atraviesa, aunque haya hueco y avises. Entras donde la separación sea discontinua, cediendo el paso.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "autopista",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.95
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-54",
+   "p": "Vas (A) por la autovía y quieres salir. El carril de deceleración, a tu derecha, está libre. ¿Entras en él desde aquí?",
+   "o": [
+    "No, sigo hasta la próxima salida",
+    "Sí, hay que entrar lo antes posible",
+    "Sí, si reduzco antes en mi carril"
+   ],
+   "c": 0,
+   "explica": "Hay que entrar pronto en el carril de deceleración, pero sin atravesar una línea continua. Si solo te queda ese tramo, has llegado tarde y sigues hasta otra salida.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a77"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "autopista",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-55",
+   "p": "Has entrado (A) por error en el carril de deceleración. ¿Puedes volver a la autovía desde aquí?",
+   "o": [
+    "No, una vez dentro es obligatorio salir",
+    "Sí, avisando y cediendo el paso a B",
+    "Sí, y B tiene que dejarme entrar"
+   ],
+   "c": 1,
+   "explica": "La línea discontinua permite cambiar de carril. Como en cualquier cambio, pasa primero quien ya circula por el carril al que vas, así que B tiene prioridad.",
+   "ley": [
+    "rgc:a74",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autopista",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.4,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-56",
+   "p": "En una calle de sentido único ves un sitio para aparcar 40 metros más atrás. Podrías seguir adelante. ¿Retrocedes hasta él?",
+   "o": [
+    "Sí, porque el coche no cambia de sentido",
+    "Sí, si voy despacio y con luces de emergencia",
+    "No, para aparcar el máximo son 15 metros"
+   ],
+   "c": 2,
+   "explica": "Para aparcar puedes retroceder 15 metros como máximo y sin invadir un cruce. Que el coche siga mirando hacia el sentido correcto no amplía ese límite.",
+   "ley": [
+    "rgc:a80"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "atras"
+  },
+  {
+   "id": "maniobras-57",
+   "p": "Un árbol caído corta una calle estrecha. Solo puedes salir hacia atrás y hay 40 metros hasta un lugar donde girar. ¿Cuánto puedes retroceder?",
+   "o": [
+    "Los 40 metros, si no hay otra salida",
+    "Solo 15 metros, como en cualquier caso",
+    "Nada, porque no voy a aparcar"
+   ],
+   "c": 0,
+   "explica": "Si no puedes avanzar, girar ni cambiar de sentido, retrocedes lo mínimo necesario. Los 15 metros limitan la marcha atrás para parar, estacionar o incorporarte, no este caso.",
+   "ley": [
+    "rgc:a80"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "atras"
+  },
+  {
+   "id": "maniobras-58",
+   "p": "Se te ha fundido la luz de marcha atrás. ¿Cómo avisas con el brazo de que vas a retroceder?",
+   "o": [
+    "Horizontal, con la palma hacia abajo",
+    "Horizontal, con la palma hacia atrás",
+    "Doblado hacia arriba, con la palma extendida"
+   ],
+   "c": 1,
+   "explica": "La marcha atrás se avisa con el brazo horizontal y la palma hacia atrás. Con la palma hacia abajo anuncias que vas a la izquierda, y doblado hacia arriba, a la derecha.",
+   "ley": [
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "atras"
+  },
+  {
+   "id": "maniobras-59",
+   "p": "Este túnel tiene dos carriles en tu sentido y en él puedes adelantar. ¿Puedes también cambiar de sentido?",
+   "o": [
+    "Sí, si no viene nadie de frente",
+    "Sí, donde la línea sea discontinua",
+    "No, en un túnel está prohibido"
+   ],
+   "c": 2,
+   "explica": "Tener dos carriles en tu sentido permite adelantar sin invadir el contrario. El cambio de sentido, en cambio, está prohibido en todos los túneles, tengan los carriles que tengan.",
+   "ley": [
+    "rgc:a79",
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "maniobras-60",
+   "p": "Quieres (A) cambiar de sentido aquí. Ves bien y no viene nadie. ¿Puedes hacerlo?",
+   "o": [
+    "No, tendría que cruzar la línea continua",
+    "Sí, porque no molesto a nadie",
+    "Sí, porque ninguna señal lo prohíbe"
+   ],
+   "c": 0,
+   "explica": "La línea continua que separa los sentidos no se atraviesa, y tampoco se cambia de sentido donde está prohibido adelantar. No hace falta una señal vertical que lo repita.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a79"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sentido",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-61",
+   "p": "Cambias de sentido en un lugar donde está prohibido y te sancionan. ¿Cuántos puntos pierdes?",
+   "o": [
+    "4 puntos",
+    "3 puntos",
+    "6 puntos"
+   ],
+   "c": 1,
+   "explica": "El cambio de sentido prohibido quita 3 puntos. Los 4 son para la marcha atrás en autopista o autovía, y los 6, para circular en sentido contrario.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido"
+  },
+  {
+   "id": "maniobras-62",
+   "p": "Llegas a un cruce con esta señal y quieres girar a la izquierda. No hay más señales ni marcas. ¿Puedes?",
+   "o": [
+    "No, prohíbe también girar a la izquierda",
+    "Sí, pero solo si antes me detengo",
+    "Sí, solo prohíbe cambiar de sentido"
+   ],
+   "c": 2,
+   "explica": "Esta señal afecta solo al cambio de sentido. Es al revés con la de giro a la izquierda prohibido: esa incluye también el cambio de sentido.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido",
+   "imagen": {
+    "senal": "R-304"
+   }
+  },
+  {
+   "id": "maniobras-63",
+   "p": "Tu coche queda averiado en un túnel y no puede moverse. Ya lo has señalizado y has pedido auxilio. ¿Dónde esperáis?",
+   "o": [
+    "En el refugio o la salida más próximos",
+    "Dentro del coche, con el cinturón puesto",
+    "Fuera, justo detrás del coche"
+   ],
+   "c": 0,
+   "explica": "Con una avería que inmoviliza el coche en un túnel, todos salís y vais al refugio o a la salida. Quedarse dentro es lo que se hace en un atasco.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tunel"
+  },
+  {
+   "id": "maniobras-64",
+   "p": "Una avería te deja inmovilizado en un túnel bien iluminado. Además de colocar la señal V-16, ¿qué luces del coche dejas encendidas?",
+   "o": [
+    "Solo las de emergencia",
+    "Las de emergencia y las de posición",
+    "Las de cruce, con el motor en marcha"
+   ],
+   "c": 1,
+   "explica": "La norma pide apagar el motor, conectar la emergencia y mantener las luces de posición. Las de emergencia solas no bastan, aunque el túnel esté bien iluminado.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tunel"
+  },
+  {
+   "id": "maniobras-65",
+   "p": "Un atasco te obliga a parar dentro de un túnel. ¿Qué haces con las luces de emergencia?",
+   "o": [
+    "Las dejo puestas hasta que el tráfico se mueva de nuevo",
+    "No las pongo, porque el coche no está averiado",
+    "Las pongo un momento, para avisar a los que llegan"
+   ],
+   "c": 2,
+   "explica": "En un atasco se conectan temporalmente para advertir a los que vienen detrás. Después sigues con las de posición y el motor apagado. No son solo para averías.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tunel"
+  },
+  {
+   "id": "maniobras-66",
+   "p": "Sales de un garaje cruzando la acera. Por ella llega una persona y por la calzada, un coche. ¿A quién dejas pasar?",
+   "o": [
+    "A la persona y también al coche",
+    "Solo al coche, porque circula por la calzada",
+    "Solo a la persona, porque el coche debe frenar"
+   ],
+   "c": 0,
+   "explica": "Los peatones tienen prioridad en la acera. Y quien sale de una propiedad se incorpora a la circulación, así que cede también a los vehículos de la vía.",
+   "ley": [
+    "rgc:a65",
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "incorporarse"
+  },
+  {
+   "id": "maniobras-67",
+   "p": "Carretera fuera de poblado. El ciclista B se para en el arcén y extiende el brazo izquierdo, con la palma hacia abajo. ¿Qué anuncia?",
+   "o": [
+    "Que te da paso para adelantarlo",
+    "Que quiere girar a la izquierda",
+    "Que va a seguir por el arcén"
+   ],
+   "c": 1,
+   "explica": "Fuera de poblado, si no hay un carril preparado, las bicis giran a la izquierda desde la derecha, fuera de la calzada si pueden. Puede cruzar por delante de ti, aunque lo veas en el arcén.",
+   "ley": [
+    "rgc:a76",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "girar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.05
+      },
+      {
+       "id": "B",
+       "carril": "arcen",
+       "pos": 0.7,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-68",
+   "p": "Llevas un remolque largo y no puedes girar a la derecha pegado al borde sin subirte a la acera. ¿Qué haces?",
+   "o": [
+    "Giro pegado al borde, aunque pise la acera",
+    "No giro: abrirse está siempre prohibido",
+    "Me abro lo necesario, evitando todo peligro"
+   ],
+   "c": 2,
+   "explica": "La regla es ceñirse al borde derecho. Si las dimensiones del vehículo lo impiden, la norma admite hacerlo de otra forma, con las precauciones necesarias para evitar todo peligro.",
+   "ley": [
+    "rgc:a76",
+    "rgc:a75"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-69",
+   "p": "Esperas justo delante de un paso a nivel cerrado, en una vía de doble sentido. Ninguna señal autoriza a cambiar de sentido. ¿Puedes hacerlo?",
+   "o": [
+    "Sí, porque no llego a pisar las vías",
+    "No, porque ahí está prohibido adelantar",
+    "Sí, si no viene nadie de frente"
+   ],
+   "c": 1,
+   "explica": "Se combinan dos reglas: cerca de un paso a nivel no se adelanta, y donde no se puede adelantar tampoco se cambia de sentido, salvo autorización expresa. No basta con quedarse fuera de las vías.",
+   "ley": [
+    "rgc:a79",
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido"
+  },
+  {
+   "id": "maniobras-70",
+   "p": "Llegas al final de un atasco en una autovía y te quedas parado, el último de la fila. ¿Qué luces enciendes para señalar tu coche?",
+   "o": [
+    "Las de emergencia",
+    "Ninguna: bastan las de freno",
+    "Las antiniebla traseras"
+   ],
+   "c": 0,
+   "explica": "Quien queda inmovilizado en autopista o autovía señala su presencia con las luces de emergencia. Las de freno avisan mientras reduces, pero no sustituyen esa obligación.",
+   "ley": [
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "avisar"
+  }
+ ]
+}

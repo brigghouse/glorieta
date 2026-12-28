@@ -196,6 +196,49 @@
     {
      "t": "texto",
      "v": "Si compras un coche con la **ITV caducada**, no te renuevan el permiso de circulación hasta que la pase."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Furgoneta de hasta 3.500 kg",
+      "ITV"
+     ],
+     "filas": [
+      [
+       "Menos de 2 años",
+       "No la pasa"
+      ],
+      [
+       "De 2 a 6 años",
+       "Cada 2 años"
+      ],
+      [
+       "De 6 a 10 años",
+       "Cada año"
+      ],
+      [
+       "Más de 10 años",
+       "Cada 6 meses"
+      ]
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Si la pasas en los **30 días** antes de que venza, no pierdes esos días: el nuevo plazo cuenta desde la fecha en que vencía.",
+      "Los defectos **leves** se reparan en dos meses, sin volver a la ITV.",
+      "Puedes hacer la segunda inspección en **cualquier estación**.",
+      "Si vuelves **después de los dos meses**, te revisan el coche entero.",
+      "Si al volver encuentran otro defecto grave, el resultado es otra vez desfavorable."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Montar neumáticos de **distinto tamaño en el mismo eje** es un defecto grave."
+    },
+    {
+     "t": "texto",
+     "v": "Si un agente te para con la ITV caducada, te denuncia y te da **10 días** para pasarla. Si no lo haces, Tráfico empieza el trámite para dar de baja el coche."
     }
    ]
   },
@@ -319,6 +362,14 @@
       "**En un túnel**, si el coche aún anda, sigue hasta la salida o hasta un apartadero.",
       "Si queda inmovilizado en el túnel, pide auxilio y ve a la **salida de emergencia** o al refugio más próximo."
      ]
+    },
+    {
+     "t": "ojo",
+     "v": "El conductor también sale por el lado contrario al tráfico. En el arcén derecho, por una puerta del lado derecho."
+    },
+    {
+     "t": "texto",
+     "v": "El chaleco es obligatorio al ocupar la calzada o el arcén de una vía **interurbana**. En una calle de ciudad la norma no lo exige al conductor de un turismo particular, aunque ayuda a que te vean."
     }
    ]
   },
@@ -361,6 +412,15 @@
     {
      "t": "texto",
      "v": "La baliza va enviando la posición del coche hasta que la **desactivas**."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "También señaliza la **carga caída** en la calzada.",
+      "No sustituye a las luces: enciende la de **emergencia** y, si hace falta, las de posición.",
+      "La **caducidad** impresa en la baliza es la de la conexión incluida en la compra.",
+      "Una **motocicleta** no tiene que llevarla en su dotación. Sí el chaleco."
+     ]
     }
    ]
   },
@@ -405,6 +465,20 @@
     {
      "t": "texto",
      "v": "Si los coches cortan la calzada, no hay heridos graves y nadie ha avisado a los agentes, sácalos de ella cuanto antes. Si los agentes ya atienden el accidente y no estás implicado, sigue sin pararte."
+    },
+    {
+     "t": "texto",
+     "v": "Con heridos, si estás implicado solo puedes irte antes de que lleguen los agentes si ellos te autorizan, si tienes que auxiliar a los heridos o si necesitas que te atiendan a ti."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-100"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal indica un centro donde hacen curas de urgencia."
     }
    ]
   },
@@ -446,6 +520,45 @@
     {
      "t": "texto",
      "v": "Esto es lo básico para el examen. No sustituye a un curso de primeros auxilios."
+    }
+   ]
+  },
+  {
+   "id": "omision",
+   "titulo": "No socorrer es delito",
+   "ley": [
+    "penal:a195",
+    "rgc:a129"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Dejar sin ayuda a alguien desamparado y en peligro grave, pudiendo ayudar sin riesgo, es delito aunque no hayas causado el accidente."
+    },
+    {
+     "t": "texto",
+     "v": "No tienes que jugarte la vida. Si no puedes socorrer tú, tienes que **pedir ayuda con urgencia**. No hacerlo se castiga igual."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Quién no socorre",
+      "Pena"
+     ],
+     "filas": [
+      [
+       "Quien no causó el accidente",
+       "Multa de 3 a 12 meses"
+      ],
+      [
+       "Quien lo causó sin culpa",
+       "Prisión de 6 a 18 meses"
+      ],
+      [
+       "Quien lo causó por imprudencia",
+       "Prisión de 6 meses a 4 años"
+      ]
+     ]
     }
    ]
   }
@@ -1405,6 +1518,443 @@
      "poblado": true
     }
    }
+  },
+  {
+   "id": "coche-51",
+   "p": "La fecha de caducidad impresa en tu baliza V-16 ya ha pasado. ¿A qué se refiere esa fecha?",
+   "o": [
+    "A la duración de la pila",
+    "A la conexión incluida en la compra",
+    "A la próxima revisión en la ITV"
+   ],
+   "c": 1,
+   "explica": "La caducidad marca hasta cuándo está incluida la conexión con la DGT. La baliza puede seguir dando luz, pero sin conexión no comunica la avería.",
+   "ley": [
+    "rgv:v-16"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-52",
+   "p": "Se te cae un mueble de la baca en la calzada. Tu coche funciona bien. ¿Usas la V-16 mientras lo retiras?",
+   "o": [
+    "Sí, también señaliza la carga caída",
+    "No, solo sirve si el coche se avería",
+    "No, basta con ponerte el chaleco"
+   ],
+   "c": 0,
+   "explica": "La V-16 indica un vehículo inmovilizado o su carga caída en la calzada. El chaleco te hace visible a ti, no al obstáculo.",
+   "ley": [
+    "rgv:v-16",
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-53",
+   "p": "De noche, tu coche queda averiado en el arcén de una autovía. ¿Qué enciendes?",
+   "o": [
+    "Solo la V-16, que sustituye a las luces",
+    "V-16 y luces de carretera, para verte mejor",
+    "V-16, luces de emergencia y de posición"
+   ],
+   "c": 2,
+   "explica": "La baliza se suma a la luz de emergencia y, de noche, a las de posición. La V-16 no sustituye a ninguna, y las largas deslumbran.",
+   "ley": [
+    "rgc:a130",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-54",
+   "p": "¿Qué accesorio obligatorio tiene que llevar una motocicleta, según el Reglamento de Vehículos?",
+   "o": [
+    "Una baliza V-16 y un chaleco",
+    "Un chaleco reflectante",
+    "Una baliza V-16 y un kit antipinchazos"
+   ],
+   "c": 1,
+   "explica": "A las motocicletas solo se les exige el chaleco. La V-16 y la rueda o el sistema alternativo son dotación de los turismos.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-55",
+   "p": "Eres A y conduces. Tu coche no anda y detrás de la barrera derecha hay un sitio seguro. ¿Por dónde sales?",
+   "o": [
+    "Por tu puerta, cuando no pase nadie",
+    "Por tu puerta, con el chaleco puesto",
+    "Por una puerta del lado derecho"
+   ],
+   "c": 2,
+   "explica": "Todos salen por el lado contrario al tráfico, también el conductor. Tu puerta da al carril por el que llegan los coches, y el chaleco no cambia eso.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": "arcen",
+       "pos": 0.55
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.2,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "coche-56",
+   "p": "Eres A: tu turismo particular se para en esta calle de ciudad y sales a la calzada. ¿Te obliga la norma a llevar chaleco?",
+   "o": [
+    "No, la obligación es para vías interurbanas",
+    "Sí, siempre que pises la calzada",
+    "Sí, pero solo si es de noche"
+   ],
+   "c": 0,
+   "explica": "El chaleco obliga al ocupar la calzada o el arcén de vías interurbanas, de día y de noche. En ciudad es buena idea, pero no obligatorio.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.5
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.8
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "coche-57",
+   "p": "Eres A. Has chocado con B, hay un herido grave y es de noche. ¿Puedes mover tu coche antes de que lleguen los agentes?",
+   "o": [
+    "No, en ningún caso con un herido grave",
+    "Sí, siempre que antes hagas fotos",
+    "Sí, si dejarlo ahí crea un peligro"
+   ],
+   "c": 2,
+   "explica": "Con un herido grave no se cambia nada, salvo que perjudique la seguridad de los heridos o del tráfico. Las fotos no dan permiso para moverlo.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "accidente",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.45
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.68
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "coche-58",
+   "p": "Estás implicado en un accidente con un herido grave y ya has avisado. ¿Cuándo puedes irte antes de que lleguen los agentes?",
+   "o": [
+    "Si dejas tus datos a los demás",
+    "Si necesitas que te atienda un médico",
+    "Si otro implicado se queda allí"
+   ],
+   "c": 1,
+   "explica": "Hay que quedarse, salvo que los agentes te autoricen, tengas que auxiliar a los heridos o necesites atención tú. Dejar los datos no basta.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-59",
+   "p": "Tras un golpe, tu pasajero necesita una cura de urgencia y ves esta señal. ¿Qué encontrarás allí?",
+   "o": [
+    "Un centro donde pueden hacérsela",
+    "Un poste para llamar y pedir auxilio",
+    "Una base de la que salen ambulancias"
+   ],
+   "c": 0,
+   "explica": "Es la señal de puesto de socorro: allí hacen curas de urgencia. El poste para pedir auxilio y la base de ambulancia tienen otras señales.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "accidente",
+   "imagen": {
+    "senal": "S-100"
+   }
+  },
+  {
+   "id": "coche-60",
+   "p": "Ves a una persona atrapada en un coche en llamas. No puedes acercarte sin quemarte. ¿Qué te exige la ley?",
+   "o": [
+    "Intentar sacarla de todos modos",
+    "Nada, porque corres peligro",
+    "Pedir ayuda con urgencia"
+   ],
+   "c": 2,
+   "explica": "No se te exige ponerte en riesgo, pero sí pedir auxilio enseguida. Irte sin avisar se castiga igual que no socorrer.",
+   "ley": [
+    "penal:a195",
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "omision"
+  },
+  {
+   "id": "coche-61",
+   "p": "Un peatón atropellado por otro coche está inconsciente y solo. Puedes ayudar sin riesgo, pero sigues sin avisar. ¿A qué te expones?",
+   "o": [
+    "A un delito castigado con multa",
+    "A una infracción de tráfico leve",
+    "A nada, porque no lo atropellaste tú"
+   ],
+   "c": 0,
+   "explica": "No socorrer a alguien desamparado y en peligro grave es delito para cualquiera que pueda hacerlo. La prisión es para quien además causó el accidente.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "omision"
+  },
+  {
+   "id": "coche-62",
+   "p": "Atropellas a alguien sin culpa tuya. Queda solo y muy grave, y te vas sin ayudar. ¿Qué pena prevé la ley?",
+   "o": [
+    "Multa de tres a doce meses",
+    "Prisión de seis a dieciocho meses",
+    "Ninguna, porque no tuviste la culpa"
+   ],
+   "c": 1,
+   "explica": "Si la víctima lo es por un accidente fortuito tuyo, no socorrerla es prisión de seis a dieciocho meses. La multa es para quien no causó el accidente.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "omision"
+  },
+  {
+   "id": "coche-63",
+   "p": "No socorrer a una víctima en peligro grave es delito. ¿Cuándo es más alta la pena?",
+   "o": [
+    "Si causaste el accidente sin culpa",
+    "Si solo viste el accidente",
+    "Si causaste el accidente por imprudencia"
+   ],
+   "c": 2,
+   "explica": "Con imprudencia la prisión llega a cuatro años. Si lo causaste sin culpa, el máximo son dieciocho meses; si solo lo viste, es multa.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "omision"
+  },
+  {
+   "id": "coche-64",
+   "p": "Tu ITV vence el 30 de junio. La pasas el 10 de junio y sale favorable. ¿Desde qué día cuenta el nuevo plazo?",
+   "o": [
+    "Desde el 30 de junio",
+    "Desde el 10 de junio",
+    "Desde el 1 de julio del año siguiente"
+   ],
+   "c": 0,
+   "explica": "Dentro de los 30 días antes de vencer, el plazo nuevo se suma a la fecha de vencimiento. Si la pasas con más antelación, cuenta desde la inspección.",
+   "ley": [
+    "itv:a6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-65",
+   "p": "La ITV sale negativa por un defecto muy grave. ¿Puedes conducir hasta el lugar que indica esta señal?",
+   "o": [
+    "Sí, pero solo por el camino más corto",
+    "No, el coche tiene que ir en grúa",
+    "Sí, durante un máximo de dos meses"
+   ],
+   "c": 1,
+   "explica": "Con resultado negativo el coche no puede circular, ni siquiera hasta el taller. Ir conduciendo solo se permite con resultado desfavorable.",
+   "ley": [
+    "itv:a1-3",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "itv",
+   "imagen": {
+    "senal": "S-103"
+   }
+  },
+  {
+   "id": "coche-66",
+   "p": "La ITV salió desfavorable. Reparas el fallo, pero vuelves a los tres meses. ¿Qué te revisan?",
+   "o": [
+    "Solo el defecto reparado",
+    "Solo los frenos y las luces",
+    "El coche entero, otra vez"
+   ],
+   "c": 2,
+   "explica": "El plazo es de dos meses. Si te pasas, toca una inspección completa. Dentro del plazo se comprueban los elementos defectuosos.",
+   "ley": [
+    "itv:a1-3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-67",
+   "p": "Vuelves a la ITV con el defecto grave reparado. Al comprobarlo ven otro defecto grave. ¿Cuál es el resultado?",
+   "o": [
+    "Desfavorable, por el defecto nuevo",
+    "Favorable, porque reparaste el primero",
+    "Favorable, con dos meses para repararlo"
+   ],
+   "c": 0,
+   "explica": "Los defectos que aparecen en la segunda inspección también cuentan. El plazo de dos meses sin volver a la ITV es solo para los leves.",
+   "ley": [
+    "itv:a1-3",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-68",
+   "p": "Con tu permiso B conduces tu furgoneta de mercancías de 3.500 kg. Tiene 7 años. ¿Cada cuánto pasa la ITV?",
+   "o": [
+    "Cada 2 años",
+    "Cada año",
+    "Cada 6 meses"
+   ],
+   "c": 1,
+   "explica": "De 6 a 10 años la furgoneta la pasa cada año. Cada 2 años sería un turismo de esa edad, y cada 6 meses una furgoneta de más de 10.",
+   "ley": [
+    "itv:a6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-69",
+   "p": "Un agente te para y ve que tu ITV está caducada. Además de denunciarte, ¿qué plazo te da para pasarla?",
+   "o": [
+    "30 días",
+    "2 meses",
+    "10 días"
+   ],
+   "c": 2,
+   "explica": "Son 10 días. Si no la pasas, Tráfico inicia la baja del coche. Los 2 meses son para reparar defectos tras una inspección.",
+   "ley": [
+    "itv:a6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-70",
+   "p": "En la ITV ven que tus dos neumáticos delanteros son de distinto tamaño. ¿Qué resultado sale?",
+   "o": [
+    "Desfavorable",
+    "Favorable, con un defecto leve",
+    "Favorable, si el dibujo es bueno"
+   ],
+   "c": 0,
+   "explica": "Dos tamaños distintos en el mismo eje son un defecto grave, y uno grave basta para el resultado desfavorable. El dibujo no lo compensa.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "itv"
   }
  ]
 }

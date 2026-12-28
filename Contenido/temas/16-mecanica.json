@@ -1,0 +1,1297 @@
+{
+ "id": "16-mecanica",
+ "titulo": "Mecánica, seguro y ambiente",
+ "icono": "wrench.and.screwdriver",
+ "resumen": "Qué te dice el coche, cómo cuidarlo, qué hacer si pierde agarre y qué cubre el seguro obligatorio.",
+ "apartados": [
+  {
+   "id": "testigos",
+   "titulo": "Los testigos del cuadro",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "El color dice la urgencia: rojo es peligro o daño grave inmediato."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Color",
+      "Qué indica",
+      "Ejemplos"
+     ],
+     "filas": [
+      [
+       "Rojo",
+       "Peligro. Para en un lugar seguro",
+       "Presión de aceite, temperatura, carga de la batería, cinturón"
+      ],
+      [
+       "Amarillo",
+       "Fallo o aviso que hay que atender",
+       "Avería del motor, ABS, presión de neumáticos"
+      ],
+      [
+       "Verde o azul",
+       "Algo está en marcha",
+       "Luces e intermitentes. El azul, las luces largas"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con el testigo rojo de **presión de aceite** o el de **temperatura**, para en un lugar seguro y **apaga el motor**. No sigas hasta el taller y no lo dejes al ralentí."
+    },
+    {
+     "t": "ojo",
+     "v": "El testigo rojo de la batería no habla del nivel de agua: avisa de un fallo en la **carga**."
+    }
+   ]
+  },
+  {
+   "id": "niveles",
+   "titulo": "Aceite, refrigerante y otros niveles",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Líquido",
+      "Cómo se mira"
+     ],
+     "filas": [
+      [
+       "Aceite",
+       "Coche en llano, motor parado y frío. Varilla entre mínimo y máximo"
+      ],
+      [
+       "Refrigerante",
+       "Motor frío. En el vaso de expansión"
+      ],
+      [
+       "Líquido de frenos",
+       "Entre mínimo y máximo"
+      ],
+      [
+       "Lavaparabrisas",
+       "Depósito lleno"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Aceite y refrigerante se miran con el motor frío."
+    },
+    {
+     "t": "texto",
+     "v": "Si baja el **líquido de frenos**, puede haber una fuga o pastillas gastadas. No basta con rellenar: hay que buscar la causa."
+    },
+    {
+     "t": "ojo",
+     "v": "Más aceite no es mejor. El nivel correcto está entre las dos marcas."
+    }
+   ]
+  },
+  {
+   "id": "neumaticos",
+   "titulo": "Neumáticos: presión, desgaste y agua",
+   "ley": [
+    "rgv:anvii"
+   ],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "Mira la **presión** al menos una vez al mes y antes de un viaje largo.",
+      "Hazlo con las ruedas **frías**.",
+      "El valor correcto es el del **fabricante**: manual, puerta del conductor o tapa del depósito.",
+      "Si el coche va cargado, usa la presión indicada para la carga."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Desgaste",
+      "Causa probable"
+     ],
+     "filas": [
+      [
+       "Solo en el centro",
+       "Presión alta"
+      ],
+      [
+       "En los dos bordes",
+       "Presión baja"
+      ],
+      [
+       "En un solo lado",
+       "Ruedas mal alineadas"
+      ],
+      [
+       "En dientes de sierra",
+       "Suspensión o frenos"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El dibujo evacua el agua. En el **aquaplaning** el neumático flota sobre ella y pierde el contacto con el suelo. Influyen la velocidad, el dibujo gastado, la presión incorrecta y la cantidad de agua."
+    },
+    {
+     "t": "clave",
+     "v": "Con aquaplaning: levanta el pie del acelerador, volante firme y recto, sin frenar ni girar hasta que las ruedas vuelvan a agarrar."
+    },
+    {
+     "t": "ojo",
+     "v": "Tener el mínimo legal de 1,6 mm no quita el riesgo: con poco dibujo se flota antes."
+    }
+   ]
+  },
+  {
+   "id": "adherencia",
+   "titulo": "Perder adherencia",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Qué pasa",
+      "Cómo se nota",
+      "Qué haces"
+     ],
+     "filas": [
+      [
+       "Subviraje",
+       "Giras y el coche se va hacia fuera",
+       "Levantas el acelerador con suavidad y no giras más"
+      ],
+      [
+       "Sobreviraje",
+       "Derrapa la parte trasera",
+       "Giras hacia el lado del derrape y levantas el acelerador con suavidad"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En un sobreviraje, **mira a donde quieres ir**. En una curva a la derecha la trasera se va hacia la izquierda, así que el volante va a la izquierda."
+    },
+    {
+     "t": "texto",
+     "v": "**Frenada de emergencia**: freno a fondo y sin aflojar. Con cambio manual, también el embrague."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El **ABS** evita que las ruedas se bloqueen. Puedes frenar y dirigir el coche a la vez.",
+      "El **ESP** corrige la trayectoria frenando ruedas por separado."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "ABS y ESP ayudan, pero no anulan las leyes físicas. Con el suelo deslizante hay que ir más despacio igual."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eficiente",
+   "titulo": "Conducir gastando menos",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "Arranca **sin pisar el acelerador**.",
+      "Usa la primera solo para empezar a moverte, unos 6 metros.",
+      "Lleva la marcha más larga posible, a pocas vueltas.",
+      "Mantén una velocidad uniforme y anticípate.",
+      "Apaga el motor si vas a estar parado más de un minuto."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Motor",
+      "Cuándo subir de marcha"
+     ],
+     "filas": [
+      [
+       "Gasolina",
+       "Entre 2.000 y 2.500 rpm"
+      ],
+      [
+       "Diésel",
+       "Entre 1.500 y 2.000 rpm"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Nunca bajes una pendiente en punto muerto: el motor gasta y pierdes el freno motor."
+    },
+    {
+     "t": "texto",
+     "v": "Con la marcha metida y sin acelerar, por encima de unos 20 km/h el motor no gasta carburante."
+    },
+    {
+     "t": "texto",
+     "v": "**Gastan más**: la baca aunque vaya vacía, las ventanillas bajadas a velocidad alta, el aire acondicionado, la presión baja y el peso de más. Pon el aire a 23 o 24 ºC."
+    }
+   ]
+  },
+  {
+   "id": "zbe",
+   "titulo": "Etiqueta y zonas de bajas emisiones",
+   "ley": [
+    "rgv:ie",
+    "rgv:v2",
+    "zbe:a2",
+    "zbe:a5",
+    "zbe:a1-7",
+    "ltsv:a76",
+    "ltsv:a80"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Cada coche tiene una categoría en el Registro de Vehículos según sus emisiones y su combustible. De más limpio a menos: **0 emisiones, ECO, C, B y A**. La A no tiene distintivo."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**0 emisiones**: eléctricos, de hidrógeno y enchufables con 40 km o más de autonomía.",
+      "**ECO**: enchufables con menos de 40 km, otros híbridos y los de gas. Tienen que cumplir además los criterios del C.",
+      "**C**: gasolina Euro 4, 5 o 6 y diésel Euro 6.",
+      "**B**: gasolina Euro 3 y diésel Euro 4 o 5."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Con la misma norma Euro, gasolina y diésel no llevan siempre lo mismo. Con Euro 5, gasolina es C y diésel es B."
+    },
+    {
+     "t": "texto",
+     "v": "La **zona de bajas emisiones** la delimita y la regula cada entidad local, normalmente el ayuntamiento, en su normativa. Puede limitar tres cosas: **entrar, circular y estacionar**."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-120"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La señal prohíbe la entrada según el distintivo u otros criterios ambientales. El panel o el cartel dice a quién afecta."
+    },
+    {
+     "t": "clave",
+     "v": "No respetar la zona es infracción grave: 200 euros."
+    }
+   ]
+  },
+  {
+   "id": "seguro",
+   "titulo": "Qué cubre el seguro obligatorio",
+   "ley": [
+    "seguro:a1",
+    "seguro:a5",
+    "seguro:a6",
+    "seguro:a10"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "El seguro obligatorio paga los daños que causas a otras personas y a sus bienes."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Daño",
+      "¿Lo cubre?"
+     ],
+     "filas": [
+      [
+       "Lesiones de peatones y otros conductores",
+       "Sí"
+      ],
+      [
+       "Lesiones de tus pasajeros, también si son familia",
+       "Sí"
+      ],
+      [
+       "Lesiones del conductor que causa el accidente",
+       "No"
+      ],
+      [
+       "Tu coche y las cosas que llevas en él",
+       "No"
+      ],
+      [
+       "Bienes tuyos o de parientes hasta el tercer grado",
+       "No"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Lo que queda fuera se puede cubrir con un seguro **voluntario**."
+    },
+    {
+     "t": "texto",
+     "v": "Si conduces **bebido o drogado**, la aseguradora paga a la víctima, pero después puede reclamarte ese dinero. También puede hacerlo si causaste el daño a propósito."
+    }
+   ]
+  },
+  {
+   "id": "sin-seguro",
+   "titulo": "Circular sin seguro",
+   "ley": [
+    "seguro:a2",
+    "seguro:a3",
+    "seguro:a1-2",
+    "seguro:a11",
+    "rgv:iia",
+    "rgv:a2-2",
+    "rgv:ax-2"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El **propietario** tiene que mantener el seguro en vigor aunque el coche esté parado. Se libra si está dado de baja en Tráfico, temporal o definitiva, y no se usa."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Está prohibido circular sin seguro.",
+      "El coche queda en depósito o precintado, a tu costa: **un mes**, **tres** si reincides y **un año** si te saltas el precinto.",
+      "Para recuperarlo hay que demostrar que ya tiene seguro.",
+      "La multa va de **601 a 3.005 euros**."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si el culpable no tiene seguro, a la víctima la indemniza el **Consorcio de Compensación de Seguros**. Luego puede reclamar lo pagado al propietario y al responsable."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 26/07/2025 la ley del seguro define el vehículo a motor por velocidad y peso: el que pasa de 25 km/h, o el que pesa más de 25 kg y pasa de 14 km/h."
+    },
+    {
+     "t": "texto",
+     "v": "Por debajo de esos límites, un patinete es un **vehículo personal ligero**. Tiene su propio seguro obligatorio, creado por la Ley 5/2025, y se inscribe en un registro de Tráfico."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "mecanica-01",
+   "p": "¿De qué color es un testigo que avisa de un peligro o de un daño grave inmediato?",
+   "o": [
+    "Rojo",
+    "Amarillo",
+    "Azul"
+   ],
+   "c": 0,
+   "explica": "El rojo pide parar en un lugar seguro. El amarillo avisa de un fallo que hay que atender, y el azul indica que llevas las luces largas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 1,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-02",
+   "p": "Ves un testigo azul encendido en el cuadro. ¿Qué indica?",
+   "o": [
+    "Que el motor está demasiado frío",
+    "Que llevas puestas las luces largas",
+    "Que el freno de mano está echado"
+   ],
+   "c": 1,
+   "explica": "El azul es el color de las luces de largo alcance. No es un aviso de avería, pero mira si puedes deslumbrar a alguien.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 1,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-03",
+   "p": "Vas por una autovía y se enciende el testigo rojo de la presión de aceite. ¿Qué haces?",
+   "o": [
+    "Seguir despacio hasta el taller más cercano",
+    "Terminar el viaje y rellenar aceite al llegar",
+    "Parar en un lugar seguro y apagar el motor"
+   ],
+   "c": 2,
+   "explica": "Sin presión de aceite el motor puede romperse enseguida. Ir despacio hasta el taller no evita el daño.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 2,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-04",
+   "p": "Se enciende el testigo rojo de temperatura y ya has parado en un lugar seguro. ¿Qué haces con el motor?",
+   "o": [
+    "Dejarlo al ralentí para que se enfríe poco a poco",
+    "Apagarlo",
+    "Acelerarlo en punto muerto para mover el refrigerante"
+   ],
+   "c": 1,
+   "explica": "Con el testigo de temperatura o el de aceite, el motor se apaga. Al ralentí sigue funcionando y el daño puede ir a más.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 3,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-05",
+   "p": "Se encienden tres testigos en tres coches distintos. ¿Cuál es de color amarillo?",
+   "o": [
+    "El de fallo del ABS",
+    "El de carga de la batería",
+    "El de temperatura del refrigerante"
+   ],
+   "c": 0,
+   "explica": "El del ABS es amarillo, como el de avería del motor y el de presión de los neumáticos. Batería y temperatura son rojos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 3,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-06",
+   "p": "Conduces y se enciende el testigo rojo con forma de batería. ¿Qué te avisa?",
+   "o": [
+    "De que has dejado las luces encendidas",
+    "De que la batería está llena del todo",
+    "De un fallo en la carga de la batería"
+   ],
+   "c": 2,
+   "explica": "Indica un problema en la carga. Al ser rojo, no lo dejes para otro día: para en un lugar seguro.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Reglamento n.º 121 de la CEPE",
+    "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-81256"
+   },
+   "dif": 2,
+   "ap": "testigos"
+  },
+  {
+   "id": "mecanica-07",
+   "p": "Sacas la varilla del aceite. ¿Dónde tiene que quedar la marca del aceite?",
+   "o": [
+    "Por encima del máximo",
+    "Entre el mínimo y el máximo",
+    "Justo por debajo del mínimo"
+   ],
+   "c": 1,
+   "explica": "El nivel correcto está entre las dos marcas. Pasarse del máximo tampoco es bueno para el motor.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/multimedia/video/2016/07JULIO/0708-liquidos-coche.shtml"
+   },
+   "dif": 1,
+   "ap": "niveles"
+  },
+  {
+   "id": "mecanica-08",
+   "p": "Vas a comprobar el nivel de aceite. ¿Cómo tiene que estar el coche?",
+   "o": [
+    "En llano, con el motor parado y frío",
+    "En llano, con el motor al ralentí",
+    "En cuesta, con el motor recién apagado"
+   ],
+   "c": 0,
+   "explica": "El aceite se mide en llano, con el motor parado y frío. Un coche en cuesta o en marcha da una medida que no vale.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/multimedia/video/2016/07JULIO/0708-liquidos-coche.shtml"
+   },
+   "dif": 1,
+   "ap": "niveles"
+  },
+  {
+   "id": "mecanica-09",
+   "p": "Llegas de un viaje largo, con el motor muy caliente, y quieres mirar el refrigerante. ¿Qué haces?",
+   "o": [
+    "Abrir el vaso despacio, con un trapo",
+    "Mirarlo enseguida, con el motor en marcha",
+    "Esperar a que se enfríe el motor"
+   ],
+   "c": 2,
+   "explica": "El refrigerante se comprueba con el motor frío, en el vaso de expansión. Usar un trapo no evita el problema: el líquido sigue caliente.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/multimedia/video/2016/07JULIO/0708-liquidos-coche.shtml"
+   },
+   "dif": 2,
+   "ap": "niveles"
+  },
+  {
+   "id": "mecanica-10",
+   "p": "El líquido de frenos ha bajado, pero no ves manchas en el suelo. ¿Qué causa es probable?",
+   "o": [
+    "Las pastillas de freno están gastadas",
+    "El líquido se evapora con el uso normal",
+    "El motor lo consume, como el aceite"
+   ],
+   "c": 0,
+   "explica": "Si el nivel baja, puede haber una fuga o pastillas gastadas. Que no haya manchas no descarta un problema, así que hay que revisarlo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml"
+   },
+   "dif": 3,
+   "ap": "niveles"
+  },
+  {
+   "id": "mecanica-11",
+   "p": "¿Dónde compruebas el nivel del refrigerante?",
+   "o": [
+    "En la varilla del motor",
+    "En el vaso de expansión",
+    "En el depósito del lavaparabrisas"
+   ],
+   "c": 1,
+   "explica": "El vaso de expansión tiene sus marcas de nivel. La varilla del motor sirve para el aceite.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/multimedia/video/2016/07JULIO/0708-liquidos-coche.shtml"
+   },
+   "dif": 1,
+   "ap": "niveles"
+  },
+  {
+   "id": "mecanica-12",
+   "p": "Un neumático está gastado solo por el centro y los bordes conservan el dibujo. ¿Cuál es la causa más probable?",
+   "o": [
+    "Ha rodado con poca presión",
+    "Las ruedas están mal alineadas",
+    "Ha rodado con demasiada presión"
+   ],
+   "c": 2,
+   "explica": "Con presión alta el neumático se apoya más en el centro. La presión baja gasta los dos bordes.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/tecnologia-seguridad/2019/0910-Neumaticos.shtml"
+   },
+   "dif": 2,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-13",
+   "p": "Tus neumáticos están gastados por los dos bordes, pero el centro tiene dibujo. ¿Qué corriges?",
+   "o": [
+    "La presión, porque es demasiado baja",
+    "La presión, porque es demasiado alta",
+    "La alineación, porque está desviada"
+   ],
+   "c": 0,
+   "explica": "Con poca presión el peso cae sobre los bordes. La mala alineación gasta un solo lado, no los dos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/tecnologia-seguridad/2019/0910-Neumaticos.shtml"
+   },
+   "dif": 3,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-14",
+   "p": "Un neumático delantero está mucho más gastado por un lado que por el otro. ¿Qué pides en el taller?",
+   "o": [
+    "Que bajen la presión de esa rueda",
+    "Que revisen la alineación de las ruedas",
+    "Que cambien el líquido de frenos"
+   ],
+   "c": 1,
+   "explica": "El desgaste en un solo lado apunta a ruedas mal alineadas. La presión incorrecta gasta el centro o los dos bordes.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/tecnologia-seguridad/2019/0910-Neumaticos.shtml"
+   },
+   "dif": 2,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-15",
+   "p": "Llevas dos horas de autovía y quieres comprobar la presión de los neumáticos. ¿Qué haces?",
+   "o": [
+    "Medirla ya, porque caliente es más exacta",
+    "Medirla ya y quitar aire si ha subido",
+    "Esperar a que se enfríen para medirla"
+   ],
+   "c": 2,
+   "explica": "La presión se mide y se ajusta con las ruedas frías. Tras dos horas de autovía están calientes y la medida no te sirve.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/tecnologia-seguridad/2019/0910-Neumaticos.shtml"
+   },
+   "dif": 2,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-16",
+   "p": "¿Cada cuánto conviene revisar la presión de los neumáticos, como mínimo?",
+   "o": [
+    "Una vez al año",
+    "Una vez al mes",
+    "Una vez en cada ITV"
+   ],
+   "c": 1,
+   "explica": "Una vez al mes y antes de un viaje largo. Esperar a la ITV es demasiado tiempo: puede tardar años.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/tecnologia-seguridad/2019/0910-Neumaticos.shtml"
+   },
+   "dif": 1,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-17",
+   "p": "Salís cinco personas de vacaciones, con el maletero lleno. ¿Qué presión pones en los neumáticos?",
+   "o": [
+    "La que da el fabricante para el coche cargado",
+    "La misma que cuando vas solo",
+    "Algo menos, para que amortigüen mejor"
+   ],
+   "c": 0,
+   "explica": "Con más peso la presión se ajusta al valor del fabricante para esa carga. Quitar aire calienta el neumático y gasta los bordes.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/motor/noticias/2017/0727Desgaste-neumaticos.shtml"
+   },
+   "dif": 2,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-18",
+   "p": "Pasas sobre mucha agua y notas que el volante no responde, como si el coche flotara. ¿Qué haces?",
+   "o": [
+    "Frenar a fondo, porque el ABS lo controla",
+    "Girar hacia el arcén para salir del agua",
+    "Levantar el pie y mantener el volante recto"
+   ],
+   "c": 2,
+   "explica": "Es aquaplaning: esperas sin frenar ni girar a que las ruedas recuperen el contacto. El ABS no sirve si el neumático no toca el suelo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Consejos de la DGT en Autopista",
+    "url": "https://www.autopista.es/noticias-motor/el-impactante-video-con-el-que-la-dgt-avisa-de-los-peligros-del-aquaplaning_156852_102.html"
+   },
+   "dif": 2,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-19",
+   "p": "Llueve mucho y el dibujo de tus neumáticos está justo por encima del mínimo legal. ¿Qué es cierto?",
+   "o": [
+    "Con el dibujo legal no puedes flotar",
+    "El riesgo de que el coche flote es mayor",
+    "El ESP evita que el coche flote"
+   ],
+   "c": 1,
+   "explica": "El dibujo gastado evacua menos agua, aunque sea legal, así que hay que bajar la velocidad. El ESP no devuelve el contacto con el suelo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Consejos de la DGT en Autopista",
+    "url": "https://www.autopista.es/noticias-motor/el-impactante-video-con-el-que-la-dgt-avisa-de-los-peligros-del-aquaplaning_156852_102.html"
+   },
+   "dif": 3,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "mecanica-20",
+   "p": "Entras rápido en una curva. Giras el volante, pero el coche se va hacia fuera. ¿Qué haces?",
+   "o": [
+    "Levantar el acelerador con suavidad, sin girar más",
+    "Girar más el volante hasta que obedezca",
+    "Acelerar un poco para que las ruedas agarren"
+   ],
+   "c": 0,
+   "explica": "Es un subviraje: las ruedas delanteras no agarran. Girar más es lo que pide el instinto, pero no les devuelve la adherencia.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia"
+  },
+  {
+   "id": "mecanica-21",
+   "p": "¿Qué ocurre en un sobreviraje?",
+   "o": [
+    "El coche gira menos de lo que pides",
+    "Las cuatro ruedas flotan sobre el agua",
+    "Derrapa la parte trasera del coche"
+   ],
+   "c": 2,
+   "explica": "En el sobreviraje se va la trasera. Si el coche gira menos de lo que pides, es un subviraje.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 1,
+   "ap": "adherencia"
+  },
+  {
+   "id": "mecanica-22",
+   "p": "En la curva que anuncia esta señal, la parte trasera derrapa hacia fuera. ¿Hacia dónde giras el volante?",
+   "o": [
+    "Hacia la izquierda",
+    "Hacia la derecha",
+    "A ningún lado, y freno a fondo"
+   ],
+   "c": 0,
+   "explica": "En una curva a la derecha la trasera se va a la izquierda, y el volante se gira hacia el lado del derrape. Girar más a la derecha aumenta el derrape.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia",
+   "imagen": {
+    "senal": "P-13a"
+   }
+  },
+  {
+   "id": "mecanica-23",
+   "p": "Tu coche tiene ABS y ESP, y encuentras esta señal. ¿Cómo entras en ese tramo?",
+   "o": [
+    "A la misma velocidad, porque el ESP corrige",
+    "Más despacio, como con cualquier coche",
+    "A la misma velocidad, sin tocar el freno"
+   ],
+   "c": 1,
+   "explica": "El pavimento puede deslizar. ABS y ESP ayudan, pero no crean adherencia ni anulan las leyes físicas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "adherencia",
+   "imagen": {
+    "senal": "P-19"
+   }
+  },
+  {
+   "id": "mecanica-24",
+   "p": "El coche empieza a irse en una curva y notas que frena sola una de las ruedas. ¿Qué sistema actúa?",
+   "o": [
+    "El ABS",
+    "El control de crucero",
+    "El ESP"
+   ],
+   "c": 2,
+   "explica": "El ESP corrige la trayectoria frenando ruedas por separado. El ABS solo evita que se bloqueen cuando frenas tú.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "adherencia"
+  },
+  {
+   "id": "mecanica-25",
+   "p": "Frenas a fondo con ABS y no vas a parar a tiempo. A tu derecha hay un hueco libre. ¿Qué haces?",
+   "o": [
+    "Soltar el freno y entonces girar",
+    "Seguir frenando recto, sin girar",
+    "Seguir frenando y girar hacia el hueco"
+   ],
+   "c": 2,
+   "explica": "El ABS evita el bloqueo, así que puedes dirigir el coche con el freno pisado. Soltarlo alarga la frenada.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 3,
+   "ap": "adherencia"
+  },
+  {
+   "id": "mecanica-26",
+   "p": "Tu coche tiene cambio manual. ¿Qué pedales pisas en una frenada de emergencia?",
+   "o": [
+    "Solo el freno, a pequeños toques",
+    "Freno y embrague, a fondo",
+    "Primero el embrague y luego el freno, suave"
+   ],
+   "c": 1,
+   "explica": "Freno a fondo y sin aflojar, con el embrague pisado. Frenar a toques reduce la fuerza cuando más la necesitas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, reaccionar ante una emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "adherencia"
+  },
+  {
+   "id": "mecanica-27",
+   "p": "Vas a arrancar un coche de gasolina. ¿Qué haces con el acelerador?",
+   "o": [
+    "Lo piso a fondo un momento",
+    "No lo piso",
+    "Lo piso varias veces antes de arrancar"
+   ],
+   "c": 1,
+   "explica": "Se arranca sin acelerar. Pisar el acelerador solo gasta más carburante.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 1,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-28",
+   "p": "Conduces un diésel con cambio manual y quieres gastar menos. ¿A qué revoluciones subes de marcha?",
+   "o": [
+    "Entre 1.500 y 2.000 rpm",
+    "Entre 2.000 y 2.500 rpm",
+    "Entre 2.500 y 3.000 rpm"
+   ],
+   "c": 0,
+   "explica": "En un diésel se cambia antes que en un gasolina, a menos vueltas. Entre 2.000 y 2.500 rpm es lo indicado para gasolina.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 3,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-29",
+   "p": "Vas a bajar el tramo que anuncia esta señal. ¿Ahorras si pones punto muerto?",
+   "o": [
+    "Sí, porque el motor no gasta nada",
+    "Sí, si los frenos están en buen estado",
+    "No: el motor gasta y pierdes su retención"
+   ],
+   "c": 2,
+   "explica": "En punto muerto el motor necesita carburante para no pararse. Con la marcha metida y sin acelerar no gasta y además retiene el coche.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 2,
+   "ap": "eficiente",
+   "imagen": {
+    "senal": "P-16a"
+   }
+  },
+  {
+   "id": "mecanica-30",
+   "p": "Esperas a un amigo, bien aparcado, y tardará unos cinco minutos. ¿Qué haces con el motor?",
+   "o": [
+    "Apagarlo",
+    "Dejarlo al ralentí, porque arrancar gasta más",
+    "Dejarlo en marcha y acelerar de vez en cuando"
+   ],
+   "c": 0,
+   "explica": "En paradas de más de un minuto compensa apagarlo. Al ralentí gasta y contamina sin moverte.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 1,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-31",
+   "p": "¿Cuál de estas cosas hace que el coche gaste más?",
+   "o": [
+    "Mantener una velocidad uniforme",
+    "Llevar la baca puesta, aunque vaya vacía",
+    "Llevar la marcha más larga posible"
+   ],
+   "c": 1,
+   "explica": "La baca frena el aire aunque no lleve nada. La velocidad uniforme y las marchas largas reducen el consumo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 1,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-32",
+   "p": "Hace calor y pones el aire acondicionado. ¿Qué temperatura eliges para no gastar de más?",
+   "o": [
+    "20 o 21 grados",
+    "17 o 18 grados",
+    "23 o 24 grados"
+   ],
+   "c": 2,
+   "explica": "El aire acondicionado aumenta el consumo. Lo recomendado es ponerlo a 23 o 24 grados; con menos, gastas más.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 2,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-33",
+   "p": "¿Quién decide las normas de la zona de bajas emisiones de tu ciudad?",
+   "o": [
+    "La entidad local, en su normativa",
+    "La DGT, con una lista para toda España",
+    "La estación de ITV, al revisar el coche"
+   ],
+   "c": 0,
+   "explica": "Las entidades locales delimitan y regulan sus zonas. Por eso un coche puede entrar en una ciudad y en otra no.",
+   "ley": [
+    "zbe:a2"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-34",
+   "p": "El panel de esta señal excluye a tu coche, pero entras igual. ¿Qué infracción cometes?",
+   "o": [
+    "Leve, con multa de hasta 100 euros",
+    "Muy grave, con multa de 500 euros",
+    "Grave, con multa de 200 euros"
+   ],
+   "c": 2,
+   "explica": "No respetar las restricciones de una zona de bajas emisiones es infracción grave. Las cifras de 100 y 500 euros son de las leves y las muy graves.",
+   "ley": [
+    "zbe:a1-7",
+    "ltsv:a76",
+    "ltsv:a80"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe",
+   "imagen": {
+    "senal": "R-120"
+   }
+  },
+  {
+   "id": "mecanica-35",
+   "p": "Tu turismo es un híbrido no enchufable de gasolina, Euro 6. ¿Qué distintivo le corresponde?",
+   "o": [
+    "C",
+    "ECO",
+    "0 emisiones"
+   ],
+   "c": 1,
+   "explica": "Los híbridos no enchufables que cumplen los criterios del C llevan el ECO. Para el 0 emisiones un híbrido tiene que ser enchufable y llegar a 40 km.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-36",
+   "p": "Tu híbrido enchufable, gasolina Euro 6, tiene 45 km de autonomía eléctrica (ciclo NEDC). ¿Qué distintivo le corresponde?",
+   "o": [
+    "0 emisiones",
+    "ECO",
+    "C"
+   ],
+   "c": 0,
+   "explica": "Desde 40 km de autonomía, el enchufable es 0 emisiones, aunque tenga motor de gasolina. Por debajo de 40 km sería ECO.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-37",
+   "p": "Tu turismo es diésel, Euro 5 y sin sistema híbrido. ¿Qué distintivo le corresponde?",
+   "o": [
+    "C",
+    "B",
+    "Ninguno"
+   ],
+   "c": 1,
+   "explica": "Los diésel Euro 4 y 5 llevan el B. Con Euro 5 solo tendría el C si fuera de gasolina; en diésel hace falta Euro 6.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-38",
+   "p": "Un turismo funciona con gas (GLP), pero no cumple los criterios del distintivo C. ¿Le corresponde el ECO?",
+   "o": [
+    "Sí, porque todos los de gas son ECO",
+    "Sí, pero solo si también es híbrido",
+    "No, porque el ECO exige cumplir los del C"
+   ],
+   "c": 2,
+   "explica": "Usar gas no basta: el coche debe cumplir además los criterios del C. No hace falta que sea híbrido.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-39",
+   "p": "Tu distintivo es el C. El panel de esta señal solo permite el paso a los 0 emisiones y ECO. ¿Puedes entrar?",
+   "o": [
+    "No, tu categoría queda fuera",
+    "Sí, porque llevas un distintivo",
+    "Sí, si no aparcas dentro"
+   ],
+   "c": 0,
+   "explica": "El panel concreta a quién afecta la prohibición. Tener distintivo no da paso libre: cuenta cuál es.",
+   "ley": [
+    "rgc:A5",
+    "zbe:a5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "zbe",
+   "imagen": {
+    "senal": "R-120"
+   }
+  },
+  {
+   "id": "mecanica-40",
+   "p": "¿Qué puede restringir una zona de bajas emisiones a los coches más contaminantes?",
+   "o": [
+    "Solo entrar, pero no estacionar",
+    "Solo circular en horas punta",
+    "Entrar, circular y estacionar"
+   ],
+   "c": 2,
+   "explica": "La norma permite limitar las tres cosas. Si ya estás dentro, el estacionamiento también puede estar restringido.",
+   "ley": [
+    "zbe:a5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-41",
+   "p": "¿Qué cubre el seguro obligatorio del coche?",
+   "o": [
+    "Los daños que causas a otras personas",
+    "La reparación de tu propio coche",
+    "El robo de lo que llevas dentro"
+   ],
+   "c": 0,
+   "explica": "Cubre tu responsabilidad ante los demás. Tu coche y las cosas que transportas quedan fuera, salvo que contrates un seguro voluntario.",
+   "ley": [
+    "seguro:a1",
+    "seguro:a5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-42",
+   "p": "Causas un accidente y te rompes un brazo. Solo tienes el seguro obligatorio. ¿Cubre tus lesiones?",
+   "o": [
+    "Sí, cubre a todos los heridos",
+    "No, las del conductor causante quedan fuera",
+    "Sí, si llevabas el cinturón"
+   ],
+   "c": 1,
+   "explica": "El seguro obligatorio no cubre las lesiones del conductor que causa el accidente. Las de los demás heridos sí.",
+   "ley": [
+    "seguro:a5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-43",
+   "p": "Causas un accidente con tu coche. Tu hermana, que iba de pasajera, está herida. ¿Qué cubre el seguro obligatorio?",
+   "o": [
+    "Los daños de tu coche, pero no sus lesiones",
+    "Nada, porque es familiar tuya",
+    "Sus lesiones, pero no los daños de tu coche"
+   ],
+   "c": 2,
+   "explica": "Los pasajeros están cubiertos aunque sean familia. El parentesco solo excluye los daños en los bienes, y tu coche nunca entra.",
+   "ley": [
+    "seguro:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-44",
+   "p": "Conduces bebido y atropellas a un peatón. ¿Qué hace tu seguro obligatorio?",
+   "o": [
+    "No paga nada, porque ibas bebido",
+    "Paga al peatón y puede reclamarte lo pagado",
+    "Paga al peatón y no puede reclamarte nada"
+   ],
+   "c": 1,
+   "explica": "La aseguradora no puede usar tu alcoholemia contra la víctima, así que paga. Después puede reclamarte a ti todo lo pagado.",
+   "ley": [
+    "seguro:a10",
+    "seguro:a6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-45",
+   "p": "Aparcas tu coche y rompes la puerta del coche de tu madre. ¿Lo paga tu seguro obligatorio?",
+   "o": [
+    "No, excluye los bienes de parientes cercanos",
+    "Sí, porque es el coche de otra persona",
+    "Sí, pero solo la mitad del arreglo"
+   ],
+   "c": 0,
+   "explica": "Quedan fuera los bienes de parientes hasta el tercer grado del conductor o del propietario. Si tu madre resultara herida, sus lesiones sí se cubrirían.",
+   "ley": [
+    "seguro:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-46",
+   "p": "No usas tu coche y lo guardas en un garaje. Sigue de alta en Tráfico. ¿Necesita seguro obligatorio?",
+   "o": [
+    "No, si está en un garaje privado",
+    "No, si lleva parado más de un mes",
+    "Sí, aunque no circule"
+   ],
+   "c": 2,
+   "explica": "La obligación es del propietario mientras el coche siga de alta. Para librarse hay que darlo de baja en Tráfico, temporal o definitiva, y no usarlo.",
+   "ley": [
+    "seguro:a2"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-47",
+   "p": "Te paran por primera vez conduciendo tu coche sin seguro. ¿Por cuánto tiempo se acuerda su depósito o precinto?",
+   "o": [
+    "Tres meses",
+    "Un mes",
+    "Un año"
+   ],
+   "c": 1,
+   "explica": "La primera vez es un mes. Tres meses es para quien reincide, y un año para quien se salta el depósito o el precinto.",
+   "ley": [
+    "seguro:a3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-48",
+   "p": "¿Qué multa prevé la ley por no tener el seguro obligatorio del coche?",
+   "o": [
+    "200 euros, como una infracción grave",
+    "500 euros, como una infracción muy grave",
+    "De 601 a 3.005 euros"
+   ],
+   "c": 2,
+   "explica": "Esta falta tiene su propia escala en la ley del seguro. Los 200 y 500 euros son de las infracciones de tráfico graves y muy graves.",
+   "ley": [
+    "seguro:a3"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-49",
+   "p": "Tu patinete eléctrico pesa 28 kg y alcanza 20 km/h. ¿Es un vehículo a motor para la ley del seguro?",
+   "o": [
+    "Sí, por su peso y su velocidad",
+    "No, porque no pasa de 25 km/h",
+    "No, porque no tiene matrícula"
+   ],
+   "c": 0,
+   "explica": "Cuenta como vehículo a motor si pesa más de 25 kg y pasa de 14 km/h. El límite de 25 km/h sirve para los que pesan menos.",
+   "ley": [
+    "seguro:a1-2",
+    "seguro:a2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-50",
+   "p": "Un coche sin seguro choca contigo por su culpa y te hiere. ¿Quién te indemniza?",
+   "o": [
+    "Nadie, si el culpable no puede pagar",
+    "El Consorcio de Compensación de Seguros",
+    "Tráfico, con el dinero de las multas"
+   ],
+   "c": 1,
+   "explica": "El Consorcio responde cuando el culpable no tiene seguro. Después puede reclamar lo pagado al propietario y al responsable.",
+   "ley": [
+    "seguro:a11"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sin-seguro"
+  }
+ ]
+}
