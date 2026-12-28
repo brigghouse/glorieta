@@ -766,12 +766,12 @@
    "id": "conductor-80",
    "p": "Tomas un antihistamínico sin receta y bebes una cerveza. Das 0,12 mg/l y tu límite es 0,25. ¿Puedes conducir?",
    "o": [
-    "No, si la mezcla altera tu estado",
+    "No, nunca se conduce tras mezclarlos",
     "Sí, porque no superas tu tasa",
     "Sí, porque se vende sin receta"
    ],
    "c": 0,
-   "explica": "Está prohibido conducir bajo el efecto de medicamentos que alteren tu estado, y nunca deben mezclarse con alcohol. La tasa solo mide el alcohol, no lo que hace la mezcla.",
+   "explica": "La tasa solo mide el alcohol, no lo que hace la mezcla: el antihistamínico da sueño y el alcohol lo multiplica. Está prohibido conducir con medicamentos que alteren tu estado.",
    "ley": [
     "rgc:a27"
    ],

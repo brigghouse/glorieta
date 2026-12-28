@@ -351,51 +351,6 @@
    }
   },
   {
-   "id": "luces-66",
-   "p": "La nieve dificulta la circulación en esta autovía. Vas (A) por el carril central y B circula más despacio. ¿Puedes adelantarlo?",
-   "o": [
-    "Sí, porque puedo usar el carril central",
-    "Sí, pero solo por el carril izquierdo",
-    "No, aunque pueda usar el central"
-   ],
-   "c": 2,
-   "explica": "Con tres carriles puedes ir por el derecho y por el contiguo, pero adelantar está prohibido en toda la calzada. El izquierdo queda libre para quitanieves y emergencias.",
-   "ley": [
-    "rgc:a32"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "tiempo",
-   "imagen": {
-    "escena": {
-     "tipo": "recta",
-     "carriles": [
-      "s",
-      "s",
-      "s"
-     ],
-     "lineas": [
-      "discontinua",
-      "discontinua"
-     ],
-     "arcen": true,
-     "mediana": 0,
-     "vehiculos": [
-      {
-       "id": "A",
-       "carril": 2,
-       "pos": 0.1
-      },
-      {
-       "id": "B",
-       "carril": 3,
-       "pos": 0.6
-      }
-     ]
-    }
-   }
-  },
-  {
    "id": "luces-67",
    "p": "Entras con niebla en un tramo con este cartel. ¿Qué distancia dejas con el coche de delante?",
    "o": [

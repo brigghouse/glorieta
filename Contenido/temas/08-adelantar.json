@@ -2073,12 +2073,12 @@
    "id": "adelantar-56",
    "p": "En ciudad, el coche de delante avisó de que iba a adelantar, pero no sale. ¿Cómo le adviertes que lo adelantas tú?",
    "o": [
-    "Con un toque de claxon",
+    "Con toques de claxon hasta que me vea",
     "Con las luces de emergencia",
     "Con destellos cortos de luces"
    ],
    "c": 2,
-   "explica": "El claxon para avisar de un adelantamiento solo se permite fuera de poblado. En poblado se sustituye por destellos muy cortos, sin deslumbrar.",
+   "explica": "En poblado los avisos con el claxon se limitan a evitar un accidente y se sustituyen por destellos muy cortos, sin deslumbrar.",
    "ley": [
     "rgc:a110",
     "rgc:a109",

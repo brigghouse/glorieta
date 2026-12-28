@@ -197,7 +197,7 @@
   },
   {
    "id": "coche-55",
-   "p": "Eres A y conduces. Tu coche no anda y detrás de la barrera derecha hay un sitio seguro. ¿Por dónde sales?",
+   "p": "Eres A y conduces. Tu coche no anda y fuera de la calzada, a la derecha, hay un sitio seguro. ¿Por dónde sales?",
    "o": [
     "Por tu puerta, cuando no pase nadie",
     "Por tu puerta, con el chaleco puesto",

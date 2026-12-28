@@ -64,7 +64,7 @@ def describe(e):
         f.append(f"Vía vista desde arriba con {s} {'carril' if s == 1 else 'carriles'} en tu sentido" + (f" y {b} en el contrario." if b else "."))
         li = {"continua": "continua", "discontinua": "discontinua", "doble": "doble continua", "mixta-izq": "doble, discontinua en el lado izquierdo", "mixta-der": "doble, discontinua en el lado derecho"}
         for i, l in enumerate(e.get("lineas", [])):
-            f.append(f"Entre los carriles {i + 1} y {i + 2}, línea {li[l]}.")
+            f.append(f"Entre los carriles {i + 1} y {i + 2}, una mediana." if e.get("mediana") == i + 1 else f"Entre los carriles {i + 1} y {i + 2}, línea {li[l]}.")
         for v in sorted(e.get("vehiculos", []), key=lambda v: v["pos"]):
             d = f"{VEH[v.get('v', 'coche')].capitalize()} {v['id']} " + ("por el arcén" if v["carril"] == "arcen" else f"en el carril {v['carril']}")
             if v.get("flecha"):
