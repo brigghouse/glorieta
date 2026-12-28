@@ -1,0 +1,942 @@
+{
+ "id": "09-parar",
+ "titulo": "Parar y estacionar",
+ "icono": "parkingsign",
+ "resumen": "Qué diferencia hay entre parar y estacionar, dónde está prohibido y cómo dejar bien el coche.",
+ "apartados": [
+  {
+   "id": "que-es",
+   "titulo": "Detención, parada y estacionamiento",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Las tres dejan el coche quieto, pero no son lo mismo. Las prohibiciones cambian según cuál sea."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Qué es",
+      "Cuándo"
+     ],
+     "filas": [
+      [
+       "Detención",
+       "Te obliga el tráfico, una emergencia o una norma: un semáforo, un atasco"
+      ],
+      [
+       "Parada",
+       "Menos de 2 minutos y sin que el conductor deje el coche"
+      ],
+      [
+       "Estacionamiento",
+       "Todo lo que no es detención ni parada"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Si pasas de dos minutos o te bajas y dejas el coche, estás estacionando."
+    },
+    {
+     "t": "ojo",
+     "v": "Esperar cinco minutos sentado al volante es estacionar, aunque tengas el motor en marcha."
+    }
+   ]
+  },
+  {
+   "id": "donde",
+   "titulo": "Dónde se coloca el coche",
+   "ley": [
+    "rgc:a90",
+    "rgc:a91",
+    "rgc:a92",
+    "ltsv:a39"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Dónde"
+     ],
+     "filas": [
+      [
+       "Interurbana",
+       "Fuera de la calzada, a la derecha, con libre la parte transitable del arcén"
+      ],
+      [
+       "Urbana de doble sentido",
+       "Junto al borde derecho"
+      ],
+      [
+       "Urbana de sentido único",
+       "Junto al borde derecho o al izquierdo"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El coche queda **paralelo** al borde. Se admite otra posición si las características de la vía u otras circunstancias lo aconsejan, por ejemplo donde está marcado en batería."
+    },
+    {
+     "t": "clave",
+     "v": "Entre tu coche y el borde contrario, o una línea que no se puede atravesar, quedan al menos **3 metros**, y siempre sitio para que pasen los demás."
+    },
+    {
+     "t": "texto",
+     "v": "Aprovechas bien el espacio para que quepan otros y no impides salir a quien está bien aparcado."
+    }
+   ]
+  },
+  {
+   "id": "no-parar",
+   "titulo": "Dónde no puedes ni parar",
+   "ley": [
+    "rgc:a94",
+    "ltsv:a40"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Donde está prohibido parar, también está prohibido estacionar:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Curvas y cambios de rasante con poca visibilidad, y cerca de ellos.",
+      "Túneles y pasos inferiores.",
+      "Pasos a nivel, pasos para peatones y pasos para ciclistas.",
+      "Intersecciones y sus proximidades si dificultas el giro o quitas visibilidad.",
+      "Sobre los raíles del tranvía o tan cerca que estorbes.",
+      "Donde tapes una señal a otros.",
+      "Autopistas y autovías, salvo en las zonas habilitadas.",
+      "Carril bus, carril bici y otros carriles reservados.",
+      "Paradas de transporte público.",
+      "Plazas para personas con discapacidad."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Las luces de emergencia no convierten un sitio prohibido en uno permitido."
+    },
+    {
+     "t": "texto",
+     "v": "El arcén de una autovía no es zona habilitada. Para llamar o descansar sigues hasta un área de servicio o de descanso."
+    }
+   ]
+  },
+  {
+   "id": "no-estacionar",
+   "titulo": "Dónde no puedes estacionar",
+   "ley": [
+    "rgc:a94",
+    "rgc:a91",
+    "ltsv:a40"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Además de los lugares donde no se puede parar, no estacionas en estos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "En **doble fila**.",
+      "Delante de un **vado** señalizado.",
+      "En zonas señalizadas de **carga y descarga**.",
+      "Sobre aceras, paseos y zonas de peatones.",
+      "En zona de tiempo limitado sin el tique o pasado el tiempo."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La zona de carga y descarga se respeta aunque solo vayas a dejar el coche un momento para un recado."
+    },
+    {
+     "t": "ojo",
+     "v": "En los vados y en doble fila no vale quedarse dentro del coche si pasas de dos minutos: ya es estacionar."
+    }
+   ]
+  },
+  {
+   "id": "senales",
+   "titulo": "Señales y líneas amarillas",
+   "ley": [
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "R-307",
+      "R-308",
+      "R-308c",
+      "R-308d",
+      "R-308e",
+      "R-309",
+      "S-17"
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Aspa, dos barras: ni parar ni estacionar. Una barra: no estacionar, pero puedes parar."
+    },
+    {
+     "t": "texto",
+     "v": "Afectan al lado de la calle donde están. Salvo que indiquen otra cosa, empiezan en la señal y terminan en la siguiente intersección."
+    },
+    {
+     "t": "texto",
+     "v": "Las señales por quincenas cambian a las **9 de la mañana**. La primera va del día 1 al 16; la segunda, del 16 al 1."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Línea amarilla",
+      "Qué prohíbe"
+     ],
+     "filas": [
+      [
+       "Continua",
+       "Parar y estacionar"
+      ],
+      [
+       "Discontinua",
+       "Estacionar"
+      ],
+      [
+       "Zigzag",
+       "Estacionar: está reservado para paradas de autobús, carga u otro uso breve"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Una línea amarilla puede tener horario. Entonces lo indica una señal vertical al principio del tramo."
+    },
+    {
+     "t": "texto",
+     "v": "Las plazas marcadas en otro color suelen tener límite de tiempo o usuario. Lee la señal antes de dejar el coche."
+    }
+   ]
+  },
+  {
+   "id": "dejar",
+   "titulo": "Cómo dejar el coche",
+   "ley": [
+    "rgc:a92",
+    "rgc:a91",
+    "rgc:a114",
+    "rgc:a109"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Avisas con el intermitente del lado al que te arrimas. Antes de irte haces esto:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Paras el motor y desconectas el arranque.",
+      "Pones el freno de estacionamiento.",
+      "Dejas una marcha puesta si hay cuesta. En un automático, la posición de estacionamiento.",
+      "Evitas que otra persona pueda usarlo: lo cierras y te llevas la llave."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Cuesta",
+      "Marcha que dejas"
+     ],
+     "filas": [
+      [
+       "Hacia arriba",
+       "Primera"
+      ],
+      [
+       "Hacia abajo",
+       "Marcha atrás"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La marcha empuja en sentido contrario a la caída: cuesta arriba, primera; cuesta abajo, marcha atrás."
+    },
+    {
+     "t": "texto",
+     "v": "Al abrir la puerta compruebas que no viene nadie, sobre todo ciclistas. Como norma general se sale por el lado más cercano al borde de la vía."
+    }
+   ]
+  },
+  {
+   "id": "autocaravanas",
+   "titulo": "Autocaravanas y normas del ayuntamiento",
+   "ley": [
+    "rgc:a92",
+    "rgc:a1-9",
+    "ltsv:a39"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Una autocaravana puede estacionar como otro vehículo si cumple tres condiciones:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "No saca nada fuera de su perímetro: ni toldo, ni mesas, ni escalones.",
+      "Se apoya solo en sus neumáticos. Se admiten calzos o cuñas de seguridad.",
+      "No vierte líquidos del interior."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Aparcada y cerrada, estaciona. Con el toldo fuera, ya no cumple."
+    },
+    {
+     "t": "nuevo",
+     "v": "Estas condiciones están en el artículo 92 del Reglamento desde el 01/10/2026."
+    },
+    {
+     "t": "texto",
+     "v": "En las calles, el ayuntamiento regula el estacionamiento con su ordenanza: horarios, zonas de pago y tarifas. Puede cobrar según el tamaño del vehículo y su clasificación ambiental."
+    }
+   ]
+  },
+  {
+   "id": "retirada",
+   "titulo": "Grúa e inmovilización",
+   "ley": [
+    "ltsv:a104",
+    "ltsv:a105",
+    "ltsv:a76"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Inmovilizar** es impedir que el coche siga circulando. Un agente puede hacerlo, por ejemplo, en estos casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El coche no tiene seguro obligatorio.",
+      "Das positivo en alcohol o drogas, o te niegas a hacer la prueba.",
+      "Tiene deficiencias que son un riesgo especialmente grave.",
+      "Un niño viaja sin su sistema de retención obligatorio."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Retirar** es llevarse el coche con la grúa, por ejemplo en estos casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Es un peligro o perturba gravemente la circulación.",
+      "Ocupa una plaza para personas con discapacidad sin el distintivo.",
+      "Ocupa un carril reservado o una zona de carga y descarga.",
+      "Pasa del **triple** del tiempo que pagaste."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Pagar una hora y estar más de tres permite que se lleven el coche."
+    },
+    {
+     "t": "texto",
+     "v": "Parar o estacionar en carril bus, vía ciclista, curva, túnel, intersección o plaza para personas con discapacidad es infracción **grave**."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "parar-01",
+   "p": "Estás quieto ante un semáforo en rojo. ¿Cómo se llama esa inmovilización?",
+   "o": [
+    "Parada",
+    "Estacionamiento",
+    "Detención"
+   ],
+   "c": 2,
+   "explica": "Es detención porque te obliga una norma de circulación. La parada y el estacionamiento los decides tú.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "que-es"
+  },
+  {
+   "id": "parar-02",
+   "p": "Te arrimas al bordillo para que baje un amigo. ¿Qué condiciones cumple una parada?",
+   "o": [
+    "Menos de dos minutos, sin dejar tú el coche",
+    "Menos de cinco minutos, con el motor en marcha",
+    "Cualquier tiempo, si pones los intermitentes"
+   ],
+   "c": 0,
+   "explica": "Parada es una inmovilización de menos de dos minutos sin que el conductor abandone el vehículo. El motor y los intermitentes no cambian nada.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "que-es"
+  },
+  {
+   "id": "parar-03",
+   "p": "Dejas el coche junto a la acera y entras un minuto en una tienda. ¿Qué has hecho?",
+   "o": [
+    "Parar, porque ha sido solo un minuto",
+    "Una detención, porque era necesario",
+    "Estacionar, porque has dejado el coche"
+   ],
+   "c": 2,
+   "explica": "En una parada el conductor no puede abandonar el vehículo. Si te vas, es estacionamiento aunque tardes un minuto.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "que-es"
+  },
+  {
+   "id": "parar-04",
+   "p": "Esperas a alguien cinco minutos junto al bordillo, sentado al volante y con el motor encendido. ¿Qué es?",
+   "o": [
+    "Una parada",
+    "Un estacionamiento",
+    "Una detención"
+   ],
+   "c": 1,
+   "explica": "La parada dura menos de dos minutos. Pasado ese tiempo es estacionamiento, aunque sigas dentro y con el motor en marcha.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "que-es"
+  },
+  {
+   "id": "parar-05",
+   "p": "Tú eres A, en una carretera convencional, y quieres parar a mirar un mapa. ¿Dónde lo haces?",
+   "o": [
+    "En el arcén, con las luces de emergencia",
+    "Fuera de la calzada, a la derecha, sin tapar el arcén",
+    "En el borde de la calzada, a la derecha"
+   ],
+   "c": 1,
+   "explica": "En vías interurbanas se para fuera de la calzada, a la derecha, dejando libre la parte transitable del arcén. Mirar un mapa no es una emergencia.",
+   "ley": [
+    "rgc:a90"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "donde",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "parar-06",
+   "p": "Tú eres A, en una calle de sentido único sin señales de aparcamiento. ¿En qué lado puedes estacionar?",
+   "o": [
+    "Solo en el derecho",
+    "Solo en el izquierdo",
+    "En el derecho o en el izquierdo"
+   ],
+   "c": 2,
+   "explica": "En las vías urbanas de sentido único se puede usar cualquiera de los dos lados. Con doble sentido, solo el derecho.",
+   "ley": [
+    "rgc:a90"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "donde",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s"
+     ],
+     "lineas": [],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 1,
+       "pos": 0.3
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "parar-07",
+   "p": "Quieres aparcar en una calle con línea continua en el centro. ¿Cuánto espacio debe quedar entre tu coche y la línea?",
+   "o": [
+    "Al menos 3 metros",
+    "Al menos 2 metros",
+    "Al menos 4 metros"
+   ],
+   "c": 0,
+   "explica": "Con menos de 3 metros hasta una línea que no se puede atravesar, obstaculizas gravemente: los demás tendrían que pisarla para pasar.",
+   "ley": [
+    "rgc:a91"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "donde"
+  },
+  {
+   "id": "parar-08",
+   "p": "No hay sitio y dejas el coche en doble fila con las luces de emergencia mientras subes a casa. ¿Está permitido?",
+   "o": [
+    "No, salvo que las luces sigan encendidas",
+    "No, está prohibido",
+    "Sí, si tardas menos de diez minutos"
+   ],
+   "c": 1,
+   "explica": "Al irte del coche estás estacionando, y en doble fila está prohibido. Las luces de emergencia no dan ningún permiso.",
+   "ley": [
+    "rgc:a94",
+    "rgc:a91"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-09",
+   "p": "Un pasajero te pide bajar y el único hueco es el carril bus. ¿Puedes parar ahí un momento?",
+   "o": [
+    "No, tampoco se puede parar",
+    "No puedes estacionar, pero sí parar",
+    "Sí, si no viene ningún autobús"
+   ],
+   "c": 0,
+   "explica": "En los carriles reservados al transporte público está prohibido parar, no solo estacionar. Que no veas un autobús no cambia la norma.",
+   "ley": [
+    "rgc:a94"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-10",
+   "p": "Vas a recoger un paquete. ¿Puedes parar un minuto sobre el carril bici, sin bajarte?",
+   "o": [
+    "Sí, si dejas sitio a los ciclistas",
+    "No, ahí está prohibido parar",
+    "Sí, si no viene ninguna bici"
+   ],
+   "c": 1,
+   "explica": "En los carriles reservados para bicicletas no se puede parar ni un momento. Obligas al ciclista a salir a la calzada.",
+   "ley": [
+    "rgc:a94"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-11",
+   "p": "Esta señal marca un lugar de la calle. ¿Puedes parar encima para que baje un pasajero?",
+   "o": [
+    "No, ni parar ni estacionar",
+    "Sí, si no hay nadie cruzando",
+    "No puedes estacionar, pero sí parar"
+   ],
+   "c": 0,
+   "explica": "Sobre un paso para peatones está prohibido parar y estacionar. Tapas la vista y obligas a cruzar por otro sitio.",
+   "ley": [
+    "rgc:a94"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "no-parar",
+   "imagen": {
+    "senal": "S-13"
+   }
+  },
+  {
+   "id": "parar-12",
+   "p": "Vas por un tramo señalizado así y quieres detenerte un momento a contestar un mensaje. ¿Qué haces?",
+   "o": [
+    "Paras a la derecha con las luces de emergencia",
+    "Paras solo si no llevas a nadie detrás",
+    "Sales del tramo y paras donde esté permitido"
+   ],
+   "c": 2,
+   "explica": "En los túneles está prohibido parar y estacionar. Contestar un mensaje no es una emergencia.",
+   "ley": [
+    "rgc:a94",
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-parar",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "parar-13",
+   "p": "Circulas por una autovía y tienes que llamar por teléfono. ¿Dónde puedes parar?",
+   "o": [
+    "En el arcén, con el intermitente derecho",
+    "En un área de servicio o de descanso",
+    "En el arcén, si la llamada es corta"
+   ],
+   "c": 1,
+   "explica": "En autopistas y autovías solo se para en las zonas habilitadas. El arcén no lo es, dure lo que dure la llamada.",
+   "ley": [
+    "rgc:a94"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-14",
+   "p": "Ves esta señal en tu lado de la calle. ¿Qué puedes hacer?",
+   "o": [
+    "Ni parar ni estacionar",
+    "Parar, pero no estacionar",
+    "Estacionar, pero solo de noche"
+   ],
+   "c": 0,
+   "explica": "El aspa prohíbe parar y estacionar en ese lado. La señal que permite parar tiene una sola barra.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "senales",
+   "imagen": {
+    "senal": "R-307"
+   }
+  },
+  {
+   "id": "parar-15",
+   "p": "Esta señal está en tu lado de la calle. ¿Puedes parar un minuto para que suba alguien, sin bajarte?",
+   "o": [
+    "Sí, porque no prohíbe la parada",
+    "No, prohíbe parar y estacionar",
+    "Sí, pero solo en domingo"
+   ],
+   "c": 0,
+   "explica": "Con una sola barra se prohíbe estacionar, no parar. La parada debe durar menos de dos minutos y sin dejar el coche.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "senales",
+   "imagen": {
+    "senal": "R-308"
+   }
+  },
+  {
+   "id": "parar-16",
+   "p": "Es día 16 y son las ocho de la mañana. ¿Puedes estacionar en el lado de esta señal?",
+   "o": [
+    "Sí, la prohibición terminó a medianoche",
+    "No, la prohibición sigue hasta las nueve",
+    "No, está prohibido durante todo el mes"
+   ],
+   "c": 1,
+   "explica": "La primera quincena va desde las 9 h del día 1 hasta las 9 h del día 16. El cambio no se hace a medianoche.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "senales",
+   "imagen": {
+    "senal": "R-308c"
+   }
+  },
+  {
+   "id": "parar-17",
+   "p": "En el bordillo hay una línea amarilla continua, sin más señales. ¿Qué significa para ti?",
+   "o": [
+    "No puedes parar ni estacionar",
+    "Puedes parar, pero no estacionar",
+    "Puedes estacionar menos de una hora"
+   ],
+   "c": 0,
+   "explica": "La línea amarilla continua prohíbe la parada y el estacionamiento en toda su longitud. La que solo prohíbe estacionar es la discontinua.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": {
+    "nombre": "BOE, catálogo de señales y marcas viales (RD 465/2025)",
+    "url": "https://www.boe.es/boe/dias/2025/06/17/pdfs/BOE-A-2025-12199.pdf"
+   },
+   "dif": 2,
+   "ap": "senales"
+  },
+  {
+   "id": "parar-18",
+   "p": "Junto al bordillo hay una línea amarilla discontinua, sin más señales. ¿Qué está prohibido?",
+   "o": [
+    "Parar y estacionar",
+    "Parar, pero no estacionar",
+    "Estacionar, pero no parar"
+   ],
+   "c": 2,
+   "explica": "La línea amarilla discontinua prohíbe el estacionamiento a lo largo de ella. Si fuera continua, tampoco podrías parar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": {
+    "nombre": "BOE, catálogo de señales y marcas viales (RD 465/2025)",
+    "url": "https://www.boe.es/boe/dias/2025/06/17/pdfs/BOE-A-2025-12199.pdf"
+   },
+   "dif": 2,
+   "ap": "senales"
+  },
+  {
+   "id": "parar-19",
+   "p": "Encuentras un hueco libre con una línea amarilla en zigzag pintada en el suelo. ¿Puedes dejar ahí tu turismo?",
+   "o": [
+    "Sí, el zigzag solo pide precaución",
+    "Sí, si no hay ningún autobús",
+    "No, está reservado para otro uso"
+   ],
+   "c": 2,
+   "explica": "El zigzag marca un lugar donde está prohibido estacionar porque se reserva, por ejemplo, para la parada de autobuses o la carga y descarga.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": {
+    "nombre": "BOE, catálogo de señales y marcas viales (RD 465/2025)",
+    "url": "https://www.boe.es/boe/dias/2025/06/17/pdfs/BOE-A-2025-12199.pdf"
+   },
+   "dif": 3,
+   "ap": "senales"
+  },
+  {
+   "id": "parar-20",
+   "p": "Ves esta señal en la puerta de un garaje. Quieres esperar diez minutos delante, sin salir del coche. ¿Puedes?",
+   "o": [
+    "Sí, porque puedes moverte si sale alguien",
+    "No, porque diez minutos ya es estacionar",
+    "Sí, porque el conductor está dentro"
+   ],
+   "c": 1,
+   "explica": "Delante de un vado está prohibido estacionar. Con más de dos minutos ya no es una parada, aunque sigas al volante.",
+   "ley": [
+    "rgc:a94",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-estacionar",
+   "imagen": {
+    "senal": "R-308e"
+   }
+  },
+  {
+   "id": "parar-21",
+   "p": "No tienes tarjeta de movilidad reducida. ¿Puedes parar un minuto en una plaza reservada para personas con discapacidad?",
+   "o": [
+    "No, tampoco se puede parar",
+    "No puedes estacionar, pero sí parar",
+    "Sí, si hay otra plaza reservada libre"
+   ],
+   "c": 0,
+   "explica": "Las zonas señalizadas para personas con discapacidad están entre los lugares donde se prohíbe parar, no solo estacionar.",
+   "ley": [
+    "rgc:a94",
+    "ltsv:a40"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-22",
+   "p": "Aparcas un coche con cambio manual en una cuesta, con el morro hacia abajo. ¿Qué marcha dejas puesta?",
+   "o": [
+    "La primera",
+    "Punto muerto",
+    "La marcha atrás"
+   ],
+   "c": 2,
+   "explica": "Cuesta abajo se deja la marcha atrás, y cuesta arriba, la primera. Así el motor frena el coche si falla el freno de estacionamiento.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-23",
+   "p": "Vas a alejarte de tu coche aparcado. ¿Qué debes hacer antes?",
+   "o": [
+    "Dejar el motor en marcha si tardas poco",
+    "Dejar puestas las luces de emergencia",
+    "Parar el motor, poner el freno y cerrarlo"
+   ],
+   "c": 2,
+   "explica": "Al dejar el coche paras el motor, accionas el freno de estacionamiento y evitas que alguien lo use sin permiso.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-24",
+   "p": "Tienes la autocaravana aparcada en la calle, bien colocada, y sacas el toldo. ¿Cumples las condiciones para estacionar?",
+   "o": [
+    "Sí, si no pisa la calzada",
+    "No, el toldo sobresale",
+    "No, en la calle no puede estacionar nunca"
+   ],
+   "c": 1,
+   "explica": "Al estacionar, la autocaravana no puede extender elementos que desborden su perímetro. Tampoco puede verter líquidos ni apoyarse en otra cosa que sus ruedas y calzos.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autocaravanas"
+  },
+  {
+   "id": "parar-25",
+   "p": "Vas con tu turismo a hacer un recado de diez minutos. ¿Puedes estacionar en una zona señalizada de carga y descarga?",
+   "o": [
+    "No, ahí está prohibido estacionar",
+    "Sí, porque son solo diez minutos",
+    "No, salvo que dejes puesto el intermitente"
+   ],
+   "c": 0,
+   "explica": "La zona señalizada para carga y descarga está reservada a esa tarea. Estacionar allí para un recado está prohibido y pueden retirarte el coche.",
+   "ley": [
+    "rgc:a94",
+    "ltsv:a105"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-26",
+   "p": "Pagaste una hora en una zona de tiempo limitado. Solo por pasarte del tiempo, ¿cuándo pueden retirarte el coche?",
+   "o": [
+    "Cuando superes la hora en un minuto",
+    "Cuando superes las tres horas",
+    "Cuando superes las dos horas"
+   ],
+   "c": 1,
+   "explica": "La ley permite retirarlo cuando se rebasa el triple del tiempo abonado. Antes de eso ya incumples y te pueden sancionar.",
+   "ley": [
+    "ltsv:a105"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "retirada"
+  },
+  {
+   "id": "parar-27",
+   "p": "¿Por cuál de estos motivos puede un agente inmovilizar tu coche?",
+   "o": [
+    "Por superar el límite en 5 km/h",
+    "Por llevar un intermitente sin poner al girar",
+    "Por no tener seguro obligatorio"
+   ],
+   "c": 2,
+   "explica": "Circular sin seguro obligatorio permite inmovilizar el vehículo. Las otras dos conductas se pueden sancionar, pero la ley no las recoge como causa.",
+   "ley": [
+    "ltsv:a104"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "retirada"
+  },
+  {
+   "id": "parar-28",
+   "p": "Paras un minuto justo en la esquina y los coches no pueden girar bien. ¿Está permitido?",
+   "o": [
+    "No, porque dificultas el giro a los demás",
+    "Sí, porque es una parada corta",
+    "No puedes estacionar, pero sí parar"
+   ],
+   "c": 0,
+   "explica": "En las intersecciones y cerca de ellas no se para si dificultas el giro de otros vehículos. Que dure poco no lo cambia.",
+   "ley": [
+    "rgc:a94",
+    "ltsv:a40"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-29",
+   "p": "Encuentras un hueco sin ninguna prohibición señalizada, pero tu coche taparía una señal de stop. ¿Puedes parar ahí?",
+   "o": [
+    "Sí, porque nada lo prohíbe allí",
+    "Sí, pero solo una parada corta",
+    "No, porque impides ver la señal"
+   ],
+   "c": 2,
+   "explica": "Está prohibido parar donde impidas ver la señalización a los usuarios a quienes afecta. No hace falta que otra señal te lo recuerde.",
+   "ley": [
+    "rgc:a94"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-parar"
+  },
+  {
+   "id": "parar-30",
+   "p": "Has aparcado en línea y vas a bajar por el lado de la calzada. ¿Qué haces antes de abrir la puerta?",
+   "o": [
+    "La abres un poco para que te vean",
+    "Compruebas que no viene nadie, sobre todo ciclistas",
+    "La abres rápido para tardar menos"
+   ],
+   "c": 1,
+   "explica": "No se abre la puerta sin comprobar antes que no hay peligro para otros usuarios. La norma menciona en especial a los ciclistas.",
+   "ley": [
+    "rgc:a114"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "dejar"
+  }
+ ]
+}

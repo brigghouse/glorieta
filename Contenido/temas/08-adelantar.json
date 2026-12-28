@@ -1,0 +1,1190 @@
+{
+ "id": "08-adelantar",
+ "titulo": "Adelantar",
+ "icono": "car.2",
+ "resumen": "Cuándo puedes adelantar, por qué lado, cuánto te separas y qué haces cuando te adelantan a ti.",
+ "apartados": [
+  {
+   "id": "antes",
+   "titulo": "Antes de adelantar",
+   "ley": [
+    "rgc:a84",
+    "rgc:a109",
+    "ltsv:a34"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Adelantar es de las maniobras con más riesgo. Si te falta una de estas comprobaciones, no la empiezas."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Delante:** hay espacio libre suficiente y nadie que venga de frente correrá peligro.",
+      "**El que te precede:** no ha avisado de que va a desplazarse hacia el mismo lado.",
+      "**Detrás:** nadie ha empezado ya a adelantarte a ti.",
+      "**Al volver:** tendrás hueco para regresar a tu carril."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Después avisas con el intermitente, con antelación suficiente."
+    },
+    {
+     "t": "texto",
+     "v": "Si el de delante avisa de que va a adelantar, le respetas el turno. Si pasa un tiempo prudencial y no lo hace, puedes adelantar tú, pero antes se lo adviertes con una señal acústica u óptica."
+    },
+    {
+     "t": "clave",
+     "v": "Con un carril por sentido no adelantas a quien ya está adelantando si para ello tienes que invadir el sentido contrario."
+    },
+    {
+     "t": "texto",
+     "v": "Para adelantar a varios seguidos necesitas la seguridad de poder volver a la derecha si aparece alguien de frente."
+    }
+   ]
+  },
+  {
+   "id": "lado",
+   "titulo": "Por qué lado",
+   "ley": [
+    "rgc:a82",
+    "rgc:a83",
+    "ltsv:a33"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "La norma general es adelantar por la izquierda."
+    },
+    {
+     "t": "texto",
+     "v": "Se adelanta por la derecha, con espacio suficiente y máxima precaución, en estos casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El de delante indica claramente que va a girar a la izquierda o a parar en ese lado.",
+      "A un tranvía que va por el centro, en vías de doble sentido.",
+      "Dentro de poblado, si tu sentido tiene al menos dos carriles marcados y compruebas que no hay peligro."
+     ]
+    },
+    {
+     "t": "escena",
+     "v": {
+      "tipo": "recta",
+      "carriles": [
+       "b",
+       "s",
+       "s"
+      ],
+      "lineas": [
+       "discontinua",
+       "discontinua"
+      ],
+      "arcen": true,
+      "mediana": 0,
+      "vehiculos": [
+       {
+        "id": "A",
+        "carril": 2,
+        "pos": 0.15
+       },
+       {
+        "id": "B",
+        "carril": 2,
+        "pos": 0.55,
+        "flecha": "izq"
+       }
+      ]
+     },
+     "pie": "B avisa de que gira a la izquierda. A tiene libre el carril derecho y pasa por ahí."
+    },
+    {
+     "t": "texto",
+     "v": "Con dos o más carriles en tu sentido puedes seguir en el izquierdo para otro adelantamiento, siempre que no molestes a quien viene detrás más rápido."
+    },
+    {
+     "t": "ojo",
+     "v": "Si el tráfico es tan denso que cada fila avanza a la velocidad del coche de delante, que tu fila vaya más rápida no cuenta como adelantar. Ahí no debes ir cambiando de carril."
+    }
+   ]
+  },
+  {
+   "id": "separacion",
+   "titulo": "Ciclistas y otros usuarios vulnerables",
+   "ley": [
+    "rgc:a85",
+    "ltsv:a35",
+    "ltsv:anii"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Esta regla protege a peatones, animales, carros de tracción animal, ciclomotores, patinetes eléctricos y otros VMP, y ciclistas."
+    },
+    {
+     "t": "clave",
+     "v": "Dejas al menos **1,5 metros** y ocupas parte o todo el carril de al lado."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Cómo adelantas"
+     ],
+     "filas": [
+      [
+       "Un carril por sentido",
+       "Ocupas parte o todo el otro carril"
+      ],
+      [
+       "Más de un carril por sentido",
+       "Cambias por completo de carril"
+      ],
+      [
+       "Fuera de poblado",
+       "Además, 20 km/h menos que el límite"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Ejemplo: en una carretera con límite de 90 km/h, a un ciclista lo adelantas como mucho a 70 km/h. Bajas la velocidad antes de empezar y la mantienes hasta terminar."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, el Reglamento exige los 1,5 metros también dentro de poblado, incluye a los VMP y añade la reducción de 20 km/h fuera de poblado."
+    },
+    {
+     "t": "texto",
+     "v": "Un grupo de ciclistas cuenta como **una sola unidad**: lo adelantas entero o esperas."
+    },
+    {
+     "t": "texto",
+     "v": "Tampoco adelantas si pones en peligro o estorbas a quien viene de frente, aunque sea un ciclista por el arcén."
+    },
+    {
+     "t": "ojo",
+     "v": "Adelantar sin dejar los 1,5 metros o poniendo en peligro a ciclistas quita **6 puntos**."
+    }
+   ]
+  },
+  {
+   "id": "maniobra",
+   "titulo": "Durante la maniobra",
+   "ley": [
+    "rgc:a85",
+    "rgc:a48",
+    "rgc:a51",
+    "ltsv:a35"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Vas claramente más rápido que el otro y dejas una separación lateral segura. Cuanto menos dure la maniobra, mejor."
+    },
+    {
+     "t": "clave",
+     "v": "No puedes superar el límite de la vía para adelantar."
+    },
+    {
+     "t": "texto",
+     "v": "Al terminar vuelves a tu carril lo antes posible, de forma gradual, avisando y sin obligar a nadie a frenar o a desviarse."
+    },
+    {
+     "t": "texto",
+     "v": "Si surge un peligro a mitad de la maniobra, desistes: reduces rápidamente, vuelves a tu carril y avisas a los que te siguen."
+    },
+    {
+     "t": "ojo",
+     "v": "La antigua regla que dejaba pasar el límite en 20 km/h para adelantar ya no existe: está derogada desde marzo de 2022."
+    }
+   ]
+  },
+  {
+   "id": "prohibido",
+   "titulo": "Dónde está prohibido",
+   "ley": [
+    "rgc:a87",
+    "rgc:a32",
+    "ltsv:a37",
+    "ltsv:anii"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "No adelantas en estos lugares:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Curvas y cambios de rasante con poca visibilidad, y donde no veas lo suficiente.",
+      "Detrás de un vehículo que adelanta y no te deja ver.",
+      "Pasos para peatones señalizados, cruces con vías ciclistas, pasos a nivel, y cerca de todos ellos.",
+      "Intersecciones y sus proximidades.",
+      "Túneles y pasos inferiores con un solo carril para tu sentido.",
+      "Autopistas y autovías con la calzada dificultada por la nieve."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En una curva sin visibilidad sí puedes si los sentidos están claramente separados y no invades el contrario. Es el caso de una autovía."
+    },
+    {
+     "t": "texto",
+     "v": "En las **intersecciones** hay cuatro excepciones:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Es una glorieta.",
+      "Toca adelantar por la derecha porque el otro gira a la izquierda.",
+      "Tu calzada tiene prioridad y una señal lo indica.",
+      "Adelantas a un vehículo de dos ruedas."
+     ]
+    },
+    {
+     "t": "nuevo",
+     "v": "Hasta el 30/09/2026 se podía adelantar en un paso para peatones yendo muy despacio. Esa excepción ha desaparecido."
+    },
+    {
+     "t": "texto",
+     "v": "Adelantar con visibilidad reducida o poniendo en peligro a quien viene de frente quita **4 puntos**."
+    }
+   ]
+  },
+  {
+   "id": "senales",
+   "titulo": "Señales y líneas",
+   "ley": [
+    "rgc:A5",
+    "rgc:a147"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "R-305",
+      "R-502",
+      "R-306",
+      "R-503",
+      "R-500"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**R-305:** no invades el sentido contrario para adelantar a un vehículo a motor.",
+      "**R-502:** termina esa prohibición.",
+      "**R-306:** afecta a los camiones de más de 3.500 kg."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La línea central también manda:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Línea",
+      "Qué significa"
+     ],
+     "filas": [
+      [
+       "Continua",
+       "No la atraviesas ni circulas a su izquierda"
+      ],
+      [
+       "Discontinua",
+       "Puedes cruzarla si la maniobra es segura"
+      ],
+      [
+       "Continua y discontinua juntas",
+       "Cuenta la que está en tu lado"
+      ]
+     ]
+    },
+    {
+     "t": "escena",
+     "v": {
+      "tipo": "recta",
+      "carriles": [
+       "b",
+       "s"
+      ],
+      "lineas": [
+       "mixta-der"
+      ],
+      "arcen": true,
+      "mediana": 0,
+      "vehiculos": [
+       {
+        "id": "A",
+        "carril": 2,
+        "pos": 0.2
+       },
+       {
+        "id": "B",
+        "carril": 2,
+        "pos": 0.6
+       }
+      ]
+     },
+     "pie": "La línea discontinua está en el lado de A. A puede cruzarla para adelantar."
+    },
+    {
+     "t": "texto",
+     "v": "La flecha de retorno, pintada en el centro, avisa de que se acerca una línea continua: no empieces a adelantar y, si ya estás en ello, termina cuanto antes."
+    }
+   ]
+  },
+  {
+   "id": "adelantado",
+   "titulo": "Cuando te adelantan a ti",
+   "ley": [
+    "rgc:a86",
+    "ltsv:a36"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Te ciñes a la derecha y no aceleras."
+    },
+    {
+     "t": "texto",
+     "v": "Si vas a girar a la izquierda o a parar en ese lado, te ciñes a la izquierda sin invadir el sentido contrario."
+    },
+    {
+     "t": "texto",
+     "v": "Si una vez empezada la maniobra aparece un peligro, por ejemplo alguien de frente, **reduces** para que el otro pueda terminar."
+    },
+    {
+     "t": "texto",
+     "v": "Si el otro desiste y frena, no estás obligado a reducir cuando eso sea peligroso, pero sí a facilitarle la vuelta a su carril."
+    }
+   ]
+  },
+  {
+   "id": "inmovilizado",
+   "titulo": "Vehículos parados y obstáculos",
+   "ley": [
+    "rgc:a88",
+    "rgc:a89",
+    "ltsv:a38"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Un coche averiado o accidentado ocupa tu carril. También puede ser una grúa, una ambulancia o un vehículo de mantenimiento trabajando."
+    },
+    {
+     "t": "clave",
+     "v": "Lo rebasas dejando al menos 1,5 metros y yendo al menos 20 km/h por debajo del límite."
+    },
+    {
+     "t": "texto",
+     "v": "Puedes ocupar el sentido contrario aunque esté prohibido adelantar, después de comprobar que no hay peligro."
+    },
+    {
+     "t": "nuevo",
+     "v": "Los 1,5 metros y los 20 km/h menos junto a un vehículo inmovilizado están en el artículo 88 desde el 01/10/2026."
+    },
+    {
+     "t": "texto",
+     "v": "Con la misma condición de seguridad, donde está prohibido adelantar puedes pasar a bicicletas, ciclomotores, VMP, peatones, animales y vehículos agrícolas que vayan tan despacio que no haya riesgo."
+    },
+    {
+     "t": "ojo",
+     "v": "Esto no vale para una cola de tráfico. Si los de delante están parados por un atasco, esperas."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "adelantar-01",
+   "p": "Circulas por una carretera y vas a adelantar a un turismo. ¿Por qué lado lo haces, como norma general?",
+   "o": [
+    "Por la derecha",
+    "Por la izquierda",
+    "Por el lado con más espacio"
+   ],
+   "c": 1,
+   "explica": "La norma general en todas las vías es adelantar por la izquierda. La derecha es solo para casos concretos.",
+   "ley": [
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "lado"
+  },
+  {
+   "id": "adelantar-02",
+   "p": "Tú eres A. B señala que va a girar a la izquierda y el carril derecho está libre. ¿Cómo lo adelantas?",
+   "o": [
+    "Por la derecha, con mucha precaución",
+    "Por la izquierda, antes de que gire",
+    "De ninguna forma: solo puedes esperar"
+   ],
+   "c": 0,
+   "explica": "Si el de delante indica claramente que gira a la izquierda y hay espacio, se adelanta por la derecha. Por la izquierda te cruzarías con su giro.",
+   "ley": [
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "lado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.55,
+       "flecha": "izq"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-03",
+   "p": "Calle de dos carriles para tu sentido. Tú eres A y B va más lento. ¿Puedes pasarlo por tu carril?",
+   "o": [
+    "Sí, si compruebas que no hay peligro",
+    "No, por la derecha nunca se adelanta",
+    "Sí, pero solo si B está parado"
+   ],
+   "c": 0,
+   "explica": "Dentro de poblado, con al menos dos carriles marcados en tu sentido, se permite adelantar por la derecha tras comprobar que no hay peligro.",
+   "ley": [
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "lado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.6
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "adelantar-04",
+   "p": "Autovía fuera de poblado, tráfico fluido. Vas por el carril derecho y un coche va más lento por el izquierdo. ¿Lo pasas por la derecha?",
+   "o": [
+    "Sí, porque no cambias de carril",
+    "No, fuera de poblado se adelanta por la izquierda",
+    "No, salvo que toques antes el claxon"
+   ],
+   "c": 1,
+   "explica": "Pasar por la derecha con carriles marcados solo se permite dentro de poblado. Que el otro ocupe mal el carril izquierdo no te autoriza.",
+   "ley": [
+    "rgc:a82"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "lado"
+  },
+  {
+   "id": "adelantar-05",
+   "p": "Autovía saturada: todos los carriles van llenos y despacio. Tu fila avanza algo más rápido que la de la izquierda. ¿Es un adelantamiento?",
+   "o": [
+    "No, porque la velocidad depende del coche de delante",
+    "Sí, y por la derecha está prohibido",
+    "Sí, y debes frenar hasta igualarlos"
+   ],
+   "c": 0,
+   "explica": "Con tráfico tan denso que cada uno va a la velocidad del que lo precede, que una fila avance más no se considera adelantar.",
+   "ley": [
+    "rgc:a83"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "lado"
+  },
+  {
+   "id": "adelantar-06",
+   "p": "Tú eres A y vas a adelantar al ciclista B. ¿Qué separación lateral mínima debes dejar?",
+   "o": [
+    "1 metro",
+    "1,5 metros",
+    "2,5 metros"
+   ],
+   "c": 1,
+   "explica": "La separación mínima con un ciclista es de 1,5 metros. Para dejarla ocupas parte o todo el carril contrario.",
+   "ley": [
+    "rgc:a85",
+    "ltsv:a35"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "separacion",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-07",
+   "p": "Tú eres A y vas a adelantar al ciclista B en esta carretera de dos carriles por sentido. ¿Cómo lo haces?",
+   "o": [
+    "Cambiando por completo al carril izquierdo",
+    "Pisando solo la línea, a 1,5 metros",
+    "Sin salir de tu carril, si vas despacio"
+   ],
+   "c": 0,
+   "explica": "Con más de un carril por sentido, el cambio completo de carril es obligatorio. Ocupar solo una parte vale en vías de un carril por sentido.",
+   "ley": [
+    "rgc:a85",
+    "ltsv:a35"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "separacion",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "doble",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 4,
+       "pos": 0.6,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-08",
+   "p": "Carretera convencional con límite de 90 km/h. ¿A qué velocidad puedes adelantar, como máximo, a un ciclista?",
+   "o": [
+    "A 80 km/h",
+    "A 90 km/h",
+    "A 70 km/h"
+   ],
+   "c": 2,
+   "explica": "Fuera de poblado, al adelantar a un ciclista circulas al menos 20 km/h por debajo del límite de la vía, desde antes de empezar hasta terminar.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "separacion"
+  },
+  {
+   "id": "adelantar-09",
+   "p": "En una calle con un carril por sentido adelantas a un patinete eléctrico. ¿Qué separación lateral dejas?",
+   "o": [
+    "Al menos 1 metro, por ser una calle",
+    "La que quepa sin salir del carril",
+    "Al menos 1,5 metros"
+   ],
+   "c": 2,
+   "explica": "Los 1,5 metros valen también dentro de poblado e incluyen a los vehículos de movilidad personal desde el 01/10/2026.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "separacion"
+  },
+  {
+   "id": "adelantar-10",
+   "p": "Tú eres A y quieres adelantar al tractor B. El ciclista C viene de frente y ya está cerca. ¿Qué haces?",
+   "o": [
+    "Esperas a que pase C",
+    "Adelantas dejando 1,5 metros con B",
+    "Adelantas: C cabe pegado a su derecha"
+   ],
+   "c": 0,
+   "explica": "Está prohibido adelantar poniendo en peligro o estorbando a quien viene de frente. Un ciclista cuenta igual que un coche, aunque vaya por el arcén.",
+   "ley": [
+    "rgc:a85",
+    "ltsv:a35"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "separacion",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.45,
+       "v": "tractor"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.85,
+       "v": "bici"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-11",
+   "p": "Alcanzas a un grupo de ciclistas en una carretera. ¿Cómo los adelantas?",
+   "o": [
+    "De uno en uno, metiéndote entre ellos",
+    "Por tramos, parándote junto al primero",
+    "Como una sola unidad, a todo el grupo"
+   ],
+   "c": 2,
+   "explica": "Un grupo de ciclistas se considera una única unidad móvil. Si no tienes sitio para pasarlos a todos, esperas detrás.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "separacion"
+  },
+  {
+   "id": "adelantar-12",
+   "p": "Autovía. Tú eres A y quieres adelantar a B, pero C ya llega más rápido por la izquierda. ¿Qué haces?",
+   "o": [
+    "Sales ya, con el intermitente puesto",
+    "Dejas pasar a C y luego adelantas",
+    "Aceleras y te metes delante de C"
+   ],
+   "c": 1,
+   "explica": "Antes de adelantar compruebas que nadie te esté adelantando a ti y respetas a quien va por el carril que quieres ocupar. El intermitente solo avisa.",
+   "ley": [
+    "rgc:a84",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "antes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.4
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.8,
+       "v": "camion"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-13",
+   "p": "El coche de delante puso el intermitente para adelantar a un camión, pero lleva un rato sin salir. Quieres adelantar tú. ¿Qué haces?",
+   "o": [
+    "Le avisas con el claxon o las luces y adelantas",
+    "Adelantas directamente, sin avisar",
+    "Lo pasas por la derecha"
+   ],
+   "c": 0,
+   "explica": "Primero le respetas el turno. Si pasado un tiempo prudencial no adelanta, puedes hacerlo tú, advirtiéndole antes con señal acústica u óptica.",
+   "ley": [
+    "rgc:a84"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "antes"
+  },
+  {
+   "id": "adelantar-14",
+   "p": "Carretera con un carril por sentido. Delante, una moto está adelantando a un camión. ¿Puedes adelantar a la moto a la vez?",
+   "o": [
+    "Sí, si no viene nadie de frente",
+    "No, salvo que la moto te haga una señal",
+    "No, está prohibido en todo caso"
+   ],
+   "c": 2,
+   "explica": "No se adelanta a quien ya está adelantando si tienes que invadir el sentido contrario. Aunque no venga nadie, la prohibición se mantiene.",
+   "ley": [
+    "rgc:a84"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "antes"
+  },
+  {
+   "id": "adelantar-15",
+   "p": "Carretera convencional con límite de 90 km/h. Adelantas a un turismo que va a 80. ¿Qué velocidad máxima puedes alcanzar?",
+   "o": [
+    "90 km/h",
+    "100 km/h",
+    "110 km/h"
+   ],
+   "c": 0,
+   "explica": "El límite de la vía vale también mientras adelantas. El margen extra de 20 km/h que existía está derogado.",
+   "ley": [
+    "rgc:a48",
+    "rgc:a51"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "maniobra"
+  },
+  {
+   "id": "adelantar-16",
+   "p": "Has empezado a adelantar y ves que no te da tiempo a terminar con seguridad. ¿Qué haces?",
+   "o": [
+    "Aceleras por encima del límite",
+    "Reduces rápido y vuelves a tu carril",
+    "Sigues y haces luces al que viene"
+   ],
+   "c": 1,
+   "explica": "Si la maniobra se complica, desistes: reduces rápidamente, vuelves a tu carril y avisas a los que te siguen. Seguir adelante aumenta el riesgo.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "maniobra"
+  },
+  {
+   "id": "adelantar-17",
+   "p": "Acabas de adelantar a un coche. ¿Cómo vuelves a tu carril?",
+   "o": [
+    "De golpe, para dejar libre el otro carril",
+    "Pronto, poco a poco y sin hacerle frenar",
+    "Cuando él te haga luces"
+   ],
+   "c": 1,
+   "explica": "Vuelves tan pronto como puedas, de forma gradual, avisando y sin obligar a nadie a cambiar de velocidad o trayectoria.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "maniobra"
+  },
+  {
+   "id": "adelantar-18",
+   "p": "Autovía de dos carriles por sentido con mediana. Entras en una curva de poca visibilidad con un camión lento delante. ¿Puedes adelantarlo?",
+   "o": [
+    "Sí, porque no invades el sentido contrario",
+    "No, en curvas así está siempre prohibido",
+    "Solo si el camión te hace una señal"
+   ],
+   "c": 0,
+   "explica": "La prohibición tiene una excepción: sentidos claramente separados y maniobra sin invadir el contrario. Aun así, debes comprobar que tu carril está libre.",
+   "ley": [
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-19",
+   "p": "Vas detrás de un camión que está adelantando y no te deja ver la carretera. ¿Puedes adelantar detrás de él?",
+   "o": [
+    "Sí, porque él te abre paso",
+    "No, salvo que toques antes el claxon",
+    "No, porque te tapa la visibilidad"
+   ],
+   "c": 2,
+   "explica": "Está prohibido adelantar detrás de un vehículo que hace la misma maniobra si su tamaño te impide ver la vía por delante.",
+   "ley": [
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-20",
+   "p": "Un coche va muy lento y os acercáis a un paso para peatones señalizado. No ves a nadie cruzando. ¿Lo adelantas?",
+   "o": [
+    "Sí, si vas tan lento que puedas parar",
+    "No, ni siquiera yendo despacio",
+    "Sí, porque nadie está cruzando"
+   ],
+   "c": 1,
+   "explica": "Está prohibido adelantar en los pasos para peatones y cerca de ellos. La excepción de ir muy despacio se eliminó el 01/10/2026.",
+   "ley": [
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-21",
+   "p": "Quieres adelantar a un turismo. ¿En cuál de estas intersecciones está permitido?",
+   "o": [
+    "En un cruce sin señales",
+    "En un cruce donde tienes un ceda el paso",
+    "En una glorieta"
+   ],
+   "c": 2,
+   "explica": "En las intersecciones está prohibido adelantar, pero la glorieta es una de las excepciones. También si tu calzada tiene prioridad señalizada.",
+   "ley": [
+    "rgc:a87"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-22",
+   "p": "Entras en un túnel señalizado así, con un solo carril para tu sentido. ¿Puedes adelantar a un coche lento?",
+   "o": [
+    "Sí, si la línea es discontinua",
+    "No, salvo que lleves las luces encendidas",
+    "No, está prohibido"
+   ],
+   "c": 2,
+   "explica": "En túneles con un solo carril para tu sentido no se adelanta. Con más de uno sí, sin invadir el sentido contrario.",
+   "ley": [
+    "rgc:a87",
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "prohibido",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "adelantar-23",
+   "p": "Ves esta señal en una carretera con un carril por sentido. ¿Qué te prohíbe?",
+   "o": [
+    "Circular al lado de otro coche en un atasco",
+    "Invadir el otro sentido para adelantar a un coche",
+    "Adelantar a un ciclista en cualquier caso"
+   ],
+   "c": 1,
+   "explica": "Prohíbe adelantar a vehículos a motor cuando hay que invadir el sentido contrario. Las bicicletas no son vehículos a motor.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "senales",
+   "imagen": {
+    "senal": "R-305"
+   }
+  },
+  {
+   "id": "adelantar-24",
+   "p": "Un coche ha empezado a adelantarte. ¿Qué haces?",
+   "o": [
+    "Aceleras para acabar antes",
+    "Te ciñes a la derecha sin acelerar",
+    "Te acercas al centro para que desista"
+   ],
+   "c": 1,
+   "explica": "Quien es adelantado se ciñe a la derecha y tiene prohibido aumentar la velocidad o dificultar la maniobra.",
+   "ley": [
+    "rgc:a86"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "adelantado"
+  },
+  {
+   "id": "adelantar-25",
+   "p": "Un coche te está adelantando y aparece otro de frente. Hay riesgo de choque. ¿Qué debes hacer tú?",
+   "o": [
+    "Mantener la velocidad: el problema es suyo",
+    "Acelerar para dejarle sitio detrás",
+    "Reducir para que pueda volver a tu carril"
+   ],
+   "c": 2,
+   "explica": "Si surge un peligro cuando ya te están adelantando, estás obligado a disminuir la velocidad. Acelerar está prohibido y alarga la maniobra.",
+   "ley": [
+    "rgc:a86"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "adelantado"
+  },
+  {
+   "id": "adelantar-26",
+   "p": "Tú eres A. B está averiado en tu carril y la línea es continua. ¿Puedes invadir el otro sentido para rebasarlo?",
+   "o": [
+    "No, la línea continua lo impide siempre",
+    "Solo si te lo indica un agente",
+    "Sí, si compruebas que no hay peligro"
+   ],
+   "c": 2,
+   "explica": "Un vehículo inmovilizado por avería se puede rebasar aunque esté prohibido adelantar. Compruebas que no hay peligro, dejas 1,5 metros y reduces.",
+   "ley": [
+    "rgc:a88",
+    "ltsv:a38"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "inmovilizado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-27",
+   "p": "Tú eres A. El tractor B va muy lento y la línea es continua. ¿Puedes adelantarlo?",
+   "o": [
+    "Sí, si por su lentitud lo haces sin riesgo",
+    "No, porque solo se permite con bicicletas",
+    "Sí, siempre, porque es un vehículo lento"
+   ],
+   "c": 0,
+   "explica": "Donde está prohibido adelantar se permite pasar a vehículos agrícolas y otros muy lentos, si no hay riesgo para nadie. No es un permiso automático.",
+   "ley": [
+    "rgc:a88"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "inmovilizado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6,
+       "v": "tractor"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-28",
+   "p": "Nieva y la nieve de la calzada dificulta la circulación en la autovía. ¿Puedes adelantar?",
+   "o": [
+    "Sí, por el carril izquierdo",
+    "No, salvo que lleves cadenas",
+    "No, está prohibido"
+   ],
+   "c": 2,
+   "explica": "Cuando la nieve dificulta la circulación en autopistas y autovías no se adelanta y se va por la derecha. La izquierda queda para emergencias y quitanieves.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibido"
+  },
+  {
+   "id": "adelantar-29",
+   "p": "Tú eres A. Hay visibilidad y no viene nadie. ¿Permiten estas líneas adelantar a B?",
+   "o": [
+    "Sí, la discontinua está en tu lado",
+    "No, porque una de ellas es continua",
+    "Sí, pero sin llegar a cruzarlas"
+   ],
+   "c": 0,
+   "explica": "Cuando hay una línea continua junto a una discontinua, solo cuenta la de tu lado. La continua obliga a los que vienen de frente.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": {
+    "nombre": "BOE, catálogo de señales y marcas viales (RD 465/2025)",
+    "url": "https://www.boe.es/boe/dias/2025/06/17/pdfs/BOE-A-2025-12199.pdf"
+   },
+   "dif": 3,
+   "ap": "senales",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "mixta-der"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adelantar-30",
+   "p": "Adelantas a un ciclista dejando menos de 1,5 metros. ¿Cuántos puntos pierdes si te sancionan?",
+   "o": [
+    "4 puntos",
+    "6 puntos",
+    "3 puntos"
+   ],
+   "c": 1,
+   "explica": "Adelantar a ciclistas sin la separación mínima o poniéndolos en peligro quita 6 puntos. Los 4 son para otros adelantamientos peligrosos.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "separacion"
+  }
+ ]
+}

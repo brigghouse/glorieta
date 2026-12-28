@@ -1,0 +1,179 @@
+import Nucleo
+import SwiftUI
+
+/// El estado de la app: contenido, progreso y test en marcha.
+@MainActor @Observable
+final class Estudio {
+    let contenido: Contenido
+    private(set) var progreso: Progreso
+    private(set) var sesion: Sesion?
+    var falloAlGuardar = false
+    let sinBienvenida: Bool
+
+    @ObservationIgnored private let almacen: Almacen
+    @ObservationIgnored private let porId: [String: Pregunta]
+    @ObservationIgnored let todas: [Pregunta]
+    @ObservationIgnored let senales: [String: Senal]
+    @ObservationIgnored var azar: Azar
+
+    init(contenido: Contenido, almacen: Almacen, semilla: UInt64? = nil, sinBienvenida: Bool = false) {
+        self.contenido = contenido
+        self.almacen = almacen
+        self.sinBienvenida = sinBienvenida
+        progreso = almacen.leerProgreso()
+        todas = contenido.temas.flatMap(\.preguntas)
+        porId = Dictionary(uniqueKeysWithValues: todas.map { ($0.id, $0) })
+        senales = Dictionary(uniqueKeysWithValues: contenido.senales.map { ($0.codigo, $0) })
+        azar = Azar(semilla: semilla ?? .random(in: 1 ... .max))
+        // Un test guardado con una versión anterior del contenido puede nombrar preguntas que ya no están.
+        if let s = almacen.leerSesion(), s.preguntas.allSatisfy({ porId[$0] != nil }) { sesion = s }
+    }
+
+    static func deLaApp() -> Estudio {
+        let url = Bundle.main.url(forResource: "contenido", withExtension: "json", subdirectory: "Contenido")!
+        // Va dentro de la app y las pruebas lo leen entero: si no se puede leer, la app no sirve.
+        let c = try! JSONDecoder().decode(Contenido.self, from: Data(contentsOf: url))
+        let carpeta = URL.applicationSupportDirectory.appending(path: "Glorieta")
+        #if DEBUG
+        let arg = ProcessInfo.processInfo.arguments
+        if arg.contains("-reiniciar") { try? FileManager.default.removeItem(at: carpeta) }
+        let pruebas = arg.contains("-pruebasUI")
+        let e = Estudio(contenido: c, almacen: Almacen(carpeta: carpeta), semilla: pruebas ? 7 : nil, sinBienvenida: pruebas)
+        if arg.contains("-sembrar") { e.sembrar() }
+        #else
+        let e = Estudio(contenido: c, almacen: Almacen(carpeta: carpeta))
+        #endif
+        return e
+    }
+
+    func pregunta(_ id: String) -> Pregunta { porId[id]! }
+    func preguntas(_ ids: [String]) -> [Pregunta] { ids.compactMap { porId[$0] } }
+    func tema(_ id: String) -> Tema? { contenido.temas.first { $0.id == id } }
+
+    var pendientes: [Pregunta] { progreso.pendientes(todas, ahora: .now) }
+
+    // MARK: Test
+
+    func empezar(_ modo: Sesion.Modo, titulo: String, _ preguntas: [Pregunta]) {
+        guard !preguntas.isEmpty else { return }
+        sesion = Sesion(modo: modo, titulo: titulo, preguntas: preguntas, azar: &azar)
+        guardarSesion()
+    }
+
+    func empezarSimulacro() {
+        empezar(.examen, titulo: "Simulacro", Examen.componer(contenido.temas, progreso: progreso, azar: &azar))
+    }
+
+    func empezarPractica(_ titulo: String, de preguntas: [Pregunta], cuantas: Int) {
+        empezar(.practica, titulo: titulo, Examen.practica(preguntas, cuantas: cuantas, progreso: progreso, azar: &azar))
+    }
+
+    func elegir(_ opcion: Int) {
+        guard var s = sesion else { return }
+        let i = s.actual
+        if s.modo == .practica {
+            guard s.elegidas[i] == nil else { return }
+            anotar(s.preguntas[i], acierto: opcion == pregunta(s.preguntas[i]).correcta)
+        }
+        s.elegidas[i] = s.elegidas[i] == opcion ? nil : opcion
+        sesion = s
+        guardarSesion()
+    }
+
+    func ir(a i: Int) {
+        guard let s = sesion, s.preguntas.indices.contains(i) else { return }
+        sesion?.actual = i
+        guardarSesion()
+    }
+
+    func sumar(segundos: Double) { sesion?.gastado += segundos }
+
+    /// Cierra el test. Del simulacro deja constancia; en la práctica ya se anotó cada respuesta.
+    @discardableResult
+    func terminar() -> Simulacro? {
+        guard let s = sesion else { return nil }
+        defer { sesion = nil; guardarSesion() }
+        guard s.modo == .examen else { return nil }
+        var fallos = 0
+        for (id, e) in zip(s.preguntas, s.elegidas) {
+            let bien = e == pregunta(id).correcta
+            fallos += bien ? 0 : 1
+            anotar(id, acierto: bien, guardando: false)
+        }
+        let r = Simulacro(fecha: .now, segundos: min(Int(s.gastado), Examen.segundos), preguntas: s.preguntas, elegidas: s.elegidas.map { $0 ?? -1 }, fallos: fallos)
+        progreso.simulacros.append(r)
+        guardar()
+        return r
+    }
+
+    func abandonar() { sesion = nil; guardarSesion() }
+
+    // MARK: Progreso
+
+    func anotar(_ id: String, acierto: Bool, guardando: Bool = true) {
+        progreso.anotar(id, acierto: acierto, ahora: .now)
+        if guardando { guardar() }
+    }
+
+    func leido(_ tema: Tema, _ apartado: Apartado) -> Bool { progreso.leidos.contains(tema.id + "/" + apartado.id) }
+
+    func marcarLeido(_ tema: Tema, _ apartado: Apartado) {
+        guard progreso.leidos.insert(tema.id + "/" + apartado.id).inserted else { return }
+        progreso.dias.insert(Progreso.dia(.now, .current))
+        guardar()
+    }
+
+    func ponerFecha(_ d: Date?) { progreso.fechaExamen = d; guardar() }
+
+    func borrarTodo() {
+        progreso = Progreso()
+        sesion = nil
+        guardar()
+        guardarSesion()
+    }
+
+    /// Primer tema con apuntes sin leer; si no queda ninguno, el que se domina menos.
+    var siguiente: Tema? {
+        contenido.temas.first { t in t.apartados.contains { !leido(t, $0) } }
+            ?? contenido.temas.min { progreso.dominadas($0.preguntas) < progreso.dominadas($1.preguntas) }
+    }
+
+    private func guardar() { do { try almacen.guardar(progreso) } catch { falloAlGuardar = true } }
+    private func guardarSesion() { do { try almacen.guardar(sesion) } catch { falloAlGuardar = true } }
+
+    #if DEBUG
+    /// Progreso inventado para capturas y pruebas.
+    func sembrar() {
+        guard progreso == Progreso() else { return }
+        for (i, t) in contenido.temas.enumerated() {
+            let hechas = max(0, 30 - i * 3)
+            for a in t.apartados.prefix(max(0, t.apartados.count - i / 2)) where i < 9 { progreso.leidos.insert(t.id + "/" + a.id) }
+            for (j, p) in t.preguntas.prefix(hechas).enumerated() {
+                for d in 0..<3 {
+                    progreso.anotar(p.id, acierto: j % 7 != 3 || d == 1, ahora: .now.addingTimeInterval(Double(d - 5) * 86_400 * 1.4))
+                }
+            }
+        }
+        for (d, f) in [(9, 8), (7, 6), (5, 4), (3, 3), (2, 2), (1, 1)] {
+            let ps = Examen.componer(contenido.temas, progreso: progreso, azar: &azar)
+            let e = ps.enumerated().map { $0.offset < f ? ($0.element.correcta + 1) % 3 : $0.element.correcta }
+            progreso.simulacros.append(Simulacro(fecha: .now.addingTimeInterval(Double(-d) * 86_400), segundos: 1500 - d * 40, preguntas: ps.map(\.id), elegidas: e, fallos: f))
+            progreso.dias.insert(Progreso.dia(.now.addingTimeInterval(Double(-d) * 86_400), .current))
+        }
+        progreso.fechaExamen = Calendar.current.date(byAdding: .day, value: 18, to: .now)
+        guardar()
+    }
+    #endif
+}
+
+struct Azar: RandomNumberGenerator {
+    private var s: UInt64
+    init(semilla: UInt64) { s = semilla }
+    mutating func next() -> UInt64 {
+        s &+= 0x9E37_79B9_7F4A_7C15
+        var z = s
+        z = (z ^ (z >> 30)) &* 0xBF58_476D_1CE4_E5B9
+        z = (z ^ (z >> 27)) &* 0x94D0_49BB_1331_11EB
+        return z ^ (z >> 31)
+    }
+}

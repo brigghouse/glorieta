@@ -1,0 +1,976 @@
+{
+ "id": "04-velocidad",
+ "titulo": "Velocidad y distancias",
+ "icono": "gauge.with.needle",
+ "resumen": "A cuánto puedes ir en cada vía, cuánto tardas en parar y qué distancia dejar.",
+ "apartados": [
+  {
+   "id": "fuera",
+   "titulo": "Límites fuera de poblado",
+   "ley": [
+    "rgc:a48",
+    "rgc:a47"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Si no hay señal, rige el límite genérico. Depende de dos cosas: la **vía** y el **vehículo**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vehículo",
+      "Autopista y autovía",
+      "Convencional"
+     ],
+     "filas": [
+      [
+       "Turismo, moto, pick-up y autocaravana hasta 3.500 kg",
+       "120",
+       "90"
+      ],
+      [
+       "Autobús, derivado de turismo y mixto adaptable",
+       "100",
+       "90"
+      ],
+      [
+       "Camión, furgoneta, automóvil con remolque y autocaravana de más de 3.500 kg",
+       "90",
+       "80"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Con el turismo: 120 en autopista y autovía, 90 en carretera convencional. Con remolque: 90 y 80."
+    },
+    {
+     "t": "ojo",
+     "v": "Una furgoneta no va como un turismo. Aunque la lleves con el permiso B, su límite es 90 en autovía y 80 en convencional."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Vía sin pavimentar**: 30 km/h.",
+      "**Convencional con separación física entre los dos sentidos**: el titular puede fijar hasta 100 km/h para turismos, motos y autocaravanas de hasta 3.500 kg.",
+      "**Transporte escolar, de menores o de mercancías peligrosas**: 10 km/h menos que su límite."
+     ]
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, el autobús con pasajeros de pie o sin cinturones no pasa de 80 km/h en ninguna vía fuera de poblado. Antes ese tope solo valía en convencionales."
+    }
+   ]
+  },
+  {
+   "id": "poblado",
+   "titulo": "Límites en ciudad y travesía",
+   "ley": [
+    "rgc:a50"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En las vías urbanas cuenta el número de **carriles por sentido**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Límite"
+     ],
+     "filas": [
+      [
+       "Plataforma única de calzada y acera",
+       "20 km/h"
+      ],
+      [
+       "Un carril por sentido",
+       "30 km/h"
+      ],
+      [
+       "Dos o más carriles por sentido",
+       "50 km/h"
+      ],
+      [
+       "Travesía",
+       "50 km/h"
+      ],
+      [
+       "Autopista o autovía dentro de poblado",
+       "80 km/h"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Los carriles reservados, como el del autobús, no se cuentan. Dos carriles en tu sentido, uno de ellos bus: el límite es 30."
+    },
+    {
+     "t": "texto",
+     "v": "Una **travesía** es un tramo de carretera que pasa por un poblado."
+    },
+    {
+     "t": "texto",
+     "v": "El ayuntamiento puede bajar estos límites con señales. También puede subir hasta 50 km/h una calle de un carril por sentido, siempre que lo señalice."
+    }
+   ]
+  },
+  {
+   "id": "minimos",
+   "titulo": "Señales y velocidad mínima",
+   "ley": [
+    "rgc:a47",
+    "rgc:a49",
+    "rgc:a52",
+    "rgc:a38"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "La velocidad que marca una **señal** manda sobre el límite genérico, tanto si es más baja como si es más alta."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-301",
+      "R-501",
+      "R-411",
+      "R-506"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "También hay velocidad **mínima**. No puedes ir anormalmente despacio sin causa justificada, aunque no venga nadie detrás."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Mínima"
+     ],
+     "filas": [
+      [
+       "Autopista y autovía",
+       "60 km/h"
+      ],
+      [
+       "Resto de vías",
+       "La mitad del límite genérico de tu vehículo"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Turismo en carretera convencional: el genérico es 90, así que la mínima es 45 km/h."
+    },
+    {
+     "t": "texto",
+     "v": "Se puede ir más lento cuando el tráfico, el vehículo o la vía no permiten otra cosa sin riesgo."
+    },
+    {
+     "t": "texto",
+     "v": "Si no alcanzas la mínima y hay peligro de alcance, enciende las **luces de emergencia**. En autopista o autovía, además, sal por la primera salida."
+    }
+   ]
+  },
+  {
+   "id": "moderar",
+   "titulo": "Cuándo ir más despacio",
+   "ley": [
+    "rgc:a45",
+    "rgc:a46",
+    "rgc:a88"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El límite es un máximo, no un objetivo. Adapta la velocidad a tu estado, al coche, a la carga, a la vía, al tiempo y al tráfico."
+    },
+    {
+     "t": "clave",
+     "v": "Tienes que poder parar siempre dentro de lo que ves y ante cualquier obstáculo."
+    },
+    {
+     "t": "texto",
+     "v": "Modera la velocidad, y para si hace falta, sobre todo en estos casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Peatones en la vía o que puedan entrar en ella, más aún niños y mayores.",
+      "Ciclistas, intersecciones y pasos de peatones sin semáforo ni agente.",
+      "Colegios, mercados y autobuses en parada.",
+      "Animales en la vía o cerca.",
+      "Pasos a nivel, glorietas e intersecciones sin prioridad, estrechamientos.",
+      "Suelo deslizante, niebla densa, lluvia intensa, nieve, humo o deslumbramiento."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En una intersección bien señalizada en la que casi no se ve la vía, no pases de **50 km/h**."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, al rebasar un vehículo inmovilizado por avería, accidente o auxilio que ocupa tu carril, deja al menos 1,5 metros y baja al menos 20 km/h respecto al límite de la vía."
+    }
+   ]
+  },
+  {
+   "id": "detencion",
+   "titulo": "Reacción, frenado y detención",
+   "ley": [
+    "rgc:a45"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Distancia de detención = distancia de reacción + distancia de frenado."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Reacción**: lo que avanzas desde que ves el peligro hasta que pisas el freno. El coche sigue a la misma velocidad.",
+      "**Frenado**: lo que avanzas desde que pisas el freno hasta que el coche se para."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El tiempo de reacción ronda **1 segundo**. A 120 km/h, en ese segundo recorres más de 33 metros."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "A 120 km/h",
+      "Metros"
+     ],
+     "filas": [
+      [
+       "Reacción",
+       "33"
+      ],
+      [
+       "Frenado",
+       "81"
+      ],
+      [
+       "Detención",
+       "114"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "La distancia de frenado depende del cuadrado de la velocidad. Si vas al doble de velocidad, frenas en cuatro veces más metros, no en el doble."
+    },
+    {
+     "t": "texto",
+     "v": "El **cansancio** alarga la reacción. Los neumáticos gastados, los frenos en mal estado y el suelo mojado alargan el frenado."
+    },
+    {
+     "t": "texto",
+     "v": "Cifras de la revista de la DGT. Son orientativas: cambian con el conductor, el coche y el suelo."
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "titulo": "La distancia de seguridad",
+   "ley": [
+    "rgc:a54",
+    "rgc:a95"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Detrás de otro vehículo deja un espacio que te permita **parar sin chocar** si frena de golpe. Depende de la velocidad, la adherencia y los frenos."
+    },
+    {
+     "t": "texto",
+     "v": "Truco de la DGT para medirla: cuando el coche de delante pase por un punto fijo, cuenta. Si llegas antes de **dos segundos**, vas demasiado cerca. Con mal tiempo, tres o más."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-300"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Además, si no vas a adelantar, deja sitio para que otro pueda adelantarte. En ese caso, los vehículos de más de 3.500 kg y los vehículos o conjuntos de más de 10 metros dejan al menos **50 metros**."
+    },
+    {
+     "t": "texto",
+     "v": "Este espacio extra no se exige en poblado, donde está prohibido adelantar, con más de un carril en tu sentido ni con tráfico saturado."
+    },
+    {
+     "t": "clave",
+     "v": "En un túnel, si no vas a adelantar: al menos 100 metros o 4 segundos. Más de 3.500 kg: 150 metros o 6 segundos."
+    }
+   ]
+  },
+  {
+   "id": "frenar",
+   "titulo": "Reducir la velocidad",
+   "ley": [
+    "rgc:a53",
+    "rgc:a109"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Antes de reducir mucho la velocidad:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Comprueba que no pones en riesgo a los que van detrás.",
+      "Avisa con las luces de freno, pisando el pedal varias veces.",
+      "Hazlo sin brusquedad."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La única excepción para frenar de golpe es un peligro inminente."
+    },
+    {
+     "t": "texto",
+     "v": "Si no funcionan las luces, el aviso se hace moviendo el brazo de arriba abajo, con movimientos cortos y rápidos."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "velocidad-01",
+   "p": "¿Cuál es la velocidad máxima genérica de un turismo en una autovía fuera de poblado?",
+   "o": [
+    "110 km/h",
+    "130 km/h",
+    "120 km/h"
+   ],
+   "c": 2,
+   "explica": "Turismos y motos tienen 120 km/h en autopista y autovía. Los 130 km/h existen en otros países, no en España.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-02",
+   "p": "Conduces un turismo por una carretera convencional, sin separación física entre sentidos ni señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "100 km/h",
+    "90 km/h",
+    "80 km/h"
+   ],
+   "c": 1,
+   "explica": "El límite genérico del turismo en convencional es 90. Los 100 solo valen si hay separación física entre sentidos y el titular los fija.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-03",
+   "p": "Conduces una furgoneta por una autopista sin señales de velocidad. ¿Cuál es tu velocidad máxima?",
+   "o": [
+    "100 km/h",
+    "90 km/h",
+    "120 km/h"
+   ],
+   "c": 1,
+   "explica": "Las furgonetas van en el grupo de los camiones: 90 en autopista y autovía. Los 120 son para turismos, motos, pick-up y autocaravanas de hasta 3.500 kg.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-04",
+   "p": "Tu turismo lleva enganchado un remolque ligero. ¿Cuál es la velocidad máxima genérica en una carretera convencional?",
+   "o": [
+    "80 km/h",
+    "90 km/h",
+    "70 km/h"
+   ],
+   "c": 0,
+   "explica": "Un automóvil con remolque tiene 80 en convencional y 90 en autopista y autovía. Al enganchar el remolque pierdes los 90 del turismo.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-05",
+   "p": "Conduces un vehículo derivado de turismo por una autovía sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "100 km/h",
+    "120 km/h",
+    "90 km/h"
+   ],
+   "c": 0,
+   "explica": "Derivados de turismo y mixtos adaptables tienen 100 en autovía. No van a 120 como el turismo ni a 90 como la furgoneta.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-06",
+   "p": "Sales de la carretera y entras en una vía sin pavimentar fuera de poblado. ¿Cuál es la velocidad máxima?",
+   "o": [
+    "50 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "c": 2,
+   "explica": "En las vías sin pavimentar fuera de poblado el máximo es 30 km/h. Los 50 son de travesías y de calles con dos o más carriles por sentido.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-07",
+   "p": "Una carretera convencional tiene los dos sentidos separados físicamente. ¿Hasta qué límite puede señalizarla su titular para los turismos?",
+   "o": [
+    "110 km/h",
+    "120 km/h",
+    "100 km/h"
+   ],
+   "c": 2,
+   "explica": "Con separación física, el titular puede fijar hasta 100 km/h para turismos, motos y autocaravanas de hasta 3.500 kg. Los 120 son de autopista y autovía.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-08",
+   "p": "Circulas en tu turismo (A) por una calle de un carril por sentido, sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "30 km/h",
+    "50 km/h",
+    "20 km/h"
+   ],
+   "c": 0,
+   "explica": "En calles de un solo carril por sentido el límite genérico es 30. Para tener 50 hacen falta dos o más carriles por sentido, o una señal que lo permita.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-09",
+   "p": "Una calle tiene dos carriles en tu sentido, uno reservado al autobús, y ninguna señal de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "50 km/h",
+    "30 km/h",
+    "40 km/h"
+   ],
+   "c": 1,
+   "explica": "Los carriles reservados no se cuentan, así que la calle tiene un solo carril por sentido: 30 km/h. Los 50 exigen dos carriles abiertos a todos.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "velocidad-10",
+   "p": "Entras en una calle donde la calzada y la acera están al mismo nivel, en plataforma única. ¿Cuál es el límite genérico?",
+   "o": [
+    "30 km/h",
+    "20 km/h",
+    "10 km/h"
+   ],
+   "c": 1,
+   "explica": "En las vías con plataforma única de calzada y acera el límite es 20 km/h. Los 30 son para calles con acera separada y un carril por sentido.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado"
+  },
+  {
+   "id": "velocidad-11",
+   "p": "¿Cuál es el límite genérico de velocidad en una travesía?",
+   "o": [
+    "70 km/h",
+    "80 km/h",
+    "50 km/h"
+   ],
+   "c": 2,
+   "explica": "En travesía el límite es 50 km/h para todo tipo de vehículos y puede rebajarse con señales. Los 80 son de autopistas y autovías dentro de poblado.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado"
+  },
+  {
+   "id": "velocidad-12",
+   "p": "Circulas en turismo por una autovía que pasa por dentro de un poblado, sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "120 km/h",
+    "50 km/h",
+    "80 km/h"
+   ],
+   "c": 2,
+   "explica": "Dentro de poblado, autopistas y autovías tienen un límite genérico de 80 km/h. Los 120 solo rigen fuera de poblado, salvo señal que amplíe el límite.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "poblado"
+  },
+  {
+   "id": "velocidad-13",
+   "p": "Circulas (A) por una avenida urbana con dos carriles por sentido, abiertos a todos los vehículos y sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "30 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "c": 1,
+   "explica": "Con dos o más carriles por sentido el límite genérico urbano es 50. Los 30 son para calles de un solo carril por sentido.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "b",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "doble",
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 4,
+       "pos": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-14",
+   "p": "En una avenida con dos carriles por sentido encuentras esta señal. ¿A qué velocidad máxima puedes ir?",
+   "o": [
+    "A 50 km/h, porque es el límite de esa avenida",
+    "A 60 km/h, porque es solo un consejo",
+    "A 40 km/h, porque la señal manda sobre el límite genérico"
+   ],
+   "c": 2,
+   "explica": "Las velocidades fijadas por señales prevalecen sobre las genéricas. Los 50 km/h de la avenida solo valen cuando no hay señal.",
+   "ley": [
+    "rgc:a52",
+    "rgc:a47"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "minimos",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "velocidad-15",
+   "p": "En condiciones normales, ¿cuál es la velocidad mínima en una autopista?",
+   "o": [
+    "45 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "c": 1,
+   "explica": "En autopista y autovía está prohibido ir a menos de 60 km/h sin causa justificada. Los 45 son la mínima del turismo en convencional.",
+   "ley": [
+    "rgc:a49"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "minimos"
+  },
+  {
+   "id": "velocidad-16",
+   "p": "Conduces un turismo por una carretera convencional, con buen tiempo y sin tráfico. ¿Por debajo de qué velocidad no debes circular?",
+   "o": [
+    "45 km/h",
+    "60 km/h",
+    "30 km/h"
+   ],
+   "c": 0,
+   "explica": "Fuera de autopistas y autovías la mínima es la mitad del límite genérico del vehículo: la mitad de 90 es 45. Los 60 solo rigen en autopista y autovía.",
+   "ley": [
+    "rgc:a49",
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "minimos"
+  },
+  {
+   "id": "velocidad-17",
+   "p": "Una avería te impide pasar de 40 km/h en una autovía y pueden alcanzarte por detrás. ¿Qué haces?",
+   "o": [
+    "Enciendo las luces de emergencia y salgo por la primera salida",
+    "Enciendo las luces largas y sigo hasta mi destino",
+    "Sigo sin luces especiales, porque la avería me autoriza"
+   ],
+   "c": 0,
+   "explica": "Al no llegar a la mínima con peligro de alcance, usa las luces de emergencia, y abandona la autovía en la primera salida. La avería no te permite seguir viaje por ella.",
+   "ley": [
+    "rgc:a49",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "minimos"
+  },
+  {
+   "id": "velocidad-18",
+   "p": "Conduces de noche por una carretera sin iluminar y con límite de 90. ¿A qué velocidad debes ir?",
+   "o": [
+    "A una que me permita parar dentro de lo que veo",
+    "A 90 km/h, porque es el límite de la vía",
+    "A 45 km/h, porque es la mínima de la vía"
+   ],
+   "c": 0,
+   "explica": "Debes poder detenerte dentro de tu campo de visión y ante cualquier obstáculo. El límite es un máximo: si a 90 no ves lo suficiente, baja.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moderar"
+  },
+  {
+   "id": "velocidad-19",
+   "p": "Te acercas a este paso, sin semáforo ni agente, y ves a una persona junto al bordillo. ¿Qué haces?",
+   "o": [
+    "Reduzco la velocidad y me preparo para parar",
+    "Mantengo la velocidad mientras no pise la calzada",
+    "Toco el claxon y paso antes que ella"
+   ],
+   "c": 0,
+   "explica": "Cerca de pasos sin semáforo ni agente hay que moderar la velocidad y detenerse si hace falta. Esperar a que pise la calzada es reaccionar tarde.",
+   "ley": [
+    "rgc:a46",
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "moderar",
+   "imagen": {
+    "senal": "S-13"
+   }
+  },
+  {
+   "id": "velocidad-20",
+   "p": "Fuera de poblado llegas a una intersección bien señalizada donde casi no se ve la vía. ¿Qué velocidad no debes superar?",
+   "o": [
+    "70 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "c": 1,
+   "explica": "Con visibilidad prácticamente nula en una intersección señalizada, el máximo es 50 km/h. Y si no basta para pasar con seguridad, hay que ir más despacio.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "moderar"
+  },
+  {
+   "id": "velocidad-21",
+   "p": "Límite de 90 km/h. El coche B, averiado, ocupa tu carril y no viene nadie de frente. ¿Cómo lo rebasas (A)?",
+   "o": [
+    "A 80 km/h como máximo y dejando al menos 1 metro",
+    "A 90 km/h como máximo y dejando al menos 1,5 metros",
+    "A 70 km/h como máximo y dejando al menos 1,5 metros"
+   ],
+   "c": 2,
+   "explica": "Desde el 01/10/2026 hay que bajar al menos 20 km/h respecto al límite y dejar 1,5 metros o más, aunque ocupes parte del sentido contrario.",
+   "ley": [
+    "rgc:a88"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "moderar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.65
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-22",
+   "p": "¿Qué es la distancia de detención?",
+   "o": [
+    "La que recorres desde que pisas el freno",
+    "La que dejas con el vehículo de delante",
+    "La suma de la distancia de reacción y la de frenado"
+   ],
+   "c": 2,
+   "explica": "Se cuenta desde que ves el peligro hasta que el coche se para. Desde que pisas el freno solo es la distancia de frenado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista de la DGT, Velocidad y riesgo al frenar",
+    "url": "https://revista.dgt.es/es/reportajes/2020/09SEPTIEMBRE/0922-Excesos-velocidad-distancia-detencion-y-mantenimiento.shtml"
+   },
+   "dif": 1,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-23",
+   "p": "Pasas de 50 a 100 km/h con el mismo coche y el mismo suelo. ¿Qué le ocurre a la distancia de frenado?",
+   "o": [
+    "Se multiplica por cuatro",
+    "Se multiplica por dos",
+    "Se multiplica por tres"
+   ],
+   "c": 0,
+   "explica": "El frenado depende del cuadrado de la velocidad: el doble de velocidad son cuatro veces más metros. La que solo se duplica es la distancia de reacción.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista de la DGT, 20 preguntas sobre velocidad",
+    "url": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0706-Velocidad-20-preguntas-y-respuestas.shtml"
+   },
+   "dif": 2,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-24",
+   "p": "Llevas horas al volante y estás cansado. ¿Qué parte de la detención se alarga por tu cansancio?",
+   "o": [
+    "La distancia de frenado, porque los frenos se calientan más",
+    "La distancia de reacción, porque tardas más en pisar el freno",
+    "Ninguna, si circulas por debajo del límite de velocidad"
+   ],
+   "c": 1,
+   "explica": "El cansancio aumenta el tiempo de reacción y el coche sigue avanzando mientras tanto. El estado de los frenos afecta al frenado, no a tus reflejos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista de la DGT, Velocidad y riesgo al frenar",
+    "url": "https://revista.dgt.es/es/reportajes/2020/09SEPTIEMBRE/0922-Excesos-velocidad-distancia-detencion-y-mantenimiento.shtml"
+   },
+   "dif": 2,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-25",
+   "p": "Circulas a 120 km/h y tardas un segundo en reaccionar. ¿Cuántos metros recorres antes de pisar el freno?",
+   "o": [
+    "Unos 33 metros",
+    "Unos 12 metros",
+    "Unos 60 metros"
+   ],
+   "c": 0,
+   "explica": "A 120 km/h se recorren algo más de 33 metros por segundo, y en la reacción el coche no frena nada. A eso hay que sumarle el frenado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista de la DGT, Velocidad y riesgo al frenar",
+    "url": "https://revista.dgt.es/es/reportajes/2020/09SEPTIEMBRE/0922-Excesos-velocidad-distancia-detencion-y-mantenimiento.shtml"
+   },
+   "dif": 3,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-26",
+   "p": "El coche de delante pasa junto a un poste. Según la DGT, con buen tiempo, ¿cuánto debes tardar como mínimo en llegar tú?",
+   "o": [
+    "Medio segundo",
+    "Un segundo",
+    "Dos segundos"
+   ],
+   "c": 2,
+   "explica": "La DGT aconseja al menos dos segundos, y tres o más con lluvia o mal tiempo. Un segundo se te va solo en reaccionar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista de la DGT, Distancia de seguridad",
+    "url": "https://revista.dgt.es/es/educacion-formacion/conducir-mejor/2017/1026Distancia-de-seguridad.shtml"
+   },
+   "dif": 1,
+   "ap": "seguridad"
+  },
+  {
+   "id": "velocidad-27",
+   "p": "Circulas en turismo por un túnel señalizado así y no piensas adelantar. ¿Qué separación mínima dejas?",
+   "o": [
+    "50 metros o 2 segundos",
+    "150 metros o 6 segundos",
+    "100 metros o 4 segundos"
+   ],
+   "c": 2,
+   "explica": "En túneles, sin intención de adelantar, son 100 metros o 4 segundos. Los 150 metros o 6 segundos son para vehículos de más de 3.500 kg.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "seguridad",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "velocidad-28",
+   "p": "Ves esta señal y no vas a adelantar. ¿Qué distancia debes dejar con el vehículo de delante?",
+   "o": [
+    "70 metros como máximo",
+    "70 metros o más",
+    "La que yo elija, porque es un consejo"
+   ],
+   "c": 1,
+   "explica": "Es una prohibición de circular con menos separación que la indicada, salvo para adelantar. La cifra es un mínimo, así que puedes dejar más.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "seguridad",
+   "imagen": {
+    "senal": "R-300"
+   }
+  },
+  {
+   "id": "velocidad-29",
+   "p": "Tu turismo con remolque (A) mide 11 metros. Fuera de poblado, donde se puede adelantar, sigues a B sin querer adelantarlo. ¿Qué separación mínima dejas?",
+   "o": [
+    "25 metros",
+    "50 metros",
+    "100 metros"
+   ],
+   "c": 1,
+   "explica": "Los conjuntos de más de 10 metros dejan al menos 50 para que quien los sigue pueda adelantar. Los 100 metros son la separación mínima en túneles.",
+   "ley": [
+    "rgc:a54"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguridad",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-30",
+   "p": "Vas a reducir mucho la velocidad y no hay un peligro inminente. ¿Cómo lo haces?",
+   "o": [
+    "Compruebo quién viene detrás, aviso y freno con suavidad",
+    "Freno a fondo y después miro el retrovisor",
+    "Enciendo el intermitente derecho y freno de golpe"
+   ],
+   "c": 0,
+   "explica": "Hay que asegurarse de no crear riesgo, avisar antes y no frenar bruscamente. El aviso son las luces de freno, no el intermitente.",
+   "ley": [
+    "rgc:a53",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "frenar"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+# Proyecto de Xcode de Glorieta. Se genera con `xcodegen generate`; el .xcodeproj no se guarda en git.
+name: Glorieta
+
+options:
+  bundleIdPrefix: com.brighouse
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: es
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ZNF83S4FSD
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+packages:
+  Nucleo:
+    path: Paquetes/Nucleo
+
+targets:
+  Glorieta:
+    type: application
+    platform: iOS
+    sources:
+      - path: Glorieta
+        excludes: [Contenido]
+      - path: Glorieta/Contenido
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: Nucleo
+        product: Nucleo
+    info:
+      path: Glorieta/Info.plist
+      properties:
+        CFBundleDisplayName: Glorieta
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: es
+        CFBundleLocalizations: [es]
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.brighouse.glorieta
+        PRODUCT_NAME: Glorieta
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: Tinta
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+
+  GlorietaTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: GlorietaTests
+    dependencies:
+      - target: Glorieta
+    info:
+      path: GlorietaTests/Info.plist
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.brighouse.glorieta.tests
+
+  GlorietaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: GlorietaUITests
+    dependencies:
+      - target: Glorieta
+    info:
+      path: GlorietaUITests/Info.plist
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.brighouse.glorieta.uitests
+        TEST_TARGET_NAME: Glorieta
+
+schemes:
+  Glorieta:
+    build:
+      targets:
+        Glorieta: all
+        GlorietaTests: [test]
+        GlorietaUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - GlorietaTests
+        - GlorietaUITests
+    archive:
+      config: Release

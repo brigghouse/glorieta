@@ -5,3 +5,4 @@ Contenido/leyes/*.xml
 *.xcodeproj
 .DS_Store
 __pycache__/
+Contenido/escenas/

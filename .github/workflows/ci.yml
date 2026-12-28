@@ -1,0 +1,122 @@
+# Compila Glorieta para el simulador y pasa las pruebas. Es el único compilador del equipo: no hay Mac.
+# No firma ni sube nada a Apple.
+name: ci
+
+on:
+  push:
+    branches: [main]
+    # La carpeta del diseñador no lleva código: no gasta un Mac.
+    paths-ignore:
+      - "Diseno/**"
+      - "docs/**"
+      - "**/*.md"
+      - ".github/workflows/capturas.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # La lógica se valida en Linux: hay 20 runners sin cola y tarda 2 o 3 minutos. El Mac queda
+  # para compilar la app y pasar las pruebas de interfaz.
+  nucleo-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Pruebas del motor
+        run: swift test --package-path Paquetes/Nucleo
+
+      - name: Temas bien formados, con artículos y señales que existen
+        run: python3 Herramientas/validar.py
+
+      - name: La app publicada no lee argumentos de prueba ni usa la red
+        run: |
+          python3 .github/comprobar_argumentos.py Glorieta
+          ! grep -rnE "URLSession|NWConnection|WKWebView|CFSocket" --include=*.swift Glorieta Paquetes/Nucleo/Sources
+
+  pruebas:
+    runs-on: macos-15   # chip de Apple y casi sin cola; trae Xcode 26
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Usar el Xcode más nuevo
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
+
+      - name: Versiones
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Pruebas del paquete Nucleo
+        run: swift test --package-path Paquetes/Nucleo
+
+      - name: Generar el proyecto con XcodeGen
+        run: |
+          command -v xcodegen >/dev/null || brew install xcodegen
+          xcodegen --version
+          xcodegen generate --spec project.yml
+
+      - name: Crear el iPhone simulado
+        run: |
+          UDID=$(xcrun simctl create ci "iPhone 13") || {
+            echo "::error::no existe el modelo iPhone 13. Disponibles:"
+            xcrun simctl list devicetypes | grep iPhone
+            exit 1
+          }
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl bootstatus "$UDID" -b
+
+      - name: Compilar y probar en el simulador
+        run: |
+          set -o pipefail
+          xcodebuild test -project Glorieta.xcodeproj -scheme Glorieta \
+            -configuration Debug \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -derivedDataPath "$RUNNER_TEMP/dd" \
+            -resultBundlePath "$RUNNER_TEMP/Glorieta.xcresult" \
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=YES \
+            | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "^(Test |\s*Executed|.*error:|.*warning: unre|\*\* )" || true
+          grep -q "\*\* TEST SUCCEEDED \*\*" "$RUNNER_TEMP/xcodebuild.log"
+
+      - name: Mostrar el final del registro si falla
+        if: failure()
+        run: |
+          [ -f "$RUNNER_TEMP/xcodebuild.log" ] && grep -nE "error:|failed|FAILED" "$RUNNER_TEMP/xcodebuild.log" | head -80 || true
+          [ -f "$RUNNER_TEMP/xcodebuild.log" ] && tail -60 "$RUNNER_TEMP/xcodebuild.log" || true
+
+      # Capturas de cada pantalla (RecorridoUITests), con nombre: se miran sin simulador ni Mac.
+      - name: Extraer las capturas de las pruebas de interfaz
+        if: always()
+        run: |
+          [ -d "$RUNNER_TEMP/Glorieta.xcresult" ] || exit 0
+          xcrun xcresulttool export attachments --path "$RUNNER_TEMP/Glorieta.xcresult" \
+            --output-path "$RUNNER_TEMP/capturas" || true
+
+      - name: Guardar las capturas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: capturas
+          path: ${{ runner.temp }}/capturas
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Guardar el resultado de las pruebas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultado-pruebas
+          path: ${{ runner.temp }}/Glorieta.xcresult
+          retention-days: 3
+          if-no-files-found: ignore

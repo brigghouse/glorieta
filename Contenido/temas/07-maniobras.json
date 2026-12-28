@@ -1,0 +1,1063 @@
+{
+ "id": "07-maniobras",
+ "titulo": "Incorporarse, girar y dar la vuelta",
+ "icono": "arrow.triangle.turn.up.right.diamond",
+ "resumen": "Cómo entrar en la vía, girar, cambiar de sentido, ir marcha atrás y cruzar pasos a nivel y túneles.",
+ "apartados": [
+  {
+   "id": "avisar",
+   "titulo": "Avisar y cambiar de carril",
+   "ley": [
+    "rgc:a108",
+    "rgc:a109",
+    "rgc:a74"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Avisa de toda maniobra que te mueva hacia un lado o hacia atrás, y también de que vas a parar o a frenar mucho. Hazlo **con antelación**."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Hacia un lado**: intermitente de ese lado.",
+      "**Marcha atrás**: luz de marcha atrás.",
+      "**Frenar mucho o parar**: luces de freno, varias veces."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Quita el intermitente en cuanto el coche haya tomado su nueva trayectoria."
+    },
+    {
+     "t": "texto",
+     "v": "Con el **brazo izquierdo**: horizontal y palma hacia abajo, vas a la izquierda. Doblado hacia arriba, vas a la derecha. Si el brazo y las luces se contradicen, vale el brazo."
+    },
+    {
+     "t": "texto",
+     "v": "Para **cambiar de carril**, mira, avisa y respeta la prioridad del que ya circula por el carril al que quieres ir."
+    },
+    {
+     "t": "ojo",
+     "v": "Poner el intermitente avisa, pero no da prioridad."
+    }
+   ]
+  },
+  {
+   "id": "incorporarse",
+   "titulo": "Incorporarse a la circulación",
+   "ley": [
+    "rgc:a72",
+    "rgc:a73"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Si estás parado o estacionado, o sales de un garaje, una gasolinera o una finca:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Comprueba que puedes entrar sin peligro. Si no ves bien, pide ayuda a otra persona.",
+      "Avisa con el intermitente.",
+      "Cede el paso a los que ya circulan."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Al salir de un **camino privado**, cede a los vehículos de los dos sentidos y ve tan despacio que puedas pararte en el acto."
+    },
+    {
+     "t": "texto",
+     "v": "Los demás conductores te facilitan la maniobra en lo posible, pero la obligación de ceder es tuya."
+    },
+    {
+     "t": "clave",
+     "v": "En poblado, si un autobús quiere salir de su parada señalizada, apártate si puedes, reduce o incluso párate para que salga."
+    }
+   ]
+  },
+  {
+   "id": "autopista",
+   "titulo": "Entrar y salir de la autopista",
+   "ley": [
+    "rgc:a72",
+    "rgc:a73",
+    "rgc:a77",
+    "rgc:a57"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Entrar por el carril de aceleración:**"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Al principio del carril, mira si hay hueco. Si hace falta, detente ahí.",
+      "Luego acelera hasta una velocidad adecuada a la vía.",
+      "Entra cediendo el paso a los que ya circulan."
+     ]
+    },
+    {
+     "t": "escena",
+     "v": {
+      "tipo": "recta",
+      "carriles": [
+       "s",
+       "s",
+       "s"
+      ],
+      "lineas": [
+       "discontinua",
+       "discontinua"
+      ],
+      "arcen": true,
+      "mediana": 0,
+      "vehiculos": [
+       {
+        "id": "A",
+        "carril": 3,
+        "pos": 0.3,
+        "flecha": "izq"
+       },
+       {
+        "id": "B",
+        "carril": 2,
+        "pos": 0.15
+       },
+       {
+        "id": "C",
+        "carril": 1,
+        "pos": 0.7
+       }
+      ]
+     },
+     "pie": "A va por el carril de aceleración y cede el paso a B."
+    },
+    {
+     "t": "clave",
+     "v": "El lugar para detenerse, si no hay hueco, es el principio del carril de aceleración, no el final."
+    },
+    {
+     "t": "texto",
+     "v": "**Salir:** colócate con antelación en el carril más próximo a la salida y entra lo antes posible en el carril de deceleración."
+    },
+    {
+     "t": "ojo",
+     "v": "Si te pasas la salida, sigue hasta la siguiente. En autopista y autovía está prohibida la marcha atrás."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-26a",
+      "S-26b",
+      "S-26c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "girar",
+   "titulo": "Girar a derecha e izquierda",
+   "ley": [
+    "rgc:a74",
+    "rgc:a75",
+    "rgc:a64",
+    "rgc:a65"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Avisa, colócate con antelación y gira en el menor espacio y tiempo posibles."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Giro",
+      "Dónde te colocas"
+     ],
+     "filas": [
+      [
+       "A la derecha",
+       "Junto al borde derecho"
+      ],
+      [
+       "A la izquierda, doble sentido",
+       "Junto a la línea central, sin invadir el otro sentido"
+      ],
+      [
+       "A la izquierda, sentido único",
+       "Junto al borde izquierdo"
+      ],
+      [
+       "A la izquierda, doble sentido y tres carriles",
+       "En el carril central"
+      ]
+     ]
+    },
+    {
+     "t": "escena",
+     "v": {
+      "tipo": "cruce",
+      "ramas": "NSEO",
+      "vehiculos": [
+       {
+        "id": "A",
+        "rama": "S",
+        "va": "O"
+       }
+      ],
+      "senales": {},
+      "semaforos": {},
+      "peatones": [],
+      "poblado": true
+     },
+     "pie": "Giro a la izquierda desde una calzada de doble sentido."
+    },
+    {
+     "t": "texto",
+     "v": "Al girar a la izquierda, deja el centro de la intersección **a tu izquierda**, salvo que esté señalizado de otra manera."
+    },
+    {
+     "t": "clave",
+     "v": "No gires a la izquierda si no hay visibilidad suficiente o si los que vienen de frente están demasiado cerca."
+    },
+    {
+     "t": "texto",
+     "v": "Al entrar en otra vía, dejas pasar a los **peatones** que la cruzan, aunque no haya paso, y al **ciclista** que está cerca de ti."
+    }
+   ]
+  },
+  {
+   "id": "sentido",
+   "titulo": "Cambiar de sentido",
+   "ley": [
+    "rgc:a78",
+    "rgc:a79"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Elige un lugar donde cortes la vía el menor tiempo posible, avisa y comprueba que no pones en peligro ni estorbas a nadie. Si no puedes, espera."
+    },
+    {
+     "t": "texto",
+     "v": "Si al esperar bloqueas a los de atrás, sal de la calzada por tu **lado derecho**, si es posible."
+    },
+    {
+     "t": "texto",
+     "v": "**Prohibido cambiar de sentido:**"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Donde no puedas comprobar que es seguro.",
+      "En pasos a nivel.",
+      "En túneles, pasos inferiores y tramos con la señal de túnel.",
+      "En autopistas y autovías, salvo en los lugares habilitados.",
+      "Donde esté prohibido adelantar, salvo que el cambio esté expresamente autorizado."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-304",
+      "R-303",
+      "S-22",
+      "S-25"
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La señal que prohíbe girar a la izquierda prohíbe también cambiar de sentido."
+    }
+   ]
+  },
+  {
+   "id": "atras",
+   "titulo": "Marcha atrás",
+   "ley": [
+    "rgc:a80",
+    "rgc:a81"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Está **prohibido** circular marcha atrás, salvo en dos casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "No puedes seguir adelante, ni girar, ni cambiar de sentido.",
+      "Es parte de otra maniobra, como aparcar o incorporarte."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Para parar, estacionar o incorporarte: 15 metros como máximo y sin invadir un cruce."
+    },
+    {
+     "t": "texto",
+     "v": "Hazlo despacio, tras avisar y comprobar que es seguro. Si no ves bien, baja del coche o pide a alguien que te guíe."
+    },
+    {
+     "t": "texto",
+     "v": "Para en cuanto oigas un aviso o veas cerca un vehículo, una persona o un animal."
+    },
+    {
+     "t": "ojo",
+     "v": "En autopistas y autovías está prohibida."
+    }
+   ]
+  },
+  {
+   "id": "paso-nivel",
+   "titulo": "Pasos a nivel",
+   "ley": [
+    "rgc:a95",
+    "rgc:a96",
+    "rgc:a97",
+    "rgc:A4"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "P-7",
+      "P-8",
+      "P-9a",
+      "P-11"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Al acercarte, reduce por debajo de la velocidad máxima permitida."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Barrera cerrada o en movimiento**, también cuando se levanta: no entres.",
+      "**Luz roja intermitente**: no pases, aunque la barrera esté abierta.",
+      "**Sin barreras ni semáforo**: comprueba antes que no viene ningún tren."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Cruza sin demora y solo si estás seguro de no quedarte parado dentro."
+    },
+    {
+     "t": "texto",
+     "v": "**Si te quedas parado en la vía:** saca rápido a los ocupantes y deja el paso libre cuanto antes. Si no lo consigues, avisa como puedas a los maquinistas y a los demás conductores."
+    }
+   ]
+  },
+  {
+   "id": "tunel",
+   "titulo": "Túneles",
+   "ley": [
+    "rgc:a95",
+    "rgc:a96",
+    "rgc:a97"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En túneles y pasos inferiores está prohibido parar, estacionar, cambiar de sentido e ir marcha atrás. Solo se puede adelantar si hay más de un carril en tu sentido y sin invadir el contrario."
+    },
+    {
+     "t": "texto",
+     "v": "Lleva encendido el alumbrado y no entres si el semáforo de la boca no lo permite."
+    },
+    {
+     "t": "texto",
+     "v": "**Atasco**: quédate en el coche, apaga el motor, deja las luces de posición y pon un momento las de emergencia. Para lejos del de delante."
+    },
+    {
+     "t": "texto",
+     "v": "**Avería**: si el coche aún anda, sal del túnel. Si no, apártalo a la zona de emergencia o al borde derecho, apaga el motor, señaliza, pide auxilio en el poste SOS e id al refugio o a la salida más próximos."
+    },
+    {
+     "t": "texto",
+     "v": "**Incendio**: arrímate a la derecha, apaga el motor, deja la llave puesta y las puertas abiertas, y alejaos del fuego hacia el refugio o la salida."
+    },
+    {
+     "t": "clave",
+     "v": "En atasco te quedas dentro. En avería sin poder seguir o en incendio, sales."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "maniobras-01",
+   "p": "Estás parado en el arcén (A) y quieres volver a la calzada. B se acerca por tu carril. ¿Qué haces?",
+   "o": [
+    "Pongo el intermitente y salgo, porque ya he avisado",
+    "Pongo el intermitente y espero a que pase B",
+    "Salgo despacio para que B me deje sitio"
+   ],
+   "c": 1,
+   "explica": "Quien se incorpora cede el paso a los que ya circulan. El intermitente avisa de lo que quieres hacer, pero no te da prioridad.",
+   "ley": [
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "incorporarse",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": "arcen",
+       "pos": 0.55,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-02",
+   "p": "Has cambiado de carril con el intermitente puesto. ¿Cuándo debes quitarlo?",
+   "o": [
+    "En cuanto empiezo a moverme hacia el otro carril",
+    "Cuando llevo un rato en el nuevo carril",
+    "En cuanto el coche toma su nueva trayectoria"
+   ],
+   "c": 2,
+   "explica": "La señal dura hasta que termina el desplazamiento lateral. Si la quitas al empezar, los demás dejan de saber qué haces; si la dejas puesta, confundes.",
+   "ley": [
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "avisar"
+  },
+  {
+   "id": "maniobras-03",
+   "p": "El conductor de delante lleva el intermitente derecho, pero saca el brazo izquierdo horizontal, con la palma hacia abajo. ¿Hacia dónde va?",
+   "o": [
+    "Hacia la derecha, porque la luz anula el brazo",
+    "Hacia la izquierda, porque el brazo anula la luz",
+    "A ningún lado, porque avisa de que frena"
+   ],
+   "c": 1,
+   "explica": "El brazo horizontal indica el lado hacia el que señala la mano y anula las luces que lo contradigan. Para avisar de que frena lo movería de arriba abajo.",
+   "ley": [
+    "rgc:a108",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "avisar"
+  },
+  {
+   "id": "maniobras-04",
+   "p": "Sales de un camino privado a una carretera de doble sentido, sin señales. ¿A quién cedes el paso?",
+   "o": [
+    "Solo a los vehículos que vienen por mi derecha",
+    "Solo a los vehículos que vienen por mi izquierda",
+    "A los vehículos que circulan en cualquiera de los dos sentidos"
+   ],
+   "c": 2,
+   "explica": "Al salir de un camino exclusivamente privado cedes a todos los que circulan por la vía, vengan por donde vengan. Aquí no se aplica la prioridad de la derecha.",
+   "ley": [
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "incorporarse"
+  },
+  {
+   "id": "maniobras-05",
+   "p": "En poblado, un autobús señaliza que quiere salir de su parada señalizada justo delante de ti. ¿Qué haces?",
+   "o": [
+    "Acelero para pasar antes de que salga",
+    "Toco el claxon para que espere a que pase",
+    "Le facilito la salida, reduciendo o parando si hace falta"
+   ],
+   "c": 2,
+   "explica": "En poblado debes apartarte si puedes, reducir o llegar a detenerte para que el autobús salga de su parada. Acelerar es justo lo contrario de lo que pide la norma.",
+   "ley": [
+    "rgc:a73"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "incorporarse"
+  },
+  {
+   "id": "maniobras-06",
+   "p": "El carril de la derecha es de aceleración y circulas por él (A). B va por la autovía. ¿Quién tiene prioridad?",
+   "o": [
+    "A, porque entra por la derecha",
+    "B, porque ya circula por la autovía",
+    "A, si pone antes el intermitente"
+   ],
+   "c": 1,
+   "explica": "Quien circula por la autopista o autovía tiene prioridad sobre quien accede a ella. La regla de la derecha no vale en las incorporaciones.",
+   "ley": [
+    "rgc:a57",
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "autopista",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 3,
+       "pos": 0.35,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-07",
+   "p": "Al principio del carril de aceleración ves que no hay ningún hueco para entrar en la autovía. ¿Qué haces?",
+   "o": [
+    "Acelero y entro, porque los demás deben frenar",
+    "Sigo por el arcén hasta que haya un hueco",
+    "Me detengo ahí, si hace falta, y espero un hueco"
+   ],
+   "c": 2,
+   "explica": "Al inicio del carril debes comprobar que puedes entrar, incluso deteniéndote. Si llegas al final sin hueco, ya no tendrás espacio para coger velocidad.",
+   "ley": [
+    "rgc:a72"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autopista"
+  },
+  {
+   "id": "maniobras-08",
+   "p": "Circulas (A) por la autopista. B quiere entrar desde el carril de aceleración y el carril izquierdo está libre. ¿Qué haces?",
+   "o": [
+    "Le facilito la entrada, por ejemplo pasando al izquierdo",
+    "Acelero para cerrarle el hueco, porque tengo prioridad",
+    "Freno hasta pararme para que entre primero"
+   ],
+   "c": 0,
+   "explica": "B debe ceder, pero los demás facilitan la maniobra en lo posible. Cambiar de carril con seguridad ayuda; pararte en una autopista crea un peligro grave.",
+   "ley": [
+    "rgc:a73"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autopista",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua",
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.25
+      },
+      {
+       "id": "B",
+       "carril": 3,
+       "pos": 0.45,
+       "flecha": "izq"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-09",
+   "p": "Vas a salir de una autovía que tiene carril de deceleración. ¿Cuándo entras en ese carril?",
+   "o": [
+    "Al final, después de frenar en la autovía",
+    "Lo antes posible, cuando empieza",
+    "A la mitad, para no estorbar a los que salen"
+   ],
+   "c": 1,
+   "explica": "Hay que entrar cuanto antes y reducir la velocidad ya dentro. Si frenas en la autovía, los que vienen detrás pueden alcanzarte.",
+   "ley": [
+    "rgc:a77"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autopista"
+  },
+  {
+   "id": "maniobras-10",
+   "p": "Te has pasado tu salida en una autopista por unos metros. ¿Qué haces?",
+   "o": [
+    "Sigo hasta la siguiente salida",
+    "Vuelvo marcha atrás por el arcén",
+    "Me paro en el arcén y espero para retroceder"
+   ],
+   "c": 0,
+   "explica": "En autopistas y autovías está prohibida la marcha atrás en cualquier caso. Parar en el arcén tampoco vale: equivocarse no es una emergencia.",
+   "ley": [
+    "rgc:a80"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "autopista"
+  },
+  {
+   "id": "maniobras-11",
+   "p": "Quieres pasar al carril izquierdo (A) para adelantar a C, y B viene por ese carril. ¿Quién tiene prioridad?",
+   "o": [
+    "A, porque va por delante de B",
+    "B, porque ya circula por ese carril",
+    "A, porque va a adelantar"
+   ],
+   "c": 1,
+   "explica": "Al cambiar de carril respetas la prioridad del que ya circula por el que quieres ocupar. Ir por delante o tener el intermitente puesto no te la da.",
+   "ley": [
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "avisar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.25,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.12
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.85,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-12",
+   "p": "Vas a girar a la izquierda (A) desde una calzada de doble sentido. ¿Dónde te colocas antes?",
+   "o": [
+    "Junto al borde derecho de la calzada",
+    "Junto al centro de la calzada, sin invadir el otro sentido",
+    "En el lado izquierdo, ocupando el otro sentido"
+   ],
+   "c": 1,
+   "explica": "En doble sentido te acercas a la línea central o, si no la hay, al eje de la calzada. El borde derecho es para girar a la derecha.",
+   "ley": [
+    "rgc:a75"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "girar",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "O"
+      }
+     ],
+     "senales": {},
+     "semaforos": {},
+     "peatones": [],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "maniobras-13",
+   "p": "Circulas por una calzada de sentido único y vas a girar a la izquierda. ¿Dónde te colocas?",
+   "o": [
+    "Junto al borde izquierdo",
+    "Junto al borde derecho",
+    "En el centro de la calzada"
+   ],
+   "c": 0,
+   "explica": "Si la calzada es de un solo sentido, nadie viene de frente y te ciñes al borde izquierdo. El centro es la referencia solo cuando hay doble sentido.",
+   "ley": [
+    "rgc:a75"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-14",
+   "p": "Calzada de doble sentido con tres carriles separados por líneas discontinuas. ¿Desde cuál giras a la izquierda?",
+   "o": [
+    "Desde el derecho",
+    "Desde el central",
+    "Desde el izquierdo"
+   ],
+   "c": 1,
+   "explica": "El giro a la izquierda se prepara en el carril central. El izquierdo es del sentido contrario y desde el derecho cortarías el paso a otros.",
+   "ley": [
+    "rgc:a75",
+    "rgc:a30"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-15",
+   "p": "Giras a la izquierda en un cruce sin señales ni marcas especiales. ¿Por dónde pasas respecto al centro de la intersección?",
+   "o": [
+    "Dejándolo a mi derecha",
+    "Dejándolo a mi izquierda",
+    "Por donde el giro me salga más corto"
+   ],
+   "c": 1,
+   "explica": "La norma general es dejar el centro a tu izquierda. Solo se deja a la derecha si la intersección está acondicionada o señalizada para ello.",
+   "ley": [
+    "rgc:a75"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-16",
+   "p": "Quieres girar a la izquierda justo antes de un cambio de rasante y no ves si viene alguien. ¿Qué haces?",
+   "o": [
+    "No giro ahí y busco un lugar con visibilidad",
+    "Giro deprisa para cortar la vía menos tiempo",
+    "Giro después de tocar el claxon"
+   ],
+   "c": 0,
+   "explica": "Sin visibilidad suficiente está prohibido girar a la izquierda. Ir deprisa o avisar no evita el choque si aparece un coche de frente.",
+   "ley": [
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-17",
+   "p": "Vas a girar a la derecha y a tu lado, por la derecha, un ciclista sigue recto. ¿Quién pasa primero?",
+   "o": [
+    "Yo, porque voy en coche",
+    "Yo, si he puesto el intermitente",
+    "El ciclista"
+   ],
+   "c": 2,
+   "explica": "Al girar para entrar en otra vía, el ciclista que está en tus proximidades tiene prioridad. El intermitente no te da paso: mira el espejo y el ángulo muerto.",
+   "ley": [
+    "rgc:a64"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "girar"
+  },
+  {
+   "id": "maniobras-18",
+   "p": "Circulas por un tramo con esta señal y sin ninguna indicación más. ¿Puedes cambiar de sentido en él?",
+   "o": [
+    "No, salvo que esté expresamente autorizado",
+    "Sí, porque la señal solo habla de adelantar",
+    "Sí, si no viene nadie de frente"
+   ],
+   "c": 0,
+   "explica": "Donde está prohibido adelantar, también lo está cambiar de sentido, salvo autorización expresa. Que no venga nadie no elimina la prohibición.",
+   "ley": [
+    "rgc:a79"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido",
+   "imagen": {
+    "senal": "R-305"
+   }
+  },
+  {
+   "id": "maniobras-19",
+   "p": "Además de girar a la izquierda, ¿qué otra maniobra prohíbe esta señal?",
+   "o": [
+    "Cambiar de sentido",
+    "Adelantar por la izquierda",
+    "Pasar al carril izquierdo"
+   ],
+   "c": 0,
+   "explica": "La señal de giro a la izquierda prohibido incluye el cambio de sentido. No impide usar el carril izquierdo para seguir recto.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sentido",
+   "imagen": {
+    "senal": "R-303"
+   }
+  },
+  {
+   "id": "maniobras-20",
+   "p": "Esperas en la calzada para cambiar de sentido y bloqueas a los que vienen detrás. ¿Qué debes hacer?",
+   "o": [
+    "Seguir en mi sitio hasta que haya hueco",
+    "Colocarme en el carril contrario y esperar",
+    "Salir por mi lado derecho, si es posible, y esperar"
+   ],
+   "c": 2,
+   "explica": "Si tu espera impide seguir a los demás, sales de la calzada por la derecha hasta poder hacer la maniobra. Colocarte en el otro sentido es peligroso y está prohibido.",
+   "ley": [
+    "rgc:a78"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sentido"
+  },
+  {
+   "id": "maniobras-21",
+   "p": "Vas por una autovía, quieres volver atrás y ves esta señal. ¿Qué te indica?",
+   "o": [
+    "Un hueco en la mediana para dar la vuelta",
+    "Que está prohibido cambiar de sentido",
+    "Una salida desde la que puedo cambiar de sentido"
+   ],
+   "c": 2,
+   "explica": "Anuncia una salida para cambiar de sentido a distinto nivel, por un puente o paso inferior. Dar la vuelta por la mediana de una autovía está prohibido.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a79"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sentido",
+   "imagen": {
+    "senal": "S-25"
+   }
+  },
+  {
+   "id": "maniobras-22",
+   "p": "Das marcha atrás para aparcar. ¿Cuántos metros puedes recorrer como máximo?",
+   "o": [
+    "25 metros",
+    "15 metros",
+    "5 metros"
+   ],
+   "c": 1,
+   "explica": "La marcha atrás para parar, estacionar o incorporarte no puede superar 15 metros ni invadir un cruce. Si el hueco queda más lejos, da la vuelta a la manzana.",
+   "ley": [
+    "rgc:a80"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "atras"
+  },
+  {
+   "id": "maniobras-23",
+   "p": "Tienes que salir marcha atrás de un hueco y una furgoneta te tapa la visión. ¿Qué haces?",
+   "o": [
+    "Pido a alguien que me guíe y salgo despacio",
+    "Salgo rápido para ocupar la vía menos tiempo",
+    "Toco el claxon y salgo sin más"
+   ],
+   "c": 0,
+   "explica": "La marcha atrás se hace despacio y tras comprobar que es segura, bajando del coche o con ayuda de otra persona. El claxon no te deja ver quién viene.",
+   "ley": [
+    "rgc:a81"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "atras"
+  },
+  {
+   "id": "maniobras-24",
+   "p": "En un paso a nivel, el tren ya ha pasado y las barreras empiezan a levantarse. ¿Cuándo cruzas?",
+   "o": [
+    "En cuanto quepa mi coche por debajo",
+    "En cuanto empiecen a moverse",
+    "Cuando estén del todo levantadas"
+   ],
+   "c": 2,
+   "explica": "Está prohibido entrar con las barreras en movimiento, también cuando se levantan. Puede venir otro tren y volver a bajar.",
+   "ley": [
+    "rgc:a96"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-25",
+   "p": "Paso a nivel con las barreras abiertas, pero al otro lado hay cola y tu coche no cabe. ¿Qué haces?",
+   "o": [
+    "Avanzo pegado al de delante hasta donde llegue",
+    "Paro sobre la vía y dejo el motor en marcha",
+    "Espero antes de la vía hasta tener sitio al otro lado"
+   ],
+   "c": 2,
+   "explica": "No se entra en el paso si hay riesgo de quedar inmovilizado dentro. Avanzar pegado al de delante te deja sobre los raíles.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-26",
+   "p": "Ves esta señal y llegas al paso, que no tiene semáforo. ¿Qué debes hacer antes de cruzar?",
+   "o": [
+    "Comprobar que no se acerca ningún tren",
+    "Parar solo si veo la barrera bajando",
+    "Cruzar sin reducir para estar menos tiempo"
+   ],
+   "c": 0,
+   "explica": "Es un paso a nivel sin barreras: nada te avisará del tren, así que debes comprobarlo tú y acercarte despacio. Allí no hay barrera que esperar.",
+   "ley": [
+    "rgc:a96",
+    "rgc:a95",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "paso-nivel",
+   "imagen": {
+    "senal": "P-8"
+   }
+  },
+  {
+   "id": "maniobras-27",
+   "p": "Llegas a un paso a nivel con la barrera levantada y este semáforo encendido. ¿Qué haces?",
+   "o": [
+    "Me detengo y no cruzo hasta que se apague",
+    "Cruzo con precaución, porque es intermitente",
+    "Cruzo, porque la barrera está levantada"
+   ],
+   "c": 0,
+   "explica": "La luz roja intermitente prohíbe pasar en un paso a nivel. La que permite seguir con precaución es la amarilla intermitente.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a96"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "roja-int"
+    }
+   }
+  },
+  {
+   "id": "maniobras-28",
+   "p": "Tu coche se queda parado sobre la vía del tren y no arranca. ¿Qué haces primero?",
+   "o": [
+    "Esperar dentro con las luces de emergencia puestas",
+    "Sacar a los ocupantes y tratar de dejar libre el paso",
+    "Llamar al seguro desde dentro del coche"
+   ],
+   "c": 1,
+   "explica": "Lo urgente es desalojar a los ocupantes y dejar la vía libre en el menor tiempo posible. Si no lo logras, avisa del peligro a maquinistas y conductores.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-29",
+   "p": "Hay un atasco y quedas parado dentro de un túnel, sin humo ni fuego. ¿Qué haces?",
+   "o": [
+    "Me quedo en el coche con el motor apagado",
+    "Salgo del coche y voy al refugio más próximo",
+    "Me quedo en el coche con el motor en marcha"
+   ],
+   "c": 0,
+   "explica": "Si te detienes por el tráfico, no debes abandonar el vehículo y tienes que apagar el motor. Salir al refugio es para averías sin poder seguir o incendios.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tunel"
+  },
+  {
+   "id": "maniobras-30",
+   "p": "Se incendia tu coche dentro de un túnel y lo arrimas a la derecha. ¿Cómo lo dejas al salir?",
+   "o": [
+    "Motor apagado, coche cerrado y llave conmigo",
+    "Motor en marcha, luces puestas y puertas cerradas",
+    "Motor apagado, llave puesta y puertas abiertas"
+   ],
+   "c": 2,
+   "explica": "Así los equipos de emergencia pueden mover el coche. Después os alejáis en sentido contrario al fuego. Si te llevas la llave, nadie podrá apartarlo.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tunel"
+  }
+ ]
+}

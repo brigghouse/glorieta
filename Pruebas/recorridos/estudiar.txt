@@ -1,0 +1,14 @@
+abre -pruebasUI -reiniciar
+toca tema.8
+toca apartado.1
+captura apuntes
+toca apartado.siguiente
+fondo 3
+memoria
+toca apartado.siguiente
+captura tras volver
+aspecto dark
+letra accessibility-extra-extra-extra-large
+captura letra maxima
+letra large
+aspecto light

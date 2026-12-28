@@ -1,0 +1,13 @@
+abre -pruebasUI -reiniciar -sembrar
+toca Practicar
+toca practicar.simulacro
+toca test.opcion.0
+toca test.siguiente
+toca test.opcion.1
+captura examen
+fondo 5
+espera test.enunciado
+toca test.salir
+toca test.guardar
+toca practicar.seguir
+espera test.enunciado
