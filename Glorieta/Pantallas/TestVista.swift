@@ -320,7 +320,7 @@ struct FinPracticaVista: View {
             VStack(alignment: .leading, spacing: 20) {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(resumen.sinFallar ? "\(resumen.aciertos)" : "\(resumen.aciertos) de \(resumen.total)").font(.system(size: 56, weight: .bold, design: .rounded)).monospacedDigit().minimumScaleFactor(0.5).accessibilityIdentifier("fin.marcador")
-                    if resumen.sinFallar { Text("\(resumen.aciertos == 1 ? "acierto seguido" : "aciertos seguidos"). Tu récord es \(estudio.progreso.record ?? 0).").font(.title3.weight(.semibold)) }
+                    if resumen.sinFallar { Text("\(resumen.aciertos == 1 ? "acierto seguido" : "aciertos seguidos").\(estudio.progreso.record.map { " Tu récord es \($0)." } ?? "")").font(.title3.weight(.semibold)) }
                     Text(resumen.falladas.isEmpty ? "Todas bien." : "Las que has fallado vuelven hoy en el repaso.").foregroundStyle(.secondary)
                 }
                 ForEach(resumen.falladas) { p in FallaVista(pregunta: p, elegida: nil) }

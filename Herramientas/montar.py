@@ -159,6 +159,8 @@ for x in sorted(citadas):
     tit = ANEXO.get(x) or (ps[0] if ps[0].startswith(("Artículo", "ANEXO", "Disposición")) else v["titulo"])
     if ps and ps[0] == tit:
         ps = ps[1:]
+    if x not in ANEXO and re.match(r"anexo", tit, re.I):
+        tit = re.sub(r"^anexo", "Anexo", tit, flags=re.I).rstrip(".") + ". " + LEYES[l][0]
     arts[x] = dict(titulo=tit.rstrip("."), ley=LEYES[l][0], desde=v["desde"], texto=ps, url=f"https://www.boe.es/buscar/act.php?id={LEYES[l][1]}#{b}")
 
 (S / "contenido.json").write_text(json.dumps(dict(revisado=REVISADO, temas=temas, senales=sen, articulos=arts, parecidas=json.loads((C / "parecidas.json").read_text(encoding="utf-8"))), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
