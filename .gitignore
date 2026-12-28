@@ -1,0 +1,7 @@
+Contenido/recortes/
+Contenido/laminas/
+Contenido/commons.tsv
+Contenido/leyes/*.xml
+*.xcodeproj
+.DS_Store
+__pycache__/
