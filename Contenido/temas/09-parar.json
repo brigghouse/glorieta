@@ -153,7 +153,7 @@
     },
     {
      "t": "texto",
-     "v": "La zona de carga y descarga se respeta aunque solo vayas a dejar el coche un momento para un recado."
+     "v": "La zona de carga y descarga se respeta durante su horario, aunque solo vayas a dejar el coche un momento para un recado."
     },
     {
      "t": "ojo",
@@ -836,7 +836,7 @@
   },
   {
    "id": "parar-25",
-   "p": "Vas con tu turismo a hacer un recado de diez minutos. ¿Puedes estacionar en una zona señalizada de carga y descarga?",
+   "p": "Vas con tu turismo a hacer un recado de diez minutos. ¿Puedes estacionar en una zona señalizada de carga y descarga, en su horario?",
    "o": [
     "No, ahí está prohibido estacionar",
     "Sí, porque son solo diez minutos",

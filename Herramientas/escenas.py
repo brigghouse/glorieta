@@ -65,7 +65,10 @@ def senal(c, cod, x, y, lado=30):
 def letra(c, t, x, y, r=7.2):
     c.arc(x, y, r, 0, 7)
     rgb(c, BLANCO)
-    c.fill()
+    c.fill_preserve()
+    c.set_line_width(.9)
+    rgb(c, (.2, .22, .25))
+    c.stroke()
     c.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     c.set_font_size(r * 1.5)
     e = c.text_extents(t)
@@ -271,7 +274,7 @@ def adornos(c, e, m, base):
     for r, s in e.get("senales", {}).items():
         senal(c, s, *girar(r, m + 20, base + (30 if r in e.get("peatones", []) else 18)), 32)
     for r, l in e.get("semaforos", {}).items():
-        x, y = girar(r, m + (40 if r in e.get("senales", {}) else 13), base + 14)
+        x, y = girar(r, m + (46 if r in e.get("senales", {}) else 13), base + 14)
         caja(c, x - 7, y - 17, 14, 34, 4)
         rgb(c, (.1, .1, .12))
         c.fill()
@@ -451,6 +454,7 @@ def recta(c, e):
         px = x + arc / 2 if k == "arcen" else xs[k - 1]
         if v.get("v") in ("bici", "patinete") and k != "arcen":
             px += -8 if baja else 8
+        px += {"izq": -7.5, "der": 7.5}.get(v.get("lado"), 0) * (-1 if baja else 1)
         py = H - 26 - v["pos"] * (H - 60)
         ps.append((v, px, py, 180 if baja else 0))
         f = v.get("flecha")
@@ -461,7 +465,8 @@ def recta(c, e):
                 trazo(c, [(px, y1), (px, y1 + s * 30)], COL.get(v["id"], COL["F"]))
             else:
                 d = (-1 if f == "izq" else 1) * (1 if not baja else -1) * a
-                trazo(c, bez((px, y1), (px, y1 + s * 20), (px + d * .8, y1 + s * 26), 10) + [(px + d, y1 + s * 42)], COL.get(v["id"], COL["F"]))
+                u = [i / 16 for i in range(17)]
+                trazo(c, [(px + d * (3 * t * t - 2 * t ** 3), y1 + s * 44 * t) for t in u] + [(px + d, y1 + s * 50)], COL.get(v["id"], COL["F"]))
     for v, px, py, g in ps:
         vehiculo(c, v, px, py, g)
     if e.get("senal"):

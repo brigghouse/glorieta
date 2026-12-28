@@ -341,7 +341,7 @@
     },
     {
      "t": "nuevo",
-     "v": "Desde el 01/10/2026 los artículos 64 y 65 del Reglamento recogen aparte la prioridad de ciclistas y peatones, y nombran las filas escolares y las comitivas."
+     "v": "Desde el 01/10/2026 el artículo 65 del Reglamento nombra también las aceras y demás zonas peatonales. Y el 64 da prioridad al ciclista en esos casos frente a los demás vehículos, no solo frente a los de motor."
     },
     {
      "t": "texto",
@@ -361,7 +361,7 @@
    "bloques": [
     {
      "t": "texto",
-     "v": "Policía, bomberos, protección civil, salvamento y ambulancias son prioritarios cuando van en **servicio urgente**. Avisan con luces y sirena a la vez. Pueden llevar solo las luces si callar la sirena no crea peligro."
+     "v": "Policía, bomberos, protección civil, salvamento y ambulancias son prioritarios cuando van en **servicio urgente**. Avisan con luces y sirena a la vez. Llevan solo las luces cuando callar la sirena no crea peligro."
     },
     {
      "t": "clave",
@@ -1219,7 +1219,7 @@
     "Aceleras para no retrasarlo"
    ],
    "c": 0,
-   "explica": "Pueden usar solo las luces cuando prescindir de la sirena no crea peligro. Siguen siendo prioritarios y tú les facilitas el paso.",
+   "explica": "Usan solo las luces cuando prescindir de la sirena no crea peligro. Siguen siendo prioritarios y tú les facilitas el paso.",
    "ley": [
     "rgc:a68",
     "rgc:a69"

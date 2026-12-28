@@ -283,22 +283,26 @@
        {
         "id": "A",
         "carril": 1,
-        "pos": 0.3
+        "pos": 0.3,
+        "lado": "izq"
        },
        {
         "id": "B",
         "carril": 2,
-        "pos": 0.35
+        "pos": 0.35,
+        "lado": "der"
        },
        {
         "id": "C",
         "carril": 1,
-        "pos": 0.7
+        "pos": 0.7,
+        "lado": "izq"
        },
        {
         "id": "D",
         "carril": 2,
-        "pos": 0.75
+        "pos": 0.75,
+        "lado": "der"
        }
       ]
      },
@@ -327,17 +331,20 @@
        {
         "id": "A",
         "carril": 2,
-        "pos": 0.3
+        "pos": 0.3,
+        "lado": "der"
        },
        {
         "id": "B",
         "carril": 1,
-        "pos": 0.35
+        "pos": 0.35,
+        "lado": "izq"
        },
        {
         "id": "C",
         "carril": 3,
-        "pos": 0.35
+        "pos": 0.35,
+        "lado": "der"
        }
       ]
      },
@@ -350,6 +357,10 @@
     {
      "t": "texto",
      "v": "**Nieve en la calzada que dificulta circular**: prohibido adelantar y todos por el carril derecho. Con tres o más carriles puedes usar también el contiguo. Los de la izquierda quedan libres para quitanieves y emergencias."
+    },
+    {
+     "t": "nuevo",
+     "v": "La regla de la nieve en autopistas y autovías también es del 1 de octubre de 2026."
     }
    ]
   },
@@ -657,7 +668,7 @@
   },
   {
    "id": "carriles-15",
-   "p": "Conduces solo un turismo que lleva la tarjeta de estacionamiento para personas con discapacidad. ¿Puedes usar el carril VAO?",
+   "p": "Viajas sin acompañantes en un turismo que lleva la tarjeta de estacionamiento para personas con discapacidad. ¿Puedes usar el carril VAO?",
    "o": [
     "No, la tarjeta solo sirve para aparcar",
     "Sí, la tarjeta lo permite aunque viaje solo",

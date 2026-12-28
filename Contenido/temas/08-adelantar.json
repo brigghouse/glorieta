@@ -388,7 +388,7 @@
     },
     {
      "t": "nuevo",
-     "v": "Los 1,5 metros y los 20 km/h menos junto a un vehículo inmovilizado están en el artículo 88 desde el 01/10/2026."
+     "v": "Desde el 01/10/2026, junto a un vehículo inmovilizado los 1,5 metros valen también dentro de poblado y se añaden los 20 km/h menos. Además, la lista de abajo incluye ahora a los VMP y a los vehículos agrícolas."
     },
     {
      "t": "texto",
@@ -825,7 +825,7 @@
   },
   {
    "id": "adelantar-15",
-   "p": "Carretera convencional con límite de 90 km/h. Adelantas a un turismo que va a 80. ¿Qué velocidad máxima puedes alcanzar?",
+   "p": "Conduces un turismo por una carretera convencional con límite de 90 km/h. Adelantas a otro que va a 80. ¿Qué velocidad máxima puedes alcanzar?",
    "o": [
     "90 km/h",
     "100 km/h",
@@ -1071,7 +1071,7 @@
     "Sí, siempre, porque es un vehículo lento"
    ],
    "c": 0,
-   "explica": "Donde está prohibido adelantar se permite pasar a vehículos agrícolas y otros muy lentos, si no hay riesgo para nadie. No es un permiso automático.",
+   "explica": "Donde está prohibido adelantar se permite pasar a vehículos agrícolas, bicicletas y otros que cita la norma, si van lentos y no hay riesgo. No es un permiso automático.",
    "ley": [
     "rgc:a88"
    ],
