@@ -12,13 +12,26 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: capturas-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
+  # Si `ci` u otro flujo está compilando este mismo código, se espera aquí, en Linux.
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 .github/actions/app/app.py esperar
+
   capturas:
+    needs: preparar
     runs-on: ${{ inputs.mac }}
     timeout-minutes: 120
     steps:
@@ -29,27 +42,21 @@ jobs:
       - name: Usar el Xcode más nuevo
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
 
-      - name: Generar el proyecto
+      - name: Crear los simuladores
         run: |
-          command -v xcodegen >/dev/null || brew install xcodegen
-          xcodegen generate --spec project.yml
+          echo "GRANDE=$(xcrun simctl create tienda-grande "iPhone 17 Pro Max")" >> "$GITHUB_ENV"
+          echo "MEDIO=$(xcrun simctl create tienda-medio "iPhone 17")" >> "$GITHUB_ENV"
 
-      - name: Crear los simuladores y compilar
-        run: |
-          set -o pipefail
-          GRANDE=$(xcrun simctl create tienda-grande "iPhone 17 Pro Max")
-          MEDIO=$(xcrun simctl create tienda-medio "iPhone 17")
-          echo "GRANDE=$GRANDE" >> "$GITHUB_ENV"
-          echo "MEDIO=$MEDIO" >> "$GITHUB_ENV"
-          xcodebuild build-for-testing -project Glorieta.xcodeproj -scheme Glorieta -configuration Debug \
-            -destination "id=$GRANDE" -derivedDataPath "$RUNNER_TEMP/dd" \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=YES \
-            > "$RUNNER_TEMP/compilar.log" 2>&1 || { grep -nE "error:" "$RUNNER_TEMP/compilar.log" | head -40; exit 1; }
+      - name: Traer la app compilada, o compilarla
+        id: app
+        uses: ./.github/actions/app
 
       - name: Hacer las capturas
         env:
           # xcodebuild pasa a las pruebas las variables con este prefijo, sin el prefijo.
           TEST_RUNNER_CAPTURAS_TIENDA: "1"
+          APP: ${{ steps.app.outputs.app }}
+          XCTESTRUN: ${{ steps.app.outputs.xctestrun }}
         run: |
           for PAR in "grande:$GRANDE:1320x2868" "medio:$MEDIO:1206x2622"; do
             IFS=: read -r NOMBRE UDID MEDIDA <<< "$PAR"
@@ -57,14 +64,14 @@ jobs:
             xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularMode active --cellularBars 4
             # Un simulador recién creado tarda en abrir la app la primera vez y las pruebas se cansan antes:
             # se abre una vez a mano y, si aun así falla, se repite.
-            xcrun simctl install "$UDID" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/Glorieta.app"
+            xcrun simctl install "$UDID" "$APP"
             xcrun simctl launch "$UDID" com.brighouse.glorieta || true
             sleep 90
             xcrun simctl terminate "$UDID" com.brighouse.glorieta || true
             for INTENTO in 1 2; do
               RESULTADO="$RUNNER_TEMP/$NOMBRE-$INTENTO.xcresult"
-              xcodebuild test-without-building -project Glorieta.xcodeproj -scheme Glorieta \
-                -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" -parallel-testing-enabled NO \
+              xcodebuild test-without-building -xctestrun "$XCTESTRUN" \
+                -destination "id=$UDID" -parallel-testing-enabled NO \
                 -only-testing:GlorietaUITests/RecorridoUITests/testTienda \
                 -resultBundlePath "$RESULTADO" > "$RUNNER_TEMP/$NOMBRE.log" 2>&1 && break
               grep -E "error:|Test Case" "$RUNNER_TEMP/$NOMBRE.log" | tail -30

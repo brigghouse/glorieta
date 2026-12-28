@@ -1,0 +1,29 @@
+# Pone xcodegen. En los Mac con chip de Apple brew lo baja hecho en 6 segundos. En los Intel no hay
+# versión hecha y brew la compila: entre 5 y 14 minutos. Ahí se guarda la primera y luego se reutiliza.
+name: xcodegen
+description: Instala xcodegen sin compilarlo cada vez
+runs:
+  using: composite
+  steps:
+    - id: m
+      shell: bash
+      run: |
+        if command -v xcodegen >/dev/null; then echo "esta=si" >> "$GITHUB_OUTPUT"; fi
+        echo "chip=$(uname -m)" >> "$GITHUB_OUTPUT"
+    - if: steps.m.outputs.esta != 'si' && steps.m.outputs.chip == 'x86_64'
+      uses: actions/cache@v4
+      with:
+        path: ~/xcodegen-guardado
+        key: xcodegen-intel-1
+    - if: steps.m.outputs.esta != 'si'
+      shell: bash
+      run: |
+        G="$HOME/xcodegen-guardado"
+        if [ ! -x "$G/bin/xcodegen" ]; then
+          brew install xcodegen
+          if [ "$(uname -m)" = x86_64 ]; then
+            mkdir -p "$G"; cp -R "$(brew --prefix xcodegen)/." "$G/"
+          fi
+        fi
+        # Se usa la copia ya en la primera vez: si no sirviera, se vería aquí y no en la siguiente.
+        if [ -x "$G/bin/xcodegen" ]; then echo "$G/bin" >> "$GITHUB_PATH"; "$G/bin/xcodegen" --version; fi
