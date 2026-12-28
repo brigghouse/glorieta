@@ -1,4 +1,7 @@
 # Compila Glorieta para el simulador y pasa las pruebas. Es el único compilador del equipo: no hay Mac.
+# Solo pide un Mac si cambió algo que se compila y ese código no ha pasado ya las pruebas. Si solo cambia
+# el contenido, basta Linux: el paquete Nucleo lo lee con el modelo real. La app compilada queda guardada
+# para `capturas` y `robot`, que no la vuelven a compilar.
 # No firma ni sube nada a Apple.
 name: ci
 
@@ -13,14 +16,12 @@ on:
       - ".github/workflows/capturas.yml"
   workflow_dispatch:
     inputs:
-      mac: { description: "macos-15, macos-26 o macos-26-intel", default: "macos-15" }
+      mac: { description: "macos-15, macos-26, macos-26-intel o ninguno (solo Linux)", default: "macos-26-intel" }
+      forzar: { description: "repetir en el Mac aunque este código ya pasara las pruebas", type: boolean, default: false }
 
 permissions:
   contents: read
-
-concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  actions: read
 
 jobs:
   # La lógica se valida en Linux: hay 20 runners sin cola y tarda 2 o 3 minutos. El Mac queda
@@ -44,8 +45,29 @@ jobs:
           python3 .github/comprobar_argumentos.py Glorieta
           ! grep -rnE "URLSession|NWConnection|WKWebView|CFSocket" --include=*.swift Glorieta Paquetes/Nucleo/Sources
 
+  decidir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      mac: ${{ steps.d.outputs.mac }}
+      huella: ${{ steps.d.outputs.huella }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: d
+        env: { GH_TOKEN: "${{ github.token }}", MAC: "${{ inputs.mac }}", FORZAR: "${{ inputs.forzar || false }}" }
+        run: python3 .github/actions/app/app.py decidir --mac "$MAC" --forzar "$FORZAR"
+
   pruebas:
-    runs-on: ${{ inputs.mac || 'macos-15' }}   # chip de Apple y casi sin cola; trae Xcode 26
+    # Espera a Linux (alrededor de 1 minuto): un fallo de lógica o de contenido no gasta un Mac.
+    needs: [nucleo-linux, decidir]
+    if: needs.decidir.outputs.mac == 'true'
+    # Aquí y no en todo el flujo: un cambio de contenido no corta las pruebas de código en marcha.
+    concurrency:
+      group: ci-mac-${{ github.ref }}
+      cancel-in-progress: true
+    runs-on: ${{ inputs.mac || 'macos-26-intel' }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -55,21 +77,7 @@ jobs:
       - name: Usar el Xcode más nuevo
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
 
-      - name: Versiones
-        run: |
-          xcodebuild -version
-          swift --version
-
-      - name: Pruebas del paquete Nucleo
-        run: swift test --package-path Paquetes/Nucleo
-
-      - uses: ./.github/actions/xcodegen
-
-      - name: Generar el proyecto con XcodeGen
-        run: |
-          xcodegen --version
-          xcodegen generate --spec project.yml
-
+      # Se enciende mientras se compila: tarda unos 2 minutos.
       - name: Crear el iPhone simulado
         run: |
           UDID=$(xcrun simctl create ci "iPhone 13") || {
@@ -78,19 +86,32 @@ jobs:
             exit 1
           }
           echo "UDID=$UDID" >> "$GITHUB_ENV"
-          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl boot "$UDID"
 
-      - name: Compilar y probar en el simulador
+      - name: Compilar, o traer la app si ya está compilada
+        id: app
+        uses: ./.github/actions/app
+
+      - name: Probar en el simulador
+        env: { XCTESTRUN: "${{ steps.app.outputs.xctestrun }}" }
         run: |
-          set -o pipefail
-          xcodebuild test -project Glorieta.xcodeproj -scheme Glorieta \
-            -configuration Debug \
+          xcrun simctl bootstatus "$UDID" -b >/dev/null
+          set +e
+          xcodebuild test-without-building -xctestrun "$XCTESTRUN" \
             -destination "platform=iOS Simulator,id=$UDID" \
-            -derivedDataPath "$RUNNER_TEMP/dd" \
             -resultBundlePath "$RUNNER_TEMP/Glorieta.xcresult" \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=YES \
-            | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "^(Test |\s*Executed|.*error:|.*warning: unre|\*\* )" || true
-          grep -q "\*\* TEST SUCCEEDED \*\*" "$RUNNER_TEMP/xcodebuild.log"
+            2>&1 | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "^(Test |\s*Executed|.*error:|\*\* )"
+          exit "${PIPESTATUS[0]}"
+
+      # Con esto, otro commit con el mismo código no vuelve a pedir un Mac.
+      - name: Apuntar que este código pasa las pruebas
+        run: echo "$GITHUB_SHA" > "$RUNNER_TEMP/probada.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probada-${{ needs.decidir.outputs.huella }}
+          path: ${{ runner.temp }}/probada.txt
+          retention-days: 90
+          overwrite: true
 
       - name: Mostrar el final del registro si falla
         if: failure()
