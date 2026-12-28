@@ -38,8 +38,9 @@ def parrafos(v):
                 yield t
 
 
-# Del Código Penal solo interesan la seguridad vial y la omisión de socorro.
-SOLO = {"penal": {"a195", "a379", "a380", "a381", "a382", "a382bis", "a383", "a384", "a385", "a385bis", "a385ter"}}
+# Del Código Penal solo interesan la seguridad vial y la omisión de socorro; de la ley del seguro, la obligación y sus consecuencias.
+SOLO = {"seguro": {"a1", "a12", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10", "a11"},
+        "penal": {"a195", "a379", "a380", "a381", "a382", "a382bis", "a383", "a384", "a385", "a385bis", "a385ter"}}
 for ley in ("rgc", "ltsv", "rgcond", "rgv", "itv", "seguro", "zbe", "penal"):
     if not (L / f"{ley}-texto.xml").exists():
         print(ley, "sin XML, se deja como está")

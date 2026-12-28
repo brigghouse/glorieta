@@ -15,9 +15,11 @@ R = Path(__file__).resolve().parent.parent
 C, S = R / "Contenido", R / "Glorieta/Contenido"
 REVISADO = "2026-12-28"
 ICONO = {"01": "S-1a", "02": "R-404", "03": "P-19", "04": "R-301", "05": "S-61a", "06": "R-1", "07": "S-22", "08": "R-305",
-         "09": "R-308", "10": "R-413", "11": "P-3", "12": "P-50", "13": "R-417", "14": "P-20a", "15": "S-103"}
+         "09": "R-308", "10": "R-413", "11": "P-3", "12": "P-50", "13": "R-417", "14": "P-20a", "15": "S-103", "16": "S-105"}
 LEYES = {"rgc": ("Reglamento General de Circulación", "BOE-A-2003-23514"), "ltsv": ("Ley sobre Tráfico y Seguridad Vial", "BOE-A-2015-11722"),
-         "rgcond": ("Reglamento General de Conductores", "BOE-A-2009-9481"), "rgv": ("Reglamento General de Vehículos", "BOE-A-1999-1826")}
+         "rgcond": ("Reglamento General de Conductores", "BOE-A-2009-9481"), "rgv": ("Reglamento General de Vehículos", "BOE-A-1999-1826"),
+         "itv": ("Real Decreto de la inspección técnica", "BOE-A-2017-12841"), "seguro": ("Ley de responsabilidad civil y seguro", "BOE-A-2004-18911"),
+         "zbe": ("Real Decreto de zonas de bajas emisiones", "BOE-A-2022-22689"), "penal": ("Código Penal", "BOE-A-1995-25444")}
 ANEXO = {"rgc:A1": "Anexo I.1. Señales de los agentes", "rgc:A2": "Anexo I.2. Señalización circunstancial", "rgc:A3": "Anexo I.3. Balizamiento",
          "rgc:A4": "Anexo I.4. Semáforos", "rgc:A5": "Anexo I.5. Catálogo de señales", "rgc:A6": "Anexo I.6. Marcas viales"}
 AG = {"brazo-arriba": (1, 55, 0, 145, 140), "brazos-extendidos": (1, 280, 0, 502, 140), "luz-balanceo": (1, 588, 0, 692, 140),

@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent / "Contenido"
-LEY = {l: set(json.loads((R / f"leyes/{l}.json").read_text())) for l in ("rgc", "ltsv", "rgcond", "rgv")}
+LEY = {l: set(json.loads((R / f"leyes/{l}.json").read_text())) for l in ("rgc", "ltsv", "rgcond", "rgv", "itv", "seguro", "zbe", "penal")}
 f = R / "senales.json"
 SEN = {s["codigo"] for s in json.loads((f if f.exists() else R / "senales-leidas.json").read_text()) if s.get("codigo")}
 AG = "brazo-arriba brazos-extendidos luz-balanceo brazo-abajo-arriba silbato moto-bandera-roja moto-bandera-verde moto-bandera-amarilla moto-brazo-abajo coche-luz-roja".split()
