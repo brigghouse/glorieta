@@ -7,6 +7,8 @@ name: capturas
 
 on:
   workflow_dispatch:
+    inputs:
+      mac: { description: "macos-15, macos-26 o macos-26-intel (lento, casi sin cola)", default: "macos-15" }
 
 permissions:
   contents: read
@@ -17,8 +19,8 @@ concurrency:
 
 jobs:
   capturas:
-    runs-on: macos-15
-    timeout-minutes: 50
+    runs-on: ${{ inputs.mac }}
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,7 +59,7 @@ jobs:
             # se abre una vez a mano y, si aun así falla, se repite.
             xcrun simctl install "$UDID" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/Glorieta.app"
             xcrun simctl launch "$UDID" com.brighouse.glorieta || true
-            sleep 60
+            sleep 90
             xcrun simctl terminate "$UDID" com.brighouse.glorieta || true
             for INTENTO in 1 2; do
               RESULTADO="$RUNNER_TEMP/$NOMBRE-$INTENTO.xcresult"
