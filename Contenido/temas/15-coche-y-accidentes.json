@@ -171,7 +171,7 @@
     },
     {
      "t": "texto",
-     "v": "Con resultado desfavorable o negativo tienes dos meses para reparar y volver."
+     "v": "Con resultado desfavorable o negativo hay que reparar y volver a la ITV dentro del plazo que te den, de dos meses como máximo."
     },
     {
      "t": "ojo",
@@ -345,9 +345,9 @@
     {
      "t": "lista",
      "v": [
-      "Con heridos o muertos, avisa a la autoridad y quédate hasta que llegue.",
-      "Con heridos graves o muertos, no cambies nada de sitio, salvo por la seguridad de los heridos o del tráfico.",
-      "Da tu identidad y los datos del vehículo a los implicados que los pidan."
+      "Con heridos o muertos, avisa a la autoridad y quédate hasta que llegue. No hace falta si solo hay heridas claramente leves, la vía ya es segura y ningún implicado lo pide.",
+      "Con heridos graves o muertos, o si ya se ha avisado a los agentes, no cambies nada de sitio, salvo por la seguridad de los heridos o del tráfico.",
+      "Da tu identidad y los datos del vehículo a los implicados que los pidan.", "Si solo hay daños y el afectado no está, hazle llegar cuanto antes tu nombre y dirección, tú mismo o por medio de los agentes."
      ]
     },
     {
@@ -365,7 +365,7 @@
    "bloques": [
     {
      "t": "clave",
-     "v": "No muevas a un herido, salvo que siga en peligro, por ejemplo por fuego. No le quites el casco a un motorista."
+     "v": "Llama al **112** y sigue sus indicaciones: mandan sobre lo que leas aquí. No muevas a un herido ni le quites el casco, salvo que corra un peligro mayor, como un fuego, o que te lo indique el 112."
     },
     {
      "t": "lista",
@@ -377,15 +377,15 @@
     },
     {
      "t": "texto",
-     "v": "**Si sangra mucho**: presiona fuerte y sin parar sobre la herida, con un paño limpio si lo tienes. Si se empapa, pon otro encima sin quitar el primero."
+     "v": "**Si sangra mucho**: presiona fuerte y sin parar sobre la herida, con un paño limpio si lo tienes. Si se empapa, pon otro encima sin quitar el primero. Si hay un objeto clavado, no lo saques ni aprietes sobre él. Avisa al 112 de que sangra mucho."
     },
     {
      "t": "texto",
-     "v": "**Si no responde**: llama al 112 con el altavoz puesto y mira si respira con normalidad."
+     "v": "**Si no responde**: llama al 112 con el altavoz puesto y mira si respira con normalidad. Si respira, no lo dejes solo, comprueba a menudo que sigue respirando y haz lo que te diga el 112."
     },
     {
      "t": "texto",
-     "v": "**Si no respira con normalidad**: comprime fuerte y rápido en el centro del pecho y sigue las indicaciones del 112. La guía europea de 2025 marca de 100 a 120 compresiones por minuto y de 5 a 6 cm en adultos."
+     "v": "**Si no respira con normalidad**: díselo al 112 y empieza la reanimación con sus indicaciones: boca arriba sobre algo firme, comprime fuerte y rápido en el centro del pecho. La guía europea de 2025 marca de 100 a 120 compresiones por minuto y de 5 a 6 cm en adultos."
     },
     {
      "t": "ojo",
@@ -903,7 +903,7 @@
     "Se lo aflojas y lo giras"
    ],
    "c": 1,
-   "explica": "Quitarlo sin saber puede agravar una lesión de cuello. Déjalo para los sanitarios y vigila al herido.",
+   "explica": "Quitarlo sin saber puede agravar una lesión de cuello. Déjalo para los sanitarios y vigila al herido. Si deja de respirar con normalidad, díselo al 112 y sigue sus indicaciones.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Saber actuar en caso de accidente",
@@ -914,14 +914,14 @@
   },
   {
    "id": "coche-28",
-   "p": "Un herido sigue sentado en su coche. No hay fuego, humo ni otro peligro. ¿Qué haces?",
+   "p": "Un herido consciente sigue sentado en su coche. Ya has llamado al 112. No hay fuego, humo ni otro peligro. ¿Qué haces?",
    "o": [
     "Sacarlo y tumbarlo en el suelo",
     "No moverlo y esperar a los sanitarios",
     "Llevarlo en tu coche al hospital más cercano"
    ],
    "c": 1,
-   "explica": "Mover a un herido puede agravar sus lesiones. Solo se le saca si allí corre un peligro mayor.",
+   "explica": "Mover a un herido puede agravar sus lesiones. Solo se le saca si allí corre un peligro mayor o si lo indica el 112. Quédate con él y vigila que respira bien.",
    "ley": [],
    "fuente": {
     "nombre": "Cruz Roja, En mi carretera",
@@ -950,7 +950,7 @@
   },
   {
    "id": "coche-30",
-   "p": "Un herido sangra mucho por una pierna. ¿Qué haces mientras llega la ayuda?",
+   "p": "Un herido sangra mucho por una pierna. Ya has llamado al 112. ¿Qué haces mientras llega la ayuda?",
    "o": [
     "Presionar fuerte sobre la herida",
     "Lavar la herida con mucha agua",

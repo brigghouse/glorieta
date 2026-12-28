@@ -267,7 +267,7 @@
     {
      "t": "lista",
      "v": [
-      "**Velocidad máxima**: hasta la siguiente señal de velocidad o la de fin. Si va en el mismo poste o panel que una de peligro, termina con el peligro.",
+      "**Velocidad máxima**: hasta la siguiente señal de velocidad o la de fin. Si va en el mismo poste o panel que una de peligro, termina con el peligro. En una vía sin prioridad, también termina al salir de un cruce con una vía con prioridad.",
       "**Giro a la izquierda prohibido**: también prohíbe cambiar de sentido.",
       "**Aspa roja**: ni parar ni estacionar. **Una sola barra**: puedes parar.",
       "**Zona limitada**: aparcas un tiempo máximo e indicas la hora de llegada."

@@ -29,6 +29,7 @@ final class RecorridoUITests: XCTestCase {
 
     @MainActor
     private func foto(_ nombre: String) {
+        Thread.sleep(forTimeInterval: 1.2)
         let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         a.name = nombre
         a.lifetime = .keepAlways
@@ -37,7 +38,7 @@ final class RecorridoUITests: XCTestCase {
 
     @MainActor
     func testPrimeraVezLeerYComprobar() {
-        let app = lanzar(["-reiniciar", "-bienvenida", "0"])
+        let app = lanzar(["-reiniciar"])
         foto("01-bienvenida")
         toca(app, "bienvenida.empezar")
         foto("02-estudiar")

@@ -40,7 +40,7 @@
     },
     {
      "t": "ojo",
-     "v": "Las señales mandan también sobre las normas generales, aunque parezcan contradecirlas."
+     "v": "Las señales mandan también sobre las normas generales, aunque parezcan contradecirlas, salvo que una circunstancia especial justifique otra cosa."
     }
    ]
   },
@@ -256,6 +256,7 @@
    "titulo": "Líneas y marcas blancas",
    "ley": [
     "rgc:a147",
+    "rgc:a88",
     "rgc:A5"
    ],
    "bloques": [
@@ -313,7 +314,7 @@
     },
     {
      "t": "texto",
-     "v": "Si adelantaste desde el lado de la discontinua, puedes cruzar la continua para **volver a tu carril**."
+     "v": "Si adelantaste desde el lado de la discontinua, puedes cruzar la continua para **volver a tu carril**. También puedes cruzarla, si no hay peligro, para rebasar un vehículo inmovilizado que no esté parado por el tráfico, o para adelantar a ciclistas, ciclomotores, peatones u otros usuarios muy lentos."
     },
     {
      "t": "lista",
@@ -384,7 +385,7 @@
     },
     {
      "t": "nuevo",
-     "v": "El catálogo de marcas vigente desde el 01/07/2025 recoge los **dientes de dragón**, que avisan de que entras en travesía o vía urbana, y las **líneas de borde quebradas**, que avisan de un paso de peatones o de ciclistas."
+     "v": "El catálogo de marcas vigente desde el 01/07/2025 recoge los **dientes de dragón**, que avisan de que te acercas a una travesía o vía urbana, y las **líneas de borde quebradas**, que avisan de un paso de peatones o de ciclistas."
     }
    ]
   },

@@ -184,7 +184,7 @@
     },
     {
      "t": "nuevo",
-     "v": "Desde el 01/10/2026 ya no hay excepción de casco por calor ni por cuestas en carretera."
+     "v": "Desde el 01/10/2026 ya no hay excepción de casco por calor ni por cuestas en carretera, y quien trabaja en bici lo lleva también en ciudad."
     },
     {
      "t": "texto",
@@ -235,7 +235,7 @@
     },
     {
      "t": "nuevo",
-     "v": "Desde el 01/10/2026: el metro y medio también en ciudad, el cambio completo de carril, bajar 20 km/h y los 5 metros detrás de la bici."
+     "v": "Desde el 01/10/2026: bajar 20 km/h fuera de poblado y los 5 metros detrás de la bici en ciudad. El metro y medio en ciudad y el cambio completo de carril, que ya valían con bicis y ciclomotores, se extienden a peatones, patinetes y animales."
     }
    ]
   },
@@ -259,7 +259,7 @@
       "Edad mínima: **15 años**.",
       "**Casco** siempre, en todas las vías.",
       "De noche o con mala visibilidad, al menos un elemento luminoso o reflectante visible a 150 metros.",
-      "Las maniobras se avisan con el **brazo**."
+      "Las maniobras se avisan con el **brazo**.", "El **alumbrado** va siempre encendido. La luz diurna será exigible desde el 01/10/2027."
      ]
     },
     {
@@ -332,7 +332,7 @@
      "t": "lista",
      "v": [
       "En fila, uno detrás de otro.",
-      "Por la **derecha** si empujas una bici, un ciclomotor o un patinete, o si vas en un grupo guiado."
+      "Por la **derecha** si empujas una bici, un ciclomotor o un patinete, si vas en un grupo guiado o si por la izquierda no es seguro."
      ]
     },
     {
@@ -341,7 +341,7 @@
     },
     {
      "t": "texto",
-     "v": "Cruza por el paso de peatones si lo hay, en perpendicular y sin entretenerte. En las glorietas, rodéalas."
+     "v": "Cruza por el paso de peatones si lo hay, en perpendicular y sin entretenerte. Las glorietas se rodean, salvo que haya un paso de peatones para cruzarlas."
     },
     {
      "t": "ojo",

@@ -36,7 +36,7 @@
      "v": [
       "El **conductor**, mientras da marcha atrás o estaciona.",
       "Quien lleva un **certificado de exención** por razones médicas graves o por discapacidad. Se enseña al agente que lo pida.",
-      "Los ocupantes de un vehículo en **servicio de urgencia**, y solo dentro de poblado."
+      "Conductor y pasajeros de un vehículo en **servicio de urgencia**, solo dentro de poblado. En una ambulancia, quien atiende al paciente en ruta está exento en todas las vías."
      ]
     },
     {
@@ -75,11 +75,11 @@
     },
     {
      "t": "texto",
-     "v": "El **reposacabezas** frena la cabeza en un golpe por detrás y reduce el latigazo en el cuello. La DGT recomienda poner su centro a la altura de la nuca."
+     "v": "El **reposacabezas** frena la cabeza en un golpe por detrás y reduce el latigazo en el cuello. Su borde de arriba debe quedar entre tus ojos y lo alto de la cabeza, y a unos 4 cm de ella."
     },
     {
      "t": "texto",
-     "v": "La DGT aconseja unos **25 cm** entre el pecho y el volante, y nunca menos de 10."
+     "v": "Deja al menos unos **25 cm** entre el pecho y el volante."
     },
     {
      "t": "clave",
@@ -125,7 +125,7 @@
     },
     {
      "t": "texto",
-     "v": "Con más de 135 cm, el menor usa el cinturón como los adultos."
+     "v": "Con más de 135 cm, el menor usa el cinturón como los adultos. En un autobús, desde los 3 años, si no hay silla se usa el cinturón cuando sea adecuado a su talla y peso."
     }
    ]
   },
@@ -164,7 +164,7 @@
     },
     {
      "t": "nuevo",
-     "v": "Guantes y calzado cerrado son obligatorios desde el 01/10/2026."
+     "v": "Guantes y calzado cerrado son obligatorios desde el 01/10/2026. El casco tiene que ser homologado; en ciclomotor, los cascos solo certificados se admiten hasta el 01/10/2027."
     },
     {
      "t": "texto",
@@ -464,18 +464,18 @@
   },
   {
    "id": "proteccion-07",
-   "p": "¿A qué altura recomienda la DGT poner el reposacabezas?",
+   "p": "¿A qué altura debe quedar el borde de arriba del reposacabezas?",
    "o": [
-    "Con el centro a la altura de la nuca",
-    "Con el borde de arriba en los hombros",
-    "En la posición más baja posible"
+    "Entre tus ojos y lo alto de la cabeza",
+    "A la altura de la nuca",
+    "A la altura de los hombros"
    ],
    "c": 0,
-   "explica": "Con el centro en la nuca frena la cabeza en un golpe por detrás. Demasiado bajo no protege el cuello.",
+   "explica": "Si queda más bajo, la cabeza se va hacia atrás por encima en un golpe por detrás y el cuello sufre más. Déjalo a unos 4 cm de la cabeza.",
    "ley": [],
    "fuente": {
-    "nombre": "DGT, Viaja seguro en coche",
-    "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/"
+    "nombre": "Motorpasión, con las recomendaciones de la DGT",
+    "url": "https://www.motorpasion.com/seguridad/dgt-recuerda-que-reposacabezas-no-para-apoyar-cabeza-sino-para-prevenir-lesiones"
    },
    "dif": 1,
    "ap": "coche"

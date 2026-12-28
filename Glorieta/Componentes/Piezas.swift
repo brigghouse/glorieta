@@ -103,10 +103,13 @@ struct BotonSecundario: ButtonStyle {
 
 extension View {
     /// Barra fija de abajo. Con letra enorme no crece más, para no tapar el texto.
-    func barraInferior(@ViewBuilder _ v: () -> some View) -> some View {
-        safeAreaInset(edge: .bottom, spacing: 0) {
-            v().padding(.horizontal, 20).padding(.vertical, 10).frame(maxWidth: .infinity).background(.bar)
-                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+    @ViewBuilder func barraInferior(@ViewBuilder _ v: () -> some View) -> some View {
+        let b = v().padding(.horizontal, 20).padding(.vertical, 10).frame(maxWidth: .infinity)
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+        if #available(iOS 26, *) {
+            safeAreaBar(edge: .bottom, spacing: 0) { b }
+        } else {
+            safeAreaInset(edge: .bottom, spacing: 0) { b.background(.bar) }
         }
     }
 

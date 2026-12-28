@@ -36,7 +36,10 @@ final class Estudio {
         let carpeta = URL.applicationSupportDirectory.appending(path: "Glorieta")
         #if DEBUG
         let arg = ProcessInfo.processInfo.arguments
-        if arg.contains("-reiniciar") { try? FileManager.default.removeItem(at: carpeta) }
+        if arg.contains("-reiniciar") {
+            try? FileManager.default.removeItem(at: carpeta)
+            UserDefaults.standard.removeObject(forKey: "bienvenida")
+        }
         let pruebas = arg.contains("-pruebasUI")
         let e = Estudio(contenido: c, almacen: Almacen(carpeta: carpeta), semilla: pruebas ? 7 : nil, sinBienvenida: pruebas)
         if arg.contains("-sembrar") { e.sembrar() }
