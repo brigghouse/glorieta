@@ -152,6 +152,10 @@
     {
      "t": "ojo",
      "v": "Son tres plazos distintos. Quitar la L al año no te quita la tasa reducida, que dura dos."
+    },
+    {
+     "t": "texto",
+     "v": "Si te intervienen el permiso, el año de la placa L se detiene y luego sigue por donde iba."
     }
    ]
   },
@@ -196,6 +200,10 @@
     {
      "t": "texto",
      "v": "Si cambias de domicilio o de otro dato del permiso, comunícalo a Tráfico en **15 días**."
+    },
+    {
+     "t": "texto",
+     "v": "Si pides un duplicado por pérdida y luego aparece el original, tienes que devolver el original a Tráfico."
     }
    ]
   },
@@ -238,6 +246,10 @@
     {
      "t": "texto",
      "v": "Si el coche es tuyo, debes impedir que lo conduzca quien nunca ha tenido permiso."
+    },
+    {
+     "t": "texto",
+     "v": "Si Tráfico te lo pide, como titular debes **identificar** a quien conducía tu coche al cometer una infracción. No hacerlo es muy grave."
     }
    ]
   },
@@ -285,6 +297,10 @@
     {
      "t": "texto",
      "v": "Un curso de **conducción segura y eficiente** da 2 puntos extra si tienes saldo positivo, sin pasar de 15."
+    },
+    {
+     "t": "texto",
+     "v": "El saldo es **único**: vale para todos los permisos que tengas."
     }
    ]
   },
@@ -347,6 +363,14 @@
     {
      "t": "texto",
      "v": "Multas generales: hasta 100 € las leves, 200 € las graves y 500 € las muy graves. La velocidad y el alcohol tienen cuantías propias."
+    },
+    {
+     "t": "texto",
+     "v": "También quita **4 puntos** no obedecer a un agente o adelantar poniendo en peligro a quien viene de frente."
+    },
+    {
+     "t": "texto",
+     "v": "En una vía de 40, el radar te multa desde 41 km/h, pero los puntos empiezan en 61 km/h."
     }
    ]
   },
@@ -920,6 +944,399 @@
    ],
    "fuente": null,
    "dif": 2,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-31",
+   "p": "Con 30 meses de B, ¿puedes llevar en España una furgoneta eléctrica de 4.000 kg de MMA, si el exceso es solo por la batería?",
+   "o": [
+    "No, hasta tener tres años de B",
+    "Sí, porque tengo más de dos años de B",
+    "No, porque supera los 3.500 kg"
+   ],
+   "c": 1,
+   "explica": "Con más de dos años de B puedes llevar en España vehículos de mercancías de energía alternativa, sin remolque, de hasta 4.250 kg. El exceso debe venir solo del sistema de propulsión.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-32",
+   "p": "Tienes 19 años y el permiso B. ¿Puedes conducir un triciclo de motor de 20 kW?",
+   "o": [
+    "No, hasta los 21 años solo de hasta 15 kW",
+    "Sí, el B incluye cualquier triciclo",
+    "No, los triciclos exigen siempre el A"
+   ],
+   "c": 0,
+   "explica": "El B incluye los triciclos de motor, pero hasta los 21 años cumplidos no permite los de más de 15 kW. No hace falta el A: solo te falta edad.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-33",
+   "p": "Quieres sacarte el permiso B+E para llevar una caravana grande. ¿Qué debes tener ya?",
+   "o": [
+    "El permiso B con tres años",
+    "El permiso B en vigor",
+    "El permiso C1 en vigor"
+   ],
+   "c": 1,
+   "explica": "El B+E solo se da a quien ya tiene el B en vigor. No se pide una antigüedad mínima, y el C1 es para vehículos de más de 3.500 kg.",
+   "ley": [
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-34",
+   "p": "A los cinco meses de tu primer permiso, te lo intervienen dos meses. Cuando te lo devuelven, ¿cuánto te queda con la placa L?",
+   "o": [
+    "12 meses",
+    "7 meses",
+    "5 meses"
+   ],
+   "c": 1,
+   "explica": "El año de la placa L se detiene mientras el permiso está intervenido y después sigue donde estaba. Llevabas cinco meses, así que faltan siete. No se empieza de cero.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-35",
+   "p": "Tu permiso caduca en primavera y no hay ninguna circunstancia especial. ¿Desde cuándo puedes pedir la renovación?",
+   "o": [
+    "Desde tres meses antes",
+    "Desde seis meses antes",
+    "Desde un mes antes"
+   ],
+   "c": 0,
+   "explica": "La solicitud puede presentarse como mucho tres meses antes de la fecha de caducidad. Solo en casos excepcionales justificados se admite antes.",
+   "ley": [
+    "rgcond:a13"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-36",
+   "p": "Renuevas tu permiso dos meses antes de que caduque. ¿Desde qué fecha se cuenta la nueva vigencia?",
+   "o": [
+    "Desde el día de la solicitud",
+    "Desde la fecha en que caducaba",
+    "Desde que recibes la tarjeta"
+   ],
+   "c": 1,
+   "explica": "Si lo pides dentro de los tres meses anteriores, el nuevo período empieza en la fecha de caducidad. Así no pierdes días por adelantarte.",
+   "ley": [
+    "rgcond:a13"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-37",
+   "p": "Pierdes el permiso y te dan un duplicado. Un mes después encuentras el original en un cajón. ¿Qué haces?",
+   "o": [
+    "Devolver el duplicado a Tráfico",
+    "Guardar el original de reserva",
+    "Devolver el original a Tráfico"
+   ],
+   "c": 2,
+   "explica": "Al encontrar el original tienes que devolverlo a la Jefatura de Tráfico que hizo el duplicado. No puedes quedarte con los dos, y el que vale desde ahora es el duplicado.",
+   "ley": [
+    "rgcond:a11"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-38",
+   "p": "Tu hermana nunca ha tenido permiso y te pide tu coche para practicar por una carretera. ¿Qué te exige la ley como titular?",
+   "o": [
+    "Elegir una carretera con poco tráfico",
+    "Acompañarla en el asiento delantero",
+    "Impedir que conduzca tu coche"
+   ],
+   "c": 2,
+   "explica": "El titular debe impedir que conduzca su vehículo quien nunca ha obtenido permiso. Ir a su lado no lo arregla: si lo permites, cometes una infracción grave.",
+   "ley": [
+    "ltsv:a11",
+    "ltsv:a76"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-39",
+   "p": "Llevas tu coche a la ITV sin seguro obligatorio. No tiene ningún defecto técnico. ¿Cuál puede ser el resultado?",
+   "o": [
+    "No puede ser favorable sin seguro",
+    "Favorable, porque no tiene defectos",
+    "Favorable, con un aviso sobre el seguro"
+   ],
+   "c": 0,
+   "explica": "La estación de ITV debe comprobar que el coche tiene seguro obligatorio. Mientras no lo acredites, el resultado no puede ser favorable, aunque la mecánica esté perfecta.",
+   "ley": [
+    "ltsv:a78"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-40",
+   "p": "Un radar capta tu coche cuando lo conducía tu primo. Tráfico te pide que digas quién conducía. ¿Qué debes hacer?",
+   "o": [
+    "Dar sus datos y su número de permiso",
+    "Esperar a que la multa le llegue a él",
+    "Contestar que tú no ibas en el coche"
+   ],
+   "c": 0,
+   "explica": "El titular tiene que identificar al conductor y dar el número de su permiso. Si no lo hace, comete una infracción muy grave. Decir que no eras tú no basta.",
+   "ley": [
+    "ltsv:a11",
+    "ltsv:a77"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-41",
+   "p": "Tienes el permiso A2 y el permiso B. ¿Cómo funcionan tus puntos?",
+   "o": [
+    "La suma de los saldos de los dos",
+    "Un solo saldo para los dos permisos",
+    "Un saldo distinto para cada permiso"
+   ],
+   "c": 1,
+   "explica": "El crédito de puntos es único para todos los permisos que tengas. Una infracción con la moto te quita los mismos puntos que usas para conducir el coche.",
+   "ley": [
+    "ltsv:a63",
+    "ltsv:a64"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-42",
+   "p": "Tienes 14 puntos y superas un curso de conducción segura y eficiente que cumple los requisitos. ¿Cuántos puntos tendrás?",
+   "o": [
+    "14 puntos",
+    "16 puntos",
+    "15 puntos"
+   ],
+   "c": 2,
+   "explica": "El curso suma dos puntos, pero nunca se puede pasar de 15. De 14 subes a 15 y el otro punto se pierde.",
+   "ley": [
+    "ltsv:a63"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-43",
+   "p": "Entras por esta calle y circulas en sentido contrario al establecido. ¿Cuántos puntos puedes perder?",
+   "o": [
+    "6 puntos",
+    "3 puntos",
+    "4 puntos"
+   ],
+   "c": 0,
+   "explica": "Circular en sentido contrario es una infracción muy grave y quita 6 puntos. Los 4 puntos son, por ejemplo, para el stop o el semáforo en rojo.",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:a77",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "senal": "R-101"
+   }
+  },
+  {
+   "id": "permiso-44",
+   "p": "En un tramo con esta señal, el radar te capta a 55 km/h. ¿Qué sanción te corresponde?",
+   "o": [
+    "300 € y 2 puntos",
+    "200 € y 2 puntos",
+    "100 € y ningún punto"
+   ],
+   "c": 2,
+   "explica": "Con límite de 40, ir entre 41 y 60 km/h supone 100 € sin perder puntos. Los puntos empiezan a partir de 61 km/h, con 300 €.",
+   "ley": [
+    "ltsv:aniv"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "permiso-45",
+   "p": "En la vía que anuncia esta señal te pasas la salida y das marcha atrás. ¿Cuántos puntos pierdes si te sancionan?",
+   "o": [
+    "2 puntos",
+    "4 puntos",
+    "3 puntos"
+   ],
+   "c": 1,
+   "explica": "Dar marcha atrás en una autopista o autovía quita 4 puntos. Los 3 puntos corresponden, entre otras, a cambiar de sentido de forma indebida.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "senal": "S-1"
+   }
+  },
+  {
+   "id": "permiso-46",
+   "p": "Ves con claridad a este agente, no obedeces su orden y sigues. ¿Cuántos puntos te puede costar?",
+   "o": [
+    "Ningún punto",
+    "4 puntos",
+    "6 puntos"
+   ],
+   "c": 1,
+   "explica": "No respetar las órdenes de los agentes de tráfico quita 4 puntos, igual que saltarse un semáforo en rojo. Los 6 puntos son para casos como drogas o conducción temeraria.",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:a76"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "agente": "brazo-arriba"
+   }
+  },
+  {
+   "id": "permiso-47",
+   "p": "Tú eres A. Adelantas a B y obligas a frenar a C, que viene de frente. ¿Cuántos puntos pierdes si te sancionan?",
+   "o": [
+    "4 puntos",
+    "3 puntos",
+    "2 puntos"
+   ],
+   "c": 0,
+   "explica": "Adelantar poniendo en peligro o entorpeciendo a quien viene de frente quita 4 puntos. Si el perjudicado por tu adelantamiento es un ciclista, son 6.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.05,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.4
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "permiso-48",
+   "p": "Tienes 12 puntos. El mismo día te sancionan por conducir con drogas (6 puntos) y por saltarte un stop (4). ¿Cuántos pierdes?",
+   "o": [
+    "10 puntos",
+    "6 puntos",
+    "8 puntos"
+   ],
+   "c": 0,
+   "explica": "El tope de 8 puntos en un día no vale cuando hay una infracción muy grave como conducir con drogas. Se suman las dos: 6 más 4 son 10.",
+   "ley": [
+    "ltsv:a64",
+    "ltsv:a77",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-49",
+   "p": "No eres conductor profesional y hace un año hiciste un curso para recuperar parte de tus puntos. ¿Cuándo puedes hacer el siguiente?",
+   "o": [
+    "Cuando pasen seis meses más",
+    "Ahora, porque ya ha pasado un año",
+    "Cuando pasen dos años del anterior"
+   ],
+   "c": 2,
+   "explica": "La recuperación parcial con curso se permite una sola vez cada dos años. La frecuencia de un año es solo para conductores profesionales. Te falta otro año.",
+   "ley": [
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-50",
+   "p": "Obtuviste un nuevo permiso hace dos años, tras quedarte sin puntos. Vuelves a perderlos todos. No eres profesional. ¿Cuánto debes esperar?",
+   "o": [
+    "24 meses",
+    "6 meses",
+    "12 meses"
+   ],
+   "c": 2,
+   "explica": "Si vuelves a quedarte a cero en los tres años siguientes al nuevo permiso, la espera sube de 6 a 12 meses. Cuenta desde la notificación.",
+   "ley": [
+    "ltsv:a71",
+    "rgcond:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
    "ap": "recuperar"
   }
  ]

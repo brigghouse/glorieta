@@ -46,6 +46,16 @@
     {
      "t": "texto",
      "v": "Los **niños** aparecen de golpe y calculan mal la distancia y la velocidad. Los **mayores** pueden tardar más en cruzar. No les metas prisa con el claxon ni con el motor."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-20c"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esta señal anuncia un paso para peatones y ciclistas: puede cruzar cualquiera de los dos."
     }
    ]
   },
@@ -79,6 +89,10 @@
     {
      "t": "ojo",
      "v": "El paso de peatones no es el único sitio donde cedes. En los giros y junto al autobús también."
+    },
+    {
+     "t": "texto",
+     "v": "Al salir de un **garaje** cruzas la acera: pasa antes quien camina. Y si tu semáforo se pone verde, espera a que acabe de cruzar quien siga en el paso."
     }
    ]
   },
@@ -139,6 +153,21 @@
     {
      "t": "texto",
      "v": "En una **zona peatonal** (S-30a) los vehículos solo cruzan por donde está habilitado, y dejan pasar a quien camina."
+    },
+    {
+     "t": "texto",
+     "v": "En las zonas S-28 y S-47 las bicis pueden ir **en los dos sentidos**, salvo que se prohíba."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-41",
+      "S-33"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con una raya entre los dibujos, bicis y peatones tienen **cada uno su lado**. En la **senda** verde comparten el espacio; si hay gente andando, las bicis bajan la velocidad."
     }
    ]
   },
@@ -150,7 +179,8 @@
     "rgc:a1-5",
     "rgc:a36",
     "rgc:a38",
-    "rgc:a118"
+    "rgc:a118",
+    "rgc:a1-7"
    ],
    "bloques": [
     {
@@ -189,6 +219,15 @@
     {
      "t": "texto",
      "v": "Cuando un ciclista sigue recto por su carril bici, o va cerca de ti y tú giras, pasa él primero."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "En ciudad pueden adelantarte por la **derecha o por la izquierda**.",
+      "En calles de un carril a 30 km/h o menos, una señal puede permitirles ir en **sentido contrario**: te arrimas a la derecha.",
+      "En **bajadas largas con curvas** pueden dejar el arcén y usar la derecha de la calzada, pero no en autovía.",
+      "Para llevar a un niño en su asiento, el ciclista tiene que ser **mayor de edad**."
+     ]
     }
    ]
   },
@@ -236,6 +275,10 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026: bajar 20 km/h fuera de poblado y los 5 metros detrás de la bici en ciudad. El metro y medio en ciudad y el cambio completo de carril, que ya valían con bicis y ciclomotores, se extienden a peatones, patinetes y animales."
+    },
+    {
+     "t": "texto",
+     "v": "Si van varios en paralelo, el metro y medio se mide desde el que va **más a la izquierda**."
     }
    ]
   },
@@ -246,7 +289,8 @@
     "rgc:a1-8",
     "rgc:a38",
     "rgc:a118",
-    "rgv:iia"
+    "rgv:iia",
+    "rgc:a109"
    ],
    "bloques": [
     {
@@ -259,7 +303,8 @@
       "Edad mínima: **15 años**.",
       "**Casco** siempre, en todas las vías.",
       "De noche o con mala visibilidad, al menos un elemento luminoso o reflectante visible a 150 metros.",
-      "Las maniobras se avisan con el **brazo**.", "El **alumbrado** va siempre encendido. La luz diurna será exigible desde el 01/10/2027."
+      "Las maniobras se avisan con el **brazo**.",
+      "El **alumbrado** va siempre encendido. La luz diurna será exigible desde el 01/10/2027."
      ]
     },
     {
@@ -281,6 +326,20 @@
     {
      "t": "nuevo",
      "v": "La edad mínima estatal y el casco obligatorio son del 01/10/2026."
+    },
+    {
+     "t": "texto",
+     "v": "**Brazo en horizontal**, palma abajo: va hacia ese lado. **Brazo doblado hacia arriba**: va hacia el lado contrario."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-421"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esta vía es solo para bicis y patinetes eléctricos."
     }
    ]
   },
@@ -290,7 +349,8 @@
    "ley": [
     "rgc:a74",
     "rgc:a36",
-    "rgc:a46"
+    "rgc:a46",
+    "rgc:a85"
    ],
    "bloques": [
     {
@@ -312,6 +372,10 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026 se puede habilitar el arcén derecho para las motos en tramos señalizados, solo con los carriles detenidos por congestión. Van de una en una y a 30 km/h como máximo."
+    },
+    {
+     "t": "texto",
+     "v": "Fuera de poblado, la moto que adelanta deja al menos **1,5 metros** con el vehículo adelantado."
     }
    ]
   },
@@ -346,6 +410,10 @@
     {
      "t": "ojo",
      "v": "Tener preferencia en el paso no permite lanzarse. Entra cuando la distancia y la velocidad de los coches te dejen hacerlo con seguridad."
+    },
+    {
+     "t": "texto",
+     "v": "Si el paso no tiene semáforo de peatones, mira el de los coches: mientras ellos puedan pasar, no cruces."
     }
    ]
   }
@@ -926,6 +994,468 @@
    "fuente": null,
    "dif": 2,
    "ap": "andando"
+  },
+  {
+   "id": "vulnerables-31",
+   "p": "¿A quién puedes encontrar en el lugar que anuncia esta señal?",
+   "o": [
+    "A grupos de excursionistas por el arcén",
+    "A personas con dificultad para moverse",
+    "A peatones que tienen el paso prohibido"
+   ],
+   "c": 1,
+   "explica": "Avisa de un lugar frecuentado por personas con dificultades motrices o sensoriales. Baja la velocidad y dales tiempo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "quienes",
+   "imagen": {
+    "senal": "P-21b"
+   }
+  },
+  {
+   "id": "vulnerables-32",
+   "p": "¿Quién puede estar cruzando la calzada en el lugar que anuncia esta señal?",
+   "o": [
+    "Solo peatones",
+    "Peatones y ciclistas",
+    "Solo ciclistas"
+   ],
+   "c": 1,
+   "explica": "Avisa de un paso para peatones junto a un paso para ciclistas, o compartido con él. Los dos tienen prioridad en su paso.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a64",
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "quienes",
+   "imagen": {
+    "senal": "P-20c"
+   }
+  },
+  {
+   "id": "vulnerables-33",
+   "p": "Sales en coche de tu garaje y tienes que cruzar la acera. Una mujer camina por ella. ¿Quién pasa primero?",
+   "o": [
+    "La mujer",
+    "Tú, si ya asomas",
+    "Tú, si tienes vado"
+   ],
+   "c": 0,
+   "explica": "En las aceras los peatones tienen prioridad sobre los vehículos. El vado te deja entrar y salir, pero no te da preferencia.",
+   "ley": [
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peatones"
+  },
+  {
+   "id": "vulnerables-34",
+   "p": "Tu semáforo se pone verde y un hombre mayor aún cruza por delante de tu coche. ¿Qué haces?",
+   "o": [
+    "Esperas a que termine de cruzar",
+    "Tocas el claxon para que corra",
+    "Arrancas, porque ya tienes prioridad"
+   ],
+   "c": 0,
+   "explica": "No puedes poner en riesgo a un peatón, y menos si es una persona mayor. El verde no te permite echarle el coche encima.",
+   "ley": [
+    "rgc:a121",
+    "ltsv:a13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "peatones"
+  },
+  {
+   "id": "vulnerables-35",
+   "p": "En una zona con esta señal, un ciclista viene en sentido contrario al tuyo. ¿Puede hacerlo?",
+   "o": [
+    "No, debe ir en tu mismo sentido",
+    "No, salvo que vaya a pie",
+    "Sí, salvo que se haya prohibido"
+   ],
+   "c": 2,
+   "explica": "En la zona de coexistencia las bicis pueden circular en los dos sentidos, salvo que la autoridad establezca lo contrario. Ve despacio y déjale sitio.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zonas",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "vulnerables-36",
+   "p": "Vas en bici por una vía con esta señal. ¿Por dónde circulas?",
+   "o": [
+    "Por el lado marcado para los peatones",
+    "Por cualquiera de los dos lados",
+    "Por el lado marcado para las bicis"
+   ],
+   "c": 2,
+   "explica": "La vía es para bicis y peatones, pero cada uno tiene su espacio. La señal dibuja qué lado corresponde a cada cual.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "zonas",
+   "imagen": {
+    "senal": "S-41"
+   }
+  },
+  {
+   "id": "vulnerables-37",
+   "p": "Vas en bici por un camino con esta señal y hay gente paseando. ¿Qué haces?",
+   "o": [
+    "Sigues igual, tienes prioridad",
+    "Bajas la velocidad y vas atento",
+    "Te bajas y sigues caminando"
+   ],
+   "c": 1,
+   "explica": "Es una senda para peatones y bicis. Cuando hay personas caminando, los ciclistas reducen la velocidad, y los peatones les facilitan el paso.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "zonas",
+   "imagen": {
+    "senal": "S-33"
+   }
+  },
+  {
+   "id": "vulnerables-38",
+   "p": "Un carril bici empieza con esta señal. ¿Puede un ciclista elegir ir por la calzada de al lado?",
+   "o": [
+    "No, aquí el carril bici es obligatorio",
+    "Sí, si el ciclista es mayor de edad",
+    "Sí, el carril bici siempre es optativo"
+   ],
+   "c": 0,
+   "explica": "Usar el carril bici es solo preferente, salvo que lo marque esta señal azul redonda: entonces es obligatorio.",
+   "ley": [
+    "rgc:a1-6",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "bicis",
+   "imagen": {
+    "senal": "R-407a"
+   }
+  },
+  {
+   "id": "vulnerables-39",
+   "p": "En una calle estrecha, una señal permite a las bicis ir en sentido contrario al tuyo. Viene una de frente. ¿Qué haces?",
+   "o": [
+    "Le mandas volver atrás",
+    "Sigues por el centro",
+    "Te arrimas a la derecha"
+   ],
+   "c": 2,
+   "explica": "El vehículo se orilla a su derecha para que la bici pase con seguridad. Solo si eso no es posible pasa antes quien va en el sentido propio.",
+   "ley": [
+    "rgc:a1-6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-40",
+   "p": "Eres A y estás parado en una retención en ciudad. La bici C os pasa por la derecha. ¿Puede hacerlo?",
+   "o": [
+    "No, solo puede pasaros por la izquierda",
+    "Sí, elige el lado más seguro para ella",
+    "No, debe esperar detrás del último coche"
+   ],
+   "c": 1,
+   "explica": "En ciudad, los ciclistas pueden adelantar por la derecha o por la izquierda, según convenga a su seguridad. Mira los dos espejos antes de moverte.",
+   "ley": [
+    "rgc:a1-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "bicis",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2,
+       "lado": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.75,
+       "lado": "izq"
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.45,
+       "v": "bici",
+       "lado": "der"
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "vulnerables-41",
+   "p": "En una bajada larga con curvas de una convencional, un ciclista deja el arcén y va por la calzada. ¿Puede?",
+   "o": [
+    "No, si el arcén está en buen estado",
+    "Sí, por la parte derecha que necesite",
+    "No, salvo que baje con un grupo"
+   ],
+   "c": 1,
+   "explica": "En los descensos prolongados con curvas las bicis pueden dejar el arcén, si la seguridad lo permite, y usar la parte derecha de la calzada.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-42",
+   "p": "Tu hermano, de 16 años, quiere llevar a un niño en el asiento infantil de su bici. ¿Puede?",
+   "o": [
+    "Sí, si va por un carril bici",
+    "Sí, si los dos llevan casco",
+    "No, tiene que ser mayor de edad"
+   ],
+   "c": 2,
+   "explica": "Para llevar pasajeros en bici el conductor debe ser mayor de edad. El casco no quita ese requisito.",
+   "ley": [
+    "rgc:a1-7"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "bicis"
+  },
+  {
+   "id": "vulnerables-43",
+   "p": "Este panel recuerda la separación al adelantar. Dos ciclistas van en paralelo. ¿Desde cuál se mide?",
+   "o": [
+    "Desde el que va más a la izquierda",
+    "Desde el que va más a la derecha",
+    "Desde el que va más adelantado"
+   ],
+   "c": 0,
+   "explica": "El metro y medio cuenta desde el ciclista más cercano a ti al adelantar, el que va más a la izquierda del grupo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "acercarse",
+   "imagen": {
+    "senal": "S-891"
+   }
+  },
+  {
+   "id": "vulnerables-44",
+   "p": "Vas en moto por una carretera, fuera de poblado, y adelantas a un turismo. ¿Qué separación lateral mínima dejas?",
+   "o": [
+    "1 metro",
+    "1,5 metros",
+    "0,5 metros"
+   ],
+   "c": 1,
+   "explica": "Fuera de poblado, quien conduce un vehículo de dos ruedas deja al menos 1,5 metros con cualquier vehículo que adelante.",
+   "ley": [
+    "rgc:a85"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "motos"
+  },
+  {
+   "id": "vulnerables-45",
+   "p": "¿Quién puede circular por la vía que empieza en esta señal?",
+   "o": [
+    "Solo bicis y patinetes eléctricos",
+    "Bicis, patinetes y peatones",
+    "Bicis, patinetes y ciclomotores"
+   ],
+   "c": 0,
+   "explica": "Es una vía reservada y obligatoria para ciclos y vehículos de movilidad personal. Los demás usuarios la tienen prohibida.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "patinetes",
+   "imagen": {
+    "senal": "R-421"
+   }
+  },
+  {
+   "id": "vulnerables-46",
+   "p": "Una amiga quiere subir contigo en tu patinete eléctrico. ¿Podéis ir los dos?",
+   "o": [
+    "Sí, si lleváis casco",
+    "No, solo tiene una plaza",
+    "Sí, por el carril bici"
+   ],
+   "c": 1,
+   "explica": "Un vehículo de movilidad personal tiene por definición una única plaza, y no se puede llevar a más personas que plazas.",
+   "ley": [
+    "rgv:iia",
+    "rgc:a9"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "patinetes"
+  },
+  {
+   "id": "vulnerables-47",
+   "p": "El patinete de delante lleva el brazo izquierdo doblado hacia arriba, con la palma extendida. ¿Qué va a hacer?",
+   "o": [
+    "Ir hacia la derecha",
+    "Frenar de golpe",
+    "Ir hacia la izquierda"
+   ],
+   "c": 0,
+   "explica": "El brazo doblado hacia arriba avisa de un movimiento hacia el lado contrario al de ese brazo. En horizontal, sería hacia su mismo lado.",
+   "ley": [
+    "rgc:a1-8",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinetes"
+  },
+  {
+   "id": "vulnerables-48",
+   "p": "Una señal habilita este arcén para las motos en los atascos. Hoy el tráfico es fluido. ¿Puede ir por él la moto B?",
+   "o": [
+    "Sí, si va detrás de otra moto",
+    "Sí, si no pasa de 30 km/h",
+    "No, solo con los carriles detenidos"
+   ],
+   "c": 2,
+   "explica": "El uso del arcén por motos solo está habilitado cuando los carriles están detenidos por congestión. Con tráfico fluido no vale.",
+   "ley": [
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "motos",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": "arcen",
+       "pos": 0.5,
+       "v": "moto"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vulnerables-49",
+   "p": "Vas a pie y quieres llegar al otro lado de esta glorieta. ¿Por dónde vas?",
+   "o": [
+    "Rodeándola, sin cruzar el anillo",
+    "Recto, por la isleta del centro",
+    "Por el anillo, de cara a los coches"
+   ],
+   "c": 0,
+   "explica": "Los peatones no pueden atravesar las glorietas por la calzada, salvo que haya un paso habilitado. Hay que rodearlas.",
+   "ley": [
+    "rgc:a124"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "andando",
+   "imagen": {
+    "escena": {
+     "tipo": "glorieta",
+     "carriles": 1,
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "B",
+       "dentro": "E",
+       "va": "O"
+      }
+     ],
+     "senales": {},
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "vulnerables-50",
+   "p": "Vas a pie. El paso no tiene semáforo para peatones y el de los coches está así. ¿Qué haces?",
+   "o": [
+    "Cruzas deprisa si aún vienen lejos",
+    "Cruzas, porque el paso te da preferencia",
+    "Esperas a que los coches ya no puedan pasar"
+   ],
+   "c": 2,
+   "explica": "Si no hay semáforo de peatones, manda el de los vehículos: mientras les permita circular, no entras en la calzada.",
+   "ley": [
+    "rgc:a124"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "andando",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "verde"
+    }
+   }
   }
  ]
 }

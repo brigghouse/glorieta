@@ -60,6 +60,10 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026, el autobús con pasajeros de pie o sin cinturones no pasa de 80 km/h en ninguna vía fuera de poblado. Antes ese tope solo valía en convencionales."
+    },
+    {
+     "t": "texto",
+     "v": "**Ciclomotor**: 45 km/h como máximo."
     }
    ]
   },
@@ -214,6 +218,10 @@
     {
      "t": "nuevo",
      "v": "Desde el 01/10/2026, al rebasar un vehículo inmovilizado por avería, accidente o auxilio que ocupa tu carril, deja al menos 1,5 metros y baja al menos 20 km/h respecto al límite de la vía."
+    },
+    {
+     "t": "texto",
+     "v": "Reduce también si puedes lanzar agua o gravilla a otras personas."
     }
    ]
   },
@@ -971,6 +979,475 @@
    "fuente": null,
    "dif": 2,
    "ap": "frenar"
+  },
+  {
+   "id": "velocidad-31",
+   "p": "Tú eres A y ves un atasco más adelante. B te sigue. ¿Cómo le avisas de que vas a frenar mucho?",
+   "o": [
+    "Tocando el claxon varias veces",
+    "Encendiendo la luz antiniebla",
+    "Pisando el freno varias veces"
+   ],
+   "c": 2,
+   "explica": "La reducción fuerte se avisa con las luces de freno, usándolas de forma repetida. Así el de atrás tiene tiempo de reaccionar.",
+   "ley": [
+    "rgc:a109",
+    "rgc:a53"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "frenar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.62
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "velocidad-32",
+   "p": "No te funcionan las luces de freno y vas a reducir mucho la velocidad. ¿Qué señal haces con el brazo?",
+   "o": [
+    "Moverlo de arriba abajo, con movimientos cortos",
+    "Doblarlo hacia arriba, con la palma extendida",
+    "Extenderlo horizontal, con la palma hacia abajo"
+   ],
+   "c": 0,
+   "explica": "Frenar se avisa moviendo el brazo de arriba abajo, con movimientos cortos y rápidos. El brazo horizontal o doblado hacia arriba indica que te vas a desplazar a un lado.",
+   "ley": [
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "frenar"
+  },
+  {
+   "id": "velocidad-33",
+   "p": "Un niño sale corriendo a la calzada justo delante de tu coche. ¿Puedes frenar de golpe?",
+   "o": [
+    "Sí, es un peligro inminente",
+    "No, antes debo avisar al de atrás",
+    "No, salvo que no me siga nadie"
+   ],
+   "c": 0,
+   "explica": "Frenar de forma brusca está prohibido, salvo ante un peligro inminente. Aquí lo primero es evitar el atropello. El que va detrás debe llevar distancia para poder parar.",
+   "ley": [
+    "rgc:a53",
+    "rgc:a54"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "frenar"
+  },
+  {
+   "id": "velocidad-34",
+   "p": "Vas por una autovía y ves que tu salida está muy cerca. Solo la alcanzarías frenando de golpe. ¿Qué haces?",
+   "o": [
+    "Freno fuerte si pongo el intermitente",
+    "Freno fuerte si voy por la derecha",
+    "Sigo hasta la próxima salida"
+   ],
+   "c": 2,
+   "explica": "Perder una salida no es un peligro inminente, así que no puedes frenar de forma brusca. El intermitente avisa del giro, pero no evita que te golpeen por detrás.",
+   "ley": [
+    "rgc:a53"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "frenar"
+  },
+  {
+   "id": "velocidad-35",
+   "p": "En poblado sigues a otro coche sin querer adelantarlo. ¿Debes dejar espacio extra para que otro pueda adelantarte?",
+   "o": [
+    "Sí, el doble que en carretera",
+    "No, basta con poder parar sin chocar",
+    "Sí, al menos 50 metros"
+   ],
+   "c": 1,
+   "explica": "En poblado no se exige el hueco extra para facilitar el adelantamiento. Lo que nunca desaparece es la distancia para parar sin chocar si el de delante frena.",
+   "ley": [
+    "rgc:a54"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguridad"
+  },
+  {
+   "id": "velocidad-36",
+   "p": "Empieza a llover y el suelo está mojado. ¿Qué haces con la distancia al coche de delante?",
+   "o": [
+    "Mantenerla igual, porque el límite no cambia",
+    "Reducirla, para ver mejor sus luces de freno",
+    "Aumentarla, porque los neumáticos agarran menos"
+   ],
+   "c": 2,
+   "explica": "La distancia depende de la velocidad, la adherencia y el frenado. Con el suelo mojado hay menos agarre y necesitas más metros para parar.",
+   "ley": [
+    "rgc:a54"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "seguridad"
+  },
+  {
+   "id": "velocidad-37",
+   "p": "Llegas a una curva y solo ves 50 metros de carretera. A tu velocidad necesitas 80 para detenerte. ¿Qué haces?",
+   "o": [
+    "Mantenerla, si no supero el límite",
+    "Mantenerla y encender la luz de carretera",
+    "Bajar la velocidad hasta poder parar en 50 metros"
+   ],
+   "c": 2,
+   "explica": "Siempre debes poder detenerte dentro de lo que ves. Si tu distancia de detención es mayor, vas demasiado rápido, aunque respetes el límite de la vía.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "detencion"
+  },
+  {
+   "id": "velocidad-38",
+   "p": "Pasas esta señal en turismo y la vía sigue como carretera convencional, con un carril por sentido. ¿Cuál es tu máxima?",
+   "o": [
+    "100 km/h",
+    "90 km/h",
+    "120 km/h"
+   ],
+   "c": 1,
+   "explica": "La señal indica el fin de la autovía y con ella acaba el límite de 120. En una carretera convencional el turismo puede ir a 90.",
+   "ley": [
+    "rgc:a48",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera",
+   "imagen": {
+    "senal": "S-2a"
+   }
+  },
+  {
+   "id": "velocidad-39",
+   "p": "Conduces una autocaravana de 3.500 kg de MMA por una autovía sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "120 km/h",
+    "90 km/h",
+    "100 km/h"
+   ],
+   "c": 0,
+   "explica": "Las autocaravanas de hasta 3.500 kg tienen los mismos límites que los turismos: 120 en autovía. El límite de 90 es para las de más de 3.500 kg.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-40",
+   "p": "Con tu permiso B llevas un ciclomotor por una carretera convencional. ¿Cuál es tu velocidad máxima?",
+   "o": [
+    "45 km/h",
+    "60 km/h",
+    "90 km/h"
+   ],
+   "c": 0,
+   "explica": "Los ciclomotores tienen un máximo de 45 km/h fuera de poblado, sea cual sea el límite para los coches. Cuenta el vehículo que conduces, no tu permiso.",
+   "ley": [
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fuera"
+  },
+  {
+   "id": "velocidad-41",
+   "p": "Una calle tiene un solo carril por sentido y esta señal a la entrada. ¿Cuál es la velocidad máxima?",
+   "o": [
+    "50 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "c": 1,
+   "explica": "El límite genérico de esa calle sería 30, pero el ayuntamiento puede subirlo con una señal, hasta 50 como mucho. Aquí manda la señal: 40.",
+   "ley": [
+    "rgc:a50",
+    "rgc:a52"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "poblado",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "velocidad-42",
+   "p": "Tú eres A, en una calle urbana de sentido único, sin carriles reservados ni señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "20 km/h",
+    "30 km/h",
+    "50 km/h"
+   ],
+   "c": 2,
+   "explica": "Se cuentan los carriles de cada sentido. Aquí hay dos en el tuyo, así que el límite es 50. El de 30 es para un único carril por sentido.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.3
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.7
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "velocidad-43",
+   "p": "Tú eres A y atraviesas un pueblo por la travesía, con un carril por sentido y sin señales de velocidad. ¿Cuál es tu máxima?",
+   "o": [
+    "90 km/h",
+    "30 km/h",
+    "50 km/h"
+   ],
+   "c": 2,
+   "explica": "En las travesías el límite genérico es 50, tengan los carriles que tengan. Los 30 km/h por un carril por sentido se aplican a las vías urbanas.",
+   "ley": [
+    "rgc:a50"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.25
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.7
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "velocidad-44",
+   "p": "Circulas en turismo por una autovía fuera de poblado, en un tramo limitado, y pasas esta señal. ¿A qué velocidad máxima puedes ir?",
+   "o": [
+    "100 km/h",
+    "120 km/h",
+    "Sin ningún límite"
+   ],
+   "c": 1,
+   "explica": "La señal pone fin a la limitación anterior y vuelve el límite genérico de la vía: 120 para un turismo. Nunca significa velocidad libre.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a47",
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "minimos",
+   "imagen": {
+    "senal": "R-501"
+   }
+  },
+  {
+   "id": "velocidad-45",
+   "p": "Llevas una caravana enganchada a tu turismo por una carretera convencional, con buen tiempo. ¿Cuál es tu velocidad mínima?",
+   "o": [
+    "40 km/h",
+    "60 km/h",
+    "45 km/h"
+   ],
+   "c": 0,
+   "explica": "La mínima es la mitad del límite genérico de tu vehículo. Con remolque, ese límite es 80, así que son 40. Los 45 son para el turismo solo.",
+   "ley": [
+    "rgc:a49",
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "minimos"
+  },
+  {
+   "id": "velocidad-46",
+   "p": "En una autovía hay mucho tráfico y todos circuláis a 40 km/h. ¿Incumples la velocidad mínima?",
+   "o": [
+    "Sí, la mínima es siempre 60 km/h",
+    "No, el tráfico justifica ir más despacio",
+    "Sí, salvo que vayáis por el arcén"
+   ],
+   "c": 1,
+   "explica": "Puedes ir por debajo de la mínima cuando el tráfico, el vehículo o la vía no permiten ir más rápido sin riesgo. El arcén no se usa para esto.",
+   "ley": [
+    "rgc:a49"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "minimos"
+  },
+  {
+   "id": "velocidad-47",
+   "p": "Hay gravilla suelta tras esta señal y una moto viene de frente. ¿Qué haces?",
+   "o": [
+    "Reducir para no lanzarle piedras",
+    "Acelerar para cruzarme antes",
+    "Pasar al arcén sin reducir"
+   ],
+   "c": 0,
+   "explica": "Debes moderar la velocidad cuando puedas lanzar gravilla o agua a otros usuarios. Cuanto más rápido vas, con más fuerza salen las piedras.",
+   "ley": [
+    "rgc:a46",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moderar",
+   "imagen": {
+    "senal": "P-28"
+   }
+  },
+  {
+   "id": "velocidad-48",
+   "p": "Tú eres A y te acercas a B, un autobús escolar detenido en su parada. ¿Qué haces con la velocidad?",
+   "o": [
+    "Mantenerla, si la acera está vacía",
+    "Reducirla, listo para parar",
+    "Aumentarla, para pasar antes de que bajen"
+   ],
+   "c": 1,
+   "explica": "Hay que moderar la velocidad al acercarse a un autobús en parada, sobre todo si es escolar. Un niño puede aparecer de repente por delante del autobús.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "moderar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.1
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.72,
+       "v": "bus",
+       "lado": "der"
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "velocidad-49",
+   "p": "Ha llovido. Hay un charco grande junto a una acera con gente esperando. ¿Qué haces?",
+   "o": [
+    "Mantener la velocidad de la vía",
+    "Tocar el claxon para que se aparten",
+    "Reducir para no salpicarles"
+   ],
+   "c": 2,
+   "explica": "La norma obliga a moderar la velocidad cuando puedas salpicar o lanzar agua a otros usuarios. Avisar con el claxon no evita que los mojes.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "moderar"
+  },
+  {
+   "id": "velocidad-50",
+   "p": "Vais cinco de vacaciones en tu coche, con el maletero lleno. ¿Influye esa carga en la velocidad adecuada?",
+   "o": [
+    "Sí, debo adaptar la velocidad a la carga",
+    "No, solo influye si llevo remolque",
+    "No, si no supero el límite de la vía"
+   ],
+   "c": 0,
+   "explica": "Al elegir la velocidad cuentan tu estado, la vía, el tiempo, el tráfico, el vehículo y su carga. Respetar el límite no basta si las circunstancias piden ir más despacio.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moderar"
   }
  ]
 }

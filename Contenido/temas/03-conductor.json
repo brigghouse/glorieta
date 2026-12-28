@@ -101,6 +101,10 @@
     {
      "t": "texto",
      "v": "Puedes pedir un análisis de contraste, por ejemplo de sangre. Si sale positivo, lo **pagas tú**."
+    },
+    {
+     "t": "texto",
+     "v": "Si el análisis de contraste sale negativo, te devuelven el dinero. Si estás herido y no puedes soplar, el personal médico decide qué pruebas se hacen."
     }
    ]
   },
@@ -193,6 +197,10 @@
     {
      "t": "texto",
      "v": "Si das positivo, el agente puede **inmovilizar** el coche, salvo que lo lleve otra persona habilitada para conducir."
+    },
+    {
+     "t": "texto",
+     "v": "Los gastos de inmovilizar el coche los paga el conductor que cometió la infracción."
     }
    ]
   },
@@ -241,6 +249,10 @@
     {
      "t": "texto",
      "v": "Algunas enfermedades impiden obtener o renovar el permiso si no están controladas, como la **apnea del sueño** con somnolencia durante el día."
+    },
+    {
+     "t": "texto",
+     "v": "No pares a descansar en el arcén ni dentro de un túnel. En una emergencia, como un mareo, sirve el **apartadero** (S-34)."
     }
    ]
   },
@@ -305,6 +317,10 @@
     {
      "t": "texto",
      "v": "Los **detectores** y los **inhibidores** de radar están prohibidos. Los avisadores que informan de dónde están los radares se permiten."
+    },
+    {
+     "t": "texto",
+     "v": "Manejar con la mano un móvil fijo en un soporte también está prohibido: 3 puntos."
     }
    ]
   },
@@ -878,6 +894,403 @@
    ],
    "fuente": null,
    "dif": 1,
+   "ap": "posicion"
+  },
+  {
+   "id": "conductor-31",
+   "p": "Tienes el B desde hace nueve años. En tu turismo das 0,30 mg/l en aire espirado. ¿Superas tu tasa?",
+   "o": [
+    "No, el límite en aire es 0,50",
+    "Sí, el límite en aire es 0,25",
+    "No, el límite en aire es 0,30"
+   ],
+   "c": 1,
+   "explica": "La prueba de soplar mide miligramos por litro de aire y tu límite es 0,25. El 0,5 es la tasa en sangre, que se mide en gramos por litro.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-32",
+   "p": "Cruzas a pie con esta luz encendida y un agente te denuncia. ¿Estás obligado a hacer la prueba de alcohol si te la pide?",
+   "o": [
+    "Solo si he causado un accidente",
+    "Sí, porque he cometido una infracción",
+    "No, porque no conduzco ningún vehículo"
+   ],
+   "c": 1,
+   "explica": "La obligación alcanza a los demás usuarios, también a los peatones, si están implicados en un accidente o han cometido una infracción. Basta con una de las dos cosas.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "pruebas",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "peaton-rojo"
+    }
+   }
+  },
+  {
+   "id": "conductor-33",
+   "p": "Das positivo al soplar y pides un análisis de contraste, dejando el dinero en depósito. El análisis sale negativo. ¿Qué pasa con el dinero?",
+   "o": [
+    "Me lo devuelven entero",
+    "Lo pierdo, paga el análisis",
+    "Me devuelven la mitad"
+   ],
+   "c": 0,
+   "explica": "Si el contraste sale negativo, el coste lo asume la Administración y te devuelven el depósito. Solo lo pagas tú cuando sale positivo.",
+   "ley": [
+    "rgc:a23"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-34",
+   "p": "Tras un accidente te llevan al hospital y tus lesiones te impiden soplar. ¿Quién decide qué pruebas de alcohol se hacen?",
+   "o": [
+    "El agente que te denunció",
+    "El personal médico del centro",
+    "Tu compañía de seguros"
+   ],
+   "c": 1,
+   "explica": "Si las lesiones impiden soplar, el personal facultativo del centro médico decide las pruebas. Estar herido no te libra de ellas.",
+   "ley": [
+    "rgc:a22",
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-35",
+   "p": "Obtuviste tu primer permiso hace un año y das 0,20 mg/l en aire. Es tu primera sanción por alcohol. ¿Qué te corresponde?",
+   "o": [
+    "1.000 € y 6 puntos",
+    "500 € y 4 puntos",
+    "200 € y 3 puntos"
+   ],
+   "c": 1,
+   "explica": "Como novel superas tu límite de 0,15, pero no el doble, que es 0,30. Por eso son 500 € y 4 puntos, no 1.000 € y 6.",
+   "ley": [
+    "ltsv:a80",
+    "ltsv:anii",
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-36",
+   "p": "Con diez años de permiso B, das 0,30 mg/l en tu turismo. Ya te sancionaron por alcohol hace ocho meses. ¿Qué multa corresponde?",
+   "o": [
+    "1.000 €",
+    "500 €",
+    "600 €"
+   ],
+   "c": 0,
+   "explica": "La multa sube a 1.000 € si ya te sancionaron por alcohol en el año anterior, aunque no llegues al doble de la tasa. Sin ese antecedente serían 500 €.",
+   "ley": [
+    "ltsv:a80"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-37",
+   "p": "Das positivo en alcohol, nadie puede llevarse tu coche y el agente lo inmoviliza. ¿Quién paga los gastos de la inmovilización?",
+   "o": [
+    "La Administración",
+    "Tú, como conductor",
+    "El seguro obligatorio"
+   ],
+   "c": 1,
+   "explica": "Los gastos de la inmovilización son del conductor que cometió la infracción. Hay que pagarlos para que se levante la medida.",
+   "ley": [
+    "rgc:a25",
+    "ltsv:a104"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-38",
+   "p": "Este coche te hace parar para un control y te niegas a hacer la prueba de alcohol. ¿Qué pueden hacer con tu vehículo?",
+   "o": [
+    "Darlo de baja definitiva",
+    "Venderlo en subasta",
+    "Inmovilizarlo"
+   ],
+   "c": 2,
+   "explica": "Los agentes pueden inmovilizar el vehículo cuando el conductor se niega a hacer la prueba, igual que si da positivo. La medida acaba cuando desaparece su causa.",
+   "ley": [
+    "rgc:a25",
+    "ltsv:a104"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sancion",
+   "imagen": {
+    "agente": "coche-luz-roja"
+   }
+  },
+  {
+   "id": "conductor-39",
+   "p": "En un control, la primera prueba de saliva detecta drogas. ¿Qué comprobación viene normalmente después?",
+   "o": [
+    "El análisis de otra muestra de saliva",
+    "Un examen de conducción",
+    "Una prueba de aire espirado"
+   ],
+   "c": 0,
+   "explica": "Después de la prueba con el aparato se analiza otra muestra de saliva. Soplar sirve para el alcohol, no para las drogas.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-40",
+   "p": "Tomas un jarabe sin receta para el resfriado y te notas lento y torpe. ¿Puedes conducir en ese estado?",
+   "o": [
+    "Sí, porque se vende sin receta",
+    "Sí, si no has bebido alcohol",
+    "No, el medicamento altera tu estado"
+   ],
+   "c": 2,
+   "explica": "No puedes conducir bajo el efecto de un medicamento que altere tu estado físico o mental. Da igual que se compre sin receta: cuenta cómo te afecta.",
+   "ley": [
+    "rgc:a27",
+    "rgc:a17"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-41",
+   "p": "Acabas de recibir una mala noticia y te tiemblan las manos. No has bebido. ¿Puedes ponerte a conducir?",
+   "o": [
+    "No, hasta que pueda controlar bien el coche",
+    "Sí, porque no he tomado alcohol ni drogas",
+    "Sí, si conduzco por debajo del límite"
+   ],
+   "c": 0,
+   "explica": "Debes estar en todo momento en condiciones de controlar el vehículo. Un estado emocional fuerte también cambia tu atención y tu tiempo de reacción.",
+   "ley": [
+    "rgc:a17",
+    "ltsv:a13",
+    "rgcond:anv"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "cansancio"
+  },
+  {
+   "id": "conductor-42",
+   "p": "Tienes apnea del sueño grave, sin tratar, y te duermes durante el día. ¿Qué ocurre al renovar el permiso B?",
+   "o": [
+    "Me lo renuevan solo para ir por ciudad",
+    "Me lo renuevan igual, porque no afecta",
+    "No me lo renuevan mientras no se controle"
+   ],
+   "c": 2,
+   "explica": "Esa enfermedad, con somnolencia durante el día, impide obtener o renovar el permiso. Se puede renovar si un informe médico acredita que el tratamiento la controla.",
+   "ley": [
+    "rgcond:aniv",
+    "rgcond:a13"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cansancio"
+  },
+  {
+   "id": "conductor-43",
+   "p": "Tú eres A. Notas sueño en esta carretera convencional. ¿Dónde paras a descansar?",
+   "o": [
+    "En un lugar adecuado fuera de la calzada y el arcén",
+    "En mi carril, si se me ve desde lejos",
+    "En el arcén, con las luces de emergencia"
+   ],
+   "c": 0,
+   "explica": "Fuera de poblado se para fuera de la calzada y de la parte transitable del arcén. Las luces de emergencia no convierten el arcén en un sitio para descansar.",
+   "ley": [
+    "rgc:a17",
+    "rgc:a90"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cansancio",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.25
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "conductor-44",
+   "p": "Notas sueño cuando ya circulas dentro de un tramo con esta señal. ¿Qué haces?",
+   "o": [
+    "Parar enseguida, arrimado al borde derecho",
+    "Parar en el arcén con las luces de emergencia",
+    "Salir del túnel y parar en el primer lugar adecuado"
+   ],
+   "c": 2,
+   "explica": "En un túnel está prohibido parar y estacionar. Debes salir con toda la atención y descansar en cuanto haya un sitio seguro. Seguir el viaje con sueño tampoco vale.",
+   "ley": [
+    "rgc:a95",
+    "rgc:a17"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "cansancio",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "conductor-45",
+   "p": "Te mareas de repente mientras conduces y justo ves esta señal. ¿Qué haces?",
+   "o": [
+    "Parar en mi carril cuanto antes",
+    "Apartar ahí el coche y parar",
+    "Seguir despacio hasta mi destino"
+   ],
+   "c": 1,
+   "explica": "La señal indica un apartadero: un sitio para apartar el vehículo en una emergencia y dejar libre el paso. Sin control del coche no puedes seguir, y parar en tu carril crea otro peligro.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a17"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cansancio",
+   "imagen": {
+    "senal": "S-34"
+   }
+  },
+  {
+   "id": "conductor-46",
+   "p": "Llevas el móvil fijo en un soporte y marcas un número con el dedo mientras conduces. ¿Cuántos puntos pierdes si te sancionan?",
+   "o": [
+    "Ningún punto",
+    "6 puntos",
+    "3 puntos"
+   ],
+   "c": 2,
+   "explica": "Manejar el móvil con la mano está prohibido aunque vaya en un soporte y quita 3 puntos. Los 6 puntos son por conducir sujetándolo con la mano.",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:a13"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-47",
+   "p": "Una motorista lleva en el casco un intercomunicador integrado y homologado. ¿Para qué puede usarlo mientras conduce?",
+   "o": [
+    "Para hablar y para seguir la navegación",
+    "Para cualquier uso, si no usa las manos",
+    "Para escuchar música a poco volumen"
+   ],
+   "c": 0,
+   "explica": "La excepción vale solo para comunicarse o navegar, y siempre que no afecte a la seguridad. La música queda fuera, aunque suene baja.",
+   "ley": [
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-48",
+   "p": "Vas a usar el coche de un amigo mucho más alto que tú. ¿Cuándo ajustas el asiento y los espejos?",
+   "o": [
+    "En el primer semáforo",
+    "Cuando ya circules en recta",
+    "Antes de arrancar"
+   ],
+   "c": 2,
+   "explica": "El puesto de conducción se prepara antes de salir: asiento, espejos, cinturón y reposacabezas. Si lo haces en marcha, pierdes atención y libertad de movimientos.",
+   "ley": [
+    "rgc:a18",
+    "rgcond:anv"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "posicion"
+  },
+  {
+   "id": "conductor-49",
+   "p": "Una botella rueda por el suelo, cerca de tus pedales, y vas a iniciar la marcha. ¿Qué haces?",
+   "o": [
+    "La coloco donde no pueda estorbarme",
+    "La dejo, si está bien cerrada",
+    "La sujeto con el pie izquierdo"
+   ],
+   "c": 0,
+   "explica": "El conductor debe cuidar que los objetos no le estorben. Una botella bajo el freno puede impedirte frenar, y sujetarla con el pie te quita movimiento.",
+   "ley": [
+    "rgc:a18",
+    "ltsv:a13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "posicion"
+  },
+  {
+   "id": "conductor-50",
+   "p": "Quieres pegar en el parabrisas un adhesivo que te tapa una parte de la vía. ¿Está permitido?",
+   "o": [
+    "Sí, si solo circulo de día",
+    "No, debo ver bien toda la vía",
+    "Sí, si va en el lado derecho"
+   ],
+   "c": 1,
+   "explica": "Los cristales deben dejarte ver con claridad toda la vía, sin láminas ni adhesivos que estorben. Por el lado derecho también aparecen peatones y vehículos.",
+   "ley": [
+    "rgc:a19"
+   ],
+   "fuente": null,
+   "dif": 2,
    "ap": "posicion"
   }
  ]

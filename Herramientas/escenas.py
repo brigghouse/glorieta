@@ -78,6 +78,7 @@ def letra(c, t, x, y, r=7.2):
 
 
 def persona(c, x, y, col=(.98, .8, .62), cuerpo=(.2, .25, .55)):
+    c.new_path()
     c.save()
     c.translate(x, y)
     c.scale(1, .62)
