@@ -184,7 +184,7 @@ func tema(_ i: Int, _ n: Int = 30) -> Tema {
     let s = Examen.sinFallar(ps, azar: &a)
     #expect(s.prefix(5).allSatisfy { $0.dificultad == 1 })
     #expect(s.dropFirst(5).prefix(10).allSatisfy { $0.dificultad == 2 })
-    #expect(s.dropFirst(15).allSatisfy(\.dificil))
+    #expect(s.dropFirst(15).allSatisfy { $0.dificil })
     #expect(Set(s.map(\.id)).count == 45)
 }
 

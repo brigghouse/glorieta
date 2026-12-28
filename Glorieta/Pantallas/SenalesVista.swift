@@ -151,6 +151,10 @@ struct SerieSenales: Identifiable {
     init(_ e: Estudio, familia: Senal.Familia?) {
         preguntas = PreguntaSenal.serie(e.contenido.senales, familia: familia, cuantas: 10, progreso: e.progreso, azar: &e.azar)
     }
+
+    init(parecidas e: Estudio) {
+        preguntas = PreguntaSenal.parecidas(e.contenido.senales, grupos: e.contenido.parecidas ?? [], cuantas: 10, progreso: e.progreso, azar: &e.azar)
+    }
 }
 
 struct TestSenalesVista: View {

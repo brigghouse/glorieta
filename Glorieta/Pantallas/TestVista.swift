@@ -15,7 +15,7 @@ struct TestVista: View {
     @State private var marca: Date?
     private let reloj = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
 
-    struct Resumen { var aciertos: Int; var falladas: [Pregunta]; var total: Int }
+    struct Resumen { var aciertos: Int; var falladas: [Pregunta]; var total: Int; var sinFallar = false }
 
     var body: some View {
         NavigationStack {
@@ -52,15 +52,16 @@ struct TestVista: View {
             resultado = estudio.terminar()
         } else {
             let hechas = zip(s.preguntas, s.elegidas).filter { $0.1 != nil }.map { (estudio.pregunta($0.0), $0.1!) }
-            resumen = Resumen(aciertos: hechas.count { $0.0.correcta == $0.1 }, falladas: hechas.filter { $0.0.correcta != $0.1 }.map(\.0), total: hechas.count)
+            resumen = Resumen(aciertos: hechas.count { $0.0.correcta == $0.1 }, falladas: hechas.filter { $0.0.correcta != $0.1 }.map(\.0), total: hechas.count, sinFallar: s.hastaFallar == true)
             estudio.terminar()
         }
     }
 
     private func test(_ s: Sesion) -> some View {
         let p = estudio.pregunta(s.preguntas[s.actual])
-        let ultima = s.actual + 1 == s.preguntas.count
         let vista = s.modo == .practica ? s.elegidas[s.actual] : nil
+        let sinFallar = s.hastaFallar == true
+        let ultima = s.actual + 1 == s.preguntas.count || (sinFallar && vista != nil && vista != p.correcta)
         return ScrollViewReader { lector in
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
@@ -103,6 +104,8 @@ struct TestVista: View {
                 if s.modo == .examen {
                     Text(tiempo(s.restante)).font(.headline).monospacedDigit().foregroundStyle(s.restante < 300 ? .red : .primary)
                         .accessibilityLabel("Quedan \(Int(s.restante) / 60) minutos").accessibilityIdentifier("test.tiempo")
+                } else if sinFallar {
+                    Text(s.actual == 0 ? "Sin fallar" : s.actual == 1 ? "1 seguida" : "\(s.actual) seguidas").font(.headline).monospacedDigit().accessibilityIdentifier("test.seguidas")
                 } else {
                     VStack(spacing: 4) {
                         Text("\(s.actual + 1) de \(s.preguntas.count)").font(.subheadline.weight(.semibold)).monospacedDigit()
@@ -215,14 +218,33 @@ struct OpcionVista: View {
 }
 
 struct ExplicaVista: View {
+    @Environment(Estudio.self) private var estudio
     let pregunta: Pregunta
     var acierto: Bool?
+    @State private var leyendo = false
+
+    private var apunte: Apartado? { estudio.tema(pregunta.tema)?.apartados.first { $0.id == pregunta.apartado } }
+
+    private func accion(_ t: String, _ i: String, _ f: @escaping () -> Void) -> some View {
+        Button(action: f) {
+            Label(t, systemImage: i).font(.subheadline.weight(.medium)).multilineTextAlignment(.leading)
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             if let a = acierto { Text(a ? "Correcto" : "No es esa").font(.headline).foregroundStyle(a ? .bien : .red).accessibilityIdentifier("test.veredicto") }
             Text(pregunta.explica).fixedSize(horizontal: false, vertical: true)
             BotonesLey(ley: pregunta.ley, fuente: pregunta.fuente)
+            if let a = apunte {
+                accion("Repasar el apunte: \(a.titulo)", "book") { leyendo = true }.accessibilityIdentifier("explica.apunte")
+                    .sheet(isPresented: $leyendo) { ApunteVista(apartado: a) }
+            }
+            let guardada = estudio.progreso.guardada(pregunta.id)
+            accion(guardada ? "Guardada" : "Guardar para luego", guardada ? "bookmark.fill" : "bookmark") { estudio.alternarGuardada(pregunta.id) }
+                .accessibilityIdentifier("explica.guardar")
             if let u = correo {
                 Link("Avisar de un error en esta pregunta", destination: u).font(.footnote).foregroundStyle(.secondary).frame(minHeight: 44)
             }
@@ -233,6 +255,26 @@ struct ExplicaVista: View {
         var c = URLComponents(string: "mailto:ian@brighousesec.com")
         c?.queryItems = [URLQueryItem(name: "subject", value: "Glorieta, pregunta \(pregunta.id)"), URLQueryItem(name: "body", value: "\(pregunta.enunciado)\n\nQué está mal:\n")]
         return c?.url
+    }
+}
+
+/// El apartado de los apuntes que contesta una pregunta, sin salir del test.
+struct ApunteVista: View {
+    @Environment(\.dismiss) private var cerrar
+    let apartado: Apartado
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    Text(apartado.titulo).font(.title2.bold()).accessibilityAddTraits(.isHeader)
+                    ForEach(Array(apartado.bloques.enumerated()), id: \.offset) { BloqueVista(bloque: $0.element) }
+                }
+                .padding(20).frame(maxWidth: 640).frame(maxWidth: .infinity)
+            }
+            .navigationTitle("Apuntes").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Cerrar") { cerrar() }.accessibilityIdentifier("apunte.cerrar") } }
+        }
     }
 }
 
@@ -268,6 +310,7 @@ struct IndiceVista: View {
 }
 
 struct FinPracticaVista: View {
+    @Environment(Estudio.self) private var estudio
     let resumen: TestVista.Resumen
     let repetir: () -> Void
     let cerrar: () -> Void
@@ -276,7 +319,8 @@ struct FinPracticaVista: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("\(resumen.aciertos) de \(resumen.total)").font(.system(size: 56, weight: .bold, design: .rounded)).monospacedDigit().minimumScaleFactor(0.5).accessibilityIdentifier("fin.marcador")
+                    Text(resumen.sinFallar ? "\(resumen.aciertos)" : "\(resumen.aciertos) de \(resumen.total)").font(.system(size: 56, weight: .bold, design: .rounded)).monospacedDigit().minimumScaleFactor(0.5).accessibilityIdentifier("fin.marcador")
+                    if resumen.sinFallar { Text("\(resumen.aciertos == 1 ? "acierto seguido" : "aciertos seguidos"). Tu récord es \(estudio.progreso.record ?? 0).").font(.title3.weight(.semibold)) }
                     Text(resumen.falladas.isEmpty ? "Todas bien." : "Las que has fallado vuelven hoy en el repaso.").foregroundStyle(.secondary)
                 }
                 ForEach(resumen.falladas) { p in FallaVista(pregunta: p, elegida: nil) }
@@ -327,7 +371,7 @@ struct ResultadoVista: View {
                     Text(simulacro.apto ? "Apto" : "No apto").font(.system(size: 52, weight: .bold, design: .rounded)).foregroundStyle(simulacro.apto ? .bien : .red).minimumScaleFactor(0.5)
                         .accessibilityIdentifier("resultado.veredicto")
                     Text(simulacro.fallos == 0 ? "Sin fallos" : simulacro.fallos == 1 ? "1 fallo" : "\(simulacro.fallos) fallos").font(.title3.weight(.semibold))
-                    Text("Se aprueba con 3 fallos o menos. Has tardado \(max(1, simulacro.segundos / 60)) min.").foregroundStyle(.secondary)
+                    Text("\(simulacro.exigente == true ? "Simulacro exigente. " : "")Se aprueba con 3 fallos o menos. Has tardado \(max(1, simulacro.segundos / 60)) min.").foregroundStyle(.secondary)
                 }
                 if !falladas.isEmpty {
                     let porTema = Dictionary(grouping: falladas, by: \.0.tema)

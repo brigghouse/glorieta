@@ -54,13 +54,34 @@ final class Estudio {
     func tema(_ id: String) -> Tema? { contenido.temas.first { $0.id == id } }
 
     var pendientes: [Pregunta] { progreso.pendientes(todas, ahora: .now) }
+    var guardadas: [Pregunta] { todas.filter { progreso.guardada($0.id) } }
+    var plan: Plan { Plan(todas, progreso: progreso, ahora: .now) }
+    var estimacion: Estimacion? { Estimacion(contenido.temas, progreso: progreso) }
 
     // MARK: Test
 
-    func empezar(_ modo: Sesion.Modo, titulo: String, _ preguntas: [Pregunta]) {
+    func empezar(_ modo: Sesion.Modo, titulo: String, _ preguntas: [Pregunta], limite: Int? = nil, hastaFallar: Bool = false) {
         guard !preguntas.isEmpty else { return }
-        sesion = Sesion(modo: modo, titulo: titulo, preguntas: preguntas, azar: &azar)
+        var s = Sesion(modo: modo, titulo: titulo, preguntas: preguntas, azar: &azar)
+        s.limite = limite
+        s.hastaFallar = hastaFallar ? true : nil
+        sesion = s
         guardarSesion()
+    }
+
+    func empezarExigente() {
+        empezar(.examen, titulo: "Simulacro exigente", Examen.exigente(contenido.temas, progreso: progreso, azar: &azar), limite: Examen.segundosExigente)
+    }
+
+    func empezarSinFallar() {
+        empezar(.practica, titulo: "Sin fallar", Examen.sinFallar(todas, azar: &azar), hastaFallar: true)
+    }
+
+    /// Un rato del plan: primero lo que toca repasar y luego nuevas, 20 como mucho.
+    func empezarHoy() {
+        let repaso = Array(pendientes.prefix(20))
+        let nuevas = todas.filter { progreso.fichas[$0.id] == nil }
+        empezar(.practica, titulo: "Plan de hoy", repaso + Examen.practica(nuevas, cuantas: min(plan.nuevas, 20 - repaso.count), progreso: progreso, azar: &azar))
     }
 
     func empezarSimulacro() {
@@ -96,14 +117,21 @@ final class Estudio {
     func terminar() -> Simulacro? {
         guard let s = sesion else { return nil }
         defer { sesion = nil; guardarSesion() }
-        guard s.modo == .examen else { return nil }
+        guard s.modo == .examen else {
+            if s.hastaFallar == true {
+                let seguidas = zip(s.preguntas, s.elegidas).count { $0.1 == pregunta($0.0).correcta }
+                if seguidas > progreso.record ?? 0 { progreso.record = seguidas; guardar() }
+            }
+            return nil
+        }
         var fallos = 0
         for (id, e) in zip(s.preguntas, s.elegidas) {
             let bien = e == pregunta(id).correcta
             fallos += bien ? 0 : 1
             anotar(id, acierto: bien, guardando: false)
         }
-        let r = Simulacro(fecha: .now, segundos: min(Int(s.gastado), Examen.segundos), preguntas: s.preguntas, elegidas: s.elegidas.map { $0 ?? -1 }, fallos: fallos)
+        let r = Simulacro(fecha: .now, segundos: min(Int(s.gastado), s.limite ?? Examen.segundos), preguntas: s.preguntas, elegidas: s.elegidas.map { $0 ?? -1 },
+                          fallos: fallos, exigente: s.limite == nil ? nil : true)
         progreso.simulacros.append(r)
         guardar()
         return r
@@ -117,6 +145,8 @@ final class Estudio {
         progreso.anotar(id, acierto: acierto, ahora: .now)
         if guardando { guardar() }
     }
+
+    func alternarGuardada(_ id: String) { progreso.alternarGuardada(id); guardar() }
 
     func leido(_ tema: Tema, _ apartado: Apartado) -> Bool { progreso.leidos.contains(tema.id + "/" + apartado.id) }
 

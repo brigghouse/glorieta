@@ -117,6 +117,14 @@ struct TemaVista: View {
             Section {
                 Button("Test de 10 preguntas") { test(10) }.accessibilityIdentifier("tema.test10")
                 Button("Todas las del tema (\(tema.preguntas.count))") { test(tema.preguntas.count) }.accessibilityIdentifier("tema.testTodas")
+                let dificiles = tema.preguntas.filter(\.dificil)
+                if !dificiles.isEmpty {
+                    Button("Solo las difíciles (\(dificiles.count))") {
+                        estudio.empezarPractica(tema.titulo, de: dificiles, cuantas: dificiles.count)
+                        enTest = true
+                    }
+                    .accessibilityIdentifier("tema.dificiles")
+                }
             } header: { Text("Test") } footer: {
                 Text("Dominas \(estudio.progreso.dominadas(tema.preguntas)) de \(tema.preguntas.count). Una pregunta cuenta como dominada cuando la aciertas en dos días distintos.")
             }

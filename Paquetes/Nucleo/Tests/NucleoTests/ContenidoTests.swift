@@ -18,7 +18,7 @@ private enum Real {
 
 @Test func elContenidoRealSeLeeConElModelo() throws {
     let c = try Real.contenido.get()
-    #expect(c.temas.count == 15)
+    #expect(c.temas.count == 16)
     for t in c.temas {
         #expect(t.preguntas.count >= 28, "\(t.id)")
         #expect(t.apartados.count >= 5, "\(t.id)")

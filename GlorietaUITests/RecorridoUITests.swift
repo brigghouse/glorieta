@@ -24,8 +24,8 @@ final class RecorridoUITests: XCTestCase {
         // Una hoja o la bienvenida pueden estar aún cerrándose encima.
         _ = XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: NSPredicate(format: "isHittable == true"), object: e)], timeout: 4)
         // Lo que asoma por detrás de la barra de abajo cuenta como tocable, pero el toque se lo lleva la barra.
-        let barra = app.buttons.matching(NSPredicate(format: "identifier IN {'apartado.siguiente', 'apartado.test'}")).firstMatch
-        func libre() -> Bool { e.isHittable && (id.hasPrefix("apartado.") == false || !barra.exists || barra.identifier == id || e.frame.maxY <= barra.frame.minY) }
+        let barra = app.buttons.matching(NSPredicate(format: "identifier IN {'apartado.siguiente', 'apartado.test', 'test.siguiente', 'senales.siguiente', 'fin.listo'}")).firstMatch
+        func libre() -> Bool { e.isHittable && (!barra.exists || barra.identifier == id || e.frame.maxY <= barra.frame.minY) }
         for _ in 0..<10 where !libre() { app.swipeUp(velocity: .slow) }
         e.tap()
     }
@@ -74,9 +74,42 @@ final class RecorridoUITests: XCTestCase {
         ve(app, "resultado.veredicto")
         foto("12-resultado")
         toca(app, "resultado.listo")
-        ve(app, "practicar.repaso")
+        ve(app, "practicar.hoy")
         app.tabBars.buttons["Progreso"].tap()
         foto("13-progreso")
+    }
+
+    @MainActor
+    func testLoDificil() {
+        let app = lanzar(["-pruebasUI", "-reiniciar", "-sembrar"])
+        app.tabBars.buttons["Practicar"].tap()
+        toca(app, "practicar.sinfallar")
+        // Se contesta siempre la primera: antes o después falla y se acaba.
+        for _ in 0..<40 {
+            toca(app, "test.opcion.0")
+            let mal = ve(app, "test.veredicto").label == "No es esa"
+            if mal {
+                foto("50-sin-fallar")
+                toca(app, "explica.guardar")
+                toca(app, "explica.apunte")
+                ve(app, "apunte.cerrar")
+                foto("51-apunte")
+                toca(app, "apunte.cerrar")
+            }
+            toca(app, "test.siguiente")
+            if mal { break }
+        }
+        ve(app, "fin.marcador")
+        foto("52-sin-fallar-fin")
+        toca(app, "fin.listo")
+        toca(app, "practicar.parecidas")
+        foto("53-parecidas")
+        toca(app, "senales.salir")
+        toca(app, "practicar.guardadas")
+        toca(app, "test.salir")
+        toca(app, "practicar.exigente")
+        ve(app, "test.tiempo")
+        foto("54-exigente")
     }
 
     @MainActor

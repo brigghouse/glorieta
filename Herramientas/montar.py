@@ -161,7 +161,7 @@ for x in sorted(citadas):
         ps = ps[1:]
     arts[x] = dict(titulo=tit.rstrip("."), ley=LEYES[l][0], desde=v["desde"], texto=ps, url=f"https://www.boe.es/buscar/act.php?id={LEYES[l][1]}#{b}")
 
-(S / "contenido.json").write_text(json.dumps(dict(revisado=REVISADO, temas=temas, senales=sen, articulos=arts), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+(S / "contenido.json").write_text(json.dumps(dict(revisado=REVISADO, temas=temas, senales=sen, articulos=arts, parecidas=json.loads((C / "parecidas.json").read_text(encoding="utf-8"))), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 for s in sen:
     shutil.copyfile(C / f"senales/{s['codigo']}.png", S / f"senales/{s['codigo']}.png")
 for f in (S / "escenas").glob("*.png"):

@@ -9,7 +9,7 @@ struct BienvenidaVista: View {
             VStack(alignment: .leading, spacing: 26) {
                 HStack(spacing: 12) { ForEach(["P-4", "R-402", "R-1"], id: \.self) { PlacaSenal(codigo: $0, lado: 76) } }.padding(.top, 40)
                 Text("Aprueba el teórico del carnet B").font(.largeTitle.bold()).fixedSize(horizontal: false, vertical: true)
-                punto("book", "Apuntes claros", "15 temas con la normativa vigente, incluida la reforma de octubre de 2026.")
+                punto("book", "Apuntes claros", "16 temas con la normativa vigente, incluida la reforma de octubre de 2026.")
                 punto("checklist", "Preguntas explicadas", "Cada respuesta te dice por qué, con el artículo de la ley detrás.")
                 punto("lock", "Gratis y tuya", "Sin anuncios, sin cuenta y sin internet. Tu progreso no sale del iPhone.")
                 Text("Glorieta es una app independiente. No pertenece a la DGT y sus preguntas son propias, no las del examen oficial.").font(.footnote).foregroundStyle(.secondary)
@@ -92,7 +92,9 @@ struct TextoVista: View {
 
 struct FuentesVista: View {
     private let leyes = [("Reglamento General de Circulación", "BOE-A-2003-23514"), ("Ley sobre Tráfico y Seguridad Vial", "BOE-A-2015-11722"),
-                         ("Reglamento General de Conductores", "BOE-A-2009-9481"), ("Reglamento General de Vehículos", "BOE-A-1999-1826")]
+                         ("Reglamento General de Conductores", "BOE-A-2009-9481"), ("Reglamento General de Vehículos", "BOE-A-1999-1826"),
+                         ("Inspección técnica de vehículos, Real Decreto 920/2017", "BOE-A-2017-12841"), ("Ley sobre responsabilidad civil y seguro", "BOE-A-2004-18911"),
+                         ("Zonas de bajas emisiones, Real Decreto 1052/2022", "BOE-A-2022-22689"), ("Código Penal", "BOE-A-1995-25444")]
 
     var body: some View {
         List {
@@ -103,7 +105,7 @@ struct FuentesVista: View {
             Section {
                 ForEach(leyes, id: \.1) { l in Link(l.0, destination: URL(string: "https://www.boe.es/buscar/act.php?id=\(l.1)")!) }
             } header: { Text("Textos oficiales") } footer: {
-                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025).")
+                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025). Lo que no está en la ley, como la fatiga o la mecánica, lleva su fuente en cada pregunta: DGT, Ministerio de Sanidad, IDAE y otras.")
             }
         }
         .navigationTitle("Contenido").navigationBarTitleDisplayMode(.inline)

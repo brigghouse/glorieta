@@ -12,8 +12,8 @@ final class ContenidoTests: XCTestCase {
     }()
     private var c: Contenido { Self.contenido }
 
-    func testHayQuinceTemasConTreintaPreguntas() {
-        XCTAssertEqual(c.temas.count, 15)
+    func testHayDieciseisTemasConPreguntas() {
+        XCTAssertEqual(c.temas.count, 16)
         for t in c.temas {
             XCTAssertGreaterThanOrEqual(t.preguntas.count, 28, t.id)
             XCTAssertGreaterThanOrEqual(t.apartados.count, 5, t.id)
@@ -71,6 +71,33 @@ final class ContenidoTests: XCTestCase {
         XCTAssertEqual(e.progreso.fichas.count, 30)
         XCTAssertEqual(e.pendientes.count, 4)
         XCTAssertNil(e.sesion)
+    }
+
+    func testLasParecidasExistenYSeDistinguen() {
+        let por = Dictionary(uniqueKeysWithValues: c.senales.map { ($0.codigo, $0.nombre) })
+        XCTAssertGreaterThanOrEqual(c.parecidas?.count ?? 0, 25)
+        for g in c.parecidas ?? [] {
+            XCTAssertGreaterThan(g.count, 1)
+            XCTAssertEqual(Set(g.compactMap { por[$0] }).count, g.count, g.joined(separator: " "))
+        }
+    }
+
+    func testSinFallarGuardaElRecordYElExigenteNoCuentaComoOficial() {
+        let e = Estudio(contenido: c, almacen: Almacen(carpeta: .temporaryDirectory.appending(path: UUID().uuidString)), semilla: 5)
+        e.empezarSinFallar()
+        for i in 0..<4 {
+            e.ir(a: i)
+            let p = e.pregunta(e.sesion!.preguntas[i])
+            e.elegir(i < 3 ? p.correcta : (p.correcta + 1) % 3)
+        }
+        XCTAssertNil(e.terminar())
+        XCTAssertEqual(e.progreso.record, 3)
+        e.empezarExigente()
+        XCTAssertEqual(e.sesion?.preguntas.count, 30)
+        XCTAssertEqual(e.sesion?.restante, 1200)
+        XCTAssertEqual(e.terminar()?.fallos, 30)
+        XCTAssertTrue(e.progreso.oficiales.isEmpty)
+        XCTAssertGreaterThan(e.todas.count(where: \.esDeCifras), 60)
     }
 
     func testElTestAMediasSobreviveAlCierre() {
