@@ -101,7 +101,7 @@ jobs:
           xcodebuild test-without-building -xctestrun "$XCTESTRUN" \
             -destination "platform=iOS Simulator,id=$UDID" \
             -resultBundlePath "$RUNNER_TEMP/Glorieta.xcresult" \
-            2>&1 | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "^(Test |\s*Executed|.*error:|\*\* )"
+            2>&1 | tee "$RUNNER_TEMP/xcodebuild.log" | grep --line-buffered -E "^(Test |\s*Executed|.*error:|\*\* )"
           return "${PIPESTATUS[0]}"
           }
           probar; R=$?
