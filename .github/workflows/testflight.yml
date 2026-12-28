@@ -117,9 +117,10 @@ jobs:
           xcodebuild -version
           swift --version
 
+      - uses: ./.github/actions/xcodegen
+
       - name: Generar el proyecto con XcodeGen
         run: |
-          command -v xcodegen >/dev/null || brew install xcodegen
           xcodegen --version
           xcodegen generate --spec project.yml
           test -d "$APP.xcodeproj"
