@@ -25,7 +25,8 @@ final class RecorridoUITests: XCTestCase {
         _ = XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: NSPredicate(format: "isHittable == true"), object: e)], timeout: 4)
         // Lo que asoma por detrás de la barra de abajo cuenta como tocable, pero el toque se lo lleva la barra.
         let barra = app.buttons.matching(NSPredicate(format: "identifier IN {'apartado.siguiente', 'apartado.test', 'test.siguiente', 'senales.siguiente', 'fin.listo'}")).firstMatch
-        func libre() -> Bool { e.isHittable && (!barra.exists || barra.identifier == id || e.frame.maxY <= barra.frame.minY) }
+        let fondo = app.frame.maxY - 170
+        func libre() -> Bool { e.isHittable && (e.frame.maxY < fondo || !barra.exists || barra.identifier == id || e.frame.maxY <= barra.frame.minY) }
         for _ in 0..<10 where !libre() { app.swipeUp(velocity: .slow) }
         e.tap()
     }
