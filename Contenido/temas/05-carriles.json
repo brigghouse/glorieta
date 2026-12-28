@@ -369,7 +369,7 @@
    "titulo": "Cuando tu carril se acaba",
    "ley": [
     "rgc:a74",
-    "rgc:a169",
+    "rgc:A5",
     "rgc:A5"
    ],
    "bloques": [
@@ -715,7 +715,7 @@
    "explica": "Las dobles discontinuas a los dos lados indican que el sentido del carril puede cambiar. Las dobles continuas significan que no se pueden atravesar.",
    "ley": [
     "rgc:a40",
-    "rgc:a167"
+    "rgc:A5"
    ],
    "fuente": null,
    "dif": 2,

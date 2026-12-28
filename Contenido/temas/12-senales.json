@@ -1,0 +1,1068 @@
+{
+ "id": "12-senales",
+ "titulo": "Señales verticales",
+ "icono": "signpost.right.fill",
+ "resumen": "Cómo leer cualquier señal por su forma y su color, y las que más se confunden.",
+ "apartados": [
+  {
+   "id": "leer",
+   "titulo": "Leer una señal por su forma",
+   "ley": [
+    "rgc:a144",
+    "rgc:a145",
+    "rgc:a146",
+    "rgc:A5",
+    "rgc:a137"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Antes de mirar el dibujo, fíjate en la **forma** y el **color**. Ya te dicen qué tipo de mensaje es."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Forma y color",
+      "Qué dice"
+     ],
+     "filas": [
+      [
+       "Triángulo con borde rojo",
+       "Peligro cerca"
+      ],
+      [
+       "Triángulo con la punta hacia abajo",
+       "Ceda el paso"
+      ],
+      [
+       "Octógono rojo",
+       "STOP"
+      ],
+      [
+       "Rombo con centro amarillo",
+       "Tienes prioridad"
+      ],
+      [
+       "Círculo con borde rojo",
+       "Prohibición o límite"
+      ],
+      [
+       "Círculo azul",
+       "Obligación"
+      ],
+      [
+       "Círculo blanco con franja negra",
+       "Fin de una prohibición"
+      ],
+      [
+       "Círculo azul con barra roja",
+       "Fin de una obligación"
+      ],
+      [
+       "Rectángulo o cuadrado, casi siempre azul",
+       "Información o carriles"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Círculo rojo, prohíbe. Círculo azul, obliga. Triángulo, avisa."
+    },
+    {
+     "t": "texto",
+     "v": "**Fondo amarillo** en señales que suelen ser blancas: tramo en **obras**. **Fondo naranja**: cambio circunstancial por otra causa."
+    },
+    {
+     "t": "texto",
+     "v": "Una señal vale para toda la calzada de tu sentido, salvo que las marcas la limiten a un carril. Y rige desde donde está puesta, salvo que un panel indique otra distancia."
+    }
+   ]
+  },
+  {
+   "id": "peligro",
+   "titulo": "Señales de peligro",
+   "ley": [
+    "rgc:a144",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Avisan de un peligro difícil de ver a tiempo. No prohíben nada por sí solas: te piden que adaptes la conducción."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-1",
+      "P-2",
+      "P-4",
+      "P-3"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Cruce con flecha vertical gruesa**: tú tienes prioridad; los de la otra vía ceden.",
+      "**Aspa**: rige la norma general, así que cedes al que viene por tu derecha."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-7",
+      "P-8",
+      "P-11",
+      "P-6"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Valla**: paso a nivel con barreras.",
+      "**Tren**: paso a nivel sin barreras.",
+      "**Aspa blanca con borde rojo**: el paso a nivel sin barreras está ahí mismo.",
+      "**Tranvía**: cruce con una línea de tranvía, que pasa antes que tú."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-13a",
+      "P-14a",
+      "P-15a",
+      "P-15b"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Una curva**: hacia el lado que marca la flecha.",
+      "**Varias curvas**: el dibujo dice hacia dónde va la primera.",
+      "**Bulto**: resalte. **Hueco**: badén."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-25",
+      "P-17",
+      "P-26",
+      "P-24"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Dos flechas opuestas**: viene un tramo con circulación en los dos sentidos.",
+      "**Calzada que se cierra**: estrechamiento.",
+      "**Piedras**: puede haber desprendimientos y obstáculos en la calzada.",
+      "**Ciervo**: animales en libertad."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prioridad",
+   "titulo": "Señales de prioridad",
+   "ley": [
+    "rgc:a145",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Ceda el paso**: cedes. Solo paras si hace falta.",
+      "**STOP**: paras siempre, aunque no venga nadie, y cedes.",
+      "**Calzada con prioridad**: pasas antes en las intersecciones.",
+      "**Fin de prioridad**: pronto dejas de tenerla."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En los **pasos estrechos**:"
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-5",
+      "R-6"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Redonda**: esperas si obligas a parar al que viene de frente.",
+      "**Cuadrada azul**: pasas tú primero."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La flecha roja señala siempre a quien tiene que esperar."
+    }
+   ]
+  },
+  {
+   "id": "prohibicion",
+   "titulo": "Prohibiciones y límites",
+   "ley": [
+    "rgc:a145",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Prohibido entrar**"
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-100",
+      "R-101",
+      "R-102",
+      "R-103",
+      "R-106",
+      "R-120"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Círculo vacío**: no circula ningún vehículo, en ningún sentido.",
+      "**Barra blanca**: no se entra por este lado.",
+      "**Coche y moto**: ningún vehículo de motor.",
+      "**Coche solo**: no entran los de motor, pero las motos de dos ruedas sí.",
+      "**Camión sin cifra**: tampoco furgonetas, pesen lo que pesen.",
+      "**Coche con puntos**: depende del distintivo ambiental u otro criterio. Lee el panel o el cartel."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Límites de tamaño y masa**: la altura, la anchura y la longitud se miden **con la carga**."
+    },
+    {
+     "t": "texto",
+     "v": "**Otras prohibiciones**"
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-301",
+      "R-303",
+      "R-305",
+      "R-307",
+      "R-308",
+      "R-309"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Velocidad máxima**: hasta la siguiente señal de velocidad o la de fin. Si va en el mismo poste o panel que una de peligro, termina con el peligro.",
+      "**Giro a la izquierda prohibido**: también prohíbe cambiar de sentido.",
+      "**Aspa roja**: ni parar ni estacionar. **Una sola barra**: puedes parar.",
+      "**Zona limitada**: aparcas un tiempo máximo e indicas la hora de llegada."
+     ]
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/07/2025, la señal de adelantamiento prohibido solo impide adelantar si para hacerlo invades el sentido contrario."
+    }
+   ]
+  },
+  {
+   "id": "obligacion",
+   "titulo": "Obligaciones y fin de prohibición",
+   "ley": [
+    "rgc:a145",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "R-400a",
+      "R-403a",
+      "R-402",
+      "R-401a"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Una flecha**: solo puedes ir en ese sentido.",
+      "**Varias flechas**: solo puedes tomar una de esas direcciones.",
+      "**Flecha inclinada hacia abajo**: pasas el obstáculo por ese lado."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-411",
+      "R-407a",
+      "R-412",
+      "R-413"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Número en blanco sobre azul**: velocidad **mínima**, no máxima.",
+      "**Bicicleta**: vía obligatoria para bicicletas y prohibida para los demás."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Señales de fin**"
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-500",
+      "R-501",
+      "R-502",
+      "R-506"
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "El fin de prohibiciones acaba con las prohibiciones específicas para vehículos **en movimiento**. No toca las de aparcar ni los límites generales de la vía."
+    }
+   ]
+  },
+  {
+   "id": "indicacion",
+   "titulo": "Señales de indicación",
+   "ley": [
+    "rgc:a146",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "senales",
+     "v": [
+      "S-1a",
+      "S-1c",
+      "S-7",
+      "S-15a"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Autopista y autovía**: empiezan sus normas especiales.",
+      "**Carretera 2+1**: tres carriles; el central es para adelantar y cambia por tramos de un sentido a otro.",
+      "**Velocidad en cuadrado azul**: aconsejada, no obligatoria.",
+      "**Barra roja**: esa calzada no tiene salida."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-28",
+      "S-47"
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Zona",
+      "Velocidad máxima",
+      "Juegos"
+     ],
+     "filas": [
+      [
+       "Estancia y juego",
+       "10 km/h",
+       "Permitidos"
+      ],
+      [
+       "Coexistencia",
+       "20 km/h",
+       "No permitidos"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En las dos los peatones tienen prioridad y pueden usar toda la zona. Solo se aparca donde lo indiquen señales o marcas."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/07/2025, la zona con el dibujo de la casa tiene un máximo de 10 km/h. Antes eran 20. La zona de coexistencia es nueva."
+    },
+    {
+     "t": "texto",
+     "v": "**Carteles de poblado**: el de entrada y el de fin marcan dónde empiezan y terminan las normas de circulación en poblado."
+    }
+   ]
+  },
+  {
+   "id": "carriles",
+   "titulo": "Carriles y paneles",
+   "ley": [
+    "rgc:a146",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Las **señales de carriles** son azules y dibujan la calzada desde arriba."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-50a",
+      "S-51b",
+      "S-52",
+      "S-53"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Con un número en azul**: ese carril exige ir, como mínimo, a esa velocidad.",
+      "**Coche con 2+**: solo vehículos con ese número de ocupantes o más.",
+      "**Carril que se mete en otro**: ese carril termina.",
+      "**Carril que se abre**: se añade uno."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Los **paneles complementarios** van debajo de una señal y precisan su significado."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-800",
+      "S-810",
+      "S-840",
+      "S-880a"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Solo metros**: distancia hasta donde empieza el peligro o la prohibición.",
+      "**Metros entre flechas**: longitud del tramo afectado.",
+      "**STOP y metros, bajo un ceda el paso**: distancia hasta el STOP.",
+      "**Un vehículo**: la señal solo afecta a ese tipo. Con la palabra «EXCEPTO», afecta a todos menos a ese."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Metros solos: cuánto falta. Metros entre flechas: cuánto dura."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "senales-01",
+   "p": "En una carretera, las señales de velocidad y de peligro tienen el fondo amarillo en vez de blanco. ¿Qué indica?",
+   "o": [
+    "Que es un tramo en obras",
+    "Que son señales aconsejadas",
+    "Que solo valen de noche"
+   ],
+   "c": 0,
+   "explica": "El amarillo sustituye al blanco en los tramos con obras o tareas de conservación. Obligan igual que las blancas, de día y de noche.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "leer"
+  },
+  {
+   "id": "senales-02",
+   "p": "Circulas por una carretera y ves esta señal. ¿Quién tiene prioridad en la próxima intersección?",
+   "o": [
+    "El que llegue por mi derecha",
+    "Yo",
+    "El que llegue primero"
+   ],
+   "c": 1,
+   "explica": "Avisa de una intersección en la que ceden los de la otra vía. Para la prioridad de la derecha hay otra señal, con un aspa.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-1"
+   }
+  },
+  {
+   "id": "senales-03",
+   "p": "Ves esta señal y en el cruce viene un coche por tu derecha y otro por tu izquierda. ¿A quién cedes?",
+   "o": [
+    "Al de la izquierda",
+    "A ninguno de los dos",
+    "Al de la derecha"
+   ],
+   "c": 2,
+   "explica": "Anuncia un cruce con la norma general: se cede a los que vienen por la derecha. El de la izquierda te cede a ti.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-2"
+   }
+  },
+  {
+   "id": "senales-04",
+   "p": "¿Qué encontrarás después de esta señal?",
+   "o": [
+    "Un paso a nivel con barreras",
+    "Un paso a nivel sin barreras",
+    "Una estación de ferrocarril"
+   ],
+   "c": 1,
+   "explica": "Avisa de un paso a nivel que no tiene barreras ni semibarreras. El que sí las tiene se anuncia con una valla.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-8"
+   }
+  },
+  {
+   "id": "senales-05",
+   "p": "¿Qué te anuncia esta señal?",
+   "o": [
+    "Varias curvas seguidas, la primera a la izquierda",
+    "Una sola curva peligrosa a la derecha",
+    "Varias curvas seguidas, la primera a la derecha"
+   ],
+   "c": 2,
+   "explica": "Indica una sucesión de curvas próximas y el dibujo muestra hacia dónde va la primera. Para una sola curva el dibujo es un único arco.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-14a"
+   }
+  },
+  {
+   "id": "senales-06",
+   "p": "¿De qué te avisa esta señal?",
+   "o": [
+    "De un badén",
+    "De un resalte",
+    "De una bajada con fuerte pendiente"
+   ],
+   "c": 0,
+   "explica": "El dibujo muestra un hueco en la calzada: un badén. El resalte se dibuja como un bulto y la pendiente lleva un porcentaje.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-15b"
+   }
+  },
+  {
+   "id": "senales-07",
+   "p": "Vas por una calzada de sentido único y encuentras esta señal. ¿Qué cambia más adelante?",
+   "o": [
+    "Habrá dos carriles para mi sentido",
+    "Tendré prioridad sobre los que vienen de frente",
+    "Habrá circulación en los dos sentidos"
+   ],
+   "c": 2,
+   "explica": "Avisa de un tramo con tráfico en ambos sentidos. No dice nada de prioridad: esa señal es un cuadrado azul.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-25"
+   }
+  },
+  {
+   "id": "senales-08",
+   "p": "¿Qué puedes encontrarte en este tramo?",
+   "o": [
+    "Piedras u otros obstáculos en la calzada",
+    "Gravilla que saltan los vehículos",
+    "Obras en la calzada"
+   ],
+   "c": 0,
+   "explica": "La señal avisa de desprendimientos frecuentes y de los obstáculos que dejan. La proyección de gravilla y las obras tienen señales propias.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "peligro",
+   "imagen": {
+    "senal": "P-26"
+   }
+  },
+  {
+   "id": "senales-09",
+   "p": "Circulas por esta vía y te acercas a una intersección. ¿Qué te indica la señal?",
+   "o": [
+    "Que tengo que ceder el paso",
+    "Que tengo prioridad sobre la otra calzada",
+    "Que la prioridad es de quien venga por la derecha"
+   ],
+   "c": 1,
+   "explica": "Es la señal de calzada con prioridad: en las intersecciones pasas antes que los de la otra calzada, vengan por la derecha o por la izquierda.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "prioridad",
+   "imagen": {
+    "senal": "R-3"
+   }
+  },
+  {
+   "id": "senales-10",
+   "p": "¿Qué debes tener en cuenta a partir de esta señal?",
+   "o": [
+    "Que mi calzada empieza a tener prioridad",
+    "Que termina la prohibición de adelantar",
+    "Que mi calzada va a perder la prioridad"
+   ],
+   "c": 2,
+   "explica": "Indica que se acerca el lugar donde tu calzada deja de tener prioridad. Prepárate para ceder en la próxima intersección.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prioridad",
+   "imagen": {
+    "senal": "R-4"
+   }
+  },
+  {
+   "id": "senales-11",
+   "p": "¿Qué prohíbe esta señal?",
+   "o": [
+    "Entrar por este lado, pero no por el otro",
+    "Circular a todos los vehículos, en los dos sentidos",
+    "Circular solo a los vehículos de motor"
+   ],
+   "c": 1,
+   "explica": "El círculo vacío prohíbe la circulación de cualquier vehículo en ambos sentidos. La que solo cierra la entrada por un lado lleva una barra blanca.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-100"
+   }
+  },
+  {
+   "id": "senales-12",
+   "p": "Una calle tiene esta señal en la entrada. ¿Quién puede entrar?",
+   "o": [
+    "Una motocicleta de dos ruedas",
+    "Un turismo con distintivo cero emisiones",
+    "Un camión vacío"
+   ],
+   "c": 0,
+   "explica": "Prohíbe la entrada a los vehículos de motor, pero no a las motos de dos ruedas. El distintivo ambiental y la carga no cuentan aquí.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-103"
+   }
+  },
+  {
+   "id": "senales-13",
+   "p": "Conduces una furgoneta de reparto pequeña y sin carga. ¿Puedes pasar por aquí?",
+   "o": [
+    "Sí, solo afecta a los camiones",
+    "No, afecta también a las furgonetas",
+    "Sí, porque voy sin carga"
+   ],
+   "c": 1,
+   "explica": "Prohíbe la entrada a camiones, furgones y furgonetas de mercancías, sea cual sea su masa. Si llevara una cifra, solo afectaría a los que la superan.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-106"
+   }
+  },
+  {
+   "id": "senales-14",
+   "p": "Vas en tu turismo y te encuentras esta señal. ¿Cómo sabes si puedes entrar?",
+   "o": [
+    "Miro el panel o el cartel y mi distintivo ambiental",
+    "Miro si llevo tres ocupantes o más",
+    "Miro si es hora punta"
+   ],
+   "c": 0,
+   "explica": "La entrada depende del distintivo ambiental u otro criterio ambiental. Las condiciones están en un panel bajo la señal o en el cartel que la incluye.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-120"
+   }
+  },
+  {
+   "id": "senales-15",
+   "p": "Llevas carga en el techo y te acercas a un paso inferior con esta señal. ¿Qué altura cuenta?",
+   "o": [
+    "La del vehículo sin la carga",
+    "Solo la que sobresale de la carga",
+    "La del vehículo con la carga"
+   ],
+   "c": 2,
+   "explica": "El límite se refiere a la altura máxima incluida la carga. Medir solo el vehículo te puede hacer chocar con el techo.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-205"
+   }
+  },
+  {
+   "id": "senales-16",
+   "p": "Esta señal está en el mismo poste que una de curva peligrosa. ¿Hasta dónde rige el límite?",
+   "o": [
+    "Hasta que termine la curva peligrosa",
+    "Hasta la siguiente señal de fin de limitación",
+    "Hasta la próxima intersección"
+   ],
+   "c": 0,
+   "explica": "Cuando comparte poste con una señal de peligro, el límite acaba al terminar ese peligro. Si está sola, dura hasta otra señal de velocidad o la de fin.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-301"
+   }
+  },
+  {
+   "id": "senales-17",
+   "p": "Quieres cambiar de sentido en este punto. ¿Te lo permite la señal?",
+   "o": [
+    "Sí, solo prohíbe torcer a la izquierda",
+    "Sí, si no viene nadie de frente",
+    "No, también prohíbe cambiar de sentido"
+   ],
+   "c": 2,
+   "explica": "La prohibición de girar a la izquierda incluye el cambio de sentido. La señal que solo prohíbe cambiar de sentido es otra y sí deja girar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-303"
+   }
+  },
+  {
+   "id": "senales-18",
+   "p": "Quieres dejar el coche en una calle con esta señal. ¿Qué se te exige?",
+   "o": [
+    "Aparcar solo de noche",
+    "Indicar la hora a la que empiezo a estacionar",
+    "Quedarme dentro del vehículo"
+   ],
+   "c": 1,
+   "explica": "Es una zona de estacionamiento de duración limitada, y tienes que indicar la hora de comienzo. El tiempo máximo y el horario pueden figurar en la señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "prohibicion",
+   "imagen": {
+    "senal": "R-309"
+   }
+  },
+  {
+   "id": "senales-19",
+   "p": "Hay buen tiempo y poco tráfico. ¿Qué te exige esta señal?",
+   "o": [
+    "No pasar de 40 km/h",
+    "Circular al menos a 40 km/h",
+    "Nada, solo recomienda ir a 40 km/h"
+   ],
+   "c": 1,
+   "explica": "Es una velocidad mínima obligatoria. La máxima va en un círculo con borde rojo y la aconsejada, en un cuadrado azul.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "obligacion",
+   "imagen": {
+    "senal": "R-411"
+   }
+  },
+  {
+   "id": "senales-20",
+   "p": "Llegas a un cruce con esta señal y tu destino queda a la izquierda. ¿Qué haces?",
+   "o": [
+    "Giro a la izquierda con precaución",
+    "Cambio de sentido antes del cruce",
+    "Sigo de frente o giro a la derecha"
+   ],
+   "c": 2,
+   "explica": "Las flechas marcan las únicas direcciones permitidas. Para ir a la izquierda tendrás que buscar otro recorrido.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "obligacion",
+   "imagen": {
+    "senal": "R-403a"
+   }
+  },
+  {
+   "id": "senales-21",
+   "p": "Pasas esta señal en una carretera convencional. ¿Qué deja de aplicarse?",
+   "o": [
+    "Las prohibiciones específicas anteriores para vehículos en movimiento",
+    "Las prohibiciones anteriores, también las de estacionar",
+    "El límite genérico de velocidad de la vía"
+   ],
+   "c": 0,
+   "explica": "Acaba con las prohibiciones que otras señales fijaron para vehículos en movimiento. Las de estacionar no son de ese tipo, y el límite genérico sigue.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "obligacion",
+   "imagen": {
+    "senal": "R-500"
+   }
+  },
+  {
+   "id": "senales-22",
+   "p": "El límite de la vía es 90 km/h y encuentras esta señal. ¿Qué te dice?",
+   "o": [
+    "Que está prohibido pasar de 70 km/h",
+    "Que hay que ir al menos a 70 km/h",
+    "Que se aconseja no pasar de 70 km/h"
+   ],
+   "c": 2,
+   "explica": "Es una velocidad máxima aconsejada. La obligatoria iría en un círculo con borde rojo, y la mínima, en un círculo azul.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-7"
+   }
+  },
+  {
+   "id": "senales-23",
+   "p": "Buscas un camino para atravesar el barrio y ves esta señal al principio de una calle. ¿Qué te indica?",
+   "o": [
+    "Que la calle está cerrada por obras",
+    "Que la calle no tiene salida",
+    "Que la entrada está prohibida"
+   ],
+   "c": 1,
+   "explica": "La calzada marcada con el recuadro no tiene salida. Puedes entrar, pero no te servirá para atravesar el barrio.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-15a"
+   }
+  },
+  {
+   "id": "senales-24",
+   "p": "Entras con tu coche en una zona con esta señal. ¿Cuál es la velocidad máxima?",
+   "o": [
+    "10 km/h",
+    "20 km/h",
+    "30 km/h"
+   ],
+   "c": 0,
+   "explica": "En la zona de estancia y juego el máximo es 10 km/h desde el 01/07/2025. Los 20 km/h son de la zona de coexistencia.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-28"
+   }
+  },
+  {
+   "id": "senales-25",
+   "p": "En esta zona, unos peatones caminan por el centro de la calzada. ¿Qué haces?",
+   "o": [
+    "Les dejo pasar, porque tienen prioridad",
+    "Toco el claxon para que se aparten",
+    "Los adelanto sin pasar de 30 km/h"
+   ],
+   "c": 0,
+   "explica": "Los peatones tienen prioridad y pueden usar toda la zona, sin pasos pintados. El máximo es 20 km/h y te toca a ti adaptarte.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "senales-26",
+   "p": "Has entrado en esta carretera. ¿Para qué está el carril central?",
+   "o": [
+    "Para los vehículos lentos de los dos sentidos",
+    "Para adelantar los dos sentidos a la vez",
+    "Para adelantar, por turnos según el tramo"
+   ],
+   "c": 2,
+   "explica": "El carril central facilita adelantar y se reserva a un sentido y luego al otro. Nunca lo comparten los dos en el mismo tramo.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "indicacion",
+   "imagen": {
+    "senal": "S-1c"
+   }
+  },
+  {
+   "id": "senales-27",
+   "p": "Circulas a 60 km/h y se añade un carril como indica la señal. ¿Puedes usar ese carril nuevo?",
+   "o": [
+    "Sí, porque no paso de 70 km/h",
+    "No, hay que ir al menos a 70 km/h",
+    "Sí, si es para dejar pasar a otros"
+   ],
+   "c": 1,
+   "explica": "El número sobre el carril es una velocidad mínima. Si vas más despacio, sigues por el de la derecha.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carriles",
+   "imagen": {
+    "senal": "S-50a"
+   }
+  },
+  {
+   "id": "senales-28",
+   "p": "Debajo de una señal de paso a nivel hay este panel. ¿Qué te dice?",
+   "o": [
+    "Lo que mide el tramo peligroso",
+    "La distancia a la que debo detenerme",
+    "Lo que falta para llegar al paso a nivel"
+   ],
+   "c": 2,
+   "explica": "Indica la distancia desde la señal hasta donde empieza el peligro. La longitud del tramo se indica con los metros entre dos flechas.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "carriles",
+   "imagen": {
+    "senal": "S-800"
+   }
+  },
+  {
+   "id": "senales-29",
+   "p": "Este panel está debajo de una señal de peligro por curvas. ¿Qué significa?",
+   "o": [
+    "Que las curvas duran 800 metros",
+    "Que las curvas empiezan a 800 metros",
+    "Que la visibilidad es de 800 metros"
+   ],
+   "c": 0,
+   "explica": "Los metros entre flechas indican la longitud del tramo peligroso. Los metros sin flechas dirían a qué distancia empieza.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carriles",
+   "imagen": {
+    "senal": "S-810"
+   }
+  },
+  {
+   "id": "senales-30",
+   "p": "Conduces un turismo. Debajo de una señal de velocidad máxima está este panel. ¿Te afecta ese límite?",
+   "o": [
+    "Sí, afecta a todos los vehículos",
+    "No, solo afecta a los camiones",
+    "Sí, pero solo si llevo remolque"
+   ],
+   "c": 1,
+   "explica": "El panel limita la señal a los camiones. Para lo contrario, afectar a todos menos a los camiones, llevaría la palabra «EXCEPTO».",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carriles",
+   "imagen": {
+    "senal": "S-880a"
+   }
+  }
+ ]
+}

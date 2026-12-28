@@ -1,0 +1,993 @@
+{
+ "id": "01-vias-y-usuarios",
+ "titulo": "La vía y quién la usa",
+ "icono": "signpost.right.and.left",
+ "resumen": "Cómo se llama cada vía, cada parte y cada vehículo, y qué significan sus masas.",
+ "apartados": [
+  {
+   "id": "ambito",
+   "titulo": "Dónde valen las normas",
+   "ley": [
+    "ltsv:a2",
+    "rgc:a1"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Las normas de tráfico valen en toda España, en las vías **urbanas e interurbanas**. Obligan a conductores, pasajeros, peatones y titulares de vehículos."
+    },
+    {
+     "t": "texto",
+     "v": "También valen en una vía o un terreno **privado** si lo usa cualquiera, como el aparcamiento abierto de un supermercado."
+    },
+    {
+     "t": "texto",
+     "v": "No valen en un garaje o un camino dentro de una finca privada, cerrado al público y de uso exclusivo de sus dueños."
+    },
+    {
+     "t": "clave",
+     "v": "Lo que cuenta es quién usa el sitio, no de quién es."
+    },
+    {
+     "t": "texto",
+     "v": "Como usuario de la vía, no puedes entorpecer la circulación ni causar peligro, daños o molestias innecesarias."
+    }
+   ]
+  },
+  {
+   "id": "tipos",
+   "titulo": "Tipos de carretera",
+   "ley": [
+    "ltsv:ani",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Una **carretera** es una vía pública pavimentada situada fuera de poblado. La travesía es la excepción: pasa por dentro."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Calzadas",
+      "Accesos a fincas"
+     ],
+     "filas": [
+      [
+       "Autopista",
+       "Una por sentido",
+       "Ninguno"
+      ],
+      [
+       "Autovía",
+       "Una por sentido",
+       "Limitados"
+      ],
+      [
+       "Vía para automóviles",
+       "Una sola",
+       "Ninguno"
+      ],
+      [
+       "Convencional",
+       "Normalmente una",
+       "Sí"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Ni la autopista ni la autovía tienen cruces al mismo nivel. La diferencia está en los accesos: la autopista no tiene ninguno y la autovía los tiene limitados."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-1",
+      "S-1a",
+      "S-3",
+      "S-1b",
+      "S-1c"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Carretera convencional** es la que no es autopista, autovía ni vía para automóviles."
+    },
+    {
+     "t": "texto",
+     "v": "En la **vía para automóviles** solo entran automóviles. La moto cuenta como automóvil; el ciclomotor y la bicicleta, no."
+    },
+    {
+     "t": "texto",
+     "v": "La **carretera 2+1** tiene tres carriles y doble sentido. El central sirve para adelantar y se reserva por turnos a un sentido y al otro."
+    }
+   ]
+  },
+  {
+   "id": "poblado",
+   "titulo": "Dentro y fuera de poblado",
+   "ley": [
+    "ltsv:ani",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El **poblado** es un espacio con edificios, con señales de entrada y de salida en sus vías. Esas señales marcan dónde empiezan y acaban las normas de poblado."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-500",
+      "S-510"
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía",
+      "Dónde está"
+     ],
+     "filas": [
+      [
+       "Urbana",
+       "Dentro de poblado, salvo las travesías"
+      ],
+      [
+       "Interurbana",
+       "Fuera de poblado"
+      ],
+      [
+       "Travesía",
+       "Tramo de carretera que pasa por un poblado"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Si hay una variante o un camino alternativo con acceso desde la carretera, el tramo que cruza el poblado no se considera travesía."
+    }
+   ]
+  },
+  {
+   "id": "partes",
+   "titulo": "Las partes de la vía",
+   "ley": [
+    "ltsv:ani",
+    "rgc:a36"
+   ],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "**Calzada**: la parte para los vehículos. Se compone de carriles.",
+      "**Carril**: cada franja a lo largo de la calzada, con anchura para una fila de automóviles que no sean motos. Puede estar pintado o no.",
+      "**Arcén**: la franja pavimentada junto a la calzada.",
+      "**Plataforma**: calzada más arcenes.",
+      "**Acera**: la zona para peatones, elevada o no.",
+      "**Refugio**: zona peatonal en medio de la calzada, protegida del tráfico."
+     ]
+    },
+    {
+     "t": "escena",
+     "v": {
+      "tipo": "recta",
+      "carriles": [
+       "b",
+       "s"
+      ],
+      "lineas": [
+       "discontinua"
+      ],
+      "arcen": true,
+      "mediana": 0,
+      "vehiculos": [
+       {
+        "id": "A",
+        "carril": 2,
+        "pos": 0.35
+       },
+       {
+        "id": "B",
+        "carril": "arcen",
+        "pos": 0.7,
+        "v": "bici"
+       }
+      ]
+     },
+     "pie": "Tu coche va por la calzada; la bici, por el arcén."
+    },
+    {
+     "t": "clave",
+     "v": "Calzada es solo donde circulan los vehículos. Calzada y arcenes juntos forman la plataforma."
+    },
+    {
+     "t": "texto",
+     "v": "Los automóviles no pueden usar el arcén, salvo en **circunstancias excepcionales**, por ejemplo una emergencia que te obliga a ir muy despacio."
+    },
+    {
+     "t": "texto",
+     "v": "En la **intersección** las trayectorias se cruzan al mismo nivel. La **glorieta** es una intersección con un anillo alrededor de una isleta central."
+    },
+    {
+     "t": "ojo",
+     "v": "Si dos tramos atraviesan la isleta en línea recta, es una **glorieta partida**. La ley no la considera una glorieta propiamente dicha."
+    }
+   ]
+  },
+  {
+   "id": "compartidas",
+   "titulo": "Zonas peatonales y vías ciclistas",
+   "ley": [
+    "ltsv:ani",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En algunas calles el peatón va primero y tú eres el invitado."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-47",
+      "S-28",
+      "S-30a"
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Zona",
+      "Máxima",
+      "Juegos"
+     ],
+     "filas": [
+      [
+       "Coexistencia (S-47)",
+       "20 km/h",
+       "No"
+      ],
+      [
+       "Estancia y juego (S-28)",
+       "10 km/h",
+       "Sí"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "En las dos, el peatón tiene prioridad y puede usar toda la zona. Solo puedes estacionar en los sitios señalizados o marcados."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/07/2025, la antigua «calle residencial» (S-28) se llama zona de estancia y juego, y su máxima ha bajado de 20 a 10 km/h."
+    },
+    {
+     "t": "texto",
+     "v": "Las vías para bicicletas también tienen nombres precisos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Carril-bici**: pegado a la calzada.",
+      "**Carril-bici protegido**: además, separado con elementos físicos de la calzada y de la acera.",
+      "**Acera-bici**: señalizada sobre la acera.",
+      "**Pista-bici**: separada del tráfico, con trazado propio.",
+      "**Senda ciclable**: para peatones y ciclos, por parques, bosques o espacios abiertos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vehiculos",
+   "titulo": "Clases de vehículos",
+   "ley": [
+    "ltsv:ani",
+    "rgv:iia"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El nombre legal decide qué señales y normas te afectan."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vehículo",
+      "Qué lo define"
+     ],
+     "filas": [
+      [
+       "Turismo",
+       "4 ruedas o más, para personas, hasta 9 plazas con la del conductor"
+      ],
+      [
+       "Autobús",
+       "Más de 9 plazas con la del conductor"
+      ],
+      [
+       "Camión",
+       "Mercancías, cabina separada de la carrocería"
+      ],
+      [
+       "Furgoneta",
+       "Mercancías, cabina integrada en la carrocería"
+      ],
+      [
+       "Ciclomotor de 2 ruedas",
+       "45 km/h como máximo; hasta 50 cm³ o 4 kW si es eléctrico"
+      ],
+      [
+       "VMP (patinete)",
+       "Una plaza, eléctrico, entre 6 y 25 km/h"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La motocicleta es un automóvil. El ciclomotor no lo es: la ley ni siquiera lo llama «vehículo de motor»."
+    },
+    {
+     "t": "texto",
+     "v": "La bicicleta es un ciclo de dos ruedas. Con pedaleo asistido sigue siendo un ciclo."
+    },
+    {
+     "t": "texto",
+     "v": "**Remolque ligero** es el que no pasa de 750 kg de masa máxima autorizada. No se cuentan los agrícolas."
+    }
+   ]
+  },
+  {
+   "id": "masas",
+   "titulo": "Tara, masa en carga y MMA",
+   "ley": [
+    "ltsv:ani",
+    "rgv:A1-5"
+   ],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "**Tara**: el vehículo sin personas ni carga, pero con el agua, el combustible, el lubricante, el repuesto y las herramientas.",
+      "**Masa en carga**: lo que pesa de verdad en ese momento, con personas y carga.",
+      "**Masa máxima autorizada (MMA)**: el máximo que puede pesar cargado para circular."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "MMA menos tara: lo que te queda para personas y carga juntas."
+    },
+    {
+     "t": "texto",
+     "v": "Ejemplo: tara de 1.400 kg y MMA de 1.900 kg. Quedan 500 kg para ti, tus pasajeros y el equipaje."
+    },
+    {
+     "t": "ojo",
+     "v": "La MMA no cambia aunque el vehículo vaya vacío. Los permisos se fijan en ella, no en lo que pesa ese día."
+    }
+   ]
+  },
+  {
+   "id": "usuarios",
+   "titulo": "Conductores, peatones y vulnerables",
+   "ley": [
+    "ltsv:ani",
+    "ltsv:a20",
+    "rgc:a38"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Conductor** es quien maneja la dirección o va al mando de un vehículo. En las prácticas de autoescuela, lo es quien está a cargo de los **mandos adicionales**."
+    },
+    {
+     "t": "texto",
+     "v": "Son **peatones** los que van a pie y también:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Quien lleva andando una bicicleta o un ciclomotor de dos ruedas.",
+      "Quien empuja un coche de niño o una silla de ruedas.",
+      "La persona con discapacidad que va al paso en silla de ruedas, con o sin motor."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Son **usuarios vulnerables** los peatones, los ciclistas, los conductores de VMP y quienes van en moto o ciclomotor, también como pasajeros."
+    },
+    {
+     "t": "clave",
+     "v": "Por autopista y autovía no circulan ciclomotores, patinetes, vehículos para personas de movilidad reducida ni de tracción animal."
+    },
+    {
+     "t": "texto",
+     "v": "Las bicicletas tampoco, con una excepción: los mayores de 14 años pueden ir por el arcén de las autovías si ninguna señal lo prohíbe."
+    },
+    {
+     "t": "texto",
+     "v": "Los patinetes y demás VMP tampoco circulan por travesías."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, los VMP sí pueden ir por vías interurbanas y túneles urbanos si usan una vía ciclista o una vía sin vehículos de motor, salvo señal en contra. Antes estaba prohibido siempre."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "vias-01",
+   "p": "¿Qué es la calzada de una carretera?",
+   "o": [
+    "El conjunto de carriles y arcenes",
+    "La parte para los vehículos, formada por carriles",
+    "La franja lateral situada junto a los carriles"
+   ],
+   "c": 1,
+   "explica": "La calzada es la parte dedicada a la circulación de vehículos. Si le sumas los arcenes, ya hablas de la plataforma.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "partes"
+  },
+  {
+   "id": "vias-02",
+   "p": "Pasas esta señal. ¿En qué tipo de vía entras?",
+   "o": [
+    "En una autovía",
+    "En una autopista",
+    "En una carretera multicarril"
+   ],
+   "c": 0,
+   "explica": "Esta señal marca el principio de una autovía y de sus reglas especiales. La autopista tiene su propia señal, con otro dibujo.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-1a"
+   }
+  },
+  {
+   "id": "vias-03",
+   "p": "¿Qué partes forman la plataforma de una carretera?",
+   "o": [
+    "La calzada y las aceras",
+    "Solo los carriles de tu sentido",
+    "La calzada y los arcenes"
+   ],
+   "c": 2,
+   "explica": "La plataforma es la zona dedicada al uso de vehículos: calzada más arcenes. La acera queda fuera porque es para peatones.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes"
+  },
+  {
+   "id": "vias-04",
+   "p": "En tu turismo (A) encuentras un atasco. El arcén derecho es ancho y está vacío. ¿Puedes avanzar por él?",
+   "o": [
+    "Sí, si no pasas de 30 km/h",
+    "Sí, si sales en el siguiente cruce",
+    "No, solo se usa en casos excepcionales"
+   ],
+   "c": 2,
+   "explica": "El arcén no está destinado a los automóviles, salvo circunstancias excepcionales. Un atasco no te da permiso, aunque vayas despacio o quieras salir pronto.",
+   "ley": [
+    "ltsv:ani",
+    "rgc:a36"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "partes",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "continua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.2
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.5
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.8,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vias-05",
+   "p": "Por definición, ¿en qué se diferencian una autopista y una autovía?",
+   "o": [
+    "En los cruces al mismo nivel",
+    "En los accesos de las fincas vecinas",
+    "En el número de calzadas"
+   ],
+   "c": 1,
+   "explica": "Las fincas vecinas no tienen acceso a la autopista; a la autovía, lo tienen limitado. Ninguna de las dos tiene cruces a nivel y ambas llevan calzadas distintas para cada sentido.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tipos"
+  },
+  {
+   "id": "vias-06",
+   "p": "¿Qué empieza a partir de esta señal?",
+   "o": [
+    "Una vía reservada a los automóviles",
+    "Una autovía",
+    "Un aparcamiento para automóviles"
+   ],
+   "c": 0,
+   "explica": "La señal indica el principio de una vía reservada a la circulación de automóviles. La autovía se anuncia con otra señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-3"
+   }
+  },
+  {
+   "id": "vias-07",
+   "p": "Llegas en ciclomotor a una vía con esta señal. ¿Puedes entrar?",
+   "o": [
+    "Sí, porque lleva motor",
+    "No, el ciclomotor no es un automóvil",
+    "Sí, si vas por el arcén"
+   ],
+   "c": 1,
+   "explica": "La vía se reserva a automóviles y la ley deja fuera de esa categoría a los ciclomotores. Llevar motor no basta. Con una motocicleta sí podrías entrar.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-3"
+   }
+  },
+  {
+   "id": "vias-08",
+   "p": "Entras en una carretera con esta señal. ¿Para qué sirve su carril central?",
+   "o": [
+    "Para que circulen los camiones",
+    "Para adelantar en ambos sentidos a la vez",
+    "Para adelantar, por turnos en cada sentido"
+   ],
+   "c": 2,
+   "explica": "En la carretera 2+1 el carril central facilita adelantar y se reserva de forma alterna a un sentido y al otro. Nunca es de los dos al mismo tiempo.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tipos",
+   "imagen": {
+    "senal": "S-1c"
+   }
+  },
+  {
+   "id": "vias-09",
+   "p": "¿Cuál de estas vías es una carretera convencional?",
+   "o": [
+    "Una de doble sentido con accesos a las fincas",
+    "Una reservada a automóviles y sin accesos",
+    "Una de calzadas separadas, accesos limitados y sin cruces"
+   ],
+   "c": 0,
+   "explica": "Es convencional la que no reúne las características de autopista, autovía o vía para automóviles. Las otras dos opciones describen la vía para automóviles y la autovía.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tipos"
+  },
+  {
+   "id": "vias-10",
+   "p": "La carretera por la que vas atraviesa un pueblo y no hay variante. ¿Cómo se llama ese tramo?",
+   "o": [
+    "Travesía",
+    "Vía interurbana",
+    "Vía urbana"
+   ],
+   "c": 0,
+   "explica": "La travesía es el tramo de carretera que discurre por un poblado. La ley la excluye de las vías urbanas, aunque esté dentro del pueblo.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado"
+  },
+  {
+   "id": "vias-11",
+   "p": "Una carretera cruza un pueblo, pero hay una variante que lo rodea y se accede a ella desde la carretera. ¿Ese tramo es travesía?",
+   "o": [
+    "Sí, porque atraviesa un poblado",
+    "Sí, si tiene un carril por sentido",
+    "No, porque existe una alternativa"
+   ],
+   "c": 2,
+   "explica": "Un tramo con variante o alternativa a la que se tiene acceso no se considera travesía. Pasar por un poblado no basta por sí solo.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "poblado"
+  },
+  {
+   "id": "vias-12",
+   "p": "Pasas esta señal al llegar a un pueblo. ¿Qué cambia?",
+   "o": [
+    "Nada, solo informa del nombre",
+    "Se aplican las normas de poblado",
+    "Empieza una zona peatonal"
+   ],
+   "c": 1,
+   "explica": "Marca el lugar desde el que rigen las normas de circulación en poblado. No es un simple cartel con el nombre: cambian, por ejemplo, los límites de velocidad.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado",
+   "imagen": {
+    "senal": "S-500"
+   }
+  },
+  {
+   "id": "vias-13",
+   "p": "Pasas esta señal y sigues por la misma carretera. ¿Qué normas dejan de aplicarse?",
+   "o": [
+    "Las de carretera convencional",
+    "Las de circulación en poblado",
+    "Las del último semáforo"
+   ],
+   "c": 1,
+   "explica": "La señal indica dónde dejan de valer las normas de poblado. A partir de ahí circulas por una vía interurbana, con sus propios límites.",
+   "ley": [
+    "rgc:A5",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "poblado",
+   "imagen": {
+    "senal": "S-510"
+   }
+  },
+  {
+   "id": "vias-14",
+   "p": "Entras en coche en una zona con esta señal. ¿Cómo circulas?",
+   "o": [
+    "A 20 km/h como máximo, con prioridad del peatón",
+    "A 30 km/h como máximo, con prioridad del peatón",
+    "A 20 km/h como máximo, con prioridad tuya"
+   ],
+   "c": 0,
+   "explica": "En la zona de coexistencia el máximo es 20 km/h y los peatones tienen prioridad en toda la zona. Por eso no se señalizan pasos de peatones.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-47"
+   }
+  },
+  {
+   "id": "vias-15",
+   "p": "En una zona con esta señal quieres dejar el coche. ¿Dónde puedes estacionar?",
+   "o": [
+    "En cualquier hueco que no estorbe",
+    "En ningún lugar de la zona",
+    "Solo en los lugares señalizados o marcados"
+   ],
+   "c": 2,
+   "explica": "En la zona de estancia y juego se estaciona únicamente donde lo indican señales o marcas. No está prohibido del todo, pero tampoco vale cualquier hueco.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "compartidas",
+   "imagen": {
+    "senal": "S-28"
+   }
+  },
+  {
+   "id": "vias-16",
+   "p": "Una vía para bicis va pegada a la calzada y unos bolardos la separan de ella y de la acera. ¿Qué es?",
+   "o": [
+    "Un carril-bici protegido",
+    "Una pista-bici",
+    "Una acera-bici"
+   ],
+   "c": 0,
+   "explica": "El carril-bici es protegido cuando elementos físicos lo separan de la calzada y de la acera. La pista-bici tiene un trazado independiente de la carretera.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "compartidas"
+  },
+  {
+   "id": "vias-17",
+   "p": "Un cruce tiene isleta central, pero la carretera principal la atraviesa en línea recta. ¿Es una glorieta propiamente dicha?",
+   "o": [
+    "Sí, basta con que tenga isleta",
+    "No, es una glorieta partida",
+    "Sí, si hay más de tres accesos"
+   ],
+   "c": 1,
+   "explica": "En la glorieta partida dos tramos se conectan a través de la isleta, sin rodearla. La glorieta exige circular alrededor de la isleta central.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "partes"
+  },
+  {
+   "id": "vias-18",
+   "p": "¿Cuántas plazas puede tener como máximo un turismo, contando la del conductor?",
+   "o": [
+    "8",
+    "7",
+    "9"
+   ],
+   "c": 2,
+   "explica": "El turismo tiene como máximo ocho plazas además del asiento del conductor: nueve en total. Con más de nueve ya es un autobús.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-19",
+   "p": "¿Qué velocidad máxima por construcción puede alcanzar un ciclomotor de dos ruedas?",
+   "o": [
+    "50 km/h",
+    "45 km/h",
+    "25 km/h"
+   ],
+   "c": 1,
+   "explica": "El límite por construcción es 45 km/h. El 50 se confunde con la cilindrada, que es de 50 cm³ como máximo. Los 25 km/h son de los VMP.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-20",
+   "p": "Una norma se dirige a todos los automóviles, sin excepciones. ¿Afecta a las motocicletas?",
+   "o": [
+    "Sí, la moto es un automóvil",
+    "No, solo a los coches",
+    "Solo a las que llevan sidecar"
+   ],
+   "c": 0,
+   "explica": "La ley define la motocicleta como un automóvil, con o sin sidecar. Por eso, cuando se quiere excluir a las motos, la norma o la señal lo dice expresamente.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-21",
+   "p": "¿Qué velocidad máxima por diseño puede tener un vehículo de movilidad personal, como un patinete eléctrico?",
+   "o": [
+    "Entre 6 y 25 km/h",
+    "Hasta 45 km/h",
+    "Hasta 35 km/h"
+   ],
+   "c": 0,
+   "explica": "El VMP es eléctrico, de una plaza y con una máxima por diseño de entre 6 y 25 km/h. Los 45 km/h corresponden al ciclomotor.",
+   "ley": [
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-22",
+   "p": "Un vehículo para mercancías tiene la cabina integrada en la carrocería. ¿Qué es?",
+   "o": [
+    "Un camión",
+    "Un vehículo mixto adaptable",
+    "Una furgoneta"
+   ],
+   "c": 2,
+   "explica": "La cabina integrada distingue a la furgoneta. En el camión, la cabina está separada del resto de la carrocería.",
+   "ley": [
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "vias-23",
+   "p": "¿Qué es la masa máxima autorizada (MMA) de un vehículo?",
+   "o": [
+    "Lo que pesa vacío con el depósito lleno",
+    "Lo máximo que puede pesar cargado para circular",
+    "El peso de la carga que puede transportar"
+   ],
+   "c": 1,
+   "explica": "La MMA es la masa máxima del vehículo con su carga para circular. Vacío con el depósito lleno es la tara.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-24",
+   "p": "Tu coche está sin personas ni carga, con el depósito lleno, el repuesto y las herramientas. ¿Cómo se llama esa masa?",
+   "o": [
+    "Masa máxima autorizada",
+    "Masa en carga",
+    "Tara"
+   ],
+   "c": 2,
+   "explica": "La tara incluye combustible, agua, lubricante, repuesto y herramientas, pero no personas ni carga. Con ellas pasaría a ser la masa en carga.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-25",
+   "p": "Tu furgoneta tiene 2.000 kg de tara y 3.300 kg de MMA. Vais dos personas, 150 kg en total. ¿Cuánta carga cabe?",
+   "o": [
+    "1.150 kg",
+    "1.300 kg",
+    "1.450 kg"
+   ],
+   "c": 0,
+   "explica": "De la tara a la MMA hay 1.300 kg para personas y carga. Restas los 150 kg de los ocupantes y quedan 1.150. La tara no incluye al conductor.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "masas"
+  },
+  {
+   "id": "vias-26",
+   "p": "Bajas de la bicicleta y caminas llevándola al lado. ¿Qué eres para la ley?",
+   "o": [
+    "Conductor de un ciclo",
+    "Peatón",
+    "Conductor, solo si vas por la calzada"
+   ],
+   "c": 1,
+   "explica": "Quien conduce a pie un ciclo tiene la consideración de peatón. Vuelves a ser conductor cuando te subes y circulas con ella.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-27",
+   "p": "En una clase práctica de autoescuela, ¿quién tiene la consideración de conductor?",
+   "o": [
+    "El alumno que lleva el volante",
+    "Quien figura como titular del coche",
+    "Quien está a cargo de los mandos adicionales"
+   ],
+   "c": 2,
+   "explica": "En los vehículos de aprendizaje, la ley considera conductor a la persona a cargo de los mandos adicionales, aunque el volante lo lleve el alumno.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-28",
+   "p": "¿Cuál de estas personas es un usuario vulnerable de la vía?",
+   "o": [
+    "El pasajero de una motocicleta",
+    "El conductor de una furgoneta",
+    "El pasajero de un turismo"
+   ],
+   "c": 0,
+   "explica": "Conductores y pasajeros de motos y ciclomotores son vulnerables, igual que peatones, ciclistas y conductores de VMP. La furgoneta y el turismo no están en esa lista.",
+   "ley": [
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "usuarios"
+  },
+  {
+   "id": "vias-29",
+   "p": "Entras en el aparcamiento privado de un supermercado, abierto a cualquiera y sin normas propias. ¿Rigen allí las normas de tráfico?",
+   "o": [
+    "No, porque es propiedad privada",
+    "Sí, porque lo usa todo tipo de público",
+    "Solo si hay señales pintadas"
+   ],
+   "c": 1,
+   "explica": "Las normas alcanzan a los terrenos privados que usa una colectividad indeterminada de usuarios. Quedan fuera los de uso exclusivo de sus propietarios.",
+   "ley": [
+    "ltsv:a2",
+    "rgc:a1"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambito"
+  },
+  {
+   "id": "vias-30",
+   "p": "¿Cuál de estos vehículos tiene prohibido circular por una autopista?",
+   "o": [
+    "Una motocicleta de 125 cm³",
+    "Un turismo con remolque ligero",
+    "Un ciclomotor"
+   ],
+   "c": 2,
+   "explica": "Los ciclomotores no pueden entrar en autopistas ni autovías. La motocicleta y el turismo con remolque son automóviles y sí pueden.",
+   "ley": [
+    "ltsv:a20",
+    "rgc:a38"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "usuarios"
+  }
+ ]
+}

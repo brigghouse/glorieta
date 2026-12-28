@@ -1,0 +1,908 @@
+{
+ "id": "10-luces-y-tiempo",
+ "titulo": "Luces y mal tiempo",
+ "icono": "cloud.fog.fill",
+ "resumen": "Qué luz llevar en cada momento y cómo conducir con lluvia, niebla, viento o nieve.",
+ "apartados": [
+  {
+   "id": "luces",
+   "titulo": "Las luces del coche",
+   "ley": [
+    "rgv:A1-6",
+    "rgv:A2-6",
+    "rgv:a15"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Cada luz tiene su función: unas sirven para **ver** y otras para **que te vean**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Luz",
+      "Para qué sirve"
+     ],
+     "filas": [
+      [
+       "Posición",
+       "Indica que estás ahí y lo ancho que eres"
+      ],
+      [
+       "Cruce o corto alcance",
+       "Alumbra la vía sin deslumbrar"
+      ],
+      [
+       "Carretera o largo alcance",
+       "Alumbra más lejos, pero deslumbra"
+      ],
+      [
+       "Antiniebla delantera",
+       "Alumbra mejor la vía con niebla, nieve o polvo"
+      ],
+      [
+       "Antiniebla trasera",
+       "Hace que te vean por detrás con niebla densa"
+      ],
+      [
+       "Emergencia",
+       "Avisa de que tu coche es un peligro temporal"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "En un turismo, la antiniebla trasera es obligatoria. La delantera es opcional."
+    },
+    {
+     "t": "texto",
+     "v": "La antiniebla trasera es **roja**. Solo se puede encender si ya llevas la de cruce, la de carretera o la antiniebla delantera."
+    },
+    {
+     "t": "texto",
+     "v": "La luz de **gálibo** marca la anchura total. La llevan los vehículos de más de 2,10 metros de ancho."
+    }
+   ]
+  },
+  {
+   "id": "noche",
+   "titulo": "De noche: cruce o carretera",
+   "ley": [
+    "rgc:a98",
+    "rgc:a99",
+    "rgc:a100",
+    "rgc:a101",
+    "rgc:a103"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Entre la puesta y la salida del sol se circula siempre con luces: **posición**, **matrícula** y, además, cruce o carretera."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vía de noche",
+      "Luz"
+     ],
+     "filas": [
+      [
+       "En poblado, con buena o mala iluminación",
+       "Cruce"
+      ],
+      [
+       "Fuera de poblado, bien iluminada",
+       "Cruce"
+      ],
+      [
+       "Fuera de poblado, mal iluminada, a más de 40 km/h",
+       "Carretera"
+      ],
+      [
+       "Fuera de poblado, mal iluminada, a 40 km/h o menos",
+       "Al menos cruce"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La luz de carretera va en vías mal iluminadas fuera de poblado, a más de 40 km/h y si no deslumbras a nadie."
+    },
+    {
+     "t": "texto",
+     "v": "Una vía está **insuficientemente iluminada** si en algún punto, con vista normal, pasa una de estas dos cosas:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "No se lee una matrícula a **10 metros**.",
+      "No se distingue un vehículo oscuro a **50 metros**."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Con el coche parado o estacionado está prohibida la luz de carretera, aunque la calle esté oscura."
+    }
+   ]
+  },
+  {
+   "id": "deslumbrar",
+   "titulo": "No deslumbrar",
+   "ley": [
+    "rgc:a102",
+    "rgc:a100",
+    "rgc:a109"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Quita la luz de carretera y pon la de cruce en cuanto puedas deslumbrar a alguien."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Al que viene de frente**: vuelve a la de carretera cuando hayas rebasado su posición, no antes.",
+      "**Al que va delante**: también se deslumbra por el espejo retrovisor.",
+      "**A usuarios de otra vía cercana**: la regla es la misma."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Si el otro no quita la luz de carretera, tú tienes que quitarla igual."
+    },
+    {
+     "t": "texto",
+     "v": "Si te deslumbran, **reduce la velocidad** lo necesario, incluso hasta parar, para no alcanzar a quien vaya delante de ti."
+    },
+    {
+     "t": "texto",
+     "v": "Los destellos solo sirven para avisar, por ejemplo para evitar un accidente. Han de ser muy cortos y sin deslumbrar."
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "titulo": "Túneles y luces de día",
+   "ley": [
+    "rgc:a98",
+    "rgc:a101",
+    "rgc:a100",
+    "rgc:a104",
+    "rgc:a41",
+    "rgc:a42"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En los túneles, los pasos inferiores y los tramos con la señal de túnel se encienden las luces **a cualquier hora del día**."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-5",
+      "R-413",
+      "S-24"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Túnel bien iluminado**: posición y cruce.",
+      "**Túnel mal iluminado**: carretera a más de 40 km/h, si no deslumbras. Si puedes deslumbrar, cruce."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "De día y con buena visibilidad, un turismo no está obligado a llevar la luz de cruce en una vía normal. **Sí la llevan de día**:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Las motos, en cualquier vía.",
+      "Todos los vehículos en un carril reversible, en un carril adicional circunstancial o en uno habilitado en sentido contrario.",
+      "Los que van por el carril normal contiguo al habilitado en sentido contrario.",
+      "Todos, donde lo ordene una señal."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Al ver el fin de la obligación de llevar la luz de cruce, puedes apagarla solo si no te la exigen la hora, la visibilidad o la iluminación."
+    }
+   ]
+  },
+  {
+   "id": "niebla",
+   "titulo": "Niebla, lluvia y nieve: qué luz",
+   "ley": [
+    "rgc:a106",
+    "rgv:a15"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Si la niebla, la lluvia intensa, la nieve, el humo o el polvo reducen mucho la visibilidad, las luces son obligatorias **también de día**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Luz",
+      "Cuándo"
+     ],
+     "filas": [
+      [
+       "Antiniebla delantera, cruce o carretera",
+       "Siempre que la visibilidad baje mucho por esas causas"
+      ],
+      [
+       "Antiniebla trasera",
+       "Solo si es muy grave: niebla espesa, lluvia muy intensa, fuerte nevada, nube densa"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La antiniebla delantera puede ir sola, con la de cruce o con la de carretera."
+    },
+    {
+     "t": "texto",
+     "v": "Hay otro caso en que se permite la **delantera**: una vía estrecha con muchas curvas. Tiene que cumplir dos condiciones: calzada de **6,50 metros** o menos y señales de curvas próximas entre sí."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-14a",
+      "P-14b"
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "La antiniebla trasera no se enciende con cualquier lluvia ni en vías con curvas. Cuando mejora el tiempo, se apaga."
+    },
+    {
+     "t": "clave",
+     "v": "Circular sin luces cuando falta visibilidad es infracción grave."
+    }
+   ]
+  },
+  {
+   "id": "tiempo",
+   "titulo": "Conducir con mal tiempo",
+   "ley": [
+    "rgc:a45",
+    "rgc:a46",
+    "rgc:a54",
+    "rgc:a32",
+    "rgc:A5",
+    "rgc:A3"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Con mal tiempo, baja la velocidad hasta poder **parar dentro de lo que ves**. Si hace falta, detén el vehículo."
+    },
+    {
+     "t": "texto",
+     "v": "La distancia de seguridad también cambia: depende de la velocidad y de la **adherencia**. Con agua, nieve o hielo, deja más."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-19",
+      "P-29",
+      "P-33",
+      "P-34"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Suelo deslizante o charcos**: modera la velocidad, también para no salpicar a otros.",
+      "**Viento lateral**: la manga de viento avisa de que lo hay, de su sentido y de su fuerza.",
+      "**Tramos con balizas de niebla**: un cartel dice cuántas balizas luminosas debes dejar con el de delante."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Nieve y cadenas.** Hay dos señales de obligación parecidas:"
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-412",
+      "R-412b"
+     ]
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Con la de cadenas sigues si llevas cadenas, otro dispositivo antideslizante autorizado o neumáticos especiales de nieve.",
+      "Con la de neumáticos de invierno hacen falta esos neumáticos: las cadenas no bastan."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Las cadenas van, al menos, en una rueda a cada lado del mismo **eje motor**."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, si la nieve dificulta la circulación en autopista o autovía, está prohibido adelantar y hay que ir por el carril derecho. Con tres o más carriles por sentido, también puedes usar el contiguo."
+    }
+   ]
+  },
+  {
+   "id": "averia",
+   "titulo": "Luces averiadas y coche inmóvil",
+   "ley": [
+    "rgc:a107",
+    "rgc:a105",
+    "rgc:a109"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Si se te avería una luz en ruta, no tiene arreglo y sigues con otra **menos intensa**, baja la velocidad."
+    },
+    {
+     "t": "clave",
+     "v": "Tienes que poder parar dentro de la zona que iluminas."
+    },
+    {
+     "t": "texto",
+     "v": "**Coche inmovilizado** de noche o con poca visibilidad, en la calzada o el arcén: luces de **posición** encendidas."
+    },
+    {
+     "t": "texto",
+     "v": "**Aparcado en una travesía mal iluminada**: posición. Puedes cambiarla por la luz de estacionamiento o, si aparcas en línea, por las dos de posición del lado de la calzada."
+    },
+    {
+     "t": "texto",
+     "v": "**Aparcado en otra calle**: no hacen falta luces si la iluminación deja que te vean a distancia suficiente."
+    },
+    {
+     "t": "texto",
+     "v": "Si te quedas inmóvil en autopista, en autovía o donde se ve poco, enciende las **luces de emergencia** y, en su caso, las de posición."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "luces-01",
+   "p": "Conduces de noche por una calle de tu ciudad con las farolas encendidas. ¿Qué luces llevas?",
+   "o": [
+    "Posición y cruce",
+    "Solo posición",
+    "Carretera"
+   ],
+   "c": 0,
+   "explica": "En poblado se circula de noche con cruce, además de las de posición. Las de posición solas no bastan para circular y la de carretera deslumbra.",
+   "ley": [
+    "rgc:a101"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-02",
+   "p": "De noche, vas a 80 km/h por una carretera convencional sin farolas. No hay nadie más. ¿Qué luz te corresponde?",
+   "o": [
+    "La de cruce",
+    "La de carretera",
+    "La antiniebla delantera"
+   ],
+   "c": 1,
+   "explica": "Fuera de poblado, en vía mal iluminada y a más de 40 km/h, se lleva la de carretera si no deslumbras. La de cruce queda para cuando puedas deslumbrar.",
+   "ley": [
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-03",
+   "p": "¿Cuándo se considera que una vía está insuficientemente iluminada?",
+   "o": [
+    "Si no hay farolas a los dos lados de la calzada",
+    "Si en algún punto no se lee una matrícula a 50 metros",
+    "Si en algún punto no se lee una matrícula a 10 metros"
+   ],
+   "c": 2,
+   "explica": "El límite para leer la matrícula son 10 metros. Los 50 metros son para distinguir un vehículo oscuro. Las farolas no cuentan como criterio.",
+   "ley": [
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-04",
+   "p": "Es de noche y entras en un pueblo con la calle muy oscura. No es un túnel. ¿Qué luz usas para circular?",
+   "o": [
+    "La de carretera",
+    "La de cruce",
+    "La de carretera y la antiniebla delantera"
+   ],
+   "c": 1,
+   "explica": "En poblado se lleva la de cruce aunque la vía esté mal iluminada. La de carretera es para fuera de poblado y para túneles mal iluminados.",
+   "ley": [
+    "rgc:a101"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-05",
+   "p": "Esperas a un amigo de noche, aparcado en una calle oscura. ¿Puedes dejar puesta la luz de carretera?",
+   "o": [
+    "Sí, si la calle está mal iluminada",
+    "Sí, si no viene nadie de frente",
+    "No, está prohibida con el vehículo parado o estacionado"
+   ],
+   "c": 2,
+   "explica": "La luz de carretera está prohibida siempre que el vehículo esté parado o estacionado. No importa que la calle esté oscura o vacía.",
+   "ley": [
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-06",
+   "p": "Además de las luces delanteras, ¿qué debe ir iluminado al circular de noche?",
+   "o": [
+    "La placa de matrícula trasera",
+    "La placa de matrícula delantera",
+    "El interior del coche"
+   ],
+   "c": 0,
+   "explica": "La placa trasera va siempre iluminada cuando es obligatorio el alumbrado. La delantera no lleva luz propia en un turismo.",
+   "ley": [
+    "rgc:a103"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "noche"
+  },
+  {
+   "id": "luces-07",
+   "p": "Vas a comprar un turismo. ¿Qué luz antiniebla tiene que llevar obligatoriamente?",
+   "o": [
+    "La delantera",
+    "La delantera y la trasera",
+    "La trasera"
+   ],
+   "c": 2,
+   "explica": "En los turismos la antiniebla trasera es obligatoria y la delantera es opcional. Muchos coches llevan las dos, pero solo se exige la trasera.",
+   "ley": [
+    "rgv:A2-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-08",
+   "p": "¿Para qué sirve sobre todo la luz antiniebla trasera?",
+   "o": [
+    "Para que te vean mejor por detrás",
+    "Para ver mejor la calzada",
+    "Para avisar de que estás frenando"
+   ],
+   "c": 0,
+   "explica": "Es una luz roja que hace el vehículo más visible por detrás con niebla densa. La que mejora el alumbrado de la calzada es la antiniebla delantera.",
+   "ley": [
+    "rgv:A1-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-09",
+   "p": "¿A partir de qué anchura es obligatoria la luz de gálibo en un automóvil?",
+   "o": [
+    "Más de 1,80 metros",
+    "Más de 2,10 metros",
+    "Más de 2,55 metros"
+   ],
+   "c": 1,
+   "explica": "Es obligatoria en los vehículos de más de 2,10 metros de ancho. Entre 1,80 y 2,10 metros es opcional.",
+   "ley": [
+    "rgv:A2-6",
+    "rgv:a16"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-10",
+   "p": "Circulas de noche con la luz de carretera y ves un coche que viene de frente. ¿Qué haces?",
+   "o": [
+    "Espero a que él cambie primero",
+    "Paso a llevar solo las de posición",
+    "Cambio a la de cruce en cuanto pueda deslumbrarlo"
+   ],
+   "c": 2,
+   "explica": "Hay que cambiar tan pronto como puedas deslumbrar, haga lo que haga el otro. Con solo la de posición no verías la vía.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-11",
+   "p": "Has puesto la luz de cruce porque venía un coche de frente. ¿Cuándo puedes volver a la de carretera?",
+   "o": [
+    "Cuando el otro apague su luz de carretera",
+    "Al rebasar la posición del otro coche",
+    "Unos 50 metros antes de cruzarte con él"
+   ],
+   "c": 1,
+   "explica": "No se vuelve a la de carretera hasta rebasar la posición del vehículo cruzado. Hacerlo antes lo deslumbraría en el peor momento.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-12",
+   "p": "Es de noche y te acercas por detrás a otro coche que va en tu mismo sentido. ¿Qué haces con la luz de carretera?",
+   "o": [
+    "La quito si puedo deslumbrarlo por el retrovisor",
+    "La dejo, porque solo deslumbra al que viene de frente",
+    "La alterno con la de cruce mientras lo sigo"
+   ],
+   "c": 0,
+   "explica": "El conductor de delante puede quedar deslumbrado por el espejo, así que se cambia a cruce. La norma no protege solo al que viene de frente.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-13",
+   "p": "Un coche que viene de frente te deslumbra. ¿Qué debes hacer?",
+   "o": [
+    "Poner la luz de carretera para compensar",
+    "Reducir la velocidad, incluso hasta parar",
+    "Mantener la velocidad para salir antes"
+   ],
+   "c": 1,
+   "explica": "Al quedarte sin ver, reduces lo necesario, incluso hasta la detención, para no alcanzar a quien va delante. Responder con la de carretera crea dos deslumbrados.",
+   "ley": [
+    "rgc:a102"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-14",
+   "p": "A mediodía entras en este tramo, que está bien iluminado. ¿Qué luces llevas?",
+   "o": [
+    "Posición y cruce",
+    "Ninguna, porque es de día",
+    "Solo posición"
+   ],
+   "c": 0,
+   "explica": "En un túnel se encienden las luces a cualquier hora. Si está bien iluminado, posición y cruce. Las de posición solas no bastan.",
+   "ley": [
+    "rgc:a101",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "dia",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "luces-15",
+   "p": "Cruzas de día un túnel mal iluminado a 70 km/h. No hay nadie a quien puedas deslumbrar. ¿Qué luz corresponde?",
+   "o": [
+    "La de cruce",
+    "La antiniebla delantera",
+    "La de carretera"
+   ],
+   "c": 2,
+   "explica": "En túneles mal iluminados y a más de 40 km/h se lleva la de carretera, salvo que puedas deslumbrar. La de cruce es para los bien iluminados.",
+   "ley": [
+    "rgc:a100"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-16",
+   "p": "Es de día y hay buena visibilidad. ¿Quién tiene que llevar siempre encendida la luz de cruce, en cualquier vía?",
+   "o": [
+    "Las motos",
+    "Los turismos",
+    "Los camiones"
+   ],
+   "c": 0,
+   "explica": "Las motocicletas la llevan de día en cualquier vía. Los demás solo en casos concretos, como un túnel o un carril reversible.",
+   "ley": [
+    "rgc:a104"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-17",
+   "p": "A las doce de la mañana, con sol, entras con tu coche en un carril reversible. ¿Qué haces con las luces?",
+   "o": [
+    "Las dejo apagadas",
+    "Enciendo solo las de posición",
+    "Enciendo la de cruce"
+   ],
+   "c": 2,
+   "explica": "En los carriles reversibles todos los vehículos llevan de día la luz de cruce. Que se vea bien no quita la obligación.",
+   "ley": [
+    "rgc:a104"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-18",
+   "p": "Es de día y se ve perfectamente. ¿A qué te obliga esta señal?",
+   "o": [
+    "A encender la luz solo si baja la visibilidad",
+    "A llevar al menos la luz de cruce",
+    "A llevar encendida la luz de carretera"
+   ],
+   "c": 1,
+   "explica": "Obliga a circular al menos con la luz de cruce, sin que importen la visibilidad ni la iluminación, hasta la señal que ponga fin a la obligación.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dia",
+   "imagen": {
+    "senal": "R-413"
+   }
+  },
+  {
+   "id": "luces-19",
+   "p": "Es de noche y encuentras esta señal. ¿Qué haces con la luz de cruce?",
+   "o": [
+    "La apago, porque termina la obligación",
+    "La mantengo, porque de noche sigue siendo obligatoria",
+    "La cambio por las de posición"
+   ],
+   "c": 1,
+   "explica": "La señal pone fin a la obligación de ese tramo, pero de noche la norma general sigue exigiendo el alumbrado. Con las de posición solas no se circula.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a101"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dia",
+   "imagen": {
+    "senal": "S-24"
+   }
+  },
+  {
+   "id": "luces-20",
+   "p": "De día encuentras una niebla que reduce mucho la visibilidad. ¿Qué luces te sirven para cumplir la norma?",
+   "o": [
+    "Solo las de posición",
+    "Ninguna, porque de día no son obligatorias",
+    "La antiniebla delantera, la de cruce o la de carretera"
+   ],
+   "c": 2,
+   "explica": "Con visibilidad muy reducida hay que usar una de esas tres, también de día. Las de posición solas no bastan.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-21",
+   "p": "Llueve de forma débil y se ve bien a lo lejos. ¿Puedes llevar la luz antiniebla trasera?",
+   "o": [
+    "No, solo con condiciones especialmente malas",
+    "Sí, con cualquier lluvia",
+    "Sí, si vas por autopista"
+   ],
+   "c": 0,
+   "explica": "La trasera se reserva para niebla espesa, lluvia muy intensa, fuerte nevada o nubes densas. En otro caso está prohibida, sea cual sea la vía.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-22",
+   "p": "No hay niebla. Vas por una calzada de 6 metros de ancho y ves esta señal. ¿Qué antiniebla puedes llevar?",
+   "o": [
+    "Solo la trasera",
+    "La delantera y la trasera",
+    "Solo la delantera"
+   ],
+   "c": 2,
+   "explica": "La delantera se permite en vías estrechas, de 6,50 metros o menos, señalizadas con curvas próximas. La trasera exige condiciones meteorológicas o ambientales muy malas.",
+   "ley": [
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "niebla",
+   "imagen": {
+    "senal": "P-14a"
+   }
+  },
+  {
+   "id": "luces-23",
+   "p": "¿Qué hace falta para poder encender la luz antiniebla trasera?",
+   "o": [
+    "Tener puestas las luces de emergencia",
+    "Tener puesta la de cruce, la de carretera o la antiniebla delantera",
+    "Circular a menos de 40 km/h"
+   ],
+   "c": 1,
+   "explica": "La antiniebla trasera solo puede encenderse si ya lo está la de cruce, la de carretera o la antiniebla delantera. No depende de la velocidad.",
+   "ley": [
+    "rgv:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "niebla"
+  },
+  {
+   "id": "luces-24",
+   "p": "Llevas cadenas en el maletero, pero no neumáticos de invierno. ¿Qué te permite seguir al llegar a esta señal?",
+   "o": [
+    "Montar las cadenas en el eje motor",
+    "Circular despacio y sin cadenas",
+    "Montar una sola cadena en una rueda motriz"
+   ],
+   "c": 0,
+   "explica": "La señal obliga a llevar cadenas u otro sistema autorizado, o neumáticos de nieve. Se necesita al menos una rueda a cada lado del mismo eje motor.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "R-412"
+   }
+  },
+  {
+   "id": "luces-25",
+   "p": "Nieva en una autovía de dos carriles por sentido y se circula con dificultad. Delante va un coche lento. ¿Qué haces?",
+   "o": [
+    "Sigo detrás, por el carril derecho",
+    "Lo adelanto por la izquierda si hay hueco",
+    "Paso al carril izquierdo y sigo por él"
+   ],
+   "c": 0,
+   "explica": "Desde el 01/10/2026, si la nieve dificulta la circulación en autopista o autovía, no se adelanta y se va por la derecha. El izquierdo queda libre para emergencias y quitanieves.",
+   "ley": [
+    "rgc:a32"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tiempo"
+  },
+  {
+   "id": "luces-26",
+   "p": "¿Qué peligro anuncia esta señal?",
+   "o": [
+    "Un aeropuerto cercano",
+    "Visibilidad reducida por la niebla",
+    "Viento lateral fuerte y frecuente"
+   ],
+   "c": 2,
+   "explica": "Avisa de una zona donde sopla a menudo viento fuerte de lado. La visibilidad reducida y los aeropuertos tienen su propia señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "P-29"
+   }
+  },
+  {
+   "id": "luces-27",
+   "p": "Te acercas a un tramo con esta señal y acaba de llover. ¿Qué haces?",
+   "o": [
+    "Mantengo la velocidad y freno en las curvas",
+    "Modero la velocidad, porque el suelo puede resbalar",
+    "Acelero para salir antes del tramo"
+   ],
+   "c": 1,
+   "explica": "Avisa de pavimento que puede ser deslizante, y ahí hay que moderar la velocidad. Dejar el frenado para la curva aumenta el riesgo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "P-19"
+   }
+  },
+  {
+   "id": "luces-28",
+   "p": "Pasas esta señal y al poco solo ves unos 40 metros de carretera. ¿Qué velocidad es la adecuada?",
+   "o": [
+    "La máxima de la vía si llevo antiniebla",
+    "La misma que lleve el coche de delante",
+    "La que me deje parar en esos 40 metros"
+   ],
+   "c": 2,
+   "explica": "Siempre tienes que poder parar dentro de lo que ves. Llevar la antiniebla no alarga la vista lo suficiente y seguir a otro no es garantía.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tiempo",
+   "imagen": {
+    "senal": "P-33"
+   }
+  },
+  {
+   "id": "luces-29",
+   "p": "De noche se te avería sin remedio la luz de carretera y sigues con la de cruce. ¿Qué haces?",
+   "o": [
+    "Bajo la velocidad para poder parar en la zona iluminada",
+    "Mantengo la velocidad y pongo las luces de emergencia",
+    "Sigo igual y añado la antiniebla trasera"
+   ],
+   "c": 0,
+   "explica": "Con una luz menos intensa, la velocidad debe permitir parar dentro de la zona iluminada. Las otras luces no alumbran la vía delante de ti.",
+   "ley": [
+    "rgc:a107"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-30",
+   "p": "Aparcas en línea de noche en una travesía mal iluminada. ¿Qué luces dejas?",
+   "o": [
+    "Ninguna, porque el coche está aparcado",
+    "Las de posición, al menos las del lado de la calzada",
+    "Las de cruce"
+   ],
+   "c": 1,
+   "explica": "En una travesía mal iluminada se dejan las de posición. En línea bastan las dos del lado de la calzada, y también sirve la de estacionamiento.",
+   "ley": [
+    "rgc:a105"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia"
+  }
+ ]
+}

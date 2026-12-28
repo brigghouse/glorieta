@@ -21,6 +21,8 @@ final class RecorridoUITests: XCTestCase {
     @MainActor
     private func toca(_ app: XCUIApplication, _ id: String) {
         let e = ve(app, id)
+        // Una hoja o la bienvenida pueden estar aún cerrándose encima.
+        _ = XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: NSPredicate(format: "isHittable == true"), object: e)], timeout: 4)
         for _ in 0..<8 where !e.isHittable { app.swipeUp(velocity: .slow) }
         e.tap()
     }
@@ -95,7 +97,7 @@ final class RecorridoUITests: XCTestCase {
         foto("20-senales")
         let campo = app.searchFields.firstMatch
         campo.tap()
-        campo.typeText("r301")
+        campo.typeText("r301\n")
         toca(app, "senal.R-301")
         ve(app, "senal.cerrar")
         foto("21-ficha")

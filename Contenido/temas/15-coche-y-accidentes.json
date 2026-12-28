@@ -1,0 +1,970 @@
+{
+ "id": "15-coche-y-accidentes",
+ "titulo": "El coche y las emergencias",
+ "icono": "cross.case",
+ "resumen": "Cómo tener el coche a punto, qué hacer si se avería y cómo actuar en un accidente.",
+ "apartados": [
+  {
+   "id": "neumaticos",
+   "titulo": "Neumáticos y mantenimiento",
+   "ley": [
+    "rgv:anvii",
+    "rgv:a12",
+    "rgv:anxii"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Dibujo mínimo en un turismo: 1,6 mm en las ranuras principales."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Los **indicadores de desgaste** del fondo de las ranuras avisan de que has llegado al mínimo.",
+      "No se puede circular con bultos, deformaciones, grietas o cables a la vista.",
+      "Comprueba la **presión** con regularidad y con los neumáticos fríos. La cifra la da el fabricante."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con poca presión el neumático se deforma, se calienta, se gasta por los bordes y aumenta el consumo. Con poco dibujo no evacúa el agua y el coche puede flotar sobre ella: es el **aquaplaning**."
+    },
+    {
+     "t": "texto",
+     "v": "Con nieve, las cadenas van al menos en una rueda **motriz** a cada lado. En vez de cadenas valen los neumáticos de invierno con el símbolo de la montaña y el copo (3PMSF) en todos los ejes."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-412"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Vigila también el aceite, el refrigerante, el líquido de frenos, las luces y los limpiaparabrisas. Un testigo **rojo** encendido en marcha pide parar cuanto antes en un lugar seguro."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 30/05/2026, para cumplir las restricciones por nieve con neumáticos de invierno, tienen que ser 3PMSF en todos los ejes."
+    }
+   ]
+  },
+  {
+   "id": "ayudas",
+   "titulo": "Frenos y ayudas a la conducción",
+   "ley": [
+    "rgv:a12",
+    "rgc:a18",
+    "ltsv:a13"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Sistema",
+      "Qué hace"
+     ],
+     "filas": [
+      [
+       "ABS",
+       "Evita que las ruedas se bloqueen al frenar"
+      ],
+      [
+       "ESP",
+       "Frena ruedas sueltas para corregir un derrape"
+      ],
+      [
+       "AEB",
+       "Frena solo si detecta un choque inminente"
+      ],
+      [
+       "LKA",
+       "Corrige la dirección para no salir del carril"
+      ],
+      [
+       "ISA",
+       "Ayuda a respetar el límite de velocidad"
+      ],
+      [
+       "BSM",
+       "Avisa de vehículos en el ángulo muerto"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Frenada de emergencia con ABS**: pisa el freno a fondo y no lo sueltes, aunque el pedal tiemble. Así puedes frenar y girar a la vez."
+    },
+    {
+     "t": "texto",
+     "v": "En una **bajada larga** usa una marcha corta para que retenga el motor. Los frenos calientes pierden eficacia. Si fallan, busca la zona de frenado de emergencia."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-16"
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Las ayudas no conducen por ti. La atención y el control del vehículo siguen siendo tuyos."
+    }
+   ]
+  },
+  {
+   "id": "itv",
+   "titulo": "La ITV",
+   "ley": [
+    "rgv:a10",
+    "rgv:v-19"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Edad del turismo",
+      "ITV"
+     ],
+     "filas": [
+      [
+       "Menos de 4 años",
+       "No la pasa"
+      ],
+      [
+       "De 4 a 10 años",
+       "Cada 2 años"
+      ],
+      [
+       "Más de 10 años",
+       "Cada año"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si la pasas, te dan el distintivo **V-19**. Va dentro del parabrisas, en el ángulo superior derecho."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Defectos",
+      "Resultado",
+      "Puedes circular"
+     ],
+     "filas": [
+      [
+       "Leves o ninguno",
+       "Favorable",
+       "Sí; repara los leves"
+      ],
+      [
+       "Graves",
+       "Desfavorable",
+       "Solo al taller y de vuelta a la ITV"
+      ],
+      [
+       "Muy graves",
+       "Negativa",
+       "No; el coche sale por otros medios"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con resultado desfavorable o negativo tienes dos meses para reparar y volver."
+    },
+    {
+     "t": "ojo",
+     "v": "Estos plazos son del turismo particular. Las furgonetas pasan la ITV con más frecuencia."
+    }
+   ]
+  },
+  {
+   "id": "ambiente",
+   "titulo": "Distintivo, bajas emisiones y consumo",
+   "ley": [
+    "rgv:v2",
+    "rgv:ie",
+    "rgc:a1-10"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Distintivo",
+      "Turismos"
+     ],
+     "filas": [
+      [
+       "0 emisiones (azul)",
+       "Eléctricos, de hidrógeno e híbridos enchufables de 40 km o más"
+      ],
+      [
+       "ECO (verde y azul)",
+       "Otros híbridos y los de gas, si cumplen la C"
+      ],
+      [
+       "C (verde)",
+       "Gasolina Euro 4, 5 y 6; diésel Euro 6"
+      ],
+      [
+       "B (amarillo)",
+       "Gasolina Euro 3; diésel Euro 4 y 5"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Los demás son categoría A y no tienen distintivo. Si es obligatorio llevarlo, va dentro del parabrisas, en el ángulo inferior derecho."
+    },
+    {
+     "t": "texto",
+     "v": "En una **zona de bajas emisiones** cada autoridad decide qué vehículos entran."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-120"
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Mira el distintivo de tu coche y el panel que acompaña a la señal."
+    },
+    {
+     "t": "texto",
+     "v": "**Para gastar menos**: usa la marcha más larga que el motor admita sin forzarlo, mantén una velocidad constante y anticípate. Ante un semáforo en rojo, levanta el pie del acelerador con la marcha puesta."
+    }
+   ]
+  },
+  {
+   "id": "averia",
+   "titulo": "Si el coche se avería",
+   "ley": [
+    "rgc:a130",
+    "rgc:a118",
+    "rgc:a109",
+    "rgc:a5"
+   ],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "Si puede moverse, sal del carril cuanto antes y ve por el **arcén derecho** hasta la primera salida.",
+      "Si no llegas, para en el arcén derecho o donde menos estorbes.",
+      "Enciende las luces de emergencia y la baliza **V-16**."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Con el coche inmovilizado, como norma general, todos salen por el lado contrario al tráfico y esperan en un lugar seguro, fuera de la calzada y del arcén."
+    },
+    {
+     "t": "ojo",
+     "v": "Si no hay un sitio seguro o salir es peligroso, quedaos dentro con el cinturón abrochado."
+    },
+    {
+     "t": "texto",
+     "v": "El conductor lleva puesto el **chaleco** reflectante si sale y ocupa la calzada o el arcén de una vía interurbana. Tenlo en el habitáculo, no en el maletero."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-27"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal lleva al poste o puesto de socorro más próximo."
+    }
+   ]
+  },
+  {
+   "id": "v16",
+   "titulo": "La baliza V-16 y lo que llevas en el coche",
+   "ley": [
+    "rgv:v-16",
+    "rgv:anxii"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En un turismo son obligatorios:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "La baliza **V-16**.",
+      "Un **chaleco** reflectante de alta visibilidad.",
+      "Rueda de repuesto o temporal con sus herramientas, o un sistema alternativo que garantice la movilidad."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La V-16 es una luz amarilla visible en 360 grados. Se pone encendida en la parte **más alta posible** del vehículo. Sacando el brazo por la ventanilla no tienes que bajar."
+    },
+    {
+     "t": "clave",
+     "v": "Comunica a la DGT que está activada y dónde está el coche. Funciona sola, sin móvil ni aplicación."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/01/2026 solo vale la V-16 conectada. Los triángulos ya no sirven para un turismo matriculado en España."
+    },
+    {
+     "t": "ojo",
+     "v": "La nota del Gobierno sobre la V-16 aclara que no transmite datos personales ni registra la velocidad."
+    }
+   ]
+  },
+  {
+   "id": "accidente",
+   "titulo": "Qué hacer en un accidente",
+   "ley": [
+    "rgc:a129",
+    "rgc:a130",
+    "ltsv:a51"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "PAS: primero proteger, luego avisar al 112 y después socorrer."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Proteger**: para sin crear otro peligro, ponte el chaleco y señaliza.",
+      "**Avisar**: di el lugar exacto, cuántos heridos hay y cómo están. No cuelgues hasta que te lo indiquen.",
+      "**Socorrer**: solo lo que sepas hacer."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La obligación de ayudar o pedir ayuda es de quien está implicado, de quien lo ve y de quien se entera."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Con heridos o muertos, avisa a la autoridad y quédate hasta que llegue.",
+      "Con heridos graves o muertos, no cambies nada de sitio, salvo por la seguridad de los heridos o del tráfico.",
+      "Da tu identidad y los datos del vehículo a los implicados que los pidan."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "El parte no se rellena en la calzada ni en el arcén. Se hace en un lugar seguro fuera de la vía."
+    }
+   ]
+  },
+  {
+   "id": "socorrer",
+   "titulo": "Ayudar a los heridos",
+   "ley": [
+    "rgc:a129"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "No muevas a un herido, salvo que siga en peligro, por ejemplo por fuego. No le quites el casco a un motorista."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "No le des comida, bebida ni medicinas.",
+      "Abrígalo para que no pierda calor.",
+      "No lo lleves en tu coche: espera a la ambulancia."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Si sangra mucho**: presiona fuerte y sin parar sobre la herida, con un paño limpio si lo tienes. Si se empapa, pon otro encima sin quitar el primero."
+    },
+    {
+     "t": "texto",
+     "v": "**Si no responde**: llama al 112 con el altavoz puesto y mira si respira con normalidad."
+    },
+    {
+     "t": "texto",
+     "v": "**Si no respira con normalidad**: comprime fuerte y rápido en el centro del pecho y sigue las indicaciones del 112. La guía europea de 2025 marca de 100 a 120 compresiones por minuto y de 5 a 6 cm en adultos."
+    },
+    {
+     "t": "ojo",
+     "v": "Dar bocanadas sueltas no es respirar con normalidad."
+    },
+    {
+     "t": "texto",
+     "v": "Esto es lo básico para el examen. No sustituye a un curso de primeros auxilios."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "coche-01",
+   "p": "¿Qué profundidad mínima debe tener el dibujo de los neumáticos de un turismo?",
+   "o": [
+    "1 mm",
+    "3 mm",
+    "1,6 mm"
+   ],
+   "c": 2,
+   "explica": "El mínimo legal en turismos es 1,6 mm en las ranuras principales. El de 1 mm es para autobuses y camiones de más de 3.500 kg.",
+   "ley": [
+    "rgv:anvii"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "coche-02",
+   "p": "Un neumático tiene un bulto en el lateral, pero el dibujo está casi nuevo. ¿Puedes seguir usándolo?",
+   "o": [
+    "Sí, hasta que se gaste el dibujo",
+    "No, hay que cambiarlo",
+    "Sí, si va en el eje trasero"
+   ],
+   "c": 1,
+   "explica": "Un neumático no puede tener ampollas ni deformaciones anormales, vaya en el eje que vaya. El dibujo no indica cómo está por dentro.",
+   "ley": [
+    "rgv:anvii"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "neumaticos"
+  },
+  {
+   "id": "coche-03",
+   "p": "Nieva, ves esta señal y llevas cadenas. Tu coche tiene tracción delantera. ¿Dónde las pones?",
+   "o": [
+    "En las dos ruedas delanteras",
+    "En las dos ruedas traseras",
+    "En una sola rueda delantera"
+   ],
+   "c": 0,
+   "explica": "Las cadenas van en las ruedas motrices, al menos una a cada lado. Con tracción delantera, detrás no ayudan a avanzar.",
+   "ley": [
+    "rgv:a12",
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "neumaticos",
+   "imagen": {
+    "senal": "R-412"
+   }
+  },
+  {
+   "id": "coche-04",
+   "p": "Haces una frenada de emergencia y el pedal del freno tiembla. Tu coche tiene ABS. ¿Qué haces?",
+   "o": [
+    "Sigues pisando a fondo",
+    "Sueltas y vuelves a pisar",
+    "Pisas con menos fuerza"
+   ],
+   "c": 0,
+   "explica": "El temblor es el ABS trabajando para que no se bloqueen las ruedas. Si aflojas, alargas la frenada.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, frenadas de emergencia",
+    "url": "https://www.dgt.es/comunicacion/noticias/20260720-reaccion-frenadas-de-emergencia/"
+   },
+   "dif": 2,
+   "ap": "ayudas"
+  },
+  {
+   "id": "coche-05",
+   "p": "Tu coche mantiene solo la velocidad y el carril. ¿Puedes mirar el móvil mientras tanto?",
+   "o": [
+    "Sí, si no lo sujetas con la mano",
+    "Sí, mientras el sistema esté activo",
+    "No, debes seguir atento a la conducción"
+   ],
+   "c": 2,
+   "explica": "El conductor tiene que mantener la atención permanente. Estos sistemas ayudan, pero no te sustituyen.",
+   "ley": [
+    "rgc:a18",
+    "ltsv:a13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ayudas"
+  },
+  {
+   "id": "coche-06",
+   "p": "¿Qué hace el sistema AEB?",
+   "o": [
+    "Impide que las ruedas se bloqueen al frenar",
+    "Frena si detecta un choque inminente",
+    "Mantiene el coche en su carril"
+   ],
+   "c": 1,
+   "explica": "Es la frenada automática de emergencia: avisa y, si no reaccionas, frena. Evitar el bloqueo de las ruedas es tarea del ABS.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, ayudas a la conducción",
+    "url": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/index.html"
+   },
+   "dif": 2,
+   "ap": "ayudas"
+  },
+  {
+   "id": "coche-07",
+   "p": "Bajas un puerto y los frenos dejan de responder. ¿Para qué te sirve lo que indica esta señal?",
+   "o": [
+    "Para detener el coche en una zona de escape",
+    "Para dejar enfriar los frenos aparcado",
+    "Para adelantar en la bajada"
+   ],
+   "c": 0,
+   "explica": "Indica una zona de frenado de emergencia, preparada para detener vehículos sin frenos. No es un lugar para estacionar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ayudas",
+   "imagen": {
+    "senal": "S-16"
+   }
+  },
+  {
+   "id": "coche-08",
+   "p": "Estrenas un turismo particular. ¿Cuándo pasa su primera ITV?",
+   "o": [
+    "A los 2 años",
+    "A los 4 años",
+    "A los 5 años"
+   ],
+   "c": 1,
+   "explica": "Los turismos particulares están exentos hasta los 4 años desde la primera matriculación. Luego la pasan cada 2 años, hasta los 10.",
+   "ley": [],
+   "fuente": {
+    "nombre": "BOE, Real Decreto 920/2017",
+    "url": "https://boe.es/buscar/pdf/2017/BOE-A-2017-12841-consolidado.pdf"
+   },
+   "dif": 1,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-09",
+   "p": "Tu turismo particular tiene 12 años. ¿Cada cuánto pasa la ITV?",
+   "o": [
+    "Cada 2 años",
+    "Cada año",
+    "Cada 6 meses"
+   ],
+   "c": 1,
+   "explica": "Desde los 10 años el turismo la pasa cada año. Cada 2 años es el plazo entre los 4 y los 10.",
+   "ley": [],
+   "fuente": {
+    "nombre": "BOE, Real Decreto 920/2017",
+    "url": "https://boe.es/buscar/pdf/2017/BOE-A-2017-12841-consolidado.pdf"
+   },
+   "dif": 1,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-10",
+   "p": "La ITV de tu coche sale desfavorable por un defecto grave. ¿Qué puedes hacer con él?",
+   "o": [
+    "Usarlo con normalidad dos meses",
+    "Nada, tiene que salir en grúa",
+    "Solo llevarlo al taller y volver a la ITV"
+   ],
+   "c": 2,
+   "explica": "Con defectos graves solo se permite ir al taller y regresar a la ITV. La grúa es para los muy graves, que dan resultado negativo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "BOE, Real Decreto 920/2017",
+    "url": "https://boe.es/buscar/pdf/2017/BOE-A-2017-12841-consolidado.pdf"
+   },
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-11",
+   "p": "Tu turismo es de gasolina, Euro 5, sin sistema híbrido. ¿Qué distintivo ambiental le corresponde?",
+   "o": [
+    "C",
+    "B",
+    "ECO"
+   ],
+   "c": 0,
+   "explica": "Los de gasolina Euro 4, 5 y 6 llevan el C. El B es para gasolina Euro 3 y diésel Euro 4 y 5.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-12",
+   "p": "Encuentras esta señal al entrar en una ciudad. ¿Qué miras para saber si puedes pasar?",
+   "o": [
+    "El distintivo ambiental y el panel de la señal",
+    "El año de matriculación, sin más",
+    "La potencia del motor"
+   ],
+   "c": 0,
+   "explica": "La señal limita la entrada según criterios ambientales, y el panel dice a quién afecta. Cada zona puede tener condiciones distintas.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a1-10"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ambiente",
+   "imagen": {
+    "senal": "R-120"
+   }
+  },
+  {
+   "id": "coche-13",
+   "p": "A lo lejos, el semáforo está en rojo. ¿Cómo te acercas para gastar menos?",
+   "o": [
+    "Pones punto muerto y dejas que el coche ruede",
+    "Mantienes la velocidad y frenas al llegar",
+    "Sueltas el acelerador con la marcha puesta"
+   ],
+   "c": 2,
+   "explica": "Con la marcha puesta y sin acelerar, el motor retiene y el consumo es casi nulo. En punto muerto pierdes esa retención.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 2,
+   "ap": "ambiente"
+  },
+  {
+   "id": "coche-14",
+   "p": "Tu turismo, matriculado en España, queda averiado en la calzada. ¿Con qué lo señalizas, además de las luces de emergencia?",
+   "o": [
+    "Con la baliza V-16 conectada",
+    "Con dos triángulos",
+    "Con el chaleco sobre el capó"
+   ],
+   "c": 0,
+   "explica": "Es el dispositivo obligatorio en los turismos. Los triángulos dejaron de valer el 01/01/2026.",
+   "ley": [
+    "rgc:a130",
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-15",
+   "p": "¿Dónde se coloca la baliza V-16?",
+   "o": [
+    "En la parte más alta posible del vehículo",
+    "En el suelo, unos metros por detrás del coche",
+    "Dentro, sobre el salpicadero"
+   ],
+   "c": 0,
+   "explica": "Arriba se ve desde todas las direcciones. Ponerla en el suelo te obligaría a caminar por la vía.",
+   "ley": [
+    "rgv:v-16"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-16",
+   "p": "Activas la V-16 y tu móvil está sin batería. ¿Comunica la baliza la avería?",
+   "o": [
+    "No, necesita una aplicación",
+    "Sí, no depende del móvil",
+    "Solo si llamas antes a la DGT"
+   ],
+   "c": 1,
+   "explica": "La baliza lleva dentro sus propias comunicaciones y envía sola su activación y su posición. No necesita teléfono ni aplicación.",
+   "ley": [
+    "rgv:v-16"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-17",
+   "p": "Eres A: tu coche está inmovilizado en el arcén de una autovía. Hay un sitio seguro detrás de la barrera. ¿Qué hacéis?",
+   "o": [
+    "Esperar de pie en el arcén",
+    "Salir por el lado sin tráfico y esperar allí",
+    "Quedaros en el coche con el cinturón"
+   ],
+   "c": 1,
+   "explica": "Si hay un lugar seguro, todos salen por el lado contrario al tráfico. En el arcén no se permanece, ni de pie ni caminando.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": "arcen",
+       "pos": 0.45
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.12,
+       "v": "camion"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "coche-18",
+   "p": "Tu coche no arranca en un carril de la autovía y pasan coches por los dos lados. No podéis salir con seguridad. ¿Qué hacéis?",
+   "o": [
+    "Correr hasta el arcén",
+    "Quedaros dentro sin cinturón, listos para salir",
+    "Quedaros dentro con el cinturón abrochado"
+   ],
+   "c": 2,
+   "explica": "Si el tráfico no deja salir con seguridad, se espera en el coche con el cinturón. Protege si alguien choca contra vosotros.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia"
+  },
+  {
+   "id": "coche-19",
+   "p": "Vas por una autovía, el motor falla, pero el coche aún se mueve. Necesitas la grúa. ¿Qué haces?",
+   "o": [
+    "Paras en el carril derecho y señalizas",
+    "Sigues por tu carril, muy despacio",
+    "Vas por el arcén derecho hasta la primera salida"
+   ],
+   "c": 2,
+   "explica": "Hay que dejar los carriles cuanto antes y buscar la primera salida por el arcén. Si no llegas, paras en el arcén derecho.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "averia"
+  },
+  {
+   "id": "coche-20",
+   "p": "Vas a bajar del coche averiado al arcén de una carretera convencional, a mediodía. ¿Necesitas el chaleco reflectante?",
+   "o": [
+    "No, solo de noche o con niebla",
+    "Sí, también de día",
+    "No, solo si pisas la calzada"
+   ],
+   "c": 1,
+   "explica": "El conductor lo usa al salir y ocupar la calzada o el arcén de una vía interurbana, a cualquier hora.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "averia"
+  },
+  {
+   "id": "coche-21",
+   "p": "Has tenido una avería y ves esta señal. ¿Qué encontrarás hacia donde apunta la flecha?",
+   "o": [
+    "Un poste o puesto para pedir auxilio",
+    "Un hospital",
+    "Un taller mecánico"
+   ],
+   "c": 0,
+   "explica": "Señala el poste o puesto de socorro más próximo para pedir ayuda por accidente o avería. El hospital tiene su propia señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "averia",
+   "imagen": {
+    "senal": "S-27"
+   }
+  },
+  {
+   "id": "coche-22",
+   "p": "Un golpe leve en carretera, sin heridos. ¿Dónde rellenáis el parte?",
+   "o": [
+    "En el arcén, con los chalecos puestos",
+    "Junto a los coches, sin moverlos",
+    "En un lugar seguro fuera de la vía"
+   ],
+   "c": 2,
+   "explica": "Está prohibido rellenarlo en la calzada o en el arcén. El chaleco no convierte el arcén en un lugar seguro.",
+   "ley": [
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-23",
+   "p": "Llegas el primero a un accidente con heridos. ¿En qué orden actúas?",
+   "o": [
+    "Socorrer, avisar y proteger",
+    "Avisar, socorrer y proteger",
+    "Proteger, avisar y socorrer"
+   ],
+   "c": 2,
+   "explica": "Primero se evita otro accidente, luego se llama al 112 y después se atiende. Sin proteger, tú también puedes acabar herido.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": {
+    "nombre": "Cruz Roja, En mi carretera",
+    "url": "https://www.cruzroja.es/prevencion/descargas/carretera/en_mi_carretera.pdf"
+   },
+   "dif": 1,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-24",
+   "p": "Ves un accidente en el que no has participado. Hay heridos y aún no ha llegado nadie. ¿Qué te obliga a hacer la ley?",
+   "o": [
+    "Auxiliarlos o pedir ayuda para ellos",
+    "Nada, porque no estás implicado",
+    "Solo dejar tu nombre a los heridos"
+   ],
+   "c": 0,
+   "explica": "Deben ayudar o pedir ayuda los implicados, quienes presencian el accidente y quienes lo conocen.",
+   "ley": [
+    "rgc:a129",
+    "ltsv:a51"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-25",
+   "p": "En un choque hay un herido grave. Los coches no estorban ni causan peligro. ¿Los mueves antes de que lleguen los agentes?",
+   "o": [
+    "Sí, los llevas al arcén",
+    "No, dejas todo como está",
+    "Sí, si haces fotos antes"
+   ],
+   "c": 1,
+   "explica": "Con heridos graves se evita modificar huellas y pruebas. Solo se cambia algo si hace falta para la seguridad de los heridos o del tráfico.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-26",
+   "p": "Un choque causa solo daños en un coche aparcado y su dueño no está. ¿Qué debes hacer?",
+   "o": [
+    "Irte, porque no hay heridos",
+    "Esperar a que el dueño te reclame",
+    "Hacerle llegar tu nombre y dirección"
+   ],
+   "c": 2,
+   "explica": "Con daños materiales y el afectado ausente, tienes que facilitarle cuanto antes tu nombre y dirección, o hacerlo por medio de los agentes.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "accidente"
+  },
+  {
+   "id": "coche-27",
+   "p": "Un motorista herido está en el suelo, respira bien y lleva el casco puesto. El 112 está avisado. ¿Qué haces con el casco?",
+   "o": [
+    "Se lo quitas despacio",
+    "Se lo dejas puesto",
+    "Se lo aflojas y lo giras"
+   ],
+   "c": 1,
+   "explica": "Quitarlo sin saber puede agravar una lesión de cuello. Déjalo para los sanitarios y vigila al herido.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Saber actuar en caso de accidente",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/educacion-vial/jovenes/ESO_educacion_vial/ALUMNOS-U8-SABER-ACTUAR-EN-CASO-DE-ACCIDENTE.pdf"
+   },
+   "dif": 1,
+   "ap": "socorrer"
+  },
+  {
+   "id": "coche-28",
+   "p": "Un herido sigue sentado en su coche. No hay fuego, humo ni otro peligro. ¿Qué haces?",
+   "o": [
+    "Sacarlo y tumbarlo en el suelo",
+    "No moverlo y esperar a los sanitarios",
+    "Llevarlo en tu coche al hospital más cercano"
+   ],
+   "c": 1,
+   "explica": "Mover a un herido puede agravar sus lesiones. Solo se le saca si allí corre un peligro mayor.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Cruz Roja, En mi carretera",
+    "url": "https://www.cruzroja.es/prevencion/descargas/carretera/en_mi_carretera.pdf"
+   },
+   "dif": 2,
+   "ap": "socorrer"
+  },
+  {
+   "id": "coche-29",
+   "p": "Un herido consciente te pide agua mientras llega la ambulancia. ¿Qué haces?",
+   "o": [
+    "Le das solo unos sorbos",
+    "Le das agua con azúcar",
+    "No le das nada de beber"
+   ],
+   "c": 2,
+   "explica": "A un herido no se le da comida, bebida ni medicinas, ni siquiera agua. Abrígalo y sigue con él.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Saber actuar en caso de accidente",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/educacion-vial/jovenes/ESO_educacion_vial/ALUMNOS-U8-SABER-ACTUAR-EN-CASO-DE-ACCIDENTE.pdf"
+   },
+   "dif": 3,
+   "ap": "socorrer"
+  },
+  {
+   "id": "coche-30",
+   "p": "Un herido sangra mucho por una pierna. ¿Qué haces mientras llega la ayuda?",
+   "o": [
+    "Presionar fuerte sobre la herida",
+    "Lavar la herida con mucha agua",
+    "Quitar y cambiar el paño cada minuto"
+   ],
+   "c": 0,
+   "explica": "La presión directa y mantenida frena la hemorragia. Si el paño se empapa, se añade otro encima: quitarlo reabre el sangrado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Cruz Roja, En mi carretera",
+    "url": "https://www.cruzroja.es/prevencion/descargas/carretera/en_mi_carretera.pdf"
+   },
+   "dif": 2,
+   "ap": "socorrer"
+  }
+ ]
+}

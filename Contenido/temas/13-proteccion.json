@@ -1,0 +1,888 @@
+{
+ "id": "13-proteccion",
+ "titulo": "Cinturón, niños y carga",
+ "icono": "figure.seated.seatbelt",
+ "resumen": "Cómo van sujetas las personas, los niños, los animales y la carga, y qué remolque puedes llevar.",
+ "apartados": [
+  {
+   "id": "cinturon",
+   "titulo": "El cinturón",
+   "ley": [
+    "rgc:a117",
+    "rgc:a119",
+    "ltsv:anii"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Conductor y pasajeros, delante y detrás, en ciudad y en carretera: todos con el cinturón abrochado."
+    },
+    {
+     "t": "texto",
+     "v": "La única excepción por el vehículo es que no tenga cinturones instalados."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-417"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Pueden ir sin él:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El **conductor**, mientras da marcha atrás o estaciona.",
+      "Quien lleva un **certificado de exención** por razones médicas graves o por discapacidad. Se enseña al agente que lo pida.",
+      "Los ocupantes de un vehículo en **servicio de urgencia**, y solo dentro de poblado."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "El embarazo no exime por sí solo. Sin certificado médico, el cinturón es obligatorio."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026 ya no están exentos en poblado los taxistas, los repartidores ni el profesor de autoescuela."
+    },
+    {
+     "t": "texto",
+     "v": "No usar el cinturón, el casco o la silla infantil, o usarlos mal, es infracción grave y resta **4 puntos** al conductor sancionado."
+    }
+   ]
+  },
+  {
+   "id": "coche",
+   "titulo": "Airbag, reposacabezas y postura",
+   "ley": [
+    "rgc:a18",
+    "rgc:a117"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El **airbag** completa al cinturón, no lo sustituye. Está pensado para un cuerpo ya sujeto."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "La banda de arriba pasa por el centro del hombro, sin tocar el cuello.",
+      "La de abajo va sobre los huesos de la cadera, no sobre el abdomen.",
+      "Sin holgura y sin dobleces."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El **reposacabezas** frena la cabeza en un golpe por detrás y reduce el latigazo en el cuello. La DGT recomienda poner su centro a la altura de la nuca."
+    },
+    {
+     "t": "texto",
+     "v": "La DGT aconseja unos **25 cm** entre el pecho y el volante, y nunca menos de 10."
+    },
+    {
+     "t": "clave",
+     "v": "El conductor responde de su postura y de que los pasajeros vayan bien sentados."
+    }
+   ]
+  },
+  {
+   "id": "ninos",
+   "titulo": "Niños en el coche",
+   "ley": [
+    "rgc:a117",
+    "rgc:a119"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Menores que midan 135 cm o menos: silla infantil homologada, adaptada a su talla y peso, y en los asientos traseros."
+    },
+    {
+     "t": "texto",
+     "v": "Pueden ir **delante**, siempre con su silla, solo en tres casos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El vehículo no tiene asientos traseros.",
+      "Los traseros ya los ocupan otros menores de esa estatura.",
+      "No caben detrás todas las sillas."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Una silla de espaldas a la marcha en un asiento con airbag frontal solo se puede usar si el airbag está desactivado."
+    },
+    {
+     "t": "texto",
+     "v": "La silla se instala como diga su fabricante."
+    },
+    {
+     "t": "texto",
+     "v": "En ciudad, un **taxi** puede llevar sin silla a quien no llegue a 135 cm, pero solo en un asiento trasero."
+    },
+    {
+     "t": "texto",
+     "v": "Con más de 135 cm, el menor usa el cinturón como los adultos."
+    }
+   ]
+  },
+  {
+   "id": "moto",
+   "titulo": "Casco, guantes y calzado en moto",
+   "ley": [
+    "rgc:a118",
+    "rgc:a12"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Valen para conductor y pasajero de motos, ciclomotores, quads, triciclos y cuadriciclos."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Protección",
+      "Dónde"
+     ],
+     "filas": [
+      [
+       "Casco homologado y abrochado",
+       "En todas las vías"
+      ],
+      [
+       "Calzado cerrado que cubra todo el pie",
+       "En todas las vías"
+      ],
+      [
+       "Guantes de protección",
+       "En vías interurbanas"
+      ]
+     ]
+    },
+    {
+     "t": "nuevo",
+     "v": "Guantes y calzado cerrado son obligatorios desde el 01/10/2026."
+    },
+    {
+     "t": "texto",
+     "v": "Si el vehículo tiene estructura de autoprotección y cinturones, y así consta en su documentación, se usa el cinturón en lugar de casco, guantes y calzado."
+    },
+    {
+     "t": "texto",
+     "v": "El pasajero va detrás, a horcajadas y con los pies en los reposapiés. Tiene que ser mayor de 12 años."
+    },
+    {
+     "t": "clave",
+     "v": "Mayores de 7 años: solo si conduce su padre, madre o tutor, o una persona mayor de edad autorizada por ellos."
+    }
+   ]
+  },
+  {
+   "id": "ocupantes",
+   "titulo": "Personas, animales y objetos",
+   "ley": [
+    "rgc:a9",
+    "rgc:a10",
+    "rgc:a18"
+   ],
+   "bloques": [
+    {
+     "t": "lista",
+     "v": [
+      "No pueden ir más personas que **plazas** tiene autorizadas el vehículo. Un bebé cuenta como una.",
+      "Cada uno viaja en su asiento, nunca en el maletero.",
+      "Personas y equipaje juntos no pueden pasar de la masa máxima autorizada."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Los **animales** y los objetos se colocan de forma que no puedan estorbar al conductor."
+    },
+    {
+     "t": "ojo",
+     "v": "El reglamento no impone un sistema concreto para las mascotas. La DGT recomienda transportín o arnés sujeto al coche."
+    },
+    {
+     "t": "texto",
+     "v": "Un objeto suelto sale lanzado en un frenazo. Lleva el equipaje pesado en el maletero, abajo y pegado al respaldo."
+    }
+   ]
+  },
+  {
+   "id": "carga",
+   "titulo": "Cómo se coloca la carga",
+   "ley": [
+    "rgc:a14",
+    "rgc:a16",
+    "rgc:a13"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "La carga no puede arrastrar, caerse, moverse de forma peligrosa ni quitar estabilidad al vehículo."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Tampoco puede tapar las luces, la matrícula ni los distintivos obligatorios.",
+      "Si suelta polvo o puede caer, va siempre cubierta por completo.",
+      "No debe causar ruidos o molestias que se puedan evitar."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Las señales de masa, longitud, anchura y altura cuentan **con la carga puesta**."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-201",
+      "R-203",
+      "R-204",
+      "R-205"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Se carga y descarga fuera de la vía. Si no hay más remedio que hacerlo en ella, por el lado más cercano al borde, rápido y sin dejar cosas en la calzada, el arcén o la acera."
+    }
+   ]
+  },
+  {
+   "id": "sobresale",
+   "titulo": "Carga que sobresale",
+   "ley": [
+    "rgc:a15",
+    "rgv:v-20"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En un **turismo** la carga solo puede sobresalir por detrás:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Carga",
+      "Máximo por detrás"
+     ],
+     "filas": [
+      [
+       "Que se puede dividir",
+       "10 % de la longitud del vehículo"
+      ],
+      [
+       "Indivisible",
+       "15 % de la longitud del vehículo"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Ejemplo: con un coche de 4 metros, 40 cm. Si es indivisible, 60 cm."
+    },
+    {
+     "t": "texto",
+     "v": "Lo que sobresale por detrás se señala con el panel **V-20**, de franjas rojas y blancas, en el extremo de la carga. El extremo va protegido para suavizar un roce."
+    },
+    {
+     "t": "clave",
+     "v": "De noche o con mala visibilidad se añade una luz roja detrás."
+    },
+    {
+     "t": "ojo",
+     "v": "Si la carga ocupa por detrás todo el ancho del vehículo, se ponen dos paneles V-20, uno en cada extremo, en forma de V invertida."
+    }
+   ]
+  },
+  {
+   "id": "remolque",
+   "titulo": "Remolques con el permiso B",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5",
+    "rgv:A4-3",
+    "rgv:a9"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Remolque (MMA)",
+      "Con el permiso B"
+     ],
+     "filas": [
+      [
+       "Hasta 750 kg",
+       "Sí"
+      ],
+      [
+       "Más de 750 kg",
+       "Sí, si coche y remolque suman 4.250 kg como máximo"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con un remolque de más de 750 kg, si la suma pasa de **3.500 kg** hace falta además superar una prueba o una formación específica."
+    },
+    {
+     "t": "texto",
+     "v": "Si la suma pasa de 4.250 kg, necesitas el permiso **B+E**. Cuentan las masas máximas autorizadas, no lo que pesan ese día."
+    },
+    {
+     "t": "ojo",
+     "v": "El coche también manda: un remolque sin freno no puede pasar de la mitad de la tara del coche más 75 kg, y nunca de 750 kg."
+    },
+    {
+     "t": "texto",
+     "v": "Como norma general, solo se arrastra un remolque."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "R-112"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal prohíbe el paso con remolque, salvo si es de un solo eje. Si lleva una cifra, solo afecta a los remolques cuya MMA la supere."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "proteccion-01",
+   "p": "Vas a comprar el pan, a dos calles y a 30 km/h. ¿Quién tiene que llevar el cinturón abrochado?",
+   "o": [
+    "Tú y todos los ocupantes",
+    "Solo los que van delante",
+    "Nadie, si no sales de la ciudad"
+   ],
+   "c": 0,
+   "explica": "El cinturón es obligatorio para todos, en vías urbanas e interurbanas. La velocidad baja y el trayecto corto no eximen.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-02",
+   "p": "¿Qué te recuerda esta señal?",
+   "o": [
+    "Que hay un control de cinturones",
+    "Que el cinturón es optativo hasta aquí",
+    "Que debes usar el cinturón"
+   ],
+   "c": 2,
+   "explica": "Es una señal de obligación que recuerda el uso del cinturón. No anuncia controles, y antes de ella también era obligatorio.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "cinturon",
+   "imagen": {
+    "senal": "R-417"
+   }
+  },
+  {
+   "id": "proteccion-03",
+   "p": "¿En qué momento puede el conductor ir sin cinturón?",
+   "o": [
+    "Mientras da marcha atrás",
+    "Mientras circula a menos de 20 km/h",
+    "Mientras busca aparcamiento por el barrio"
+   ],
+   "c": 0,
+   "explica": "La exención del conductor es para la marcha atrás y el estacionamiento. Buscar sitio es circular, y ahí el cinturón va abrochado.",
+   "ley": [
+    "rgc:a119"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-04",
+   "p": "Tu acompañante está embarazada y no tiene ningún certificado médico de exención. ¿Cómo viaja?",
+   "o": [
+    "Con el cinturón abrochado",
+    "Sin cinturón, por estar embarazada",
+    "Detrás y sin cinturón"
+   ],
+   "c": 0,
+   "explica": "El embarazo no figura entre las exenciones. Solo exime un certificado por razones médicas graves o por discapacidad.",
+   "ley": [
+    "rgc:a119",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-05",
+   "p": "Conduces sin el cinturón y te sancionan. ¿Cuántos puntos pierdes?",
+   "o": [
+    "3 puntos",
+    "4 puntos",
+    "6 puntos"
+   ],
+   "c": 1,
+   "explica": "No usar el cinturón, el casco o la silla infantil resta 4 puntos. Los 6 se reservan para conductas como sujetar el móvil con la mano al conducir.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cinturon"
+  },
+  {
+   "id": "proteccion-06",
+   "p": "Tu coche tiene airbag en todas las plazas. ¿Puedes prescindir del cinturón?",
+   "o": [
+    "No, el airbag no lo sustituye",
+    "Sí, pero solo en ciudad",
+    "Sí, si vas en el asiento trasero"
+   ],
+   "c": 0,
+   "explica": "La ley exige el cinturón aunque haya airbag. El airbag protege a quien ya va sujeto.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "coche"
+  },
+  {
+   "id": "proteccion-07",
+   "p": "¿A qué altura recomienda la DGT poner el reposacabezas?",
+   "o": [
+    "Con el centro a la altura de la nuca",
+    "Con el borde de arriba en los hombros",
+    "En la posición más baja posible"
+   ],
+   "c": 0,
+   "explica": "Con el centro en la nuca frena la cabeza en un golpe por detrás. Demasiado bajo no protege el cuello.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Viaja seguro en coche",
+    "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/"
+   },
+   "dif": 1,
+   "ap": "coche"
+  },
+  {
+   "id": "proteccion-08",
+   "p": "Tu acompañante viaja con los pies sobre el salpicadero y el cinturón puesto. ¿Qué haces?",
+   "o": [
+    "Nada, porque lleva el cinturón",
+    "Le pides que se siente bien",
+    "Nada, porque su postura es cosa suya"
+   ],
+   "c": 1,
+   "explica": "El conductor debe cuidar de que los pasajeros mantengan la posición adecuada. Llevar el cinturón no basta si el cuerpo está mal colocado.",
+   "ley": [
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "coche"
+  },
+  {
+   "id": "proteccion-09",
+   "p": "¿Hasta qué estatura, incluida, es obligatoria la silla infantil para un menor?",
+   "o": [
+    "120 cm",
+    "150 cm",
+    "135 cm"
+   ],
+   "c": 2,
+   "explica": "El límite legal es 135 cm. Seguir usándola hasta 150 puede ser aconsejable, pero la norma no obliga.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-10",
+   "p": "Llevas en tu turismo a una niña de 130 cm y el asiento trasero está libre. ¿Cómo viaja?",
+   "o": [
+    "Detrás, solo con el cinturón",
+    "Detrás, con su silla infantil",
+    "Delante, con su silla infantil"
+   ],
+   "c": 1,
+   "explica": "Mide menos de 135 cm: necesita silla y va detrás. Delante solo se admite en tres casos, y aquí hay sitio atrás.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-11",
+   "p": "Llevas a cuatro niños de menos de 135 cm y tres ya ocupan todo el asiento trasero. ¿Puede ir el cuarto delante?",
+   "o": [
+    "Sí, con su silla infantil",
+    "Sí, solo con el cinturón",
+    "No, en ningún caso"
+   ],
+   "c": 0,
+   "explica": "Es una de las tres excepciones: los asientos traseros ya están ocupados por otros menores de esa estatura. La silla sigue siendo obligatoria.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-12",
+   "p": "Un bebé debe ir delante, en una silla de espaldas a la marcha. El asiento tiene airbag frontal. ¿Qué tienes que hacer?",
+   "o": [
+    "Echar el asiento hacia delante",
+    "Desactivar el airbag",
+    "Girar la silla hacia la marcha"
+   ],
+   "c": 1,
+   "explica": "Con airbag frontal, la silla de espaldas solo se permite si está desactivado: al inflarse golpearía la silla. Acercar el asiento lo empeora.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-13",
+   "p": "Coges un taxi en ciudad con tu hijo, que mide 110 cm, y no hay silla infantil. ¿Dónde puede ir?",
+   "o": [
+    "En el asiento delantero",
+    "En un asiento trasero",
+    "En ninguno, la silla es imprescindible"
+   ],
+   "c": 1,
+   "explica": "En tráfico urbano el taxi puede llevarlo sin silla, pero solo detrás. En tu propio coche no tendrías esa excepción.",
+   "ley": [
+    "rgc:a119"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-14",
+   "p": "Tu hija tiene 10 años y mide 142 cm. ¿Qué exige la norma cuando viaja en tu coche?",
+   "o": [
+    "Una silla infantil hasta los 12 años",
+    "Una silla infantil si va detrás",
+    "El cinturón, como a un adulto"
+   ],
+   "c": 2,
+   "explica": "La silla depende de la estatura, no de la edad: es obligatoria hasta 135 cm. Por encima se usa el cinturón.",
+   "ley": [
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ninos"
+  },
+  {
+   "id": "proteccion-15",
+   "p": "Vas de pasajero en una moto por una carretera convencional. ¿Qué debes llevar, además del casco?",
+   "o": [
+    "Guantes de protección y calzado cerrado",
+    "Solo calzado cerrado",
+    "Solo guantes de protección"
+   ],
+   "c": 0,
+   "explica": "Desde octubre de 2026, conductor y pasajero llevan calzado cerrado en todas las vías y guantes en las interurbanas.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-16",
+   "p": "Es verano y vas a ir en moto por ciudad. ¿Puedes conducir en chanclas?",
+   "o": [
+    "No, el calzado cerrado es obligatorio",
+    "Sí, en ciudad basta con el casco",
+    "Sí, si no pasas de 30 km/h"
+   ],
+   "c": 0,
+   "explica": "El calzado que cubre todo el pie se exige en todo tipo de vías. Lo que solo se exige en vías interurbanas son los guantes.",
+   "ley": [
+    "rgc:a118"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-17",
+   "p": "Tu primo de 9 años quiere ir contigo en moto, con casco homologado. ¿Cuándo puede?",
+   "o": [
+    "Si el trayecto es solo por ciudad",
+    "Si eres mayor de edad y sus padres te autorizan",
+    "Nunca hasta que cumpla 12 años"
+   ],
+   "c": 1,
+   "explica": "Los mayores de 7 años pueden ir con su padre, madre o tutor, o con un mayor de edad autorizado por ellos. Que sea ciudad no cambia nada.",
+   "ley": [
+    "rgc:a12"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "moto"
+  },
+  {
+   "id": "proteccion-18",
+   "p": "Tu turismo tiene cinco plazas. Sois cinco adultos y un bebé. ¿Podéis viajar todos?",
+   "o": [
+    "Sí, si alguien lleva al bebé en brazos",
+    "Sí, si el trayecto es corto",
+    "No, sois más que las plazas autorizadas"
+   ],
+   "c": 2,
+   "explica": "No pueden ir más personas que plazas autorizadas, y el bebé cuenta. En brazos no iría sujeto.",
+   "ley": [
+    "rgc:a9",
+    "rgc:a117"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-19",
+   "p": "Vas a llevar a tu perro en el coche. ¿Qué exige el reglamento?",
+   "o": [
+    "Que viaje siempre en el maletero",
+    "Que lleve un arnés homologado",
+    "Que no pueda interferir contigo al conducir"
+   ],
+   "c": 2,
+   "explica": "La norma pide colocarlo de forma que no haya interferencia con el conductor. Arnés y transportín son recomendaciones de la DGT, no un sistema impuesto.",
+   "ley": [
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ocupantes"
+  },
+  {
+   "id": "proteccion-20",
+   "p": "Tu portabicicletas tapa la matrícula y una luz trasera. ¿Puedes circular así?",
+   "o": [
+    "Sí, si es de día",
+    "No, la carga no puede taparlas",
+    "Sí, si se ve la matrícula delantera"
+   ],
+   "c": 1,
+   "explica": "La carga y sus accesorios no pueden ocultar luces ni placas, a ninguna hora. Hay que dejarlas visibles.",
+   "ley": [
+    "rgc:a14"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "carga"
+  },
+  {
+   "id": "proteccion-21",
+   "p": "Llevas arena en un remolque. ¿Cómo debe ir durante el trayecto?",
+   "o": [
+    "Mojada para que pese más",
+    "Descubierta, si no pasas de 50 km/h",
+    "Cubierta por completo"
+   ],
+   "c": 2,
+   "explica": "Las materias que sueltan polvo o pueden caer se cubren siempre, total y eficazmente. Ir despacio no lo evita.",
+   "ley": [
+    "rgc:a14"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "carga"
+  },
+  {
+   "id": "proteccion-22",
+   "p": "Llevas dos bicis de pie en el techo del coche. ¿Qué comparas con la cifra de esta señal?",
+   "o": [
+    "La altura del coche sin carga",
+    "La altura del coche hasta la baca",
+    "La altura total, con las bicis"
+   ],
+   "c": 2,
+   "explica": "La señal limita la altura con la carga incluida. La altura de la ficha técnica es la del coche vacío.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carga",
+   "imagen": {
+    "senal": "R-205"
+   }
+  },
+  {
+   "id": "proteccion-23",
+   "p": "Conduces una furgoneta cargada y ves esta señal. ¿Qué comparas con la cifra?",
+   "o": [
+    "Su masa máxima autorizada",
+    "Lo que pesa ahora, con su carga",
+    "Su tara"
+   ],
+   "c": 1,
+   "explica": "La señal limita la masa en carga, la que tiene el vehículo en ese momento. La masa máxima autorizada es el tope que podría alcanzar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "carga",
+   "imagen": {
+    "senal": "R-201"
+   }
+  },
+  {
+   "id": "proteccion-24",
+   "p": "Tu turismo mide 4 metros y llevas una tabla que no se puede dividir. ¿Cuánto puede sobresalir por detrás?",
+   "o": [
+    "60 cm",
+    "40 cm",
+    "1 metro"
+   ],
+   "c": 0,
+   "explica": "Si la carga es indivisible, el máximo es el 15 % de la longitud: 60 cm. Los 40 cm son el 10 %, para la carga que sí se puede dividir.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-25",
+   "p": "Llevas unos listones largos en un turismo. ¿Pueden sobresalir por delante?",
+   "o": [
+    "Sí, hasta un 10 % de la longitud",
+    "No, solo por detrás",
+    "Sí, si se señalan con un panel"
+   ],
+   "c": 1,
+   "explica": "En los vehículos que no son solo de mercancías, la carga únicamente puede sobresalir por detrás. El 10 % se refiere a la parte trasera.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-26",
+   "p": "Es de día y la carga sobresale por detrás de tu turismo, dentro de lo permitido. ¿Cómo la señalas?",
+   "o": [
+    "Con un trapo rojo bien visible",
+    "Con las luces de emergencia",
+    "Con el panel V-20"
+   ],
+   "c": 2,
+   "explica": "La carga que sobresale por detrás lleva el panel V-20, de franjas rojas y blancas. Un trapo no es una señal reglamentaria.",
+   "ley": [
+    "rgc:a15",
+    "rgv:v-20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-27",
+   "p": "Se hace de noche y tu carga sobresale por detrás. ¿Qué añades al panel V-20?",
+   "o": [
+    "Una luz roja",
+    "Una luz blanca",
+    "Una luz amarilla"
+   ],
+   "c": 0,
+   "explica": "De noche o con poca visibilidad se añade una luz roja detrás. La blanca es para la carga que sobresale por delante, en los vehículos que pueden.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-28",
+   "p": "Tu turismo tiene una MMA de 1.900 kg y el remolque, de 1.400 kg. ¿Puedes llevar el conjunto con el permiso B?",
+   "o": [
+    "No, hace falta el permiso B+E",
+    "No, el remolque pasa de 750 kg",
+    "Sí, sin ninguna prueba más"
+   ],
+   "c": 2,
+   "explica": "Suman 3.300 kg. Con remolque de más de 750 kg, el B vale hasta 4.250, y la prueba añadida solo se exige si pasan de 3.500.",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-29",
+   "p": "Tu turismo tiene una MMA de 2.000 kg y el remolque, de 2.600 kg. ¿Qué permiso necesitas?",
+   "o": [
+    "El B, sin nada más",
+    "El B+E",
+    "El B, con una formación específica"
+   ],
+   "c": 1,
+   "explica": "Suman 4.600 kg y el permiso B termina en 4.250. La formación específica sirve entre 3.500 y 4.250 kg.",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-30",
+   "p": "Tu turismo lleva un remolque de dos ejes con una MMA de 1.500 kg. ¿Te prohíbe pasar esta señal?",
+   "o": [
+    "Sí, porque el remolque tiene dos ejes",
+    "Sí, porque prohíbe todos los remolques",
+    "No, porque el remolque no supera la cifra"
+   ],
+   "c": 2,
+   "explica": "Con una cifra, la prohibición solo afecta a los remolques cuya MMA la supere: aquí, 2 toneladas. Sin cifra, dos ejes sí te dejarían fuera.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque",
+   "imagen": {
+    "senal": "R-112"
+   }
+  }
+ ]
+}

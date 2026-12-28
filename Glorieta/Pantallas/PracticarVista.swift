@@ -3,6 +3,7 @@ import SwiftUI
 
 struct PracticarVista: View {
     @Environment(Estudio.self) private var estudio
+    @Environment(\.dynamicTypeSize) private var letra
     @State private var enTest = false
     @State private var descartar = false
     @State private var serie: SerieSenales?
@@ -45,7 +46,8 @@ struct PracticarVista: View {
     private var simulacro: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text("Simulacro").font(.title2.bold())
-            HStack(spacing: 0) {
+            let filas = letra.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8)) : AnyLayout(HStackLayout(alignment: .top, spacing: 0))
+            filas {
                 dato("30", "preguntas")
                 dato("30", "minutos")
                 dato("3", "fallos como mucho")

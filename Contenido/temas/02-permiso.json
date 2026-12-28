@@ -1,0 +1,926 @@
+{
+ "id": "02-permiso",
+ "titulo": "El permiso y los puntos",
+ "icono": "person.text.rectangle",
+ "resumen": "Qué puedes conducir con el B, qué papeles llevas y cómo se ganan y se pierden los puntos.",
+ "apartados": [
+  {
+   "id": "vehiculos",
+   "titulo": "Qué puedes conducir con el B",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El permiso B se obtiene desde los **18 años** cumplidos. Te deja conducir:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Automóviles de hasta **3.500 kg** de MMA y hasta **8 pasajeros** además de ti.",
+      "Ciclomotores.",
+      "Triciclos y cuatriciclos de motor.",
+      "Vehículos para personas de movilidad reducida."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Cuentan las plazas y la MMA del vehículo, no cuánta gente o carga llevas ese día."
+    },
+    {
+     "t": "texto",
+     "v": "Con el tiempo se amplía, pero **solo dentro de España**:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Antigüedad del B",
+      "Qué añade"
+     ],
+     "filas": [
+      [
+       "Más de 2 años",
+       "Vehículos de mercancías de energía alternativa, sin remolque, de hasta 4.250 kg, si el exceso se debe solo al sistema de propulsión"
+      ],
+      [
+       "Más de 3 años",
+       "Motos del permiso A1: hasta 125 cm³ y 11 kW"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Hasta los 21 años no puedes llevar triciclos de motor de más de 15 kW."
+    }
+   ]
+  },
+  {
+   "id": "remolque",
+   "titulo": "Con remolque",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Mira primero la MMA del remolque y después la del conjunto."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Remolque",
+      "MMA del conjunto",
+      "Qué necesitas"
+     ],
+     "filas": [
+      [
+       "Hasta 750 kg",
+       "Coche de hasta 3.500 kg más remolque",
+       "Solo el B"
+      ],
+      [
+       "Más de 750 kg",
+       "Hasta 3.500 kg",
+       "Solo el B"
+      ],
+      [
+       "Más de 750 kg",
+       "De 3.500 a 4.250 kg",
+       "El B y una prueba o formación"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Para remolques mayores existe el **B+E**: el coche del B con un remolque de hasta 3.500 kg de MMA. Exige tener ya el B."
+    },
+    {
+     "t": "clave",
+     "v": "Con un remolque de hasta 750 kg te basta el B, aunque el coche llegue a 3.500 kg."
+    }
+   ]
+  },
+  {
+   "id": "novel",
+   "titulo": "El primer año y la placa L",
+   "ley": [
+    "rgv:v-13",
+    "rgc:a20",
+    "ltsv:a63"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Durante **un año** desde que obtienes tu primer permiso debes llevar la placa **L**, verde y blanca."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Va **detrás, a la izquierda**, en un sitio visible.",
+      "La lleva el vehículo que tú conduces, aunque no sea tuyo.",
+      "Es movible: se quita cuando conduce otra persona."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "No la necesitas si ya habías tenido otro permiso durante al menos un año."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Situación del novel",
+      "Cuánto dura"
+     ],
+     "filas": [
+      [
+       "Placa L",
+       "1 año"
+      ],
+      [
+       "Tasa de alcohol reducida",
+       "2 años"
+      ],
+      [
+       "Saldo inicial de 8 puntos",
+       "Permiso de hasta 3 años"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Son tres plazos distintos. Quitar la L al año no te quita la tasa reducida, que dura dos."
+    }
+   ]
+  },
+  {
+   "id": "vigencia",
+   "titulo": "Cuánto dura el permiso",
+   "ley": [
+    "rgcond:a12",
+    "rgcond:a13",
+    "rgcond:a10"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Tu edad",
+      "Vigencia del B"
+     ],
+     "filas": [
+      [
+       "Hasta los 65 años",
+       "10 años"
+      ],
+      [
+       "Desde los 65 años",
+       "5 años"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El plazo puede ser menor si tienes una enfermedad que puede agravarse."
+    },
+    {
+     "t": "texto",
+     "v": "Para renovarlo tienes que acreditar que conservas las **aptitudes psicofísicas**. Puedes pedirlo desde **tres meses** antes de que caduque, sin perder esos días."
+    },
+    {
+     "t": "clave",
+     "v": "Con el permiso caducado no puedes conducir."
+    },
+    {
+     "t": "texto",
+     "v": "Si cambias de domicilio o de otro dato del permiso, comunícalo a Tráfico en **15 días**."
+    }
+   ]
+  },
+  {
+   "id": "documentos",
+   "titulo": "Papeles y seguro",
+   "ley": [
+    "ltsv:a59",
+    "rgv:a26",
+    "ltsv:a104",
+    "ltsv:a78",
+    "ltsv:a11",
+    "rgcond:a3"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Al conducir debes llevar, y enseñar al agente que te los pida:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Tu **permiso de conducir**, válido y en vigor.",
+      "El **permiso de circulación** del coche.",
+      "La **tarjeta de inspección técnica** (tarjeta ITV)."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con un remolque de hasta 750 kg, añade la tarjeta de inspección técnica del remolque."
+    },
+    {
+     "t": "clave",
+     "v": "Vale el formato físico o el digital."
+    },
+    {
+     "t": "texto",
+     "v": "El coche tiene que tener **seguro obligatorio**. Si no lo tiene, el agente puede **inmovilizarlo** y la ITV no puede salir favorable."
+    },
+    {
+     "t": "texto",
+     "v": "Si el coche es tuyo, debes impedir que lo conduzca quien nunca ha tenido permiso."
+    }
+   ]
+  },
+  {
+   "id": "saldo",
+   "titulo": "Tu saldo de puntos",
+   "ley": [
+    "ltsv:a63",
+    "ltsv:a65"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Conductor",
+      "Puntos"
+     ],
+     "filas": [
+      [
+       "Permiso de hasta 3 años de antigüedad",
+       "8"
+      ],
+      [
+       "Tras perderlos todos y volver a obtenerlo",
+       "8"
+      ],
+      [
+       "Los demás",
+       "12"
+      ],
+      [
+       "Máximo que se puede acumular",
+       "15"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si pasas **dos años** sin sanciones firmes que quiten puntos, tu saldo sube a 12, también si empezaste con 8."
+    },
+    {
+     "t": "texto",
+     "v": "Quien conserva todos los puntos recibe 2 más durante los tres primeros años y 1 más por los tres siguientes, hasta llegar a 15."
+    },
+    {
+     "t": "texto",
+     "v": "Un curso de **conducción segura y eficiente** da 2 puntos extra si tienes saldo positivo, sin pasar de 15."
+    }
+   ]
+  },
+  {
+   "id": "perder",
+   "titulo": "Qué quita puntos",
+   "ley": [
+    "ltsv:anii",
+    "ltsv:aniv",
+    "ltsv:a64",
+    "ltsv:a65",
+    "ltsv:a80"
+   ],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Puntos",
+      "Infracción"
+     ],
+     "filas": [
+      [
+       "6",
+       "Móvil en la mano; drogas; negarse a las pruebas; conducción temeraria; sentido contrario"
+      ],
+      [
+       "6",
+       "Poner en peligro o entorpecer a ciclistas al adelantarlos, o no dejarles 1,5 m"
+      ],
+      [
+       "6 o 4",
+       "Superar la tasa de alcohol, según la cantidad"
+      ],
+      [
+       "4",
+       "Semáforo en rojo, stop, ceda el paso; distancia de seguridad"
+      ],
+      [
+       "4",
+       "Cinturón, casco o silla infantil; marcha atrás en autopista o autovía"
+      ],
+      [
+       "3",
+       "Auriculares; navegador en la mano; detector de radares; cambio de sentido indebido"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Por **velocidad** se pierden 2, 4 o 6 puntos según el exceso. En una vía de 120, el radar quita 2 puntos desde 151 km/h. En una de 30, desde 51 km/h."
+    },
+    {
+     "t": "clave",
+     "v": "En un solo día pierdes como máximo **8 puntos**, salvo que haya infracciones muy graves como alcohol, drogas o conducción temeraria."
+    },
+    {
+     "t": "ojo",
+     "v": "Solo se pierden puntos con vehículos que exigen permiso o licencia. En bicicleta te multan, pero no te quitan puntos."
+    },
+    {
+     "t": "texto",
+     "v": "Multas generales: hasta 100 € las leves, 200 € las graves y 500 € las muy graves. La velocidad y el alcohol tienen cuantías propias."
+    }
+   ]
+  },
+  {
+   "id": "recuperar",
+   "titulo": "Recuperar puntos y permiso",
+   "ley": [
+    "ltsv:a65",
+    "ltsv:a71",
+    "ltsv:aniii",
+    "rgcond:a38"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Si te quedan puntos**, un curso de sensibilización y reeducación vial te devuelve hasta **6**. Se puede hacer una vez cada dos años."
+    },
+    {
+     "t": "texto",
+     "v": "**Si te quedas a cero**, pierdes el permiso. Para volver a tenerlo:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Esperas **6 meses** desde la notificación.",
+      "Haces un curso de hasta 30 horas.",
+      "Apruebas un examen teórico."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si vuelves a perderlos todos en los tres años siguientes, la espera sube a **12 meses**."
+    },
+    {
+     "t": "clave",
+     "v": "Conductores profesionales: 3 meses la primera vez y 6 la segunda. Para el curso parcial, una vez al año."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "permiso-01",
+   "p": "¿Qué edad mínima debes haber cumplido para obtener el permiso B?",
+   "o": [
+    "17 años",
+    "18 años",
+    "16 años"
+   ],
+   "c": 1,
+   "explica": "El permiso B exige 18 años cumplidos. Con 16 puedes obtener el A1, para motos de hasta 125 cm³.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-02",
+   "p": "¿Qué MMA máxima puede tener un coche de gasolina sin remolque para conducirlo con el permiso B?",
+   "o": [
+    "3.500 kg",
+    "4.250 kg",
+    "2.500 kg"
+   ],
+   "c": 0,
+   "explica": "El B llega a 3.500 kg de MMA. Los 4.250 kg solo aparecen con ciertos remolques o con vehículos de mercancías de energía alternativa.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-03",
+   "p": "Quieres alquilar un vehículo de diez plazas, contando la tuya. Iréis seis personas. ¿Te basta el permiso B?",
+   "o": [
+    "Sí, porque viajáis menos de nueve",
+    "Sí, si no pasa de 3.500 kg",
+    "No, tiene demasiadas plazas"
+   ],
+   "c": 2,
+   "explica": "El B cubre vehículos construidos para ocho pasajeros como máximo, además del conductor. Cuentan las plazas del vehículo, no las que ocupas.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-04",
+   "p": "Tienes el B desde hace cuatro años, sin restricciones. ¿Qué motos puedes conducir en España sin otro permiso?",
+   "o": [
+    "Las del permiso A2",
+    "Ninguna, solo ciclomotores",
+    "Las del permiso A1"
+   ],
+   "c": 2,
+   "explica": "Con más de tres años de antigüedad, el B permite llevar en España las motos del A1: hasta 125 cm³ y 11 kW. Las del A2 siguen exigiendo su permiso.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-05",
+   "p": "Solo tienes el B, desde hace cinco años, y conduces una moto de 125 cm³. ¿Dónde vale esa ampliación del B?",
+   "o": [
+    "En toda la Unión Europea",
+    "Solo dentro de España",
+    "En España y en Portugal"
+   ],
+   "c": 1,
+   "explica": "El reglamento limita esta posibilidad al territorio nacional. Que el permiso B sirva en la Unión Europea no extiende esta ampliación para motos.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-06",
+   "p": "Acabas de obtener el permiso B con 18 años. ¿Puedes conducir un ciclomotor?",
+   "o": [
+    "Sí, el B lo permite desde el primer día",
+    "Sí, cuando pase un año",
+    "No, necesitas también el AM"
+   ],
+   "c": 0,
+   "explica": "El B autoriza a conducir ciclomotores sin esperar. La espera de tres años es para las motos del A1.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-07",
+   "p": "Tu coche tiene 3.500 kg de MMA y el remolque, 700 kg. ¿Te basta el permiso B?",
+   "o": [
+    "No, porque el conjunto pasa de 3.500 kg",
+    "Sí, porque el remolque no pasa de 750 kg",
+    "Sí, pero solo con el remolque vacío"
+   ],
+   "c": 1,
+   "explica": "Con remolques de hasta 750 kg de MMA basta el B, aunque el conjunto supere los 3.500 kg. El tope del conjunto se mira cuando el remolque pasa de 750.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-08",
+   "p": "Tu coche tiene 1.900 kg de MMA y el remolque, 1.300 kg. ¿Te basta el permiso B sin nada más?",
+   "o": [
+    "No, el remolque pasa de 750 kg",
+    "No, necesitas una prueba adicional",
+    "Sí, el conjunto no pasa de 3.500 kg"
+   ],
+   "c": 2,
+   "explica": "Suman 3.200 kg. Con un remolque de más de 750 kg basta el B si el conjunto no supera los 3.500 kg. La prueba adicional se exige por encima de esa cifra.",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-09",
+   "p": "Tu coche tiene 2.200 kg de MMA y el remolque, 1.800 kg. ¿Qué te exige la ley como mínimo?",
+   "o": [
+    "El B y una prueba o formación específica",
+    "Solo el B",
+    "El permiso C1"
+   ],
+   "c": 0,
+   "explica": "El conjunto suma 4.000 kg: más de 3.500 y no más de 4.250. En ese tramo, el B necesita una prueba práctica o una formación que la sustituya.",
+   "ley": [
+    "rgcond:a4",
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "permiso-10",
+   "p": "El B es tu primer permiso. ¿Durante cuánto tiempo debes llevar la placa L?",
+   "o": [
+    "1 año",
+    "2 años",
+    "3 años"
+   ],
+   "c": 0,
+   "explica": "La L es obligatoria durante el primer año. Los dos años corresponden a la tasa de alcohol reducida, no a la placa.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-11",
+   "p": "¿Dónde se coloca la placa L en un turismo?",
+   "o": [
+    "Detrás, a la derecha",
+    "Delante, junto a la matrícula",
+    "Detrás, a la izquierda"
+   ],
+   "c": 2,
+   "explica": "Va en la parte posterior izquierda y en sitio visible. Así la ve quien circula detrás de ti o se prepara para adelantarte.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-12",
+   "p": "Tienes el permiso desde hace cuatro meses y conduces el coche de tu madre, conductora veterana. ¿Debes poner la L?",
+   "o": [
+    "No, porque el coche es suyo",
+    "Sí, porque conduces tú",
+    "Solo si ella no va contigo"
+   ],
+   "c": 1,
+   "explica": "La L indica quién conduce, no de quién es el coche. Como es movible, se quita cuando vuelva a conducir tu madre.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-13",
+   "p": "Tienes el permiso A1 desde hace dos años y conduces moto. Hoy obtienes el B. ¿Debes llevar la L en el coche?",
+   "o": [
+    "Sí, porque es tu primer coche",
+    "No, ya tuviste otro permiso más de un año",
+    "Sí, pero solo seis meses"
+   ],
+   "c": 1,
+   "explica": "La L es para quien obtiene un permiso por primera vez. No cuenta como primera vez si ya tuviste otro, de cualquier clase, durante al menos un año.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "novel"
+  },
+  {
+   "id": "permiso-14",
+   "p": "Tienes 19 años y buena salud. ¿Cuántos años de vigencia tendrá tu permiso B?",
+   "o": [
+    "10 años",
+    "5 años",
+    "15 años"
+   ],
+   "c": 0,
+   "explica": "El B dura diez años mientras no cumplas 65. Los cinco años son para los permisos de camión y autobús, o para el B a partir de los 65.",
+   "ley": [
+    "rgcond:a12"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-15",
+   "p": "Un conductor sano de 66 años renueva su permiso B. ¿Qué vigencia ordinaria tendrá?",
+   "o": [
+    "10 años",
+    "3 años",
+    "5 años"
+   ],
+   "c": 2,
+   "explica": "A partir de los 65 años el B pasa de diez a cinco años de vigencia. Los tres años son para los permisos de camión y autobús a esa edad.",
+   "ley": [
+    "rgcond:a12"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-16",
+   "p": "Tu permiso caducó ayer y ya tienes cita para renovarlo. ¿Puedes conducir mientras tanto?",
+   "o": [
+    "No, caducado no te autoriza a conducir",
+    "Sí, porque ya tienes la cita",
+    "Sí, durante los 15 días siguientes"
+   ],
+   "c": 0,
+   "explica": "Un permiso vencido no autoriza a conducir y el agente puede intervenirlo. La cita no lo prorroga; por eso se puede renovar desde tres meses antes.",
+   "ley": [
+    "rgcond:a12",
+    "rgcond:a13"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-17",
+   "p": "Te mudas a otra ciudad. ¿Qué plazo tienes para comunicar a Tráfico tu nuevo domicilio?",
+   "o": [
+    "1 mes",
+    "15 días",
+    "3 meses"
+   ],
+   "c": 1,
+   "explica": "Los cambios de datos del permiso y de domicilio se comunican en quince días. Los tres meses son la antelación máxima para renovar.",
+   "ley": [
+    "rgcond:a10"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vigencia"
+  },
+  {
+   "id": "permiso-18",
+   "p": "Un agente te pide la documentación de tu turismo. ¿Qué debes llevar, además del permiso de conducir?",
+   "o": [
+    "Factura de compra y permiso de circulación",
+    "Tarjeta de inspección técnica y factura del taller",
+    "Permiso de circulación y tarjeta de inspección técnica"
+   ],
+   "c": 2,
+   "explica": "La ley pide tres documentos: permiso de conducir, permiso de circulación y tarjeta de inspección técnica. Las facturas no están en la lista.",
+   "ley": [
+    "ltsv:a59",
+    "rgv:a26"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-19",
+   "p": "¿En qué formato puedes acreditar que tienes el permiso de conducir en España?",
+   "o": [
+    "Solo en la tarjeta de plástico",
+    "En formato físico o digital",
+    "En una foto de la tarjeta"
+   ],
+   "c": 1,
+   "explica": "La ley admite la presentación física o digital de la autorización. Una foto hecha por ti no es el documento digital.",
+   "ley": [
+    "ltsv:a59"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-20",
+   "p": "En un control descubren que tu coche no tiene seguro obligatorio. ¿Qué puede hacer el agente con el coche?",
+   "o": [
+    "Inmovilizarlo",
+    "Dejarte seguir si lo contratas esa semana",
+    "Dejarte seguir solo por vías urbanas"
+   ],
+   "c": 0,
+   "explica": "La falta de seguro obligatorio permite inmovilizar el vehículo. No hay un plazo de cortesía ni vías en las que se pueda circular sin él.",
+   "ley": [
+    "ltsv:a104"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "documentos"
+  },
+  {
+   "id": "permiso-21",
+   "p": "Obtienes tu primer permiso de conducir. ¿Con cuántos puntos empiezas?",
+   "o": [
+    "8 puntos",
+    "12 puntos",
+    "10 puntos"
+   ],
+   "c": 0,
+   "explica": "Con una antigüedad de hasta tres años el saldo inicial es de 8 puntos. Los 12 son el saldo inicial general.",
+   "ley": [
+    "ltsv:a63"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-22",
+   "p": "Empezaste con 8 puntos y llevas dos años sin sanciones que quiten puntos. ¿Qué saldo te corresponde?",
+   "o": [
+    "10 puntos",
+    "8 puntos",
+    "12 puntos"
+   ],
+   "c": 2,
+   "explica": "Pasados dos años sin sanciones firmes con pérdida de puntos, el saldo de quien empezó con 8 sube a 12.",
+   "ley": [
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-23",
+   "p": "¿Cuál es el máximo de puntos que puede acumular un conductor?",
+   "o": [
+    "12 puntos",
+    "15 puntos",
+    "20 puntos"
+   ],
+   "c": 1,
+   "explica": "Con las bonificaciones por conservar los puntos o por cursos se llega a 15 como máximo. Los 12 son el saldo inicial general.",
+   "ley": [
+    "ltsv:a63"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-24",
+   "p": "Te sancionan por conducir con el móvil sujeto en la mano. ¿Cuántos puntos pierdes?",
+   "o": [
+    "3 puntos",
+    "4 puntos",
+    "6 puntos"
+   ],
+   "c": 2,
+   "explica": "Usar el teléfono sujetándolo con la mano quita 6 puntos. Son 3 cuando lo manipulas sin sujetarlo, por ejemplo fijado en un soporte.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-25",
+   "p": "Tu semáforo (A) está así y pasas sin detenerte. ¿Cuántos puntos te puede costar?",
+   "o": [
+    "4 puntos",
+    "6 puntos",
+    "2 puntos"
+   ],
+   "c": 0,
+   "explica": "No detenerse ante la luz roja quita 4 puntos, igual que saltarse un stop o un ceda el paso. Los 6 se reservan a conductas como el móvil en la mano o las drogas.",
+   "ley": [
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "perder",
+   "imagen": {
+    "escena": {
+     "tipo": "cruce",
+     "ramas": "NSEO",
+     "vehiculos": [
+      {
+       "id": "A",
+       "rama": "S",
+       "va": "N"
+      }
+     ],
+     "semaforos": {
+      "S": "rojo"
+     },
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "permiso-26",
+   "p": "El mismo día te denuncian por no llevar cinturón, no guardar la distancia y saltarte un semáforo: 4 puntos cada una. ¿Cuántos pierdes como máximo?",
+   "o": [
+    "12 puntos",
+    "8 puntos",
+    "4 puntos"
+   ],
+   "c": 1,
+   "explica": "En un solo día el tope es de 8 puntos si ninguna infracción es muy grave. Las tres son graves. Con alcohol o drogas de por medio, ese tope no vale.",
+   "ley": [
+    "ltsv:a64",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-27",
+   "p": "Vas en bicicleta y te sancionan por saltarte un semáforo en rojo. ¿Pierdes puntos del permiso de conducir?",
+   "o": [
+    "Sí, los mismos 4 puntos",
+    "Sí, pero la mitad",
+    "No, la bicicleta no exige permiso"
+   ],
+   "c": 2,
+   "explica": "Solo se pierden puntos al conducir vehículos para los que se exige permiso o licencia. La multa sí puede llegar.",
+   "ley": [
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-28",
+   "p": "En una autovía limitada a 120 km/h, el radar te capta a 155 km/h. ¿Qué sanción corresponde?",
+   "o": [
+    "300 € y 2 puntos",
+    "100 € y ningún punto",
+    "500 € y 6 puntos"
+   ],
+   "c": 0,
+   "explica": "Con límite de 120, entre 151 y 170 km/h son 300 € y 2 puntos. Hasta 150 km/h serían 100 € sin puntos.",
+   "ley": [
+    "ltsv:aniv"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "perder"
+  },
+  {
+   "id": "permiso-29",
+   "p": "No eres conductor profesional y pierdes todos los puntos por primera vez. ¿Cuánto debes esperar para obtener otro permiso?",
+   "o": [
+    "3 meses",
+    "6 meses",
+    "12 meses"
+   ],
+   "c": 1,
+   "explica": "La espera es de seis meses desde la notificación. Tres meses es el plazo de los profesionales; doce, el de quien vuelve a perderlos todos en tres años.",
+   "ley": [
+    "ltsv:a71",
+    "rgcond:a38"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-30",
+   "p": "Te quedan 5 puntos de 12 y superas un curso de sensibilización y reeducación vial. ¿Cuántos puedes recuperar como máximo?",
+   "o": [
+    "4 puntos",
+    "7 puntos",
+    "6 puntos"
+   ],
+   "c": 2,
+   "explica": "El curso para quien ha perdido parte de los puntos devuelve hasta 6. Para volver a los 12 completos hacen falta dos años sin sanciones que quiten puntos.",
+   "ley": [
+    "ltsv:a65",
+    "ltsv:aniii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "recuperar"
+  }
+ ]
+}

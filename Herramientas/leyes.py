@@ -17,7 +17,10 @@ HOY = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().strftime("%Y%m
 def parrafos(v):
     for e in v:
         if e.tag == "blockquote":
-            continue  # notas de redacción del BOE
+            # Sin clase o con caducidad son notas de redacción del BOE; "sangrado" es texto de la norma.
+            if e.get("class") == "sangrado" and not "".join(e.itertext()).strip().startswith("Tomo II"):
+                yield from parrafos(e)
+            continue
         if e.tag == "table":
             for f in e.iter("tr"):
                 celdas = []
@@ -39,6 +42,8 @@ for ley in ("rgc", "ltsv", "rgcond", "rgv"):
     sal, txt = {}, []
     for b in r.findall(".//bloque"):
         vs = [v for v in b.findall("version") if (v.get("fecha_vigencia") or "0") <= HOY]
+        if (b.get("fecha_caducidad") or "99999999") <= HOY:
+            continue  # precepto derogado
         if not vs or b.get("tipo") in ("preambulo", "firma"):
             continue
         v = max(vs, key=lambda v: (v.get("fecha_vigencia"), v.get("fecha_publicacion")))

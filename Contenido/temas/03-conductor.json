@@ -1,0 +1,884 @@
+{
+ "id": "03-conductor",
+ "titulo": "En condiciones de conducir",
+ "icono": "steeringwheel",
+ "resumen": "Tasas de alcohol, pruebas, drogas, cansancio, móvil y cómo sentarse al volante.",
+ "apartados": [
+  {
+   "id": "tasas",
+   "titulo": "Tasas de alcohol",
+   "ley": [
+    "rgc:a20",
+    "ltsv:a14"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El alcohol se mide en sangre (gramos por litro) o en aire espirado (miligramos por litro). No puedes **superar** estas tasas:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Conductor",
+      "Sangre (g/l)",
+      "Aire (mg/l)"
+     ],
+     "filas": [
+      [
+       "General, también en bicicleta",
+       "0,5",
+       "0,25"
+      ],
+      [
+       "Dos primeros años de permiso",
+       "0,3",
+       "0,15"
+      ],
+      [
+       "Vehículos de la lista de abajo",
+       "0,3",
+       "0,15"
+      ],
+      [
+       "Menor de edad",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La tasa en aire es la mitad que en sangre: 0,5 y 0,25; 0,3 y 0,15."
+    },
+    {
+     "t": "texto",
+     "v": "La tasa de 0,3 se aplica, tengas la antigüedad que tengas, a estos vehículos:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Mercancías con **más de 3.500 kg** de MMA o mercancías peligrosas.",
+      "Viajeros con más de nueve plazas y servicio público, como el taxi.",
+      "Transporte escolar o de menores, urgencias y transportes especiales."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "La tasa reducida del novel dura **dos años**. La placa L, solo uno."
+    }
+   ]
+  },
+  {
+   "id": "pruebas",
+   "titulo": "Las pruebas de alcohol",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a21",
+    "rgc:a22",
+    "rgc:a23"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Todo conductor está **obligado** a hacer la prueba. No hace falta que hayas cometido una infracción: te pueden parar en un control preventivo."
+    },
+    {
+     "t": "texto",
+     "v": "También están obligados los demás usuarios, como los peatones, si están implicados en un accidente o han cometido una infracción."
+    },
+    {
+     "t": "texto",
+     "v": "La prueba normal es soplar en un **etilómetro**. Si superas la tasa, se hace una segunda."
+    },
+    {
+     "t": "clave",
+     "v": "Entre la primera y la segunda prueba pasan al menos 10 minutos."
+    },
+    {
+     "t": "ojo",
+     "v": "Si no llegas al límite, pero tienes síntomas evidentes de haber bebido, también te harán la segunda prueba."
+    },
+    {
+     "t": "texto",
+     "v": "Puedes pedir un análisis de contraste, por ejemplo de sangre. Si sale positivo, lo **pagas tú**."
+    }
+   ]
+  },
+  {
+   "id": "drogas",
+   "titulo": "Drogas y medicamentos",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a27"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Con las drogas no hay una tasa permitida. No puedes conducir con **presencia** de drogas en el organismo."
+    },
+    {
+     "t": "texto",
+     "v": "La primera prueba es de **saliva**. Después se analiza otra muestra de saliva."
+    },
+    {
+     "t": "clave",
+     "v": "Alcohol: hay un límite. Drogas: basta con que estén presentes."
+    },
+    {
+     "t": "texto",
+     "v": "Se excluyen las sustancias **recetadas** por un médico con fin terapéutico, pero solo si estás en condiciones de conducir con atención y precaución."
+    },
+    {
+     "t": "ojo",
+     "v": "La receta no lo arregla todo. No puedes conducir bajo el efecto de un medicamento que altere tu estado físico o mental."
+    }
+   ]
+  },
+  {
+   "id": "sancion",
+   "titulo": "Qué pasa si das positivo",
+   "ley": [
+    "ltsv:a80",
+    "ltsv:anii",
+    "ltsv:a77",
+    "rgc:a25"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Superar la tasa, conducir con drogas y negarse a las pruebas son infracciones **muy graves**."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Infracción",
+      "Multa",
+      "Puntos"
+     ],
+     "filas": [
+      [
+       "Entre 0,25 y 0,50 mg/l en aire",
+       "500 €",
+       "4"
+      ],
+      [
+       "Más de 0,50 mg/l en aire",
+       "1.000 €",
+       "6"
+      ],
+      [
+       "Drogas",
+       "1.000 €",
+       "6"
+      ],
+      [
+       "Negarse a la prueba",
+       "1.000 €",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Para noveles y profesionales, los tramos en aire son de más de 0,15 a 0,30 mg/l y más de 0,30."
+    },
+    {
+     "t": "texto",
+     "v": "La multa también es de 1.000 € si ya te sancionaron por alcohol en el año anterior, aunque no llegues al doble de la tasa."
+    },
+    {
+     "t": "clave",
+     "v": "Negarse no evita la sanción: 1.000 € y 6 puntos, y el coche puede quedar inmovilizado."
+    },
+    {
+     "t": "texto",
+     "v": "Si das positivo, el agente puede **inmovilizar** el coche, salvo que lo lleve otra persona habilitada para conducir."
+    }
+   ]
+  },
+  {
+   "id": "cansancio",
+   "titulo": "Sueño, cansancio y enfermedad",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a17",
+    "rgc:a45",
+    "rgcond:aniv",
+    "rgcond:anv"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Tienes que estar **en todo momento** en condiciones de controlar el coche. Si el sueño o el cansancio te lo impiden, no puedes seguir."
+    },
+    {
+     "t": "texto",
+     "v": "Estos factores cambian tu forma de conducir y tu **tiempo de reacción**:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Alcohol, drogas y medicamentos.",
+      "Enfermedades.",
+      "Estados emocionales.",
+      "Fatiga y sueño."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Si notas sueño, para en un lugar adecuado, fuera de la circulación. Sigue solo cuando estés en condiciones."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-123"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Tu estado físico y mental también cuenta para elegir la velocidad, igual que la vía o el tiempo."
+    },
+    {
+     "t": "texto",
+     "v": "Algunas enfermedades impiden obtener o renovar el permiso si no están controladas, como la **apnea del sueño** con somnolencia durante el día."
+    }
+   ]
+  },
+  {
+   "id": "movil",
+   "titulo": "Móvil, auriculares y pantallas",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18",
+    "ltsv:anii"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Conducir exige **atención permanente**. Está prohibido usar el móvil, el navegador u otro sistema de comunicación con las manos."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Con el coche en marcha",
+      "¿Se puede?"
+     ],
+     "filas": [
+      [
+       "Hablar sin manos ni auriculares",
+       "Sí"
+      ],
+      [
+       "Móvil en la mano, con altavoz",
+       "No"
+      ],
+      [
+       "Un auricular o dos",
+       "No"
+      ],
+      [
+       "Escribir un destino en el navegador",
+       "No"
+      ],
+      [
+       "Mirar el GPS o la cámara trasera",
+       "Sí"
+      ],
+      [
+       "Ver vídeos, la tele o internet",
+       "No"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Manos libres de verdad: sin tocar el aparato y sin auriculares."
+    },
+    {
+     "t": "texto",
+     "v": "Sujetar el móvil con la mano quita 6 puntos. Los auriculares o manejar el navegador con la mano, 3."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el 01/10/2026, el reglamento recoge que el motorista puede usar un intercomunicador homologado integrado en el casco, solo para hablar o navegar y si no afecta a la seguridad."
+    },
+    {
+     "t": "texto",
+     "v": "Los **detectores** y los **inhibidores** de radar están prohibidos. Los avisadores que informan de dónde están los radares se permiten."
+    }
+   ]
+  },
+  {
+   "id": "posicion",
+   "titulo": "Posición, visión y ocupantes",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18",
+    "rgc:a19",
+    "rgcond:anv"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Antes de arrancar, prepara tu puesto:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Regula el **asiento** para sentarte en una posición correcta.",
+      "Ajusta los **retrovisores**, el **cinturón** y el **reposacabezas**.",
+      "Comprueba que las puertas están cerradas."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En marcha debes conservar tres cosas: la **libertad de movimientos**, el **campo de visión** y la **atención**."
+    },
+    {
+     "t": "clave",
+     "v": "También eres responsable de que los pasajeros vayan bien sentados y de que objetos y animales no te estorben."
+    },
+    {
+     "t": "texto",
+     "v": "Los cristales tienen que dejarte ver bien toda la vía. No puedes llevar láminas ni adhesivos que lo impidan."
+    },
+    {
+     "t": "texto",
+     "v": "En las ventanillas **posteriores** se permiten cortinillas o láminas contra el sol si el coche lleva **dos retrovisores exteriores** reglamentarios."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "conductor-01",
+   "p": "Tienes el permiso B desde hace diez años y conduces tu turismo. ¿Qué tasa de alcohol en sangre no puedes superar?",
+   "o": [
+    "0,3 g/l",
+    "0,5 g/l",
+    "0,8 g/l"
+   ],
+   "c": 1,
+   "explica": "La tasa general en sangre es 0,5 g/l. La de 0,3 es para los dos primeros años de permiso y para vehículos como el taxi o el autobús.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-02",
+   "p": "Conductor de turismo particular con seis años de permiso: ¿qué tasa de alcohol en aire espirado no puede superar?",
+   "o": [
+    "0,25 mg/l",
+    "0,50 mg/l",
+    "0,15 mg/l"
+   ],
+   "c": 0,
+   "explica": "En aire la tasa general es 0,25 mg/l. El 0,5 corresponde a la medida en sangre, en gramos por litro.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-03",
+   "p": "Obtuviste el permiso B, tu primer permiso, hace 18 meses. ¿Qué tasa en aire espirado no puedes superar?",
+   "o": [
+    "0,25 mg/l",
+    "0,30 mg/l",
+    "0,15 mg/l"
+   ],
+   "c": 2,
+   "explica": "Durante los dos primeros años la tasa en aire es 0,15 mg/l. El 0,30 es la medida en sangre: 0,3 gramos por litro.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-04",
+   "p": "Obtuviste el B hace dos años y medio y conduces tu turismo. ¿Qué tasa en sangre se te aplica?",
+   "o": [
+    "0,3 g/l",
+    "0 g/l",
+    "0,5 g/l"
+   ],
+   "c": 2,
+   "explica": "La tasa reducida termina a los dos años. Desde entonces, en un turismo particular se te aplica la general de 0,5 g/l.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-05",
+   "p": "Una persona de 17 años conduce un ciclomotor. ¿Qué tasa de alcohol en sangre se le permite?",
+   "o": [
+    "0,3 g/l",
+    "0 g/l",
+    "0,5 g/l"
+   ],
+   "c": 1,
+   "explica": "El conductor menor de edad no puede superar 0 g/l, con ningún vehículo. El 0,3 es para conductores adultos noveles o con vehículos como el taxi.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-06",
+   "p": "Una taxista con doce años de permiso está de servicio. ¿Qué tasa en sangre no puede superar?",
+   "o": [
+    "0,3 g/l",
+    "0,5 g/l",
+    "0 g/l"
+   ],
+   "c": 0,
+   "explica": "En los vehículos de servicio público la tasa es 0,3 g/l, sin importar la antigüedad del permiso. En su coche particular sería 0,5.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-07",
+   "p": "Una persona adulta con diez años de permiso vuelve a casa en bicicleta tras beber. ¿Se le aplica un límite de alcohol?",
+   "o": [
+    "No, la bicicleta no lleva motor",
+    "Sí, 0,5 g/l en sangre",
+    "Solo si va por carretera"
+   ],
+   "c": 1,
+   "explica": "La tasa general alcanza también a los conductores de bicicletas, en cualquier vía. No tener motor no libra del límite.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-08",
+   "p": "Repartes paquetes en una furgoneta de 3.500 kg de MMA y tienes el B desde hace ocho años. ¿Qué tasa en aire se te aplica?",
+   "o": [
+    "0,15 mg/l",
+    "0,50 mg/l",
+    "0,25 mg/l"
+   ],
+   "c": 2,
+   "explica": "En mercancías, la tasa de 0,15 se aplica cuando la MMA supera los 3.500 kg. Tu furgoneta los iguala, así que rige la general.",
+   "ley": [
+    "rgc:a20"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "tasas"
+  },
+  {
+   "id": "conductor-09",
+   "p": "En un control de alcoholemia, un agente te hace esta señal. Conduces bien y no has bebido. ¿Puedes negarte a soplar?",
+   "o": [
+    "No, todo conductor está obligado",
+    "Sí, si no has cometido una infracción",
+    "Sí, si no hay síntomas"
+   ],
+   "c": 0,
+   "explica": "Los controles preventivos obligan a cualquier conductor, sin necesidad de infracción ni de síntomas. Negarse es una infracción muy grave.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a21"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "pruebas",
+   "imagen": {
+    "agente": "brazo-arriba"
+   }
+  },
+  {
+   "id": "conductor-10",
+   "p": "La primera prueba de alcohol te da positivo. ¿Cuánto tiempo mínimo debe pasar hasta la segunda?",
+   "o": [
+    "10 minutos",
+    "5 minutos",
+    "30 minutos"
+   ],
+   "c": 0,
+   "explica": "Tienes derecho a comprobar que entre las dos pruebas pasan al menos 10 minutos.",
+   "ley": [
+    "rgc:a23"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-11",
+   "p": "Das positivo, pides un análisis de sangre de contraste y también sale positivo. ¿Quién lo paga?",
+   "o": [
+    "La Administración",
+    "La mitad cada uno",
+    "Tú"
+   ],
+   "c": 2,
+   "explica": "Si el contraste confirma el positivo, lo paga quien lo pidió. Si sale negativo, te devuelven el depósito.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a23"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-12",
+   "p": "Vas a pie y te ves implicado en un accidente de tráfico. ¿Estás obligado a hacer la prueba de alcohol?",
+   "o": [
+    "No, solo se hace a conductores",
+    "Sí, por estar implicado en el accidente",
+    "Solo si hay heridos graves"
+   ],
+   "c": 1,
+   "explica": "Los demás usuarios de la vía también están obligados si están implicados en un accidente. La ley no exige que haya heridos.",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a21"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-13",
+   "p": "Soplas y quedas por debajo de tu tasa, pero muestras síntomas evidentes de haber bebido. ¿Qué hará el agente?",
+   "o": [
+    "Dejarte seguir sin más comprobaciones",
+    "Someterte a una segunda prueba",
+    "Quitarte los puntos allí mismo"
+   ],
+   "c": 1,
+   "explica": "Con síntomas evidentes se hace la segunda prueba aunque no alcances el límite. Los puntos se pierden con una sanción firme, no en el control.",
+   "ley": [
+    "rgc:a23",
+    "ltsv:a64"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "pruebas"
+  },
+  {
+   "id": "conductor-14",
+   "p": "¿Qué sanción lleva negarse a hacer la prueba de alcohol?",
+   "o": [
+    "1.000 € y 6 puntos",
+    "500 € y 4 puntos",
+    "200 € y 3 puntos"
+   ],
+   "c": 0,
+   "explica": "Negarse se sanciona con 1.000 € y 6 puntos. Los 500 € y 4 puntos corresponden a superar la tasa sin llegar a doblarla, la primera vez.",
+   "ley": [
+    "ltsv:a80",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-15",
+   "p": "Llevas ocho años con el B, nunca te han sancionado y das 0,40 mg/l en aire con tu turismo. ¿Qué multa corresponde?",
+   "o": [
+    "1.000 €",
+    "200 €",
+    "500 €"
+   ],
+   "c": 2,
+   "explica": "Superas 0,25 sin pasar del doble, que es 0,50, y no hay sanción por alcohol en el año anterior: 500 €. Con más de 0,50 serían 1.000 €.",
+   "ley": [
+    "ltsv:a80"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-16",
+   "p": "Das positivo. Tu acompañante tiene permiso B, no ha bebido y se ofrece a conducir. ¿Puede llevarse el coche?",
+   "o": [
+    "Sí, si está habilitado y en condiciones",
+    "No, el coche queda parado 24 horas",
+    "No, salvo que sea el titular"
+   ],
+   "c": 0,
+   "explica": "La inmovilización se evita o se levanta si otra persona habilitada, que ofrezca garantía a los agentes, se hace cargo. No tiene que ser la titular.",
+   "ley": [
+    "rgc:a25"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sancion"
+  },
+  {
+   "id": "conductor-17",
+   "p": "¿Qué cantidad de cannabis, sin receta, se permite en el organismo al conducir?",
+   "o": [
+    "La que no cause síntomas",
+    "Ninguna, basta con que haya presencia",
+    "La mitad que de alcohol"
+   ],
+   "c": 1,
+   "explica": "Con las drogas no hay tasa: se sanciona su presencia en el organismo. Encontrarse bien no evita la infracción.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-18",
+   "p": "Te paran para una prueba de drogas. ¿Qué muestra te piden normalmente?",
+   "o": [
+    "Orina",
+    "Aire espirado",
+    "Saliva"
+   ],
+   "c": 2,
+   "explica": "La prueba de drogas es salival, con un análisis posterior de otra muestra de saliva. El aire espirado se usa para el alcohol.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-19",
+   "p": "Tu médico te ha recetado un medicamento que te da mucho sueño. ¿Puedes conducir bajo ese efecto?",
+   "o": [
+    "Sí, porque lo ha recetado un médico",
+    "No, aunque lo tomes con receta",
+    "Sí, si el trayecto es corto"
+   ],
+   "c": 1,
+   "explica": "No puedes conducir bajo el efecto de un medicamento que altere tu estado físico o mental. La receta explica por qué lo tomas, pero no te quita el sueño.",
+   "ley": [
+    "rgc:a27",
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-20",
+   "p": "La prueba detecta una sustancia que tomas por prescripción médica. ¿Cuándo queda excluida de la prohibición de conducir con drogas?",
+   "o": [
+    "Si, además, estás en condiciones de conducir",
+    "Siempre que lleves la receta",
+    "Nunca, porque ha dado positivo"
+   ],
+   "c": 0,
+   "explica": "La ley pide las dos cosas: uso terapéutico prescrito y estar en condiciones de conducir con atención. La receta sola no basta.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "drogas"
+  },
+  {
+   "id": "conductor-21",
+   "p": "Conduces por una autovía, se te cierran los ojos y ves esta señal. ¿Qué debes hacer?",
+   "o": [
+    "Parar allí y descansar antes de seguir",
+    "Seguir con la ventanilla abierta",
+    "Seguir más despacio por la derecha"
+   ],
+   "c": 0,
+   "explica": "Debes estar siempre en condiciones de controlar el coche, y con ese sueño no lo estás. Ir más despacio o con aire fresco no lo arregla.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a17"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "cansancio",
+   "imagen": {
+    "senal": "S-123"
+   }
+  },
+  {
+   "id": "conductor-22",
+   "p": "Estás cansado, pero en condiciones de conducir. ¿Debes tener en cuenta el cansancio al elegir la velocidad?",
+   "o": [
+    "No, solo cuentan la vía y el tiempo",
+    "Solo si conduces de noche",
+    "Sí, cuentan tus condiciones físicas y psíquicas"
+   ],
+   "c": 2,
+   "explica": "La velocidad se adapta también al estado físico y mental del conductor, a cualquier hora. No depende solo de la vía o de la meteorología.",
+   "ley": [
+    "rgc:a45"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "cansancio"
+  },
+  {
+   "id": "conductor-23",
+   "p": "Mientras conduces, hablas con el altavoz del móvil y lo sujetas con la mano. ¿Está permitido?",
+   "o": [
+    "Sí, el altavoz es manos libres",
+    "No, estás usando las manos",
+    "Sí, si la llamada es breve"
+   ],
+   "c": 1,
+   "explica": "Solo puedes comunicarte sin emplear las manos ni auriculares. El altavoz no cambia nada si sujetas el teléfono.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-24",
+   "p": "Conduces tu coche y quieres oír música con un solo auricular. ¿Puedes?",
+   "o": [
+    "Sí, si el otro oído queda libre",
+    "Sí, si es inalámbrico",
+    "No, está prohibido cualquier auricular"
+   ],
+   "c": 2,
+   "explica": "La prohibición alcanza a cualquier tipo de auricular conectado a un reproductor de sonido. No distingue entre uno y dos, ni entre cable e inalámbrico.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-25",
+   "p": "Vas conduciendo y necesitas escribir otro destino en el navegador. ¿Qué haces?",
+   "o": [
+    "Paro donde esté permitido y lo escribo",
+    "Lo escribo en una recta sin tráfico",
+    "Lo escribo si está fijado al salpicadero"
+   ],
+   "c": 0,
+   "explica": "Está prohibido manejar el navegador con las manos mientras conduces, sin excepción por la recta o el soporte. Hacerlo quita 3 puntos.",
+   "ley": [
+    "ltsv:a13",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-26",
+   "p": "Con el coche en movimiento, ¿cuál de estas pantallas puede consultar el conductor?",
+   "o": [
+    "La de un vídeo sin sonido",
+    "La del GPS",
+    "La de una web con noticias"
+   ],
+   "c": 1,
+   "explica": "El dispositivo GPS está exceptuado de la prohibición. Vídeo e internet son incompatibles con la atención permanente, con sonido o sin él.",
+   "ley": [
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-27",
+   "p": "¿Cuál de estos aparatos puedes llevar en el coche?",
+   "o": [
+    "Un detector de radares",
+    "Un inhibidor de radares",
+    "Un avisador de la posición de los radares"
+   ],
+   "c": 2,
+   "explica": "La ley permite los mecanismos que informan de dónde están los radares. Detectores e inhibidores están prohibidos y quitan 3 y 6 puntos.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18",
+    "ltsv:anii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "movil"
+  },
+  {
+   "id": "conductor-28",
+   "p": "Quieres poner cortinillas contra el sol en las ventanillas posteriores. ¿Qué debe llevar el coche?",
+   "o": [
+    "Dos retrovisores exteriores",
+    "Una cámara de visión trasera",
+    "Un retrovisor interior más ancho"
+   ],
+   "c": 0,
+   "explica": "Se permiten en las ventanillas posteriores si hay dos espejos exteriores reglamentarios. La cámara no los sustituye en esta norma.",
+   "ley": [
+    "rgc:a19"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "posicion"
+  },
+  {
+   "id": "conductor-29",
+   "p": "Tu perro va suelto y salta hacia tus piernas mientras conduces. ¿Qué norma has incumplido?",
+   "o": [
+    "Llevar a los animales siempre en el maletero",
+    "Colocar a los animales para que no te estorben",
+    "Viajar siempre con otra persona que lo sujete"
+   ],
+   "c": 1,
+   "explica": "Debes cuidar que objetos y animales no interfieran con quien conduce. Esta norma fija ese resultado; no impone ni el maletero ni un acompañante.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "posicion"
+  },
+  {
+   "id": "conductor-30",
+   "p": "Tu acompañante va con los pies sobre el salpicadero. ¿Qué te corresponde hacer como conductor?",
+   "o": [
+    "Nada, es solo asunto suyo",
+    "Avisarle solo si vais por autopista",
+    "Pedirle que se siente correctamente"
+   ],
+   "c": 2,
+   "explica": "Debes mantener la posición adecuada y cuidar de que la mantengan los pasajeros, en cualquier vía.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a18"
+   ],
+   "fuente": null,
+   "dif": 1,
+   "ap": "posicion"
+  }
+ ]
+}
