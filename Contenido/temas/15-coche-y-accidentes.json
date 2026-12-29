@@ -491,7 +491,7 @@
    "bloques": [
     {
      "t": "clave",
-     "v": "Llama al **112** y sigue sus indicaciones: mandan sobre lo que leas aquí. No muevas a un herido ni le quites el casco, salvo que corra un peligro mayor, como un fuego, o que te lo indique el 112."
+     "v": "Llama al **112** y sigue sus indicaciones: mandan sobre lo que leas aquí. No muevas a un herido salvo que corra un peligro mayor, como un fuego, o que te lo indique el 112. El casco no se quita, salvo que le dificulte la respiración."
     },
     {
      "t": "lista",

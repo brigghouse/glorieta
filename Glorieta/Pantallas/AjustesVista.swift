@@ -9,8 +9,8 @@ struct BienvenidaVista: View {
             VStack(alignment: .leading, spacing: 26) {
                 HStack(spacing: 12) { ForEach(["P-4", "R-402", "R-1"], id: \.self) { PlacaSenal(codigo: $0, lado: 76) } }.padding(.top, 40)
                 Text("Aprueba el teórico del carnet B").font(.largeTitle.bold()).fixedSize(horizontal: false, vertical: true)
-                punto("book", "Apuntes claros", "16 temas con la normativa vigente, incluida la reforma de octubre de 2026.")
-                punto("checklist", "Preguntas explicadas", "Cada respuesta te dice por qué, con el artículo de la ley detrás.")
+                punto("book", "Apuntes claros", "19 temas con la normativa vigente, incluida la reforma de octubre de 2026.")
+                punto("checklist", "Preguntas explicadas", "Cada respuesta te dice por qué y en qué se apoya: la ley o el manual de la DGT.")
                 punto("lock", "Gratis y tuya", "Sin anuncios, sin cuenta y sin internet. Tu progreso no sale del iPhone.")
                 Text("Glorieta es una app independiente. No pertenece a la DGT y sus preguntas son propias, no las del examen oficial.").font(.footnote).foregroundStyle(.secondary)
             }
@@ -99,13 +99,13 @@ struct FuentesVista: View {
     var body: some View {
         List {
             Section {
-                Text("Los apuntes y las preguntas los hemos escrito nosotros a partir de la ley. No son las preguntas de la DGT, y Glorieta no tiene relación con la DGT ni con ningún organismo público.")
+                Text("Los apuntes y las preguntas los hemos escrito nosotros a partir de la ley y del manual de la DGT. No son las preguntas de la DGT, y Glorieta no tiene relación con la DGT ni con ningún organismo público.")
                 Text("Glorieta ayuda a estudiar. No sustituye a la autoescuela ni garantiza el aprobado, y ante una duda real manda el texto oficial.")
             }
             Section {
                 ForEach(leyes, id: \.1) { l in Link(l.0, destination: URL(string: "https://www.boe.es/buscar/act.php?id=\(l.1)")!) }
             } header: { Text("Textos oficiales") } footer: {
-                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025). Lo que no está en la ley, como la fatiga o la mecánica, lleva su fuente en cada pregunta: DGT, Ministerio de Sanidad, IDAE y otras.")
+                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025). Lo que no está en la ley, como la fatiga, la mecánica o los primeros auxilios, lleva su fuente en cada pregunta: DGT, Ministerio de Sanidad, IDAE y otras. Los manuales de la DGT de 2026 se han consultado en la copia que publica DAC Docencia. En un accidente real, sigue las indicaciones del 112.")
             }
         }
         .navigationTitle("Contenido").navigationBarTitleDisplayMode(.inline)

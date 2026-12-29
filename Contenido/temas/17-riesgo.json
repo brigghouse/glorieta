@@ -1,0 +1,1804 @@
+{
+ "id": "17-riesgo",
+ "titulo": "Riesgo y percepción",
+ "icono": "eye.trianglebadge.exclamationmark",
+ "resumen": "Por qué hay siniestros, quién corre más riesgo y qué te hace ver tarde, decidir mal o reaccionar despacio.",
+ "apartados": [
+  {
+   "id": "factores",
+   "titulo": "Por qué hay siniestros",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En un siniestro se juntan tres factores: el **humano**, la **vía y su entorno** y el **vehículo**. Casi nunca actúa uno solo, y casi siempre había margen para evitarlo."
+    },
+    {
+     "t": "clave",
+     "v": "El factor humano es el más presente, con mucha diferencia. Después, la vía. El vehículo es el que menos aparece."
+    },
+    {
+     "t": "texto",
+     "v": "Cuando falla el coche, lo más frecuente son los **neumáticos**. Les siguen los frenos y las luces. Suele venir de un mal mantenimiento, y el riesgo sube con los años del coche."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Pregunta",
+      "Lo que pasa en realidad"
+     ],
+     "filas": [
+      [
+       "¿Qué vía es más segura?",
+       "Autopistas y autovías"
+      ],
+      [
+       "¿Dónde muere más gente?",
+       "En vías convencionales"
+      ],
+      [
+       "¿Recta o curva?",
+       "Más siniestros en recta"
+      ],
+      [
+       "¿Qué siniestro mortal es más común fuera de poblado?",
+       "La salida de la vía. Luego, el choque frontal"
+      ],
+      [
+       "¿Y de noche?",
+       "Menos siniestros, pero más graves"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Hay más riesgo de viernes a domingo, en verano, de noche y por la tarde, de 17 a 20 horas."
+    },
+    {
+     "t": "ojo",
+     "v": "Sentirse protegido por las ayudas del coche puede llevarte a correr más. Se llama **compensación del riesgo**: lo que ganas con la tecnología lo pierdes con tu conducta."
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "titulo": "Velocidad, energía y vista",
+   "ley": [
+    "rgc:a45"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "La energía de un choque crece con el **cuadrado** de la velocidad. La distancia de frenado, también."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Velocidad",
+      "Energía y frenado"
+     ],
+     "filas": [
+      [
+       "El doble",
+       "4 veces más"
+      ],
+      [
+       "El triple",
+       "9 veces más"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "La distancia de **reacción** no va al cuadrado: al doble de velocidad, el doble de metros. Si te piden la detención, calcula cada parte por separado."
+    },
+    {
+     "t": "texto",
+     "v": "En un atropello a 50 km/h, el riesgo de que la persona muera es unas **cinco veces** mayor que a 30."
+    },
+    {
+     "t": "texto",
+     "v": "Al correr más se estrecha el campo de visión. Es el **efecto túnel**: a 35 km/h abarcas unos 104 grados; a 100 km/h, unos 42. Dejas de ver lo que pasa a los lados."
+    },
+    {
+     "t": "texto",
+     "v": "Correr ahorra muy poco. Ir a 110 en vez de a 100 durante 10 km te quita unos 30 segundos."
+    },
+    {
+     "t": "clave",
+     "v": "Tras un rato de autovía te parece que vas más despacio de lo que vas. Al salir, mira el **velocímetro**."
+    }
+   ]
+  },
+  {
+   "id": "reaccion",
+   "titulo": "El tiempo que tardas en reaccionar",
+   "ley": [
+    "rgc:a54"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Entre ver el peligro y pisar el freno pasa un tiempo. En ese rato el coche sigue **a la misma velocidad**."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Cambia con la persona y la situación: entre **0,5 y 1,5 segundos**.",
+      "Para hacer cuentas se suele tomar 1 segundo.",
+      "El cansancio, el alcohol y algunas medicinas lo alargan."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Velocidad",
+      "Metros por segundo"
+     ],
+     "filas": [
+      [
+       "72 km/h",
+       "20"
+      ],
+      [
+       "90 km/h",
+       "25"
+      ],
+      [
+       "108 km/h",
+       "30"
+      ],
+      [
+       "120 km/h",
+       "Más de 33"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Metros recorridos = metros por segundo × segundos. Dos segundos sin mirar a 108 km/h son 60 metros."
+    },
+    {
+     "t": "texto",
+     "v": "La separación de **dos segundos** se adapta sola: a más velocidad, los mismos segundos son más metros. Con lluvia, deja más de dos."
+    },
+    {
+     "t": "ojo",
+     "v": "El estado del conductor cambia la **reacción**. El suelo, los neumáticos y los frenos cambian el **frenado**."
+    }
+   ]
+  },
+  {
+   "id": "observar",
+   "titulo": "Observar, anticipar y convivir",
+   "ley": [
+    "rgc:a74",
+    "rgc:a109",
+    "rgc:a53",
+    "rgc:a46"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Nueve de cada diez datos te llegan por la **vista**. Mira lejos, recorre toda la escena y vuelve a menudo a los retrovisores. No te quedes fijo en el coche de delante."
+    },
+    {
+     "t": "clave",
+     "v": "Antes de una maniobra: **retrovisor, señal, maniobra**. Mientras la haces: posición, velocidad y observación."
+    },
+    {
+     "t": "ojo",
+     "v": "El intermitente avisa, no da prioridad. Al cambiar de carril pasa primero quien ya circula por el que quieres ocupar."
+    },
+    {
+     "t": "texto",
+     "v": "La **zona de incertidumbre** es el espacio en el que otro usuario puede moverse de improviso. Es mayor en niños, ciclistas y patinetes. Cuanto mayor sea, más despacio y más separado."
+    },
+    {
+     "t": "texto",
+     "v": "Anticipar es actuar antes de que haga falta frenar fuerte. Si a lo lejos se encienden luces de freno, levanta el pie ya."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-31"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Para convivir hay cuatro reglas:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**No molestar** a los demás.",
+      "**No sorprender**: nada de frenazos ni giros de última hora.",
+      "**Advertir** de lo que vas a hacer.",
+      "**Comprender** los fallos de otros y darles margen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edades",
+   "titulo": "Jóvenes, noveles y mayores",
+   "ley": [
+    "rgv:v-13",
+    "rgc:a46"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Jóvenes.** El tráfico es una de sus primeras causas de muerte. Pesan la noche, el fin de semana, el alcohol, la velocidad, el exceso de confianza y la poca experiencia."
+    },
+    {
+     "t": "clave",
+     "v": "El riesgo sube desde el **segundo año** de permiso, cuando llega la confianza."
+    },
+    {
+     "t": "ojo",
+     "v": "La placa L se lleva un año. Quitarla no significa que ya tengas experiencia de sobra."
+    },
+    {
+     "t": "texto",
+     "v": "**Mayores al volante.** Reaccionan más despacio, oyen peor y ven peor de noche y a los lados. El deslumbramiento les afecta más y suelen tomar más medicinas."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Fallan sobre todo en **cruces, prioridad y giros**.",
+      "Con el mismo golpe, sus lesiones son más graves."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Mayores a pie.** Calculan mal la velocidad de los coches y tardan más en cruzar. En una calle ancha, a veces el verde no les basta."
+    }
+   ]
+  },
+  {
+   "id": "fragiles",
+   "titulo": "Niños, personas ciegas y motos",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a17",
+    "rgc:a46",
+    "rgc:a65",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Niños.** Por su altura, entre coches aparcados ni ven ni se les ve. Se distraen, calculan mal distancias y velocidades y salen corriendo. El mayor riesgo está entre los **6 y los 10 años** y a la salida del colegio."
+    },
+    {
+     "t": "ojo",
+     "v": "Que un niño te mire no quiere decir que vaya a esperar."
+    },
+    {
+     "t": "texto",
+     "v": "**Personas ciegas.** La ley te pide precaución especial al acercarte a ellas, igual que con niños, mayores y personas con discapacidad. También debes moderar la velocidad, y parar si hace falta, cuando estén en la vía o puedan entrar en ella."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-21b"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esta señal avisa de un lugar frecuentado por personas con dificultades **motrices o sensoriales**. La ceguera es una dificultad sensorial."
+    },
+    {
+     "t": "texto",
+     "v": "Sus derechos de paso son los de cualquier peatón. Si giras y alguien cruza la calle en la que entras, pasa primero, **aunque no haya paso** de peatones."
+    },
+    {
+     "t": "clave",
+     "v": "Por cada kilómetro, quien va a pie corre de 2 a 7 veces más riesgo que quien conduce."
+    },
+    {
+     "t": "texto",
+     "v": "**Motos.** No tienen carrocería que proteja a quien va encima y se ven peor. Busca la moto en tu **ángulo muerto** y deja más distancia que detrás de un coche."
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "titulo": "Enfermedad y medicinas",
+   "ley": [
+    "rgcond:a12",
+    "rgcond:aniv",
+    "rgc:a27"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Una enfermedad puede afectarte por dos vías: por sus síntomas y por su tratamiento."
+    },
+    {
+     "t": "texto",
+     "v": "Pasa con la **depresión**, la **alergia**, la **gripe** o la **diabetes**. Un estornudo a 120 km/h son decenas de metros sin mirar."
+    },
+    {
+     "t": "texto",
+     "v": "**Apnea del sueño.** Se sospecha si roncas muy fuerte y tienes sueño de día aunque duermas. Multiplica el riesgo de siniestro. Consulta al médico: para el permiso hace falta un informe."
+    },
+    {
+     "t": "texto",
+     "v": "**Diabetes.** Algunos tratamientos pueden bajar demasiado el azúcar. Si te tratas con insulina puedes tener el permiso B, pero con un **informe médico favorable**."
+    },
+    {
+     "t": "texto",
+     "v": "Si tienes una enfermedad que hoy te deja conducir pero puede empeorar, pueden darte el permiso por **menos tiempo** del normal."
+    },
+    {
+     "t": "ojo",
+     "v": "Dejar la medicina para poder conducir no es la solución: la enfermedad sin tratar también afecta. Pregunta al médico o al farmacéutico."
+    }
+   ]
+  },
+  {
+   "id": "cansancio",
+   "titulo": "Sueño, fatiga, estrés y monotonía",
+   "ley": [
+    "rgc:a17"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Sueño.** Dormir menos de **5 horas** multiplica el riesgo. Las vías monótonas son las más peligrosas, y las peores horas son de 3 a 5 y de 14 a 16."
+    },
+    {
+     "t": "clave",
+     "v": "Quien se duerme no frena ni esquiva. Por eso el golpe suele ser tan grave."
+    },
+    {
+     "t": "texto",
+     "v": "**Fatiga.** Puede alargar tu tiempo de reacción más de la mitad. Una comida copiosa la agrava, y conducir con hambre también: come ligero. El calor dentro del coche favorece el sueño."
+    },
+    {
+     "t": "ojo",
+     "v": "El café tapa la fatiga, no la quita. Lo que descansa es parar y dormir."
+    },
+    {
+     "t": "texto",
+     "v": "**Hipnosis de la autopista.** Con la monotonía acabas conduciendo sin atender, aunque tengas los ojos abiertos. Se rompe moviendo la mirada, cambiando de ritmo y descansando."
+    },
+    {
+     "t": "texto",
+     "v": "**Estrés.** Trae impaciencia, agresividad y menos respeto a las normas. Sal con tiempo y no te fijes una hora de llegada."
+    }
+   ]
+  },
+  {
+   "id": "alcohol-drogas",
+   "titulo": "Mitos del alcohol y efectos de las drogas",
+   "ley": [
+    "ltsv:a14",
+    "rgc:a27"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El alcohol aparece en la sangre a los **5 minutos** de beber. El máximo llega mucho después, entre 30 y 90 minutos."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Mito",
+      "Realidad"
+     ],
+     "filas": [
+      [
+       "«Me tomo un café y listo»",
+       "No baja la tasa"
+      ],
+      [
+       "«Una ducha fría me despeja»",
+       "No baja la tasa"
+      ],
+      [
+       "«Lo sudo haciendo ejercicio»",
+       "No acelera nada"
+      ],
+      [
+       "«Duermo un poco y ya está»",
+       "Se elimina igual de despacio"
+      ],
+      [
+       "«Como algo ahora»",
+       "Comer después de beber no lo elimina antes"
+      ]
+     ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Alcohol en sangre",
+      "Qué falla"
+     ],
+     "filas": [
+      [
+       "Desde 0,15 g/l",
+       "Atender a dos cosas a la vez"
+      ],
+      [
+       "De 0,5 a 0,8 g/l",
+       "Distancias y velocidades. Se ve peor el rojo"
+      ],
+      [
+       "Más",
+       "Visión en túnel"
+      ]
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Quien ha bebido se siente seguro y cree que conduce bien. Esa confianza es un efecto del alcohol."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Cannabis**: menos atención, reacción lenta y sueño.",
+      "**Cocaína y anfetaminas**: exceso de confianza. Tapan el cansancio y después llega un sueño brusco."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Mezclar alcohol y otras drogas no compensa los efectos: **multiplica** el riesgo."
+    },
+    {
+     "t": "texto",
+     "v": "Además, conducir con drogas en el organismo está prohibido aunque no notes nada."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "riesgo-01",
+   "p": "¿Qué factor está presente en la mayoría de los siniestros de tráfico?",
+   "o": [
+    "El estado de la vía",
+    "El fallo del vehículo",
+    "El humano"
+   ],
+   "c": 2,
+   "explica": "Lo que hacen las personas pesa mucho más que la carretera o el coche. Una avería puede intervenir, pero es el factor menos frecuente.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-02",
+   "p": "Vas deprisa por una curva mojada, con los neumáticos gastados, y te sales. ¿Cómo se explica este siniestro?",
+   "o": [
+    "Se han combinado conductor, vía y vehículo",
+    "La única causa es el suelo mojado",
+    "La única causa son los neumáticos"
+   ],
+   "c": 0,
+   "explica": "Los tres factores suelen actuar juntos. Con el mismo suelo, menos velocidad o mejores neumáticos podrían haberlo evitado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-03",
+   "p": "¿En qué tipo de vía se concentra la mayoría de las muertes en carretera?",
+   "o": [
+    "En las autopistas",
+    "En las autovías",
+    "En las convencionales"
+   ],
+   "c": 2,
+   "explica": "En las convencionales hay cruces y vehículos de frente. Las autopistas y autovías son las más seguras, aunque se vaya más rápido.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-04",
+   "p": "Fuera de poblado, ¿cuál es el siniestro mortal más común?",
+   "o": [
+    "El choque frontal",
+    "La salida de la vía",
+    "El choque por alcance"
+   ],
+   "c": 1,
+   "explica": "Lo más común es que el vehículo se salga. El choque frontal va después, aunque muchos lo pondrían primero.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-05",
+   "p": "¿En qué tramos de carretera ocurren más siniestros?",
+   "o": [
+    "En las rectas",
+    "En las curvas cerradas",
+    "En los cambios de rasante"
+   ],
+   "c": 0,
+   "explica": "La mayoría ocurre en recta, aunque la curva asuste más. Una recta no es un sitio para bajar la atención.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-06",
+   "p": "Si comparas los siniestros de noche con los de día, ¿cómo son?",
+   "o": [
+    "Menos, pero más graves",
+    "Más, pero más leves",
+    "Más y también más graves"
+   ],
+   "c": 0,
+   "explica": "De noche ocurren menos siniestros, pero con peores consecuencias. Que haya poco tráfico no la hace segura.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-07",
+   "p": "Cuando un fallo del coche influye en un siniestro, ¿qué parte suele ser?",
+   "o": [
+    "Las luces",
+    "Los neumáticos",
+    "La dirección"
+   ],
+   "c": 1,
+   "explica": "Los neumáticos son el fallo más frecuente, por delante de frenos, luces y dirección. Casi siempre hay detrás un mal mantenimiento.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-08",
+   "p": "Estrenas un coche con muchas ayudas a la conducción y notas que ahora corres más. ¿Qué te está pasando?",
+   "o": [
+    "Las ayudas acortan tu tiempo de reacción",
+    "Te sientes protegido y aceptas más riesgo",
+    "Corres más, pero con el mismo riesgo"
+   ],
+   "c": 1,
+   "explica": "Es la compensación del riesgo: la confianza en el coche te lleva a arriesgar. Las ayudas no cambian lo que tardas tú en reaccionar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "factores"
+  },
+  {
+   "id": "riesgo-09",
+   "p": "¿Cuántas veces más energía tiene un coche a 120 km/h que a 40?",
+   "o": [
+    "Nueve veces",
+    "Tres veces",
+    "Seis veces"
+   ],
+   "c": 0,
+   "explica": "La velocidad es el triple y la energía va al cuadrado: 3 × 3 = 9. Decir tres es olvidar el cuadrado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-10",
+   "p": "Un coche atropella a una persona a 50 km/h. ¿Cómo es el riesgo de que muera, comparado con un atropello a 30?",
+   "o": [
+    "Unas cinco veces mayor",
+    "Casi el mismo",
+    "Un poco menor del doble"
+   ],
+   "c": 0,
+   "explica": "Entre 30 y 50 km/h hay solo 20 de diferencia, pero el riesgo de muerte se multiplica por cinco, más o menos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-11",
+   "p": "Te quedan 20 km de autopista. ¿Cuánto ganas si vas a 110 en vez de a 100 km/h?",
+   "o": [
+    "Alrededor de 5 minutos",
+    "Alrededor de 10 minutos",
+    "Alrededor de 1 minuto"
+   ],
+   "c": 2,
+   "explica": "Cada 10 km se ahorran unos 30 segundos. En 20 km es cerca de un minuto, a cambio de más energía y más metros para parar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-12",
+   "p": "¿Qué le ocurre a tu campo de visión cuando aumentas mucho la velocidad?",
+   "o": [
+    "Se ensancha y ves más a los lados",
+    "Se mantiene, pero ves menos lejos",
+    "Se estrecha y ves peor los lados"
+   ],
+   "c": 2,
+   "explica": "Es el efecto túnel. Cuanto más corres, menos ves lo que se acerca por los lados.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-13",
+   "p": "Sales de la autovía tras una hora de viaje y te parece que vas muy despacio. ¿Qué haces?",
+   "o": [
+    "Mirar el velocímetro y ajustar la velocidad",
+    "Fiarte de tu sensación y seguir igual",
+    "Acelerar hasta sentirte cómodo"
+   ],
+   "c": 0,
+   "explica": "Después de un rato rápido, el cuerpo se acostumbra y calcula de menos. El dato fiable es el del velocímetro.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-14",
+   "p": "A 50 km/h recorres 14 metros reaccionando y 15 frenando. ¿Cuántos necesitas para detenerte a 100, si todo lo demás es igual?",
+   "o": [
+    "58 metros",
+    "116 metros",
+    "88 metros"
+   ],
+   "c": 2,
+   "explica": "La reacción se dobla: 28. El frenado se multiplica por cuatro: 60. Suman 88. Con 58 solo has doblado las dos partes.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "energia"
+  },
+  {
+   "id": "riesgo-15",
+   "p": "Ves un obstáculo, pero aún no has pisado el freno. ¿Qué hace el coche mientras tanto?",
+   "o": [
+    "Pierde velocidad poco a poco",
+    "Avanza a la misma velocidad",
+    "Se detiene si está cerca"
+   ],
+   "c": 1,
+   "explica": "Hasta que actúas sobre el freno no empieza la frenada. Por eso cada décima de más son metros.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "reaccion"
+  },
+  {
+   "id": "riesgo-16",
+   "p": "¿Entre qué valores suele estar el tiempo de reacción de un conductor?",
+   "o": [
+    "Entre 2 y 3 segundos",
+    "Entre 0,5 y 1,5 segundos",
+    "Entre 0,1 y 0,3 segundos"
+   ],
+   "c": 1,
+   "explica": "No es una cifra fija: depende de la persona y de la situación. El cansancio o el alcohol lo alargan.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "reaccion"
+  },
+  {
+   "id": "riesgo-17",
+   "p": "Vas a 108 km/h, es decir, a 30 metros por segundo. Miras 2 segundos a la radio. ¿Cuántos metros recorres sin ver la vía?",
+   "o": [
+    "60 metros",
+    "30 metros",
+    "15 metros"
+   ],
+   "c": 0,
+   "explica": "Son 30 metros por cada segundo, así que en dos recorres 60. Un vistazo corto es un tramo largo a ciegas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "reaccion"
+  },
+  {
+   "id": "riesgo-18",
+   "p": "A 72 km/h (20 metros por segundo) reaccionas en 1 segundo. Por la fatiga tardas 1,5. ¿Cuánto crece tu distancia de detención?",
+   "o": [
+    "10 metros",
+    "20 metros",
+    "30 metros"
+   ],
+   "c": 0,
+   "explica": "Medio segundo más a 20 metros por segundo son 10 metros. 30 es toda la distancia de reacción, no lo que ha crecido.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "reaccion"
+  },
+  {
+   "id": "riesgo-19",
+   "p": "Pasas de 90 a 120 km/h y sigues dejando dos segundos con el coche de delante. ¿Qué ocurre con los metros de separación?",
+   "o": [
+    "Aumentan",
+    "Se quedan igual",
+    "Disminuyen"
+   ],
+   "c": 0,
+   "explica": "A 90 km/h, dos segundos son 50 metros; a 120, más de 66. El tiempo no cambia, pero en él se recorre más distancia.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "reaccion"
+  },
+  {
+   "id": "riesgo-20",
+   "p": "¿Por qué sentido te llega casi toda la información al conducir?",
+   "o": [
+    "Por el oído",
+    "Por el tacto",
+    "Por la vista"
+   ],
+   "c": 2,
+   "explica": "Nueve de cada diez datos entran por los ojos. El oído ayuda, pero no sustituye a mirar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-21",
+   "p": "¿Dónde pones la vista mientras conduces por una carretera?",
+   "o": [
+    "Fija en la matrícula del coche de delante",
+    "Fija en la línea del borde derecho",
+    "Lejos, y recorro la escena y los espejos"
+   ],
+   "c": 2,
+   "explica": "Mirar lejos y moverse por la escena te da tiempo para decidir. Si te fijas solo en el de delante, te enteras tarde de todo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-22",
+   "p": "Vas a cambiar de carril. ¿En qué orden actúas?",
+   "o": [
+    "Señal, maniobra y retrovisor",
+    "Retrovisor, señal y maniobra",
+    "Maniobra, señal y retrovisor"
+   ],
+   "c": 1,
+   "explica": "Primero miras si puedes, luego avisas y por último te mueves. Señalizar antes de mirar es avisar de algo que quizá no puedas hacer.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-23",
+   "p": "Eres A y llevas el intermitente izquierdo. B ya circula por el carril al que quieres pasar. ¿Qué te permite el intermitente?",
+   "o": [
+    "Entrar, porque he avisado antes",
+    "Solo avisar; dejo pasar a B",
+    "Entrar, si B puede frenar"
+   ],
+   "c": 1,
+   "explica": "Señalizar no da prioridad. Al cambiar de carril hay que respetar a quien ya circula por él, aunque tenga sitio para frenar.",
+   "ley": [
+    "rgc:a74",
+    "rgc:a109"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "observar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.45,
+       "flecha": "izq"
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "riesgo-24",
+   "p": "¿Qué es la zona de incertidumbre de otro usuario?",
+   "o": [
+    "El espacio que no ves en tus retrovisores",
+    "El espacio en el que puede moverse de improviso",
+    "El espacio que recorres antes de frenar"
+   ],
+   "c": 1,
+   "explica": "Es el espacio que puede ocupar de repente. Lo que no ves en los espejos es el ángulo muerto, y lo que recorres antes de frenar, la distancia de reacción.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-25",
+   "p": "¿Cuál de estos usuarios tiene una zona de incertidumbre mayor?",
+   "o": [
+    "Un niño que juega junto a la calzada",
+    "Un camión que sigue su carril en autovía",
+    "Un turismo que espera en un semáforo"
+   ],
+   "c": 0,
+   "explica": "Los niños, los ciclistas y los patinetes pueden cambiar de dirección de repente. Con ellos, menos velocidad y más separación.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-26",
+   "p": "Eres A. ¿De quién debes esperar antes un movimiento lateral imprevisto?",
+   "o": [
+    "De C, porque viene de frente",
+    "De los dos por igual",
+    "De B, porque va en bici"
+   ],
+   "c": 2,
+   "explica": "La zona de incertidumbre de un ciclista es mayor que la de un coche. Prepárate para darle más espacio.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "observar",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": false,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.12
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.55,
+       "v": "bici"
+      },
+      {
+       "id": "C",
+       "carril": 1,
+       "pos": 0.85
+      }
+     ],
+     "poblado": true
+    }
+   }
+  },
+  {
+   "id": "riesgo-27",
+   "p": "Pasas esta señal en una autovía y, a lo lejos, se encienden muchas luces de freno. El coche de delante aún no frena. ¿Qué haces?",
+   "o": [
+    "Espero a que frene el de delante",
+    "Acelero para pasar antes del atasco",
+    "Levanto ya el pie del acelerador"
+   ],
+   "c": 2,
+   "explica": "La señal avisa de congestión y las luces lo confirman. Si esperas al coche de delante, acabarás frenando fuerte y sorprendiendo a quien te sigue.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a53"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "observar",
+   "imagen": {
+    "senal": "P-31"
+   }
+  },
+  {
+   "id": "riesgo-28",
+   "p": "Un conductor despistado se mete en tu carril sin avisar. Puedes frenar con suavidad. ¿Qué haces?",
+   "o": [
+    "Le dejo sitio",
+    "Acelero para cerrarle el paso",
+    "Mantengo la velocidad, porque la prioridad es mía"
+   ],
+   "c": 0,
+   "explica": "Convivir incluye comprender los fallos de otros. Tener prioridad no sirve de nada si acabas chocando.",
+   "ley": [
+    "rgc:a3"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "observar"
+  },
+  {
+   "id": "riesgo-29",
+   "p": "¿Cuándo empieza a subir el riesgo de quien acaba de sacarse el permiso?",
+   "o": [
+    "Desde el quinto año, al perder reflejos",
+    "Desde el segundo año, al ganar confianza",
+    "Desde el décimo año, al perder interés"
+   ],
+   "c": 1,
+   "explica": "El riesgo crece cuando llega la confianza y todavía falta experiencia.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-30",
+   "p": "¿Qué viaje reúne más factores de riesgo para un conductor joven?",
+   "o": [
+    "De madrugada, un sábado y con prisa",
+    "A mediodía, un lunes y con tiempo",
+    "Por la mañana, un jueves y despacio"
+   ],
+   "c": 0,
+   "explica": "Se juntan la noche, el fin de semana y la velocidad. Con poca experiencia, cada factor pesa más.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-31",
+   "p": "Llevas un año justo con tu primer permiso y quitas la placa L. ¿Qué pasa con tu riesgo a partir de ahora?",
+   "o": [
+    "Puede subir, por exceso de confianza",
+    "Baja al nivel de un conductor veterano",
+    "Desaparece, porque ya no eres novel"
+   ],
+   "c": 0,
+   "explica": "La placa se lleva un año, pero el riesgo sube a partir del segundo. Quitarla no da la experiencia que falta.",
+   "ley": [
+    "rgv:v-13"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-32",
+   "p": "¿En qué situaciones fallan más los conductores mayores?",
+   "o": [
+    "En las rectas de autopista",
+    "En los cruces y los giros",
+    "En las subidas largas"
+   ],
+   "c": 1,
+   "explica": "Hay que mirar a varios sitios y decidir rápido, y su reacción es más lenta. En los cruces, dales tiempo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-33",
+   "p": "Un conductor de 78 años ve bien de día. ¿Qué le costará más que a un joven?",
+   "o": [
+    "Conducir de noche con faros de frente",
+    "Conducir de día por una vía recta",
+    "Conducir al mediodía por su barrio"
+   ],
+   "c": 0,
+   "explica": "Con la edad se ve peor de noche y el deslumbramiento afecta más. Ver bien de día no garantiza ver bien a oscuras.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-34",
+   "p": "Una mujer mayor espera junto a la calzada, sin paso de peatones, y mira hacia tu coche. ¿Qué haces?",
+   "o": [
+    "Seguir igual: ya me ha visto",
+    "Acelerar: así paso antes de que cruce",
+    "Reducir: puede calcular mal mi velocidad"
+   ],
+   "c": 2,
+   "explica": "Las personas mayores a pie calculan peor la velocidad de los coches. Si puede entrar en la vía, la norma te obliga a moderar la tuya.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "edades"
+  },
+  {
+   "id": "riesgo-35",
+   "p": "Hay una fila de coches aparcados junto a un parque infantil. No ves a nadie. ¿Por qué reduces la velocidad?",
+   "o": [
+    "Los coches aparcados tienen prioridad",
+    "Un niño puede salir sin que os veáis",
+    "Está prohibido circular junto a un parque"
+   ],
+   "c": 1,
+   "explica": "Por su altura, un niño queda oculto tras un coche y tampoco te ve a ti. Donde es previsible que haya niños, hay que moderar la velocidad.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-36",
+   "p": "¿Entre qué edades corre un niño más riesgo como peatón?",
+   "o": [
+    "Entre 6 y 10 años",
+    "Entre 1 y 3 años",
+    "Entre 14 y 16 años"
+   ],
+   "c": 0,
+   "explica": "Es la franja con más riesgo, sobre todo a la salida del colegio. Todavía calculan mal distancias y velocidades.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-37",
+   "p": "Un niño de ocho años está en el bordillo y te mira. ¿Qué haces?",
+   "o": [
+    "Seguir igual, porque ya te ha visto",
+    "Reducir, porque puede cruzar igualmente",
+    "Seguir igual, porque debe esperar"
+   ],
+   "c": 1,
+   "explica": "Un niño puede verte y calcular mal a qué distancia y velocidad vienes. Que te mire no asegura que espere.",
+   "ley": [
+    "rgc:a46"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-38",
+   "p": "Te acercas a una persona ciega que está a punto de entrar en la calzada. ¿Qué te exige la norma?",
+   "o": [
+    "Tocar el claxon para que sepa que llegas",
+    "Moderar la velocidad y parar si hace falta",
+    "Lo mismo que si no hubiera nadie"
+   ],
+   "c": 1,
+   "explica": "La ley pide precaución especial con las personas ciegas y moderar la velocidad si pueden entrar en la vía. Ninguna norma manda tocar el claxon.",
+   "ley": [
+    "ltsv:a13",
+    "rgc:a17",
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-39",
+   "p": "¿Puede avisar esta señal de un lugar por el que pasan a menudo personas ciegas?",
+   "o": [
+    "No, solo habla de sillas de ruedas",
+    "No, solo habla de personas mayores",
+    "Sí, incluye las dificultades sensoriales"
+   ],
+   "c": 2,
+   "explica": "El catálogo la define para personas con dificultades motrices o sensoriales. El dibujo despista, pero no se limita a quien usa silla de ruedas.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fragiles",
+   "imagen": {
+    "senal": "P-21b"
+   }
+  },
+  {
+   "id": "riesgo-40",
+   "p": "Giras a la derecha y una persona ciega cruza la calle en la que entras. No hay paso de peatones. ¿Quién pasa primero?",
+   "o": [
+    "Ella, aunque no haya paso",
+    "Tú, porque no hay paso",
+    "Ella, solo si va acompañada"
+   ],
+   "c": 0,
+   "explica": "Al girar cedes a cualquier peatón que cruce la vía en la que entras, haya paso o no. Ir sola no le quita la prioridad.",
+   "ley": [
+    "rgc:a65"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-41",
+   "p": "Si caminas y conduces los mismos kilómetros, ¿cuándo corres más riesgo?",
+   "o": [
+    "Al caminar",
+    "Al conducir",
+    "Igual en los dos casos"
+   ],
+   "c": 0,
+   "explica": "Por cada kilómetro, el peatón tiene de 2 a 7 veces más riesgo. No lleva nada que lo proteja.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-42",
+   "p": "Una moto y un coche chocan a poca velocidad. ¿Por qué suele salir peor quien va en moto?",
+   "o": [
+    "No tiene una carrocería que lo proteja",
+    "La moto siempre circula más deprisa",
+    "La moto tarda más en frenar"
+   ],
+   "c": 0,
+   "explica": "En la moto, el golpe lo recibe el cuerpo. La clave es la falta de protección, no la velocidad.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "fragiles"
+  },
+  {
+   "id": "riesgo-43",
+   "p": "Eres A y sigues a la moto B. ¿Qué separación dejas, comparada con la de un coche?",
+   "o": [
+    "Menos, porque ocupa poco",
+    "La misma, si vas despacio",
+    "Más que detrás de un coche"
+   ],
+   "c": 2,
+   "explica": "Quien va en moto está menos protegido y se ve peor. Que ocupe poco sitio no es motivo para acercarse.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "fragiles",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.65,
+       "v": "moto"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "riesgo-44",
+   "p": "Eres A y no ves a la moto B en ningún espejo. ¿Cuál es la explicación más probable?",
+   "o": [
+    "Está en tu ángulo muerto",
+    "Va demasiado lejos de ti",
+    "Se ha parado en el arcén"
+   ],
+   "c": 0,
+   "explica": "Va casi a tu lado, en la zona que los espejos no cubren. Antes de moverte, gira un momento la cabeza.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "fragiles",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "s",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "arcen": true,
+     "mediana": 0,
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.5
+      },
+      {
+       "id": "B",
+       "carril": 1,
+       "pos": 0.33,
+       "v": "moto"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "riesgo-45",
+   "p": "Vas resfriado a 120 km/h y un estornudo te cierra los ojos un segundo. ¿Cuánto avanza el coche?",
+   "o": [
+    "Unos 12 metros",
+    "Unos 3 metros",
+    "Más de 33 metros"
+   ],
+   "c": 2,
+   "explica": "A 120 km/h se recorren más de 33 metros cada segundo. Un síntoma leve basta para conducir a ciegas un buen tramo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-46",
+   "p": "Tienes una depresión y empiezas un tratamiento. ¿Qué puede afectar a tu conducción?",
+   "o": [
+    "Solo el tratamiento, si da sueño",
+    "Solo la enfermedad, si no la tratas",
+    "La enfermedad y también el tratamiento"
+   ],
+   "c": 2,
+   "explica": "Los síntomas pueden quitarte atención, y las medicinas también. Mirar solo el prospecto deja fuera la mitad del problema.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-47",
+   "p": "Roncas muy fuerte y te duermes de día, aunque pases ocho horas en la cama. ¿Qué haces?",
+   "o": [
+    "Consultar al médico por si es apnea",
+    "Conducir solo después de un café",
+    "Conducir solo por vías que conozcas"
+   ],
+   "c": 0,
+   "explica": "Son señales de apnea del sueño, que multiplica el riesgo al volante. El café no trata la causa.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-48",
+   "p": "Tienes diabetes y te tratas con insulina. ¿Puedes renovar el permiso B?",
+   "o": [
+    "No, la insulina lo impide siempre",
+    "Sí, con un informe médico favorable",
+    "Sí, sin aportar ningún informe"
+   ],
+   "c": 1,
+   "explica": "El informe tiene que acreditar que la enfermedad está bien controlada. El tratamiento con insulina no cierra la puerta por sí solo.",
+   "ley": [
+    "rgcond:aniv"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-49",
+   "p": "Al renovar el B te detectan una enfermedad que hoy te permite conducir, pero que puede empeorar. ¿Qué pueden hacer?",
+   "o": [
+    "Retirártelo hasta que te cures",
+    "Dártelo por menos tiempo",
+    "Dártelo sin fecha de caducidad"
+   ],
+   "c": 1,
+   "explica": "El reglamento permite reducir la vigencia para volver a revisarte antes. Si hoy no impide conducir, no es motivo para quitártelo.",
+   "ley": [
+    "rgcond:a12"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-50",
+   "p": "La medicina que te ha recetado el médico te da sueño y mañana conduces. ¿Qué haces?",
+   "o": [
+    "No tomarla por un día",
+    "Hablar antes con el médico",
+    "Tomarla justo al llegar al coche"
+   ],
+   "c": 1,
+   "explica": "Con sueño no puedes conducir, y dejar el tratamiento por tu cuenta también es peligroso. El médico puede buscar otra solución.",
+   "ley": [
+    "rgc:a27"
+   ],
+   "fuente": {
+    "nombre": "DGT, medicamentos y conducción",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/evita-conductas-riesgo/Medicamentos_conduccion_PoblacionGeneral.pdf"
+   },
+   "dif": 2,
+   "ap": "salud"
+  },
+  {
+   "id": "riesgo-51",
+   "p": "Estás cansado, tomas un café y te notas despejado. ¿Qué ha cambiado?",
+   "o": [
+    "Tu cansancio, que ha desaparecido",
+    "Tu reacción, que vuelve a ser normal",
+    "Tu sensación, pero no el cansancio"
+   ],
+   "c": 2,
+   "explica": "El café tapa la fatiga durante un rato. Lo que descansa es parar y dormir.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-52",
+   "p": "¿Por qué suelen ser tan graves los siniestros de quien se duerme al volante?",
+   "o": [
+    "Siempre va por encima del límite",
+    "El cinturón no funciona si duerme",
+    "No frena ni esquiva antes del golpe"
+   ],
+   "c": 2,
+   "explica": "Al ir dormido no hay reacción: el coche llega al obstáculo sin haber perdido velocidad.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-53",
+   "p": "¿En qué vía es más fácil que te entre sueño?",
+   "o": [
+    "En una carretera de montaña con curvas",
+    "En una autovía recta y sin apenas tráfico",
+    "En una calle con muchos cruces"
+   ],
+   "c": 1,
+   "explica": "La monotonía favorece el sueño. Las curvas y los cruces te obligan a actuar más a menudo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-54",
+   "p": "Vas despierto por una autopista recta, pero no recuerdas los últimos kilómetros. ¿Cómo se llama lo que te pasa?",
+   "o": [
+    "Hipnosis de la autopista",
+    "Efecto túnel",
+    "Compensación del riesgo"
+   ],
+   "c": 0,
+   "explica": "La monotonía hace que conduzcas sin atender. El efecto túnel es otra cosa: el campo de visión se estrecha con la velocidad.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-55",
+   "p": "Notas que conduces de forma automática en una autopista muy monótona. ¿Qué te ayuda a recuperar la atención?",
+   "o": [
+    "Fijar la vista en la línea y no cambiar nada",
+    "Seguir de cerca al coche de delante",
+    "Mover la mirada, variar el ritmo y descansar"
+   ],
+   "c": 2,
+   "explica": "Lo que duerme la atención es la falta de cambios. Mirar siempre al mismo punto la empeora.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-56",
+   "p": "Has dormido cuatro horas y quieres salir a las 14:30 por una autovía recta. ¿Qué es lo más seguro?",
+   "o": [
+    "Salir ya y tomar café por el camino",
+    "Salir ya y conducir más deprisa",
+    "Dormir más y retrasar la salida"
+   ],
+   "c": 2,
+   "explica": "Se juntan tres riesgos: menos de cinco horas de sueño, una hora crítica y una vía monótona. El café no quita ninguno.",
+   "ley": [
+    "rgc:a17"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-57",
+   "p": "Paras a comer a mitad de un viaje largo. ¿Qué te conviene para no aumentar la fatiga?",
+   "o": [
+    "Comer mucho para aguantar más",
+    "Comer algo ligero",
+    "Seguir sin comer nada"
+   ],
+   "c": 1,
+   "explica": "Agravan la fatiga tanto una comida copiosa como conducir con hambre. Saltarse la comida tampoco ayuda.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, la fatiga",
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/educacion-vial/adultos/no-formal/fatiga.pdf"
+   },
+   "dif": 3,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-58",
+   "p": "Tienes un viaje largo. ¿Qué reduce más el estrés al volante?",
+   "o": [
+    "Prometer una hora exacta de llegada",
+    "Salir con tiempo y sin hora fija de llegada",
+    "Descansar menos para llegar antes"
+   ],
+   "c": 1,
+   "explica": "Una hora fijada te mete prisa ante cualquier retraso. Quitar descansos añade fatiga.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "cansancio"
+  },
+  {
+   "id": "riesgo-59",
+   "p": "Has bebido bastante y duermes un par de horas. ¿Qué efecto tiene dormir sobre el alcohol?",
+   "o": [
+    "Lo elimina casi por completo",
+    "Lo elimina al doble de velocidad",
+    "Ninguno: se elimina al mismo ritmo"
+   ],
+   "c": 2,
+   "explica": "El cuerpo elimina el alcohol despacio, dormido o despierto. Levantarte más despejado no quiere decir que haya desaparecido.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-60",
+   "p": "Has bebido con el estómago vacío y después comes un plato grande. ¿Consigues eliminar antes el alcohol?",
+   "o": [
+    "Sí, la comida absorbe el alcohol",
+    "No, comer después no lo acelera",
+    "Sí, si la comida lleva mucha grasa"
+   ],
+   "c": 1,
+   "explica": "Comer antes hace que el alcohol suba más despacio. Una vez bebido, la comida no lo elimina.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-61",
+   "p": "¿Cuánto tarda el alcohol en empezar a aparecer en la sangre?",
+   "o": [
+    "Unos 30 minutos",
+    "Unos 5 minutos",
+    "Unos 90 minutos"
+   ],
+   "c": 1,
+   "explica": "Aparece casi enseguida. Entre 30 y 90 minutos es cuando llega al máximo, no cuando empieza.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-62",
+   "p": "Tienes 0,15 g/l de alcohol en sangre, menos que tu tasa máxima. ¿Qué te puede estar pasando ya?",
+   "o": [
+    "Nada, porque no llegas al límite",
+    "Atiendes peor a dos cosas a la vez",
+    "Reaccionas más rápido que sin beber"
+   ],
+   "c": 1,
+   "explica": "La atención repartida baja desde esa cantidad. La tasa legal marca la sanción, no el punto donde empiezan los efectos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-63",
+   "p": "Un amigo ha bebido y dice que conduce mejor que nunca. ¿Qué explica lo que siente?",
+   "o": [
+    "Que el alcohol mejora los reflejos",
+    "Que está acostumbrado y no le afecta",
+    "La falsa seguridad que da el alcohol"
+   ],
+   "c": 2,
+   "explica": "Creerse capaz es un efecto más del alcohol. Su sensación no sirve para decidir si puede conducir.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-64",
+   "p": "Con una tasa de entre 0,5 y 0,8 g/l en sangre, ¿qué color se percibe peor?",
+   "o": [
+    "El rojo",
+    "El azul",
+    "El amarillo"
+   ],
+   "c": 0,
+   "explica": "Se ve peor el rojo, justo el color de los semáforos cerrados y de las luces de freno.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-65",
+   "p": "¿Qué efectos tiene el cannabis al conducir?",
+   "o": [
+    "Menos atención, reacción lenta y sueño",
+    "Más atención y menos cansancio",
+    "Más reflejos y peor memoria"
+   ],
+   "c": 0,
+   "explica": "Relajarse no es conducir mejor: atiendes menos y reaccionas más tarde. Además, conducir con drogas en el organismo está prohibido.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-66",
+   "p": "Alguien toma cocaína para aguantar un viaje de noche. ¿Qué peligro tiene, además de ser ilegal conducir así?",
+   "o": [
+    "Da sueño enseguida y le obliga a parar",
+    "Quita el cansancio, pero le hace ir más lento",
+    "Tapa el cansancio y luego llega un sueño brusco"
+   ],
+   "c": 2,
+   "explica": "El cansancio sigue ahí, aunque no se note. Cuando pasa el efecto, el sueño puede llegar de golpe.",
+   "ley": [
+    "ltsv:a14"
+   ],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "alcohol-drogas"
+  },
+  {
+   "id": "riesgo-67",
+   "p": "Una persona toma un poco de alcohol y un poco de cannabis. ¿Qué ocurre con el riesgo al conducir?",
+   "o": [
+    "Se compensa un efecto con otro",
+    "Es solo el de la sustancia más fuerte",
+    "Se multiplica"
+   ],
+   "c": 2,
+   "explica": "Los efectos se potencian. Dos cantidades pequeñas juntas pueden ser peores que cualquiera de ellas por separado.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "alcohol-drogas"
+  }
+ ]
+}

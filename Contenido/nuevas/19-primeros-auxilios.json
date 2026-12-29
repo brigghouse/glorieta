@@ -1,0 +1,1434 @@
+{
+ "id": "19-primeros-auxilios",
+ "titulo": "Primeros auxilios",
+ "icono": "bandage",
+ "resumen": "Qué hacer, y qué no, con los heridos de un accidente hasta que llega la ayuda.",
+ "apartados": [
+  {
+   "id": "orden",
+   "titulo": "El orden: PAS y PEAS",
+   "ley": [
+    "rgc:a129"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "PAS: proteger, avisar y socorrer. Siempre en ese orden."
+    },
+    {
+     "t": "texto",
+     "v": "El manual de la DGT de 2026 usa **PEAS**: proteger, evaluar, alertar y socorrer. Es el mismo orden, con un paso más: **evaluar** qué ha pasado y cómo están los heridos."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Proteger**: párate sin crear otro peligro y señaliza. Si hay otro choque, habrá más heridos.",
+      "**Evaluar**: hazte una idea de conjunto y decide qué va antes.",
+      "**Alertar**: llama al 112.",
+      "**Socorrer**: ayuda con lo que sabes hacer."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Correr hacia el herido sin proteger la zona es un error: puedes acabar atropellado."
+    },
+    {
+     "t": "texto",
+     "v": "Esto es lo básico para el examen. En un accidente real mandan las indicaciones del 112, y no sustituye a un curso."
+    }
+   ]
+  },
+  {
+   "id": "alertar",
+   "titulo": "Qué decir al 112",
+   "ley": [
+    "rgc:a129",
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Lugar, qué ha pasado, cuántos heridos hay y cómo están."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Dónde**: carretera, kilómetro y **sentido** de la marcha.",
+      "**Qué**: el tipo de accidente.",
+      "**Heridos**: cuántos son y en qué estado.",
+      "**Peligros**: fuego o mercancías peligrosas.",
+      "**Tus datos**."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "No cuelgues hasta que el 112 te lo diga."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-960",
+      "S-101"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La primera señal indica un **teléfono de emergencia**. La segunda, una **base de ambulancia**: allí hay una en servicio permanente para curar y trasladar a heridos de tráfico."
+    }
+   ]
+  },
+  {
+   "id": "evaluar",
+   "titulo": "A quién atender primero",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Antes de ponerte con un herido, mira cómo están todos."
+    },
+    {
+     "t": "texto",
+     "v": "Son prioritarios los que están **inconscientes**, los que **no respiran bien**, los que tienen una **hemorragia grave** y los que están en **shock**."
+    },
+    {
+     "t": "ojo",
+     "v": "El que más grita no es siempre el más grave. Si grita, está consciente y respira."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Qué miras",
+      "Cómo"
+     ],
+     "filas": [
+      [
+       "Consciencia",
+       "Le hablas y ves si responde. Sin sacudirlo"
+      ],
+      [
+       "Respiración",
+       "Abres la vía aérea y miras, oyes y sientes si respira"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Para abrir la vía aérea se usa la maniobra **frente-mentón**: una mano en la frente y la otra en el mentón. La comprobación dura **menos de 10 segundos**."
+    }
+   ]
+  },
+  {
+   "id": "rcp",
+   "titulo": "RCP y desfibrilador",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "No responde y no respira, o solo da bocanadas: 112 y RCP."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "RCP en un adulto",
+      "Cifra"
+     ],
+     "filas": [
+      [
+       "Dónde",
+       "Centro del pecho"
+      ],
+      [
+       "Profundidad",
+       "Unos 5 cm"
+      ],
+      [
+       "Ritmo",
+       "De 100 a 120 por minuto"
+      ],
+      [
+       "Secuencia",
+       "30 compresiones y 2 insuflaciones"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si no sabes hacer las insuflaciones, haz **solo compresiones**."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Sigue hasta que respire, llegue la ayuda o no puedas más.",
+      "Usa el **desfibrilador** cuanto antes, en cuanto lo tengas.",
+      "Si hace falta mover a la persona para reanimarla, se la mueve."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "Las bocanadas sueltas no son respiración. No esperes a ver si mejora."
+    }
+   ]
+  },
+  {
+   "id": "mover",
+   "titulo": "Mover al herido, casco y golpes",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "No se mueve a un herido, salvo por un peligro como fuego, agua u otro choque, o para reanimarlo."
+    },
+    {
+     "t": "texto",
+     "v": "**Posición lateral de seguridad**: de lado. Es para quien está inconsciente, **respira** y tiene vómito o sangre en la boca. En ese caso sí se le gira, moviendo cabeza, cuello y tronco **en bloque**."
+    },
+    {
+     "t": "texto",
+     "v": "**Casco**: no se quita, aunque el motorista lo pida. La excepción es que **le dificulte la respiración** o haya que reanimarlo. Entonces se quita entre dos personas."
+    },
+    {
+     "t": "texto",
+     "v": "**Golpe en la cabeza**: si sale sangre por el oído o la nariz, no se tapona. Avisa al 112."
+    },
+    {
+     "t": "ojo",
+     "v": "La posición lateral no es para quien no respira. A esa persona se le hace la RCP."
+    }
+   ]
+  },
+  {
+   "id": "sangrado",
+   "titulo": "Hemorragias y objetos clavados",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Primero, presión directa sobre la herida con un paño limpio y vendaje compresivo."
+    },
+    {
+     "t": "texto",
+     "v": "El **torniquete** es el último recurso: solo si peligra la vida y la hemorragia no para."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Va **por encima** del sangrado.",
+      "Nunca sobre el codo ni la rodilla.",
+      "Se anota la **hora** en que se puso.",
+      "No se afloja."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Objeto clavado**: no se saca. Se deja como está y se avisa al 112."
+    }
+   ]
+  },
+  {
+   "id": "lesiones",
+   "titulo": "Shock, quemaduras y fracturas",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Lesión",
+      "Qué haces",
+      "Qué evitas"
+     ],
+     "filas": [
+      [
+       "Shock",
+       "Tumbarlo en horizontal y vigilarlo",
+       "Darle de comer o beber"
+      ],
+      [
+       "Quemadura",
+       "Agua fría y tapar con gasa o tela limpia y húmeda",
+       "Pomadas, romper ampollas, quitar ropa pegada"
+      ],
+      [
+       "Fractura",
+       "Inmovilizar como está",
+       "Enderezarla"
+      ],
+      [
+       "Amputación",
+       "La parte, envuelta y en una bolsa, sobre hielo",
+       "Que toque el hielo"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Signos de shock: piel pálida o fría, sudor, pulso débil y confusión."
+    },
+    {
+     "t": "texto",
+     "v": "**Persona ardiendo**: cúbrela con una manta."
+    },
+    {
+     "t": "texto",
+     "v": "**Herida**: se lava con agua y jabón neutro o suero, de dentro hacia fuera y sin chorro directo. Ni alcohol ni agua oxigenada. Se tapa con una gasa estéril."
+    },
+    {
+     "t": "ojo",
+     "v": "Piensa en una lesión de **columna** si no mueve o no siente una parte del cuerpo, o si perdió el conocimiento tras un golpe en la cabeza o el cuello. No lo muevas."
+    }
+   ]
+  },
+  {
+   "id": "no-hacer",
+   "titulo": "Lo que no se hace",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "A un herido no se le da comida, bebida ni medicinas, tampoco un calmante."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "No lo lleves en un coche particular, salvo un caso extremo. Espera a la ambulancia.",
+      "No lo sacudas para que despierte.",
+      "No saques un objeto clavado ni aflojes un torniquete.",
+      "No tapones el oído ni la nariz tras un golpe en la cabeza."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ley",
+   "titulo": "Ayudar es obligatorio",
+   "ley": [
+    "rgc:a129",
+    "ltsv:a51",
+    "ltsv:a76",
+    "ltsv:a80",
+    "penal:a195"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Tienen que ayudar o pedir ayuda los implicados, quien ve el accidente y quien se entera de él."
+    },
+    {
+     "t": "texto",
+     "v": "Si estás implicado y hay heridos, avisa a los agentes y **permanece o vuelve** al lugar hasta que lleguen. Hay excepciones: que ellos te autoricen a irte, que auxilies a los heridos, que te atiendan a ti o que solo haya heridas claramente leves, la vía sea segura y nadie pida avisar."
+    },
+    {
+     "t": "texto",
+     "v": "Con heridos graves no se cambia nada de sitio, **salvo** por la seguridad de los heridos o del tráfico."
+    },
+    {
+     "t": "texto",
+     "v": "Negar los datos del vehículo a los afectados que los piden, estando implicado, es infracción **grave**: 200 euros."
+    },
+    {
+     "t": "texto",
+     "v": "El Código Penal castiga a quien no socorre a una persona desamparada y en peligro grave, si podía hacerlo **sin riesgo propio ni de terceros**. Quien no puede socorrer tiene que **pedir ayuda con urgencia**; si no, la pena es la misma."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Quién no socorre",
+      "Pena"
+     ],
+     "filas": [
+      [
+       "Quien no causó el accidente",
+       "Multa de 3 a 12 meses"
+      ],
+      [
+       "Quien lo causó de forma fortuita",
+       "Prisión de 6 a 18 meses"
+      ],
+      [
+       "Quien lo causó por imprudencia",
+       "Prisión de 6 meses a 4 años"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "auxilios-01",
+   "p": "¿Qué significan las letras de la regla PAS?",
+   "o": [
+    "Parar, atender y señalizar",
+    "Proteger, avisar y socorrer",
+    "Prevenir, avisar y salir"
+   ],
+   "c": 1,
+   "explica": "Es el orden de actuación en un accidente. Señalizar es parte de proteger, y atender llega al final.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 1,
+   "ap": "orden"
+  },
+  {
+   "id": "auxilios-02",
+   "p": "El manual de la DGT de 2026 habla de PEAS en vez de PAS. ¿Qué paso añade la letra E?",
+   "o": [
+    "Evaluar",
+    "Evacuar",
+    "Esperar"
+   ],
+   "c": 0,
+   "explica": "PEAS es proteger, evaluar, alertar y socorrer. No es evacuar: a un herido no se le mueve si no hay un peligro o hay que reanimarlo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "orden"
+  },
+  {
+   "id": "auxilios-03",
+   "p": "De noche, llegas el primero a un accidente en una curva. Un herido te pide ayuda. ¿Qué haces antes de nada?",
+   "o": [
+    "Ir corriendo a atenderlo",
+    "Llamar al 112 desde la calzada",
+    "Proteger y señalizar la zona"
+   ],
+   "c": 2,
+   "explica": "Proteger va primero: otro coche puede chocar y causar más heridos. Después avisas y, al final, socorres.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "orden"
+  },
+  {
+   "id": "auxilios-04",
+   "p": "Vas a parar para ayudar en un accidente. ¿Cómo debes detener tu coche?",
+   "o": [
+    "Lo más cerca posible de los heridos",
+    "Sin crear un nuevo peligro para el tráfico",
+    "Cruzado, para cortar todos los carriles"
+   ],
+   "c": 1,
+   "explica": "El reglamento pide detenerse sin crear un peligro nuevo. Quedarse pegado a los heridos o cruzarse puede causar otro choque.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "orden"
+  },
+  {
+   "id": "auxilios-05",
+   "p": "Estás implicado en un choque múltiple. El reglamento pide hacerte una idea de conjunto. ¿Para qué?",
+   "o": [
+    "Para decidir qué medidas van antes",
+    "Para calcular cuánto valen los daños",
+    "Para acordar quién tuvo la culpa"
+   ],
+   "c": 0,
+   "explica": "Esa mirada general sirve para fijar un orden: seguridad del tráfico, auxilio a las víctimas y colaboración con los agentes. La culpa no se decide ahí.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "orden"
+  },
+  {
+   "id": "auxilios-06",
+   "p": "Llamas al 112 desde una autovía. Has dicho la carretera y el kilómetro. ¿Qué te falta para situar el accidente?",
+   "o": [
+    "El límite de velocidad",
+    "El número de carriles",
+    "El sentido de la marcha"
+   ],
+   "c": 2,
+   "explica": "En una autovía cada sentido va por su calzada. Sin ese dato, la ayuda puede llegar por el lado contrario.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "alertar"
+  },
+  {
+   "id": "auxilios-07",
+   "p": "Ya le has contado al 112 qué ha pasado y dónde. ¿Cuándo cuelgas?",
+   "o": [
+    "En cuanto termines de hablar",
+    "Cuando el 112 te lo indique",
+    "Cuando se pare otro conductor"
+   ],
+   "c": 1,
+   "explica": "Pueden necesitar más datos o darte instrucciones. Colgar al terminar tu relato corta esa ayuda.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 1,
+   "ap": "alertar"
+  },
+  {
+   "id": "auxilios-08",
+   "p": "El 112 te pregunta por los heridos. ¿Qué información le das?",
+   "o": [
+    "Cuántos hay y cómo están",
+    "Solo si hay algún muerto",
+    "Sus nombres y sus edades"
+   ],
+   "c": 0,
+   "explica": "El número y el estado de los heridos permiten saber qué ayuda mandar. Buscar sus nombres solo hace perder tiempo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "alertar"
+  },
+  {
+   "id": "auxilios-09",
+   "p": "Una cisterna ha volcado y pierde líquido. Ya has dicho al 112 el lugar y los heridos. ¿Qué añades?",
+   "o": [
+    "El nombre de la empresa de transporte",
+    "Que la carretera necesita una grúa",
+    "Que puede haber mercancía peligrosa"
+   ],
+   "c": 2,
+   "explica": "Los peligros, como el fuego o las mercancías, cambian la ayuda que hay que enviar. La grúa y la empresa pueden esperar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "alertar"
+  },
+  {
+   "id": "auxilios-10",
+   "p": "Hay un accidente y tu móvil no tiene batería. ¿Para qué te sirve lo que indica esta señal?",
+   "o": [
+    "Para avisar de la emergencia",
+    "Para que curen allí a los heridos",
+    "Para dejar el coche apartado"
+   ],
+   "c": 0,
+   "explica": "Indica un teléfono de emergencia. No es un puesto de socorro ni un apartadero: allí no hay sanitarios ni sitio reservado para el coche.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "alertar",
+   "imagen": {
+    "senal": "S-960"
+   }
+  },
+  {
+   "id": "auxilios-11",
+   "p": "¿Qué encontrarás en el lugar que indica esta señal?",
+   "o": [
+    "Un centro donde hacen curas de urgencia",
+    "Un hospital con servicio de urgencias",
+    "Una ambulancia en servicio permanente"
+   ],
+   "c": 2,
+   "explica": "Es una base de ambulancia, para curar y trasladar a heridos de tráfico. El centro de curas de urgencia es el puesto de socorro y tiene otra señal.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "alertar",
+   "imagen": {
+    "senal": "S-101"
+   }
+  },
+  {
+   "id": "auxilios-12",
+   "p": "En un accidente hay cuatro heridos y estás solo. La zona ya es segura. ¿Qué haces antes de atender a uno?",
+   "o": [
+    "Atender al que tienes más cerca",
+    "Mirar cómo están los cuatro",
+    "Empezar por el que más se queja"
+   ],
+   "c": 1,
+   "explica": "Primero se evalúa a todos, para encontrar a los más graves. El más cercano puede tener solo un golpe.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-13",
+   "p": "Un herido grita de dolor por una pierna rota. Otro está callado, no responde y respira mal. ¿A quién atiendes primero?",
+   "o": [
+    "Al que está callado",
+    "Al que grita de dolor",
+    "A los dos, por turnos cortos"
+   ],
+   "c": 0,
+   "explica": "No responder y respirar mal son señales de gravedad. El que grita está consciente y respira, aunque impresione más.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-14",
+   "p": "Hay tres heridos, conscientes y respirando bien. ¿A cuál atiendes primero?",
+   "o": [
+    "Al que tiene la muñeca rota",
+    "Al que sangra mucho por el muslo",
+    "Al que tiene arañazos en la cara"
+   ],
+   "c": 1,
+   "explica": "Una hemorragia grave es prioritaria porque peligra la vida. La muñeca rota y los arañazos pueden esperar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-15",
+   "p": "¿Cómo compruebas si un herido está consciente?",
+   "o": [
+    "Moviéndolo por los hombros",
+    "Echándole agua en la cara",
+    "Hablándole, sin sacudirlo"
+   ],
+   "c": 2,
+   "explica": "Se le habla y se ve si responde. A un herido no se le sacude.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 1,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-16",
+   "p": "Un herido no responde. ¿Cómo compruebas si respira?",
+   "o": [
+    "Le buscas el pulso en la muñeca un rato",
+    "Abres la vía aérea y miras, oyes y sientes",
+    "Miras desde lejos si mueve los labios"
+   ],
+   "c": 1,
+   "explica": "Con la vía aérea abierta miras el pecho, oyes y sientes el aire. Buscar el pulso no te dice si respira.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-17",
+   "p": "Un herido no responde y vas a comprobar si respira. ¿Cuánto tiempo dedicas a hacerlo?",
+   "o": [
+    "Menos de 10 segundos",
+    "Unos 30 segundos",
+    "Un minuto completo"
+   ],
+   "c": 0,
+   "explica": "Son menos de 10 segundos. Si no respira, cada momento de espera retrasa la reanimación.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-18",
+   "p": "Vas a abrir la vía aérea de un herido inconsciente. ¿Dónde pones las manos?",
+   "o": [
+    "En la nuca y en el pecho",
+    "En las dos mejillas",
+    "En la frente y en el mentón"
+   ],
+   "c": 2,
+   "explica": "Es la maniobra frente-mentón. Poner las manos en la nuca o en las mejillas no es esa maniobra.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "evaluar"
+  },
+  {
+   "id": "auxilios-19",
+   "p": "Un herido no responde y solo da bocanadas sueltas. El 112 está avisado. ¿Qué haces?",
+   "o": [
+    "Empezar la RCP",
+    "Ponerlo de lado y vigilarlo",
+    "Esperar a que respire mejor"
+   ],
+   "c": 0,
+   "explica": "Las bocanadas no son respiración normal: se actúa igual que si no respirara. Ponerlo de lado es para quien sí respira.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-20",
+   "p": "Vas a hacer la RCP a un adulto. ¿Dónde comprimes?",
+   "o": [
+    "En el lado izquierdo del pecho",
+    "En el centro del pecho",
+    "En la parte alta del abdomen"
+   ],
+   "c": 1,
+   "explica": "Se comprime en el centro del pecho. Mucha gente va al lado izquierdo por el corazón, y no es el sitio.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 1,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-21",
+   "p": "¿A qué ritmo se hacen las compresiones de la RCP en un adulto?",
+   "o": [
+    "De 60 a 80 por minuto",
+    "De 140 a 160 por minuto",
+    "De 100 a 120 por minuto"
+   ],
+   "c": 2,
+   "explica": "El ritmo es de 100 a 120 por minuto. De 60 a 80 es demasiado lento.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-22",
+   "p": "En la RCP a un adulto, ¿cuánto debe hundirse el pecho en cada compresión?",
+   "o": [
+    "Unos 2 cm",
+    "Unos 10 cm",
+    "Unos 5 cm"
+   ],
+   "c": 2,
+   "explica": "Son unos 5 cm. Hay que apretar fuerte: con 2 cm la compresión se queda corta.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-23",
+   "p": "Sabes hacer la RCP completa a un adulto. ¿Cómo alternas compresiones e insuflaciones?",
+   "o": [
+    "15 compresiones y 5 insuflaciones",
+    "30 compresiones y 2 insuflaciones",
+    "10 compresiones y 1 insuflación"
+   ],
+   "c": 1,
+   "explica": "Son 30 compresiones seguidas y 2 insuflaciones, y se repite. Las otras secuencias interrumpen antes las compresiones.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-24",
+   "p": "Un adulto no respira y nunca has aprendido a dar insuflaciones. ¿Qué haces mientras llega la ayuda?",
+   "o": [
+    "Solo compresiones en el pecho",
+    "Solo soplar aire por la boca",
+    "Nada, para no hacerle daño"
+   ],
+   "c": 0,
+   "explica": "Si no sabes dar insuflaciones, las compresiones solas valen. No hacer nada deja a la persona sin reanimación.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-25",
+   "p": "Llevas tres minutos de RCP. La persona sigue sin respirar, la ayuda no ha llegado y aún tienes fuerzas. ¿Qué haces?",
+   "o": [
+    "Seguir con la RCP",
+    "Parar, porque no ha funcionado",
+    "Ponerla de lado y esperar"
+   ],
+   "c": 0,
+   "explica": "Se sigue hasta que respire, llegue la ayuda o no puedas más. Que no reaccione en unos minutos no es motivo para parar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-26",
+   "p": "Estás haciendo la RCP y alguien trae un desfibrilador. ¿Cuándo se usa?",
+   "o": [
+    "Cuando lleguen los sanitarios",
+    "Tras diez minutos de RCP",
+    "En cuanto se pueda"
+   ],
+   "c": 2,
+   "explica": "El desfibrilador se usa cuanto antes. Guardarlo para los sanitarios hace perder un tiempo decisivo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-27",
+   "p": "Un conductor no respira y sigue sentado en su coche. No hay fuego ni otro peligro. ¿Puedes moverlo?",
+   "o": [
+    "No, a un herido nunca se le mueve",
+    "Sí, para poder reanimarlo",
+    "No, salvo que empiece a arder"
+   ],
+   "c": 1,
+   "explica": "Reanimar es una de las razones para mover a un herido. La regla de no moverlo no es absoluta: también cede ante un peligro como el fuego.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-28",
+   "p": "Durante la RCP, la persona vuelve a respirar con normalidad. ¿Qué haces?",
+   "o": [
+    "Seguir hasta que llegue la ambulancia",
+    "Sentarla y ofrecerle agua",
+    "Parar y vigilar que siga respirando"
+   ],
+   "c": 2,
+   "explica": "La RCP se hace hasta que respira. Después no la dejes sola, y no le des nada de beber.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "rcp"
+  },
+  {
+   "id": "auxilios-29",
+   "p": "Un herido está inconsciente, respira y tiene vómito en la boca. El 112 está avisado. ¿Cómo lo colocas?",
+   "o": [
+    "De lado, en posición lateral",
+    "Sentado, con la espalda apoyada",
+    "Boca arriba, con la cabeza alta"
+   ],
+   "c": 0,
+   "explica": "Inconsciente, respirando y con vómito en la boca: es el caso de la posición lateral de seguridad. Sentarlo o dejarlo boca arriba no lo resuelve.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-30",
+   "p": "Tienes que girar a un herido para dejarlo en posición lateral de seguridad. ¿Cómo lo mueves?",
+   "o": [
+    "Primero la cabeza y luego el tronco",
+    "Cabeza, cuello y tronco a la vez",
+    "Tirando de un brazo hasta que gire"
+   ],
+   "c": 1,
+   "explica": "Se mueve en bloque, para no torcer el cuello ni la espalda. Girar antes la cabeza hace justo lo contrario.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-31",
+   "p": "Un motorista no responde y no respira. Lleva casco integral y otra persona te ayuda. ¿Qué hacéis con el casco?",
+   "o": [
+    "Quitarlo entre los dos",
+    "No tocarlo en ningún caso",
+    "Abrir la visera y esperar"
+   ],
+   "c": 0,
+   "explica": "El casco no se quita, salvo que dificulte la respiración o haya que reanimar. Entonces se retira entre dos personas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-32",
+   "p": "Un motorista herido habla y respira bien. Le molesta el casco y te pide que se lo quites. ¿Qué haces?",
+   "o": [
+    "Quitárselo, porque está consciente",
+    "Quitárselo entre dos personas",
+    "Dejárselo puesto"
+   ],
+   "c": 2,
+   "explica": "Si respira bien, el casco no se toca, aunque lo pida. Solo se quita si dificulta la respiración o hay que reanimar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-33",
+   "p": "Tras un golpe fuerte en la cabeza, a un herido le sale sangre por un oído. ¿Qué haces?",
+   "o": [
+    "Taponarlo con una gasa limpia",
+    "No taponarlo y avisar al 112",
+    "Lavarlo por dentro con agua"
+   ],
+   "c": 1,
+   "explica": "Tras un golpe en la cabeza, la sangre del oído o la nariz no se tapona. Es distinto de una herida en un brazo, donde sí se presiona.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-34",
+   "p": "Un coche empieza a arder. Dentro hay un herido al que le duele el cuello. Puedes sacarlo sin peligro para ti. ¿Qué haces?",
+   "o": [
+    "Dejarlo, por si se lesiona el cuello",
+    "Sacarlo del coche",
+    "Esperar a que lleguen los bomberos"
+   ],
+   "c": 1,
+   "explica": "El fuego es una de las excepciones: aquí el riesgo de quedarse es mayor que el de moverlo. Sin peligro, no se le movería.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "mover"
+  },
+  {
+   "id": "auxilios-35",
+   "p": "Un herido sangra mucho por el antebrazo. ¿Qué haces primero para cortar la hemorragia?",
+   "o": [
+    "Poner un torniquete",
+    "Meter el brazo en agua fría",
+    "Presionar sobre la herida"
+   ],
+   "c": 2,
+   "explica": "Se empieza por la presión directa con un paño limpio. El torniquete queda para cuando peligra la vida y la sangre no para.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-36",
+   "p": "¿Cuándo está indicado un torniquete?",
+   "o": [
+    "Si peligra la vida y la sangre no para",
+    "Si la herida es larga pero sangra poco",
+    "Siempre que sangre un brazo o una pierna"
+   ],
+   "c": 0,
+   "explica": "Es el último recurso. Que sangre un brazo o una pierna no basta: primero se presiona la herida.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-37",
+   "p": "Un herido sangra sin control por debajo de la rodilla y hay que ponerle un torniquete. ¿Dónde va?",
+   "o": [
+    "Por debajo de la herida, junto al tobillo",
+    "Por encima de la herida, sin ponerlo en la rodilla",
+    "Justo sobre la rodilla, bien apretado"
+   ],
+   "c": 1,
+   "explica": "Va por encima del sangrado y nunca en una articulación como la rodilla o el codo. Por debajo de la herida no corta la hemorragia.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-38",
+   "p": "Has puesto un torniquete a un herido. ¿Qué dato tienes que anotar?",
+   "o": [
+    "La sangre que ha perdido",
+    "El nombre de los testigos",
+    "La hora en que lo pusiste"
+   ],
+   "c": 2,
+   "explica": "Los sanitarios necesitan saber cuánto tiempo lleva puesto. La cantidad de sangre no la puedes medir.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-39",
+   "p": "Hace quince minutos pusiste un torniquete y la ambulancia aún no llega. ¿Lo aflojas un poco?",
+   "o": [
+    "No, lo dejas como está",
+    "Sí, un minuto cada cuarto de hora",
+    "Sí, si ya no sale sangre"
+   ],
+   "c": 0,
+   "explica": "Una vez puesto, no se afloja, aunque la herida ya no sangre. Lo que haces es anotar la hora en que lo pusiste.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-40",
+   "p": "Un herido tiene un trozo de cristal clavado en el muslo. ¿Qué haces con el cristal?",
+   "o": [
+    "Sacarlo despacio y presionar",
+    "Moverlo para ver si es profundo",
+    "Dejarlo donde está"
+   ],
+   "c": 2,
+   "explica": "Un objeto clavado no se saca, tampoco despacio. Se deja como está y se avisa al 112.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "sangrado"
+  },
+  {
+   "id": "auxilios-41",
+   "p": "¿Qué signos te hacen pensar que un herido está en shock?",
+   "o": [
+    "Cara roja, piel seca y pulso fuerte y lento",
+    "Piel pálida, sudor frío y pulso débil",
+    "Piel caliente, tos y pulso fuerte y rápido"
+   ],
+   "c": 1,
+   "explica": "La piel pálida o fría, el sudor y un pulso débil hacen pensar en shock. También la confusión. Un pulso fuerte no encaja.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-42",
+   "p": "Un herido está de pie, pálido, con sudor frío y el pulso débil. El 112 está avisado. ¿Qué haces?",
+   "o": [
+    "Tumbarlo en horizontal",
+    "Sentarlo y darle agua",
+    "Hacer que camine un poco"
+   ],
+   "c": 0,
+   "explica": "Son signos de shock: se le tumba en horizontal y se vigila. No se le da nada de comer ni de beber.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-43",
+   "p": "Un herido se ha quemado la mano con una pieza caliente. ¿Qué haces primero?",
+   "o": [
+    "Ponerle una pomada",
+    "Taparla con una tela seca",
+    "Enfriarla con agua fría"
+   ],
+   "c": 2,
+   "explica": "Primero se enfría con agua fría y después se tapa con una gasa o tela limpia y húmeda. Las pomadas no se usan.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 1,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-44",
+   "p": "Un herido tiene una quemadura y la camiseta se le ha pegado a la piel. ¿Qué haces con la camiseta?",
+   "o": [
+    "Dejarla pegada",
+    "Despegarla poco a poco",
+    "Quitarla y poner una pomada"
+   ],
+   "c": 0,
+   "explica": "La ropa pegada a una quemadura no se quita, ni siquiera despacio. Tampoco se ponen pomadas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-45",
+   "p": "En una quemadura ya enfriada han salido ampollas. ¿Qué haces?",
+   "o": [
+    "Pinchar las ampollas y secarla",
+    "Taparla con una gasa húmeda",
+    "Ponerle pomada y taparla"
+   ],
+   "c": 1,
+   "explica": "Se cubre con gasa o tela limpia y húmeda. Las ampollas no se rompen y no se usan pomadas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-46",
+   "p": "Al salir de un coche, a una persona le arde la ropa. ¿Qué haces?",
+   "o": [
+    "Pedirle que corra",
+    "Arrancarle la ropa",
+    "Cubrirla con una manta"
+   ],
+   "c": 2,
+   "explica": "Se la cubre con una manta. La ropa no se arranca: puede estar pegada a la piel, y esa ropa no se quita.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-47",
+   "p": "Un herido tiene la pierna rota y doblada en una postura rara. ¿Qué haces con la pierna?",
+   "o": [
+    "Enderezarla con cuidado",
+    "Inmovilizarla tal como está",
+    "Pedirle que intente moverla"
+   ],
+   "c": 1,
+   "explica": "Una fractura se inmoviliza en la posición en la que está. No se endereza ni se le pide que la mueva.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-48",
+   "p": "Un herido ha perdido un dedo y tienes hielo. ¿Cómo guardas el dedo?",
+   "o": [
+    "Envuelto y en una bolsa, sobre el hielo",
+    "Con alcohol, dentro de un vaso",
+    "Suelto, tocando los cubitos"
+   ],
+   "c": 0,
+   "explica": "Se envuelve, se mete en una bolsa y se pone sobre hielo. El hielo no puede tocarlo directamente.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-49",
+   "p": "Un herido consciente tiene mucho dolor y llevas un calmante en la guantera. ¿Se lo das?",
+   "o": [
+    "Sí, si no es alérgico",
+    "No, ninguna medicina",
+    "Sí, pero solo media pastilla"
+   ],
+   "c": 1,
+   "explica": "A un herido no se le dan medicinas, comida ni bebida. Que no sea alérgico no cambia la regla.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "no-hacer"
+  },
+  {
+   "id": "auxilios-50",
+   "p": "La ambulancia está en camino. Un vecino ofrece su furgoneta para llevar ya al herido, que está consciente. ¿Qué haces?",
+   "o": [
+    "Llevarlo tumbado en la furgoneta",
+    "Llevarlo sentado, con cinturón",
+    "Esperar a la ambulancia"
+   ],
+   "c": 2,
+   "explica": "No se traslada a un herido en un vehículo particular, salvo un caso extremo. Aquí la ayuda ya viene.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "no-hacer"
+  },
+  {
+   "id": "auxilios-51",
+   "p": "Un conductor te cuenta que hay un accidente con heridos y nadie ha avisado. Tú no lo has visto. ¿Tienes alguna obligación?",
+   "o": [
+    "Sí, porque ya lo sabes",
+    "No, solo obliga a los testigos",
+    "No, solo obliga a los implicados"
+   ],
+   "c": 0,
+   "explica": "La ley obliga a ayudar o pedir ayuda a los implicados, a quien lo presencia y a quien tiene conocimiento del accidente.",
+   "ley": [
+    "rgc:a129",
+    "ltsv:a51"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-52",
+   "p": "Un herido grave no respira. Para hacerle la RCP hay que apartar una bici accidentada. ¿Puedes moverla antes de que lleguen los agentes?",
+   "o": [
+    "Sí, por la seguridad del herido",
+    "No, con heridos graves nada se toca",
+    "Sí, pero solo con permiso del 112"
+   ],
+   "c": 0,
+   "explica": "Con heridos graves no se cambia nada de sitio, salvo que dejarlo así perjudique la seguridad de los heridos o del tráfico.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-53",
+   "p": "Estás implicado en un accidente con un herido grave. Te alejas para tener cobertura y avisas. ¿Qué haces después?",
+   "o": [
+    "Irte, porque ya has avisado",
+    "Volver y esperar a los agentes",
+    "Esperar en casa a que te llamen"
+   ],
+   "c": 1,
+   "explica": "El reglamento obliga a permanecer o volver al lugar hasta que lleguen los agentes. Avisar no te libera por sí solo.",
+   "ley": [
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-54",
+   "p": "Estás implicado en un choque y te niegas a dar los datos de tu coche al afectado que los pide. ¿Qué multa te corresponde?",
+   "o": [
+    "Hasta 100 euros, infracción leve",
+    "500 euros, infracción muy grave",
+    "200 euros, infracción grave"
+   ],
+   "c": 2,
+   "explica": "La ley de tráfico lo incluye entre las infracciones graves, que se sancionan con 200 euros.",
+   "ley": [
+    "ltsv:a76",
+    "ltsv:a80",
+    "rgc:a129"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-55",
+   "p": "Ves a una persona sola y en peligro grave. No puedes socorrerla, tienes móvil y no avisas a nadie. ¿Qué dice el Código Penal?",
+   "o": [
+    "Se castiga igual que no socorrer",
+    "No es delito, porque no podías ayudar",
+    "Es solo una infracción de tráfico"
+   ],
+   "c": 0,
+   "explica": "Quien no puede prestar socorro tiene que pedir ayuda con urgencia. Si no lo hace, le corresponden las mismas penas.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-56",
+   "p": "Pides ayuda con urgencia, pero no te acercas a socorrer a la víctima. ¿En qué caso lo admite el Código Penal?",
+   "o": [
+    "Si no tienes un título sanitario",
+    "Si tú no causaste el accidente",
+    "Si acercarte pone en peligro a otros"
+   ],
+   "c": 2,
+   "explica": "El deber de socorrer existe cuando no hay riesgo para ti ni para terceros. No tener un título o no ser culpable no te libra.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-57",
+   "p": "Causas un atropello por imprudencia. La víctima queda sola y muy grave, y te vas sin ayudar. ¿Qué pena prevé la ley por no socorrerla?",
+   "o": [
+    "Prisión de seis a dieciocho meses",
+    "Prisión de seis meses a cuatro años",
+    "Multa de tres a doce meses"
+   ],
+   "c": 1,
+   "explica": "Es la pena más alta, porque el accidente se debió a tu imprudencia. De seis a dieciocho meses es para el que lo causó de forma fortuita.",
+   "ley": [
+    "penal:a195"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ley"
+  },
+  {
+   "id": "auxilios-58",
+   "p": "Un herido tiene una raspadura sucia y hay agua y jabón neutro. ¿Cómo la limpias?",
+   "o": [
+    "Desde fuera hacia el centro",
+    "Con un chorro fuerte de agua",
+    "Desde el centro hacia fuera"
+   ],
+   "c": 2,
+   "explica": "De dentro hacia fuera no arrastras la suciedad a la herida. El chorro directo no se usa.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-59",
+   "p": "Tras un choque, un herido consciente dice que no siente las piernas. ¿Qué sospechas?",
+   "o": [
+    "Una lesión de columna",
+    "Un simple calambre",
+    "Una quemadura"
+   ],
+   "c": 0,
+   "explica": "No sentir o no mover una parte del cuerpo hace pensar en la columna. No se le mueve si no hay un peligro mayor.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 2,
+   "ap": "lesiones"
+  },
+  {
+   "id": "auxilios-60",
+   "p": "La gasa con la que presionas una herida se ha empapado de sangre. ¿Qué haces con ella?",
+   "o": [
+    "La quitas y pones una limpia",
+    "La dejas y sigues presionando",
+    "La mojas con agua oxigenada"
+   ],
+   "c": 1,
+   "explica": "Quitar la primera gasa puede reactivar el sangrado. Se deja puesta y se sigue presionando.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de primeros auxilios 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
+   },
+   "dif": 3,
+   "ap": "sangrado"
+  }
+ ]
+}

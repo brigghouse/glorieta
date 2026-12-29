@@ -13,9 +13,10 @@ import escenas
 
 R = Path(__file__).resolve().parent.parent
 C, S = R / "Contenido", R / "Glorieta/Contenido"
-REVISADO = "2026-12-28"
+REVISADO = "2026-12-29"
 ICONO = {"01": "S-1a", "02": "R-404", "03": "P-19", "04": "R-301", "05": "S-61a", "06": "R-1", "07": "S-22", "08": "R-305",
-         "09": "R-308", "10": "R-413", "11": "P-3", "12": "P-50", "13": "R-417", "14": "P-20a", "15": "S-103", "16": "S-105"}
+         "09": "R-308", "10": "R-413", "11": "P-3", "12": "P-50", "13": "R-417", "14": "P-20a", "15": "S-103", "16": "S-105",
+         "17": "P-21a", "18": "S-16", "19": "S-100"}
 LEYES = {"rgc": ("Reglamento General de Circulación", "BOE-A-2003-23514"), "ltsv": ("Ley sobre Tráfico y Seguridad Vial", "BOE-A-2015-11722"),
          "rgcond": ("Reglamento General de Conductores", "BOE-A-2009-9481"), "rgv": ("Reglamento General de Vehículos", "BOE-A-1999-1826"),
          "itv": ("Real Decreto de la inspección técnica", "BOE-A-2017-12841"), "seguro": ("Ley de responsabilidad civil y seguro", "BOE-A-2004-18911"),

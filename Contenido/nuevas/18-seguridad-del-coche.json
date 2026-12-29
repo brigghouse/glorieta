@@ -1,0 +1,1639 @@
+{
+ "id": "18-seguridad-del-coche",
+ "titulo": "Seguridad del coche",
+ "icono": "car.side",
+ "resumen": "Qué evita un choque, qué te protege si llega y cómo reaccionar cuando el coche falla.",
+ "apartados": [
+  {
+   "id": "choque",
+   "titulo": "Seguridad activa, pasiva y el choque",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "La seguridad activa ayuda a evitar el siniestro. La pasiva reduce las lesiones cuando ya no se puede evitar."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Activa",
+      "Pasiva"
+     ],
+     "filas": [
+      [
+       "Frenos, ABS y ESP",
+       "Cinturón y airbag"
+      ],
+      [
+       "Dirección y suspensión",
+       "Reposacabezas"
+      ],
+      [
+       "Neumáticos y luces",
+       "Carrocería, casco y silla infantil"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En un choque hay **tres impactos**, uno detrás de otro:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El **coche** contra el obstáculo.",
+      "Tu **cuerpo** contra el coche.",
+      "Tus **órganos** contra tu propio cuerpo. Por eso puede haber lesiones graves sin heridas a la vista."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La **carrocería** se deforma por delante y por detrás para absorber la energía del golpe. El **habitáculo**, donde vais sentados, es rígido para protegeros."
+    },
+    {
+     "t": "ojo",
+     "v": "Quien se siente muy protegido por su coche puede arriesgar más. Si usas las ayudas para correr, pierdes la ventaja que te daban."
+    }
+   ]
+  },
+  {
+   "id": "frenos",
+   "titulo": "Los frenos y sus avisos",
+   "ley": [
+    "rgv:a12"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El coche tiene tres funciones de frenado: **servicio**, la del pedal; **socorro**, para detenerlo si falla la de servicio; y **estacionamiento**, para dejarlo inmóvil."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Qué notas",
+      "Qué puede ser"
+     ],
+     "filas": [
+      [
+       "Pedal esponjoso",
+       "Aire en el circuito"
+      ],
+      [
+       "El pedal baja hasta el fondo",
+       "Fuga de líquido u otro fallo del circuito"
+      ],
+      [
+       "El coche se va hacia un lado al frenar",
+       "Unas ruedas frenan más que otras, o tienen distinta presión"
+      ],
+      [
+       "Pedal muy duro con el motor apagado",
+       "El servofreno no ayuda"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El **servofreno** ayuda a tu pie, pero necesita el motor en marcha. Con el motor apagado, el pedal se endurece y el coche frena menos."
+    },
+    {
+     "t": "texto",
+     "v": "**Frenos mojados**: tras un charco profundo frenan menos. Se secan frenando suave varias veces."
+    },
+    {
+     "t": "texto",
+     "v": "**Frenos calientes**: si bajas un puerto largo sin soltar el pedal, se calientan y pierden eficacia. Se evita con una marcha corta, para que retenga el motor."
+    },
+    {
+     "t": "texto",
+     "v": "El **líquido de frenos** se cambia cada 2 o 3 años, aunque el nivel esté bien."
+    },
+    {
+     "t": "ojo",
+     "v": "En eléctricos e híbridos, al levantar el pie el coche retiene y carga la batería. Es la **frenada regenerativa** y no sustituye al pedal del freno."
+    }
+   ]
+  },
+  {
+   "id": "sin-frenos",
+   "titulo": "Si te quedas sin frenos",
+   "ley": [
+    "rgc:A5"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "Actúa en este orden, con el volante bien sujeto:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Pisa el freno varias veces** seguidas.",
+      "**Reduce marchas**, para que retenga el motor.",
+      "Usa el **freno de mano poco a poco**, nunca de golpe.",
+      "Si hay una **zona de frenado de emergencia**, entra en ella.",
+      "Como último recurso, roza de lado una protección lateral para perder velocidad."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-16"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "La zona de frenado, o **lecho de frenado**, es una superficie de grava junto a algunas bajadas. Sirve a cualquier vehículo que se quede sin frenos, no solo a los camiones."
+    },
+    {
+     "t": "clave",
+     "v": "Un damero de cuadros blancos y rojos en el suelo marca dónde empieza el lecho de frenado. Ahí no se para, no se estaciona ni se usa para otra cosa."
+    }
+   ]
+  },
+  {
+   "id": "electronica",
+   "titulo": "ABS, BAS, ESP y control de tracción",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "tabla",
+     "cab": [
+      "Sistema",
+      "Cuándo actúa",
+      "Qué hace"
+     ],
+     "filas": [
+      [
+       "ABS",
+       "Al frenar",
+       "Evita que las ruedas se bloqueen"
+      ],
+      [
+       "BAS",
+       "En una frenada de emergencia",
+       "Da toda la fuerza de frenado"
+      ],
+      [
+       "Control de tracción (ASR, TCS)",
+       "Al acelerar",
+       "Evita que patinen las ruedas motrices"
+      ],
+      [
+       "ESP",
+       "Al derrapar",
+       "Frena ruedas por separado para corregir"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El **BAS** detecta una frenada de emergencia y da toda la fuerza, aunque tú no pises lo suficiente."
+    },
+    {
+     "t": "ojo",
+     "v": "El ABS deja dirigir el coche mientras frenas, pero no crea agarre. Con agua o hielo sigues necesitando más metros."
+    },
+    {
+     "t": "texto",
+     "v": "**Sin ABS**, si las ruedas se bloquean no puedes dirigir el coche. Afloja el pedal lo justo para que vuelvan a girar y pisa otra vez."
+    }
+   ]
+  },
+  {
+   "id": "ruedas",
+   "titulo": "Suspensión, dirección y neumáticos",
+   "ley": [
+    "itv:ai",
+    "itv:a9",
+    "rgv:anxii"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "La **suspensión** mantiene las ruedas pegadas al suelo. No es solo comodidad: sin contacto no hay frenada ni dirección."
+    },
+    {
+     "t": "texto",
+     "v": "Un coche con los **amortiguadores gastados**:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Rebota, hunde el morro al frenar y se balancea en las curvas.",
+      "Necesita más metros para frenar.",
+      "Hace que el ABS y el ESP trabajen peor.",
+      "Flota antes sobre el agua (aquaplaning).",
+      "Gasta los neumáticos de forma irregular."
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "Los amortiguadores se cambian por pares, los dos del mismo eje."
+    },
+    {
+     "t": "texto",
+     "v": "En la ITV, un amortiguador con fugas importantes es un **defecto grave**: el resultado es desfavorable."
+    },
+    {
+     "t": "texto",
+     "v": "**Dirección**: si el volante vibra o el coche se desvía, llévalo al taller. Una dirección en mal estado puede hacerte perder el control."
+    },
+    {
+     "t": "texto",
+     "v": "**Neumáticos**: también envejecen. Hazlos revisar a partir de los 5 años, aunque tengan dibujo."
+    },
+    {
+     "t": "texto",
+     "v": "**Rueda de emergencia**: es temporal. Como máximo, unos **80 km/h**, y siempre dentro de lo que indique la propia rueda."
+    }
+   ]
+  },
+  {
+   "id": "adas",
+   "titulo": "Ayudas a la conducción (ADAS)",
+   "ley": [
+    "rgc:a18"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Las ayudas no conducen. Tú sigues atento, con las manos en el volante, y eres el responsable."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Ayuda",
+      "Qué hace"
+     ],
+     "filas": [
+      [
+       "ISA",
+       "Avisa del límite de velocidad"
+      ],
+      [
+       "ACC",
+       "Mantiene la velocidad y la distancia"
+      ],
+      [
+       "LKA",
+       "Corrige si te sales del carril sin intermitente"
+      ],
+      [
+       "Ángulo muerto",
+       "Avisa de un vehículo que no ves"
+      ],
+      [
+       "eCall",
+       "Llama solo al 112 en un choque grave"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "El **ISA** junta los datos del navegador y la lectura de señales. Avisa con un sonido, una vibración, un empuje del pedal o menos potencia. Puedes anularlo pisando el acelerador."
+    },
+    {
+     "t": "ojo",
+     "v": "Si el ISA y la señal no dicen lo mismo, manda la señal. Y aunque el detector de ángulo muerto no avise, gira la cabeza y mira."
+    },
+    {
+     "t": "texto",
+     "v": "Desde julio de 2024, los coches de **nueva matriculación** llevan, entre otras ayudas:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Frenada automática de emergencia.",
+      "Mantenimiento de carril e ISA.",
+      "Detector de fatiga y atención.",
+      "Detección al ir marcha atrás.",
+      "Avisador de cinturón también en los asientos de atrás.",
+      "Caja negra y **preinstalación** de alcoholímetro: el hueco para montarlo, no el aparato."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Un coche matriculado antes no tiene que incorporarlas. El **eCall** viene en los modelos nuevos desde 2018."
+    }
+   ]
+  },
+  {
+   "id": "sujecion",
+   "titulo": "Cinturón, airbag y reposacabezas",
+   "ley": [
+    "itv:ai"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "El cinturón va **ceñido** y directo sobre el cuerpo: sin abrigo, sin pinzas y sin cojines. Durante el **embarazo**, la banda de abajo pasa por debajo del vientre."
+    },
+    {
+     "t": "texto",
+     "v": "**Efecto submarino**: en el choque, el cuerpo se escurre por debajo de la banda de abajo. Lo causan un cinturón flojo, un asiento muy tumbado o un cojín."
+    },
+    {
+     "t": "texto",
+     "v": "Quien va **detrás sin cinturón** sale lanzado y golpea al que va delante."
+    },
+    {
+     "t": "clave",
+     "v": "Después de un choque, los cinturones se cambian, aunque parezcan enteros."
+    },
+    {
+     "t": "texto",
+     "v": "**Airbag**: deja unos **25 cm** hasta el volante, y nunca menos de 10. Tan cerca, o sin cinturón, el propio airbag puede herirte. No pongas nada que le impida abrirse: en la ITV es un defecto grave."
+    },
+    {
+     "t": "texto",
+     "v": "**Reposacabezas**: evita el **latigazo cervical**, la lesión de cuello típica de un golpe por detrás, incluso a poca velocidad. Tiene que estar a la altura correcta y también cerca: a unos 4 cm de la cabeza como mucho."
+    }
+   ]
+  },
+  {
+   "id": "curvas",
+   "titulo": "Las curvas y la fuerza centrífuga",
+   "ley": [],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "En una curva, la **fuerza centrífuga** empuja el coche hacia fuera. Crece mucho con la velocidad y es mayor cuanto más cerrada es la curva."
+    },
+    {
+     "t": "clave",
+     "v": "Al doble de velocidad, la fuerza hacia fuera es cuatro veces mayor."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Antes** de la curva: frena.",
+      "**Dentro**: mantén la velocidad.",
+      "**A la salida**: acelera poco a poco."
+     ]
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-13b",
+      "P-14a"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Con el **peso arriba**, como una baca cargada, o en un vehículo alto, como una furgoneta, es más fácil volcar."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Tracción",
+      "Si te pasas de velocidad en la curva"
+     ],
+     "filas": [
+      [
+       "Delantera",
+       "Tiende a irse de morro hacia fuera (subviraje)"
+      ],
+      [
+       "Trasera",
+       "Tiende a derrapar de atrás (sobreviraje)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emergencias",
+   "titulo": "Emergencias al volante",
+   "ley": [
+    "rgc:a97",
+    "rgc:a46"
+   ],
+   "bloques": [
+    {
+     "t": "texto",
+     "v": "**Reventón**: volante firme, sin frenazo ni movimientos bruscos. Levanta el pie con suavidad y deja que el coche pierda velocidad. Cuando esté estable, frena suave. Lo favorecen la presión baja, el calor, la velocidad y la sobrecarga."
+    },
+    {
+     "t": "texto",
+     "v": "**Fuego en el motor**: para, apaga el motor, aleja a todos y avisa. No abras el capó: el aire aviva el fuego. Tampoco eches agua: puede empeorarlo."
+    },
+    {
+     "t": "texto",
+     "v": "**Coche en el agua**: suelta el cinturón y sal por la ventanilla. La puerta no se abre hasta que se igualan las presiones de dentro y de fuera."
+    },
+    {
+     "t": "texto",
+     "v": "**Coche de frente en tu carril**: frena y vete a la derecha. Salirse de la calzada es menos malo que un choque frontal."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-24"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Animales**: donde puedan cruzar, modera la velocidad. Baja la velocidad antes de ver ninguno. El claxon o las ráfagas pueden ahuyentarlo, pero también asustarlo."
+    },
+    {
+     "t": "texto",
+     "v": "**Insecto dentro del coche**: no sueltes el volante. Para en un sitio seguro y sácalo allí."
+    },
+    {
+     "t": "texto",
+     "v": "**Paso a nivel**: si el coche se queda en las vías, haz salir a todos y deja libre el paso cuanto antes. Con las barreras subidas se puede empujar si alguien vigila; si vas solo, no. Lo mismo si se te cae la carga: retírala. Si no lo consigues, avisa a los trenes y a los que llegan por la carretera."
+    },
+    {
+     "t": "ojo",
+     "v": "Si las barreras bajan y el coche no arranca, dejadlo y alejaos."
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "id": "seguridad-01",
+   "p": "¿Para qué sirve la seguridad activa de un coche?",
+   "o": [
+    "Para reducir las lesiones durante el choque",
+    "Para ayudarte a evitar el siniestro",
+    "Para avisar a emergencias después del choque"
+   ],
+   "c": 1,
+   "explica": "Frenos, dirección o neumáticos ayudan a que el choque no llegue. Reducir las lesiones es tarea de la seguridad pasiva.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-02",
+   "p": "¿Cuál de estos elementos es de seguridad pasiva?",
+   "o": [
+    "El reposacabezas",
+    "El sistema ABS",
+    "Los neumáticos"
+   ],
+   "c": 0,
+   "explica": "El reposacabezas reduce lesiones cuando ya hay un golpe. El ABS y los neumáticos ayudan a evitarlo: son seguridad activa.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-03",
+   "p": "Un coche choca contra un muro. ¿Cuál es el segundo de los tres impactos?",
+   "o": [
+    "El del cuerpo contra el coche",
+    "El de los órganos contra el cuerpo",
+    "El del coche contra el muro"
+   ],
+   "c": 0,
+   "explica": "Primero choca el coche, luego el cuerpo contra el coche y al final los órganos contra el propio cuerpo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-04",
+   "p": "Tras un choque fuerte, un ocupante no tiene heridas a la vista. ¿Por qué puede estar grave?",
+   "o": [
+    "Porque el habitáculo se deforma antes que el morro",
+    "Porque sus órganos han golpeado por dentro",
+    "Porque el cinturón impide que haya marcas"
+   ],
+   "c": 1,
+   "explica": "El tercer impacto es el de los órganos contra el cuerpo y no se ve desde fuera. El habitáculo es rígido: lo que se deforma es el morro.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-05",
+   "p": "Tras un choque frontal, el morro del coche está aplastado y el habitáculo sigue entero. ¿Qué indica?",
+   "o": [
+    "Que el morro era demasiado débil",
+    "Que el habitáculo tenía que haberse deformado más",
+    "Que la carrocería ha absorbido el golpe como debe"
+   ],
+   "c": 2,
+   "explica": "Los extremos se deforman para absorber energía y el habitáculo aguanta para proteger a las personas. Un morro que no cede trasladaría más golpe a los ocupantes.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-06",
+   "p": "Estrenas un coche con muchas ayudas y, como te sientes seguro, empiezas a correr más. ¿Qué pasa con el riesgo?",
+   "o": [
+    "Puede subir, aunque el coche sea más seguro",
+    "Baja siempre, porque el coche corrige tus fallos",
+    "No cambia, porque la velocidad ya no influye"
+   ],
+   "c": 0,
+   "explica": "Al arriesgar más gastas la ventaja que daban las ayudas. Un coche seguro no compensa cualquier forma de conducir.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "choque"
+  },
+  {
+   "id": "seguridad-07",
+   "p": "El motor se apaga con el coche rodando. ¿Qué le pasa al freno?",
+   "o": [
+    "El pedal se hunde y deja de frenar",
+    "El pedal vibra y frena más",
+    "El pedal se endurece y frena menos"
+   ],
+   "c": 2,
+   "explica": "Sin motor, el servofreno no ayuda y hay que pisar con más fuerza. El coche sigue teniendo frenos, y la vibración es propia del ABS.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-08",
+   "p": "Al pisar el freno notas el pedal esponjoso. ¿Cuál es la causa más probable?",
+   "o": [
+    "Aire en el circuito de frenos",
+    "El ABS, que está actuando",
+    "El motor, que está apagado"
+   ],
+   "c": 0,
+   "explica": "El pedal esponjoso apunta a aire en el circuito. Con el ABS el pedal vibra, y sin servofreno se pone duro.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-09",
+   "p": "Mantienes pisado el freno y el pedal va bajando hasta el fondo. ¿Qué sospechas?",
+   "o": [
+    "Un exceso de líquido de frenos",
+    "Unas pastillas recién cambiadas",
+    "Una fuga de líquido de frenos"
+   ],
+   "c": 2,
+   "explica": "Si el líquido se escapa, el circuito pierde presión y el pedal se hunde. No sigas circulando así: el coche puede quedarse sin frenos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-10",
+   "p": "Cada vez que frenas en recta, el coche se va hacia la derecha. ¿Qué puede ser?",
+   "o": [
+    "Que hay aire en todo el circuito",
+    "Que el motor retiene demasiado",
+    "Que unas ruedas frenan más que otras"
+   ],
+   "c": 2,
+   "explica": "Una frenada desigual, o una presión distinta en los neumáticos, desvía el coche hacia un lado. El aire en el circuito se nota en un pedal esponjoso.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-11",
+   "p": "Cruzas un charco profundo y después el coche frena poco. ¿Qué haces?",
+   "o": [
+    "Frenar suave varias veces hasta que se sequen",
+    "Dar un frenazo fuerte para secarlos de golpe",
+    "Tirar del freno de mano mientras sigues"
+   ],
+   "c": 0,
+   "explica": "Los frenos mojados pierden eficacia y se secan con varias frenadas suaves. Un frenazo puede hacerte perder el control y sorprende al de detrás.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-12",
+   "p": "Bajas este tramo, muy largo, sin soltar el pedal, y el coche frena cada vez menos. ¿Qué ocurre?",
+   "o": [
+    "El ABS reduce la frenada para no patinar",
+    "El servofreno se ha quedado sin líquido",
+    "Los frenos se han calentado demasiado"
+   ],
+   "c": 2,
+   "explica": "Los frenos muy calientes pierden eficacia. Se evita bajando con una marcha corta, para que retenga el motor.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos",
+   "imagen": {
+    "senal": "P-16a"
+   }
+  },
+  {
+   "id": "seguridad-13",
+   "p": "El nivel del líquido de frenos es correcto y el coche frena bien. ¿Hay que cambiar el líquido alguna vez?",
+   "o": [
+    "No, mientras el nivel sea correcto",
+    "Sí, cada dos o tres años",
+    "Solo cuando se cambian las pastillas"
+   ],
+   "c": 1,
+   "explica": "El líquido se renueva cada 2 o 3 años, aunque no falte. Mirar el nivel sirve para detectar fugas, no para saber si ha envejecido.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-14",
+   "p": "Conduces un eléctrico que retiene mucho al levantar el pie. Un coche se cruza de golpe. ¿Qué haces?",
+   "o": [
+    "Levantar el pie del todo, porque basta",
+    "Pisar el freno a fondo",
+    "Tirar del freno de mano"
+   ],
+   "c": 1,
+   "explica": "La frenada regenerativa retiene y carga la batería, pero no sustituye al freno. En una emergencia se pisa el pedal a fondo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-15",
+   "p": "Según el Reglamento de Vehículos, ¿qué función de frenado sirve para detener el coche si falla el freno de servicio?",
+   "o": [
+    "La de estacionamiento",
+    "La de inercia",
+    "La de socorro"
+   ],
+   "c": 2,
+   "explica": "El frenado de socorro cumple la misma función que el de servicio cuando este falla. El de estacionamiento mantiene el coche inmóvil, y el de inercia es propio de algunos remolques.",
+   "ley": [
+    "rgv:a12"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "frenos"
+  },
+  {
+   "id": "seguridad-16",
+   "p": "Pisas el freno y el pedal se va al fondo sin resistencia. ¿Qué haces primero?",
+   "o": [
+    "Pisarlo varias veces seguidas",
+    "Apagar el motor para perder velocidad",
+    "Tirar del freno de mano de golpe"
+   ],
+   "c": 0,
+   "explica": "Lo primero es bombear el pedal; después, reducir marchas y usar el freno de mano poco a poco. Apagar el motor te deja además sin servofreno.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sin-frenos"
+  },
+  {
+   "id": "seguridad-17",
+   "p": "Te has quedado sin frenos y bombear el pedal no ha servido. ¿Qué haces ahora?",
+   "o": [
+    "Poner punto muerto y tirar del freno de mano a fondo",
+    "Reducir marchas y usar el freno de mano poco a poco",
+    "Pisar el embrague y esperar a que pierda velocidad"
+   ],
+   "c": 1,
+   "explica": "Las marchas cortas hacen que retenga el motor y el freno de mano ayuda si se usa con suavidad. En punto muerto o con el embrague pisado, el motor no retiene.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "sin-frenos"
+  },
+  {
+   "id": "seguridad-18",
+   "p": "Vas sin frenos. Ni el motor ni el freno de mano bastan y no hay zona de frenado. ¿Qué último recurso te queda?",
+   "o": [
+    "Dar un volantazo para cruzar el coche",
+    "Pasar al carril contrario para ganar espacio",
+    "Rozar de lado una protección lateral"
+   ],
+   "c": 2,
+   "explica": "Rozar la protección de lado hace perder velocidad poco a poco. Un volantazo puede hacerte volcar, y el carril contrario te expone a un choque frontal.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "sin-frenos"
+  },
+  {
+   "id": "seguridad-19",
+   "p": "En una bajada ves en el suelo un damero de cuadros blancos y rojos. ¿Qué empieza ahí?",
+   "o": [
+    "Un lecho de frenado",
+    "Un tramo en obras",
+    "Un apartadero para averías"
+   ],
+   "c": 0,
+   "explica": "Esa marca indica el acceso a la zona de frenado de emergencia. No es un apartadero: ahí se prohíbe parar y estacionar.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-frenos"
+  },
+  {
+   "id": "seguridad-20",
+   "p": "Conduces un turismo y te quedas sin frenos cerca de lo que indica esta señal. ¿Puedes usarlo?",
+   "o": [
+    "Sí, sirve para cualquier vehículo sin frenos",
+    "No, está reservado a los camiones",
+    "Solo si llevas un remolque"
+   ],
+   "c": 0,
+   "explica": "Es una zona de escape para detener un vehículo al que le fallan los frenos. La definición de la señal no la limita a los camiones.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sin-frenos",
+   "imagen": {
+    "senal": "S-16"
+   }
+  },
+  {
+   "id": "seguridad-21",
+   "p": "Frenas a fondo sobre hielo con un coche que tiene ABS. ¿Qué distancia necesitas para parar?",
+   "o": [
+    "La misma que en seco, gracias al ABS",
+    "Más que en seco, porque hay poco agarre",
+    "Menos que en seco, porque no se bloquea"
+   ],
+   "c": 1,
+   "explica": "El ABS deja dirigir el coche, pero no crea agarre. Con agua o hielo la frenada sigue siendo más larga.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "electronica"
+  },
+  {
+   "id": "seguridad-22",
+   "p": "Tu coche es antiguo y no tiene ABS. Frenas fuerte y las ruedas se bloquean. ¿Qué haces?",
+   "o": [
+    "Mantener el pedal a fondo, sin aflojar",
+    "Soltar el freno y girar el volante",
+    "Aflojar lo justo y volver a pisar"
+   ],
+   "c": 2,
+   "explica": "Con las ruedas bloqueadas no puedes dirigir el coche: hay que dejar que giren y frenar otra vez. Pisar a fondo sin aflojar es lo correcto con ABS.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "electronica"
+  },
+  {
+   "id": "seguridad-23",
+   "p": "Ante un peligro pisas el freno muy rápido, pero con poca fuerza. ¿Qué sistema completa la frenada?",
+   "o": [
+    "El ABS",
+    "El ESP",
+    "El BAS"
+   ],
+   "c": 2,
+   "explica": "El BAS detecta la emergencia y da toda la fuerza de frenado. El ABS solo evita que se bloqueen las ruedas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "electronica"
+  },
+  {
+   "id": "seguridad-24",
+   "p": "Arrancas en una cuesta con nieve y las ruedas motrices empiezan a patinar. ¿Qué sistema interviene?",
+   "o": [
+    "El control de tracción",
+    "El sistema ABS",
+    "El servofreno"
+   ],
+   "c": 0,
+   "explica": "El control de tracción (ASR o TCS) actúa al acelerar y evita que patinen las ruedas motrices. El ABS actúa al frenar.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "electronica"
+  },
+  {
+   "id": "seguridad-25",
+   "p": "¿Qué función de seguridad tiene la suspensión?",
+   "o": [
+    "Evitar que las ruedas se bloqueen al frenar",
+    "Mantener las ruedas pegadas al suelo",
+    "Reducir las lesiones en un choque"
+   ],
+   "c": 1,
+   "explica": "Sin contacto con el suelo no hay frenada ni dirección. Evitar el bloqueo de las ruedas es trabajo del ABS.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-26",
+   "p": "Al frenar, el morro se hunde mucho, y en las curvas el coche se balancea. ¿Qué haces revisar?",
+   "o": [
+    "Los amortiguadores",
+    "El líquido de frenos",
+    "El servofreno"
+   ],
+   "c": 0,
+   "explica": "El rebote, el morro que se hunde y el balanceo son señales de amortiguadores gastados. Un fallo de frenos se nota en el pedal.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-27",
+   "p": "En el taller te dicen que el amortiguador delantero derecho está roto y el izquierdo funciona. ¿Qué cambias?",
+   "o": [
+    "Solo el delantero derecho",
+    "Los dos delanteros",
+    "Los dos del lado derecho"
+   ],
+   "c": 1,
+   "explica": "Se cambian por pares del mismo eje. Si cambias solo uno, los dos lados del eje trabajan de forma distinta.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-28",
+   "p": "Tu coche tiene ABS y ESP, pero los amortiguadores están gastados. ¿Qué es cierto?",
+   "o": [
+    "El ABS y el ESP compensan el desgaste",
+    "El ABS y el ESP trabajan peor",
+    "Solo pierdes comodidad en el viaje"
+   ],
+   "c": 1,
+   "explica": "Si la rueda no apoya bien, los sistemas electrónicos pierden eficacia y la frenada se alarga. No es solo una cuestión de comodidad.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-29",
+   "p": "En la ITV encuentran un amortiguador con fugas importantes. ¿Cuál es el resultado?",
+   "o": [
+    "Favorable, porque es un defecto leve",
+    "Negativo, porque es un defecto muy grave",
+    "Desfavorable, porque es un defecto grave"
+   ],
+   "c": 2,
+   "explica": "El reglamento lo clasifica como defecto grave, y con un defecto grave el resultado es desfavorable. El negativo queda para los muy graves.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-30",
+   "p": "Desde hace unos días el volante vibra y el coche se desvía un poco. ¿Qué haces?",
+   "o": [
+    "Llevarlo al taller cuanto antes",
+    "Sujetar el volante con más fuerza y seguir",
+    "Esperar a la próxima ITV"
+   ],
+   "c": 0,
+   "explica": "Son avisos de que algo falla, por ejemplo en la dirección. Dejarlo para más tarde puede acabar en una pérdida de control.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-31",
+   "p": "Tus neumáticos tienen siete años y todavía les queda mucho dibujo. ¿Qué haces?",
+   "o": [
+    "Seguir igual, porque solo cuenta el dibujo",
+    "Bajarles la presión para que agarren más",
+    "Hacer que los revisen, porque envejecen"
+   ],
+   "c": 2,
+   "explica": "El neumático también envejece, y conviene revisarlo a partir de los 5 años. El dibujo no lo dice todo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-32",
+   "p": "Has puesto la rueda de emergencia y vas a entrar en una autovía. ¿A qué velocidad puedes ir, como máximo?",
+   "o": [
+    "A unos 100 km/h",
+    "A unos 80 km/h",
+    "A 120 km/h"
+   ],
+   "c": 1,
+   "explica": "Es una rueda temporal y su límite ronda los 80 km/h. Que la autovía permita 120 no cambia el límite de la rueda.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "ruedas"
+  },
+  {
+   "id": "seguridad-33",
+   "p": "¿De dónde saca el ISA el límite de velocidad de la vía?",
+   "o": [
+    "Del coche que circula delante",
+    "Del navegador y de la lectura de señales",
+    "De la velocidad media del último viaje"
+   ],
+   "c": 1,
+   "explica": "El ISA junta los datos del navegador con las señales que lee. Seguir al coche de delante es cosa del control de crucero adaptativo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-34",
+   "p": "El ISA reduce la potencia, pero necesitas acelerar para salir de un peligro. ¿Puedes?",
+   "o": [
+    "No, hasta que pare el motor",
+    "Sí, si piso el acelerador",
+    "No, el coche decide la velocidad"
+   ],
+   "c": 1,
+   "explica": "El conductor puede anular el ISA con el acelerador. Es una ayuda: el control del coche sigue siendo tuyo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-35",
+   "p": "El ISA marca 90 km/h, pero acabas de pasar una señal que limita a 60. ¿Qué límite respetas?",
+   "o": [
+    "90, el del ISA",
+    "75, el valor intermedio",
+    "60, el de la señal"
+   ],
+   "c": 2,
+   "explica": "La ayuda no te libra de mirar las señales. Si no coinciden, manda la señal.",
+   "ley": [
+    "rgc:a132"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-36",
+   "p": "Cambias de carril sin poner el intermitente y notas que el volante corrige solo. ¿Qué sistema actúa?",
+   "o": [
+    "El control de crucero adaptativo (ACC)",
+    "El detector de fatiga",
+    "El mantenimiento de carril (LKA)"
+   ],
+   "c": 2,
+   "explica": "El LKA corrige cuando te sales del carril sin señalizar. El ACC se ocupa de la velocidad y de la distancia.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/noticias/nacional/2024/07JULIO/1107-ADAS-obligatorios.shtml"
+   },
+   "dif": 2,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-37",
+   "p": "Vas a cambiar de carril y el detector de ángulo muerto no avisa de nada. ¿Qué haces?",
+   "o": [
+    "Mirar también girando la cabeza",
+    "Cambiar sin más, porque está libre",
+    "Mirar solo el espejo interior"
+   ],
+   "c": 0,
+   "explica": "El detector ayuda, pero no sustituye tu comprobación. Los espejos siempre dejan una zona que no se ve.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-38",
+   "p": "Tienes un choque grave y pierdes el conocimiento. Tu coche tiene eCall. ¿Qué hace?",
+   "o": [
+    "Llama solo a tu aseguradora",
+    "Llama solo al 112",
+    "Espera a que pulses un botón"
+   ],
+   "c": 1,
+   "explica": "En un choque grave la llamada al 112 es automática. No depende de que alguien pueda pulsar un botón.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-39",
+   "p": "Un turismo se matriculó nuevo en 2025. ¿Cuál de estas ayudas tiene que llevar?",
+   "o": [
+    "El control de crucero adaptativo",
+    "El detector de fatiga y atención",
+    "El aparcamiento automático"
+   ],
+   "c": 1,
+   "explica": "El detector de fatiga está en la lista obligatoria desde julio de 2024. El control de crucero adaptativo es útil, pero no figura en ella.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/noticias/nacional/2024/07JULIO/1107-ADAS-obligatorios.shtml"
+   },
+   "dif": 3,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-40",
+   "p": "Estrenas un coche en 2026. ¿Qué exige la norma sobre el alcoholímetro?",
+   "o": [
+    "Que lo lleve y tengas que soplar siempre",
+    "Que lo compres aparte y lo lleves a bordo",
+    "Que venga preparado para poder instalarlo"
+   ],
+   "c": 2,
+   "explica": "Los coches nuevos traen la preinstalación, no el aparato. No tienes que soplar para arrancar solo porque el coche sea nuevo.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/noticias/nacional/2024/07JULIO/1107-ADAS-obligatorios.shtml"
+   },
+   "dif": 3,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-41",
+   "p": "Tu turismo es de 2015 y no tiene frenada automática de emergencia. ¿Tienes que instalarla?",
+   "o": [
+    "Sí, es obligatoria desde julio de 2024",
+    "No, solo se exige en los coches nuevos",
+    "Sí, antes de pasar la próxima ITV"
+   ],
+   "c": 1,
+   "explica": "La obligación de julio de 2024 alcanza a los coches que se matriculan nuevos. Los que ya circulaban no tienen que incorporarla.",
+   "ley": [],
+   "fuente": {
+    "nombre": "Revista Tráfico y Seguridad Vial",
+    "url": "https://revista.dgt.es/es/noticias/nacional/2024/07JULIO/1107-ADAS-obligatorios.shtml"
+   },
+   "dif": 2,
+   "ap": "adas"
+  },
+  {
+   "id": "seguridad-42",
+   "p": "Una pasajera embarazada se abrocha el cinturón. ¿Por dónde pasa la banda de abajo?",
+   "o": [
+    "Por encima del vientre",
+    "Por el centro del vientre",
+    "Por debajo del vientre"
+   ],
+   "c": 2,
+   "explica": "La banda se apoya en la cadera, por debajo del vientre. Más arriba, en un choque, apretaría el abdomen.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-43",
+   "p": "En un choque, un pasajero se escurre por debajo de la banda baja del cinturón. ¿Cómo se llama?",
+   "o": [
+    "Efecto submarino",
+    "Latigazo cervical",
+    "Efecto túnel"
+   ],
+   "c": 0,
+   "explica": "El efecto submarino hace que la banda deje de sujetar la cadera. El latigazo cervical es una lesión del cuello.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-44",
+   "p": "Tu acompañante lleva el cinturón y tumba mucho el asiento para dormir. ¿Qué riesgo corre en un choque?",
+   "o": [
+    "Que el cinturón lo apriete demasiado",
+    "Escurrirse por debajo del cinturón",
+    "Ninguno, porque va abrochado"
+   ],
+   "c": 1,
+   "explica": "Con el asiento muy tumbado el cinturón no sujeta bien y aparece el efecto submarino. Ir abrochado no basta si la postura es mala.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-45",
+   "p": "Hace frío y entras en el coche con un abrigo grueso. ¿Cómo te abrochas el cinturón?",
+   "o": [
+    "Sin el abrigo y con la banda ceñida",
+    "Con el abrigo, porque amortigua el golpe",
+    "Con el abrigo y la banda algo floja"
+   ],
+   "c": 0,
+   "explica": "El abrigo deja holgura entre la banda y el cuerpo, y en un choque el cinturón sujeta tarde. No sirve como protección.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-46",
+   "p": "Un pasajero de atrás viaja sin cinturón. En un choque frontal, ¿a quién pone en más peligro, además de a él?",
+   "o": [
+    "A quien viaja en el coche contrario",
+    "A nadie, el respaldo lo detiene",
+    "A quien va sentado delante de él"
+   ],
+   "c": 2,
+   "explica": "Sale lanzado hacia delante y golpea al ocupante del asiento delantero. El respaldo no es una barrera segura.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-47",
+   "p": "Has tenido un choque fuerte y los cinturones que llevabais puestos parecen enteros. ¿Qué haces con ellos?",
+   "o": [
+    "Seguir usándolos si cierran bien",
+    "Cambiarlos",
+    "Cambiar solo las hebillas"
+   ],
+   "c": 1,
+   "explica": "Después de un choque el cinturón se cambia. Que cierre bien no asegura que vuelva a sujetar igual.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-48",
+   "p": "Conduces con el pecho a 8 cm del volante. ¿Qué haces?",
+   "o": [
+    "Dejarlo así, porque el airbag te protege mejor",
+    "Alejar el asiento hasta dejar unos 10 cm",
+    "Alejar el asiento hasta dejar unos 25 cm"
+   ],
+   "c": 2,
+   "explica": "El airbag necesita espacio para abrirse: unos 25 cm. Los 10 cm son el mínimo absoluto, no la distancia recomendada.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-49",
+   "p": "Unas fundas de asiento impiden que se abra un airbag. ¿Cómo lo califica la ITV?",
+   "o": [
+    "Como defecto leve",
+    "Como un detalle sin importancia",
+    "Como defecto grave"
+   ],
+   "c": 2,
+   "explica": "Un elemento que impide el despliegue normal del airbag es defecto grave, y la inspección sale desfavorable.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-50",
+   "p": "Estás parado y te golpean por detrás a poca velocidad. ¿Qué lesión es la más típica?",
+   "o": [
+    "El efecto submarino",
+    "El latigazo cervical",
+    "La fractura de cadera"
+   ],
+   "c": 1,
+   "explica": "La cabeza va bruscamente hacia atrás y se daña el cuello. Un reposacabezas bien puesto ayuda a evitarlo, también en golpes lentos.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-51",
+   "p": "Tu reposacabezas está a la altura correcta, pero queda a 10 cm de tu cabeza. ¿Qué haces?",
+   "o": [
+    "Dejarlo, porque solo importa la altura",
+    "Acercarlo hasta unos 4 cm como mucho",
+    "Bajarlo hasta que apoye en el cuello"
+   ],
+   "c": 1,
+   "explica": "Además de la altura cuenta la distancia. Si queda lejos, la cabeza coge recorrido antes de que el reposacabezas la frene.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "sujecion"
+  },
+  {
+   "id": "seguridad-52",
+   "p": "Tomas a 80 km/h la misma curva que ayer tomaste a 40. ¿Cuánto aumenta la fuerza que te empuja hacia fuera?",
+   "o": [
+    "Se multiplica por dos",
+    "Se queda igual, porque la curva no cambia",
+    "Se multiplica por cuatro"
+   ],
+   "c": 2,
+   "explica": "La fuerza centrífuga crece con el cuadrado de la velocidad: el doble de velocidad son cuatro veces más fuerza. Lo intuitivo es pensar en el doble.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "curvas"
+  },
+  {
+   "id": "seguridad-53",
+   "p": "Vas demasiado rápido y ves esta señal. ¿Dónde frenas?",
+   "o": [
+    "Antes de entrar en la curva",
+    "En el centro de la curva",
+    "Al salir de la curva"
+   ],
+   "c": 0,
+   "explica": "Se llega a la curva ya con la velocidad adecuada. Frenar dentro puede hacerte perder el agarre.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "curvas",
+   "imagen": {
+    "senal": "P-13b"
+   }
+  },
+  {
+   "id": "seguridad-54",
+   "p": "Has entrado en una curva a la velocidad adecuada. ¿Cuándo aceleras?",
+   "o": [
+    "A la salida, poco a poco",
+    "Justo al entrar, para agarrarte mejor",
+    "En el centro, con fuerza"
+   ],
+   "c": 0,
+   "explica": "Dentro de la curva se mantiene la velocidad y se acelera al salir. Acelerar antes aumenta la fuerza que te empuja hacia fuera.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "curvas"
+  },
+  {
+   "id": "seguridad-55",
+   "p": "Llevas la baca muy cargada y llegas al tramo que anuncia esta señal. ¿Qué riesgo es mayor que sin carga?",
+   "o": [
+    "El de que se cale el motor",
+    "El de bloquear el cinturón",
+    "El de volcar"
+   ],
+   "c": 2,
+   "explica": "El peso arriba sube el centro de gravedad y el coche vuelca con más facilidad. Hay que entrar más despacio en cada curva.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "curvas",
+   "imagen": {
+    "senal": "P-14a"
+   }
+  },
+  {
+   "id": "seguridad-56",
+   "p": "Entras demasiado rápido en una curva con un coche de tracción delantera. ¿Qué tiende a hacer?",
+   "o": [
+    "Irse de morro hacia fuera",
+    "Derrapar de atrás hacia fuera",
+    "Cerrarse hacia dentro de la curva"
+   ],
+   "c": 0,
+   "explica": "La tracción delantera tiende al subviraje: el coche gira menos de lo que pides. Derrapar de atrás es más propio de la tracción trasera.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "curvas"
+  },
+  {
+   "id": "seguridad-57",
+   "p": "Vas a 110 km/h y revienta un neumático. ¿Qué haces primero?",
+   "o": [
+    "Frenar a fondo para parar cuanto antes",
+    "Sujetar el volante y levantar el pie con suavidad",
+    "Girar rápido hacia el arcén y frenar allí"
+   ],
+   "c": 1,
+   "explica": "El coche pierde velocidad solo, sin movimientos bruscos. Un frenazo o un volantazo pueden hacerte perder el control.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-58",
+   "p": "Tras un reventón has sujetado el coche, que ya va estable y más despacio. ¿Cómo lo detienes?",
+   "o": [
+    "Frenando a fondo, porque ya es estable",
+    "Frenando con suavidad",
+    "Con un tirón del freno de mano"
+   ],
+   "c": 1,
+   "explica": "El freno se usa al final y suave. Un frenazo puede desestabilizar el coche otra vez.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-59",
+   "p": "Sale fuego del motor. Ya has parado y lo has apagado. No tienes extintor. ¿Qué haces?",
+   "o": [
+    "Alejar a todos y avisar, sin abrir el capó",
+    "Abrir el capó para que salga el humo",
+    "Echar agua por la rejilla del morro"
+   ],
+   "c": 0,
+   "explica": "Al abrir el capó entra aire y el fuego crece. El agua puede empeorarlo, así que lo primero es alejarse y pedir ayuda.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-60",
+   "p": "Tu coche cae a un río, empieza a hundirse y la puerta no se abre. ¿Qué haces?",
+   "o": [
+    "Soltar el cinturón y salir por la ventanilla",
+    "Seguir empujando la puerta hasta que ceda",
+    "Esperar abrochado a que llegue el rescate"
+   ],
+   "c": 0,
+   "explica": "La presión del agua bloquea la puerta hasta que se iguala con la de dentro. La ventanilla es la salida más rápida.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-61",
+   "p": "En una carretera convencional, un coche viene de frente por tu carril y no se aparta. ¿Qué haces?",
+   "o": [
+    "Frenar e irme a la derecha, incluso fuera de la calzada",
+    "Pasarme al carril izquierdo, que ha quedado libre",
+    "Seguir en mi carril, frenar y tocar el claxon"
+   ],
+   "c": 0,
+   "explica": "Salirse de la calzada es menos malo que un choque frontal. Si vas a la izquierda, el otro puede volver a su carril y chocaríais allí.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-62",
+   "p": "Entras de noche en el tramo que anuncia esta señal. No ves ningún animal. ¿Qué haces?",
+   "o": [
+    "Mantener la velocidad hasta ver alguno",
+    "Reducir ya la velocidad",
+    "Tocar el claxon sin parar para espantarlos"
+   ],
+   "c": 1,
+   "explica": "La velocidad se baja antes de ver el peligro. El claxon puede ahuyentar a un animal, pero también asustarlo y hacer que cruce.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "emergencias",
+   "imagen": {
+    "senal": "P-24"
+   }
+  },
+  {
+   "id": "seguridad-63",
+   "p": "Conduces y entra una avispa en el coche. ¿Qué haces?",
+   "o": [
+    "Sujetar el volante y parar en un sitio seguro",
+    "Espantarla con las manos sin dejar de conducir",
+    "Frenar de golpe y bajarte allí mismo"
+   ],
+   "c": 0,
+   "explica": "El peligro está en soltar el volante o en frenar por el susto. Se busca un lugar seguro y se saca allí.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-64",
+   "p": "Tu coche se cala en las vías del paso que indica esta señal. No arranca y las barreras empiezan a bajar. ¿Qué hacéis?",
+   "o": [
+    "Dejar el coche y alejarnos",
+    "Seguir empujándolo entre todos",
+    "Quedarnos dentro con las luces encendidas"
+   ],
+   "c": 0,
+   "explica": "Si bajan las barreras, el tren está cerca y ya no hay tiempo para mover el coche. Lo primero son las personas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 2,
+   "ap": "emergencias",
+   "imagen": {
+    "senal": "P-7"
+   }
+  },
+  {
+   "id": "seguridad-65",
+   "p": "Se te cae un armario en un paso a nivel y no consigues retirarlo. ¿Qué te obliga a hacer la norma?",
+   "o": [
+    "Esperar al próximo tren para retirarlo",
+    "Señalizarlo solo para los coches",
+    "Avisar del peligro a trenes y conductores"
+   ],
+   "c": 2,
+   "explica": "Si no puedes dejar libre el paso, tienes que hacer todo lo posible para avisar a los maquinistas y a los conductores que se acercan.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "emergencias"
+  }
+ ]
+}

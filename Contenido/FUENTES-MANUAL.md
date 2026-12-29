@@ -148,7 +148,12 @@ NO está en el manual (no preguntarlo salvo que lo diga una ley de `leyes/` o se
 - Hemorragia: presión directa con un paño limpio y vendaje compresivo. Torniquete solo si peligra la vida y no para; se anota la hora y no se afloja.
 - Sangre por oído o nariz tras un golpe en la cabeza: no se tapona.
 - No se mueve al herido salvo peligro (fuego, agua, otro choque) o para reanimarlo. Nunca se lleva en coche particular salvo caso extremo.
-- Casco: no se quita, salvo que no respire; entre dos personas.
+- Casco: no se quita, salvo que dificulte la respiración o haya parada; entre dos personas.
+- Frente-mentón: dos dedos bajo el mentón para elevarlo y la otra mano en la frente para inclinar la cabeza hacia atrás.
+- Apósito empapado: no se retira el primero, para no reactivar el sangrado.
+- RCP: se comprueba la respiración cada 2 minutos.
+- Heridas: agua y jabón neutro o suero, de dentro hacia fuera, sin chorro; clorhexidina acuosa; ni alcohol ni agua oxigenada; tapar con gasa estéril.
+- Columna, señales: no mueve o no siente una zona, hormigueo o sensibilidad cambiada, se hace pis o caca encima; sospecharla en quien se golpeó cabeza o cuello y perdió el conocimiento.
 - Quemaduras: agua fría, tapar con gasa o tela limpia y húmeda; ni pomadas, ni romper ampollas, ni quitar ropa pegada. Persona ardiendo: manta.
 - Fractura: inmovilizar como está. Objeto clavado: no se saca. Amputación: la parte, envuelta y en bolsa, sobre hielo sin tocarlo.
-- Shock (pálido, sudor frío, pulso rápido y débil): tumbado y abrigado. Nada de comer, beber ni medicinas.
+- Shock: piel pálida o fría, sudor, pulso débil, confusión o pérdida de consciencia. Tumbado en horizontal. Nada de comer, beber ni medicinas. El manual NO dice abrigar ni levantar las piernas.
