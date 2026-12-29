@@ -306,6 +306,10 @@
     {
      "t": "texto",
      "v": "Llevar la carga mal sujeta es infracción grave. Si cae a la vía y crea un **grave peligro**, es muy grave."
+    },
+    {
+     "t": "texto",
+     "v": "Las cintas, redes y lonas que sujetan o protegen la carga cumplen las mismas reglas: no pueden arrastrar, caerse ni tapar luces o placas."
     }
    ]
   },
@@ -385,6 +389,31 @@
     {
      "t": "texto",
      "v": "De noche o con mala visibilidad, lo que sobresale **por delante** se señala con una luz **blanca**."
+    },
+    {
+     "t": "texto",
+     "v": "En un vehículo de **menos de un metro de ancho**, como suele ser una moto, los límites son otros:"
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Lado",
+      "Cuánto puede sobresalir"
+     ],
+     "filas": [
+      [
+       "Por delante",
+       "Nada"
+      ],
+      [
+       "Por los lados",
+       "50 cm desde el eje central, a cada lado"
+      ],
+      [
+       "Por detrás",
+       "25 cm"
+      ]
+     ]
     }
    ]
   },
@@ -463,6 +492,23 @@
     {
      "t": "texto",
      "v": "Con remolque, el máximo genérico es **90 km/h** en autopista y autovía y **80** en carretera convencional."
+    },
+    {
+     "t": "texto",
+     "v": "Una **moto**, un triciclo o un ciclomotor también puede llevar remolque, con estas condiciones:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "El remolque no pasa del **50 %** de la masa en vacío de la moto.",
+      "Solo de **día** y con buena visibilidad.",
+      "La velocidad se reduce un **10 %** respecto al límite genérico de ese vehículo.",
+      "Nunca viajan personas en el remolque."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "En ciudad se aplica lo que diga la ordenanza municipal."
     }
    ]
   }
@@ -1774,6 +1820,143 @@
    "imagen": {
     "senal": "S-880b"
    }
+  },
+  {
+   "id": "proteccion-71",
+   "p": "Llevas un bulto en una moto de 80 cm de ancho. ¿Cuánto puede sobresalir a cada lado, desde el eje central?",
+   "o": [
+    "25 cm",
+    "40 cm",
+    "50 cm"
+   ],
+   "c": 2,
+   "explica": "En vehículos de menos de un metro de ancho, la carga llega a 50 cm a cada lado del eje. Los 25 cm son el máximo por detrás.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-72",
+   "p": "Atas una caja al portaequipajes de tu moto, de menos de un metro de ancho. ¿Cuánto puede sobresalir por detrás, como máximo?",
+   "o": [
+    "25 cm",
+    "50 cm",
+    "El 10 % de la longitud de la moto"
+   ],
+   "c": 0,
+   "explica": "Por detrás de un vehículo de menos de un metro de ancho, 25 cm. Los 50 cm son por los lados y el 10 % es la regla del turismo.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-73",
+   "p": "Tu moto mide menos de un metro de ancho. Quieres llevar un tubo que asoma por delante de ella. ¿Está permitido?",
+   "o": [
+    "Sí, hasta 25 cm",
+    "No, por delante no puede asomar nada",
+    "Sí, si lleva una luz blanca"
+   ],
+   "c": 1,
+   "explica": "En la moto la carga no sobresale por delante. Los 25 cm son por detrás, y la luz blanca es para los vehículos que sí pueden llevar carga por delante.",
+   "ley": [
+    "rgc:a15"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sobresale"
+  },
+  {
+   "id": "proteccion-74",
+   "p": "Tu moto pesa 200 kg en vacío. ¿Qué masa máxima puede tener el remolque que arrastra por carretera?",
+   "o": [
+    "100 kg",
+    "200 kg",
+    "150 kg"
+   ],
+   "c": 0,
+   "explica": "El remolque de una moto no puede superar el 50 % de la masa en vacío de esta: la mitad de 200 son 100 kg.",
+   "ley": [
+    "rgc:a12"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-75",
+   "p": "Has salido en moto con un remolque y se hace de noche en la carretera. ¿Puedes seguir con él?",
+   "o": [
+    "Sí, si el remolque lleva luces",
+    "No, solo se arrastra de día",
+    "Sí, si bajas la velocidad un 10 %"
+   ],
+   "c": 1,
+   "explica": "Una moto solo arrastra remolque de día y con buena visibilidad. Las luces no lo arreglan, y el 10 % menos de velocidad ya es obligatorio de día.",
+   "ley": [
+    "rgc:a12"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-76",
+   "p": "Vas de día en moto, con remolque, por una carretera sin señales de velocidad. ¿Cuánto reduces respecto al límite genérico de las motos?",
+   "o": [
+    "Nada, el límite es el mismo",
+    "20 km/h",
+    "Un 10 %"
+   ],
+   "c": 2,
+   "explica": "La moto con remolque baja un 10 % su límite genérico. Los 20 km/h son otra regla, para adelantar a ciclistas o rebasar vehículos inmovilizados.",
+   "ley": [
+    "rgc:a12",
+    "rgc:a48"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-77",
+   "p": "Un amigo se ofrece a ir por carretera sentado en el remolque de tu moto, con casco. ¿Puede?",
+   "o": [
+    "Sí, porque lleva casco homologado",
+    "No, ahí no viajan personas nunca",
+    "Sí, si es mayor de 12 años"
+   ],
+   "c": 1,
+   "explica": "En el remolque de una moto está prohibido llevar personas en cualquier caso. El casco y los 12 años son condiciones para el asiento de detrás del conductor.",
+   "ley": [
+    "rgc:a12"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "remolque"
+  },
+  {
+   "id": "proteccion-78",
+   "p": "Tu carga va firme en la baca, pero la cinta que la sujeta cuelga y roza el suelo. ¿Puedes seguir así?",
+   "o": [
+    "No, las sujeciones tampoco pueden arrastrar",
+    "Sí, porque la carga no se mueve",
+    "Sí, si vas despacio por ciudad"
+   ],
+   "c": 0,
+   "explica": "La cinta es un accesorio de la carga y sigue las mismas reglas: no puede arrastrar ni caerse. Que la carga vaya firme no basta.",
+   "ley": [
+    "rgc:a14"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "carga"
   }
  ]
 }

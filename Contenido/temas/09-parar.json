@@ -189,6 +189,10 @@
     {
      "t": "texto",
      "v": "En estas dos zonas solo se estaciona en los lugares señalizados o marcados."
+    },
+    {
+     "t": "texto",
+     "v": "Tampoco impidas **salir** a un vehículo bien aparcado. Es infracción grave aunque solo pares un momento."
     }
    ]
   },
@@ -323,6 +327,14 @@
     {
      "t": "texto",
      "v": "Lo mismo vale para vehículos de más de 3.500 kg y autobuses."
+    },
+    {
+     "t": "ojo",
+     "v": "Si solo sales un momento y no te alejas, no tienes que cerrar el coche. Parar el motor, desconectar el arranque y poner el freno, sí, aunque se quede alguien dentro."
+    },
+    {
+     "t": "texto",
+     "v": "La obligación de **calzar** no alcanza a un vehículo solo de 3.500 kg de MMA o menos, salvo que sea un autobús. Con remolque sí, aunque el conjunto pese poco."
     }
    ]
   },
@@ -1850,6 +1862,144 @@
    "fuente": null,
    "dif": 3,
    "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-71",
+   "p": "Aparcas un turismo con remolque cuesta arriba, junto al bordillo derecho y sin calzos. ¿Hacia dónde giras las ruedas delanteras?",
+   "o": [
+    "Hacia el centro de la calzada",
+    "Hacia la acera",
+    "Hacia ningún lado, las dejo rectas"
+   ],
+   "c": 0,
+   "explica": "Cuesta arriba se inclinan hacia el centro, para que el bordillo frene la rueda si el coche se va hacia atrás. Hacia la acera es para la cuesta abajo.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-72",
+   "p": "Dejaste tu coche con remolque calzado en una cuesta. Vuelves y te marchas. ¿Qué haces con los calzos?",
+   "o": [
+    "Los dejo junto al bordillo para otro",
+    "Los dejo si no estorban a los coches",
+    "Los retiro de la vía"
+   ],
+   "c": 2,
+   "explica": "Al reanudar la marcha hay que quitar los calzos de la vía. Un calzo abandonado es un obstáculo, aunque parezca que no estorba.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-73",
+   "p": "Dejas en una cuesta fuerte una furgoneta de 3.500 kg de MMA, sin remolque, con freno y marcha puestos. ¿Es obligatorio calzarla?",
+   "o": [
+    "Sí, en toda cuesta fuerte",
+    "No, solo si pasa de 3.500 kg",
+    "Sí, porque transporta mercancías"
+   ],
+   "c": 1,
+   "explica": "Se calzan los vehículos de más de 3.500 kg de MMA, los autobuses y los conjuntos. Con 3.500 justos y sin remolque basta con el freno y la marcha.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-74",
+   "p": "Llevas cinco minutos en doble fila, sentado al volante, con el motor en marcha. ¿Está permitido?",
+   "o": [
+    "Sí, porque puedes quitarte enseguida",
+    "No, porque eso ya es estacionar",
+    "Sí, con las luces de emergencia puestas"
+   ],
+   "c": 1,
+   "explica": "Pasados los dos minutos ya no es parada, sino estacionamiento, y en doble fila está prohibido. Seguir al volante o poner las luces no lo cambia.",
+   "ley": [
+    "rgc:a94",
+    "ltsv:ani"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-75",
+   "p": "Paras un minuto, sin bajarte, y tapas la salida a un coche bien aparcado que quiere irse. ¿Qué infracción es?",
+   "o": [
+    "Grave, porque le impides salir",
+    "Leve, porque es menos de dos minutos",
+    "Ninguna, porque sigues al volante"
+   ],
+   "c": 0,
+   "explica": "Impedir que se incorpore un vehículo bien aparcado obstaculiza gravemente la circulación, y eso es infracción grave. Vale para la parada, no solo para el estacionamiento.",
+   "ley": [
+    "rgc:a91",
+    "ltsv:a76"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-76",
+   "p": "Aparcas un coche con cambio manual en una cuesta, con el morro hacia arriba. ¿Qué marcha dejas puesta?",
+   "o": [
+    "La marcha atrás",
+    "El punto muerto",
+    "La primera"
+   ],
+   "c": 2,
+   "explica": "Cuesta arriba se deja la primera, que se opone a que el coche caiga hacia atrás. La marcha atrás es para la cuesta abajo.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-77",
+   "p": "Bajas a coger algo del maletero, sin alejarte. ¿Qué precaución se exige solo a quien se aleja del coche?",
+   "o": [
+    "Dejar puesto el freno de estacionamiento",
+    "Impedir que otra persona pueda usarlo",
+    "Desconectar el sistema de arranque"
+   ],
+   "c": 1,
+   "explica": "El freno y el arranque desconectado son obligatorios siempre que dejas tu puesto. Evitar que otro use el coche se exige si te alejas.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-78",
+   "p": "Bajas a recoger un paquete y un amigo se queda en el asiento de al lado. ¿Puedes dejar el motor en marcha?",
+   "o": [
+    "No, al dejar tu puesto hay que pararlo",
+    "Sí, porque el coche no se queda solo",
+    "Sí, si dejas puesto el freno"
+   ],
+   "c": 0,
+   "explica": "La obligación nace cuando el conductor deja su puesto, haya o no alguien dentro. El freno hay que ponerlo además de parar el motor, no en su lugar.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
   }
  ]
 }

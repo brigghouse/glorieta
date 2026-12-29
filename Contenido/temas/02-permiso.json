@@ -57,6 +57,14 @@
     {
      "t": "texto",
      "v": "Si tu B tiene restricciones, Tráfico debe anotar en él las que correspondan antes de que puedas llevar motos del A1."
+    },
+    {
+     "t": "texto",
+     "v": "Con el **AM**, desde los 15 años, se llevan ciclomotores y cuadriciclos ligeros."
+    },
+    {
+     "t": "texto",
+     "v": "El B también vale para los **tractores y demás vehículos agrícolas**. Para una máquina de obras o de servicios basta si no pasa de 40 km/h ni de 3.500 kg de MMA. Si supera uno de los dos límites, hace falta el permiso que corresponda a su MMA."
     }
    ]
   },
@@ -313,6 +321,10 @@
     {
      "t": "texto",
      "v": "El saldo es **único**: vale para todos los permisos que tengas."
+    },
+    {
+     "t": "texto",
+     "v": "El curso de conducción segura y eficiente dura **6 horas como mínimo**. Se puede hacer uno de cada tipo cada dos años y no sirve si estás a cero puntos."
     }
    ]
   },
@@ -439,6 +451,35 @@
     {
      "t": "texto",
      "v": "Si un **juez** te condena a no conducir hasta dos años, al terminar necesitas solo el curso. Si son más de dos años, curso y examen, y vuelves con 8 puntos."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Curso de reeducación vial",
+      "Dura como máximo"
+     ],
+     "filas": [
+      [
+       "Para recuperar parte de los puntos",
+       "15 horas"
+      ],
+      [
+       "Para volver a tener el permiso",
+       "30 horas"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Si faltas a una parte del curso, no te pueden dar el apto."
+    },
+    {
+     "t": "texto",
+     "v": "Tienes **tres convocatorias** para el examen. Entre una y otra haces un ciclo formativo de **4 horas**. Si agotas las tres, repites el curso entero y te examinas otra vez."
+    },
+    {
+     "t": "texto",
+     "v": "Un conductor profesional puede recuperar además hasta **4 puntos** con los cursos obligatorios de su profesión."
     }
    ]
   },
@@ -1809,6 +1850,215 @@
    "imagen": {
     "senal": "R-301"
    }
+  },
+  {
+   "id": "permiso-71",
+   "p": "Te quedan 4 puntos y vas a hacer el curso para recuperar una parte. ¿Cuánto dura como máximo?",
+   "o": [
+    "6 horas",
+    "15 horas",
+    "30 horas"
+   ],
+   "c": 1,
+   "explica": "El curso para recuperar parte de los puntos dura 15 horas como máximo. Las 30 horas son el máximo del curso para volver a tener el permiso cuando te quedas a cero.",
+   "ley": [
+    "ltsv:a65",
+    "ltsv:aniii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-72",
+   "p": "Tenías 12 puntos y te quedan 4. Superas un curso de sensibilización y reeducación vial. ¿Cuántos puntos puedes tener ahora como máximo?",
+   "o": [
+    "10 puntos",
+    "12 puntos",
+    "8 puntos"
+   ],
+   "c": 0,
+   "explica": "El curso devuelve 6 puntos como máximo: 4 más 6 son 10. Para volver a los 12 hay que pasar dos años sin sanciones firmes que quiten puntos.",
+   "ley": [
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-73",
+   "p": "Haces un curso para recuperar puntos y faltas a la última sesión. El resto te ha salido bien. ¿Qué ocurre?",
+   "o": [
+    "Recuperas la mitad de los puntos",
+    "Te dan el apto con un aviso",
+    "No te pueden calificar como apto"
+   ],
+   "c": 2,
+   "explica": "Quien no asiste a la totalidad del curso no puede ser apto, y sin el apto no hay puntos. No existe una recuperación proporcional a las horas.",
+   "ley": [
+    "ltsv:ai",
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-74",
+   "p": "Te quedaste sin puntos, hiciste el curso y suspendes el examen por primera vez. ¿Qué necesitas para repetirlo?",
+   "o": [
+    "Hacer de nuevo el curso entero",
+    "Un ciclo formativo de cuatro horas",
+    "Esperar otros seis meses"
+   ],
+   "c": 1,
+   "explica": "Para presentarte otra vez basta un ciclo formativo de cuatro horas. El curso entero solo se repite cuando agotas las tres convocatorias.",
+   "ley": [
+    "rgcond:a51"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-75",
+   "p": "Perdiste el permiso por puntos, superaste el curso y has suspendido el examen tres veces. ¿Qué te toca hacer?",
+   "o": [
+    "Otro curso y otra vez el examen",
+    "Un ciclo de cuatro horas y otro examen",
+    "Esperar doce meses y otro examen"
+   ],
+   "c": 0,
+   "explica": "Hay tres convocatorias. Agotadas, tienes que hacer un curso nuevo y aprobar el examen. El ciclo de cuatro horas solo sirve entre una convocatoria y otra.",
+   "ley": [
+    "rgcond:a51"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-76",
+   "p": "Eres conductor profesional y haces un curso obligatorio de tu profesión. ¿Hasta cuántos puntos puedes recuperar con él?",
+   "o": [
+    "2 puntos",
+    "6 puntos",
+    "4 puntos"
+   ],
+   "c": 2,
+   "explica": "Los cursos obligatorios de los profesionales devuelven hasta 4 puntos. Los 6 son del curso de sensibilización y reeducación vial, y las dos vías son compatibles.",
+   "ley": [
+    "ltsv:datercera"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-77",
+   "p": "Has perdido todos los puntos. ¿Te sirve un curso de conducción segura y eficiente para recuperar el permiso?",
+   "o": [
+    "No, exige tener saldo positivo",
+    "Sí, te devuelve 2 puntos",
+    "Sí, si dura al menos seis horas"
+   ],
+   "c": 0,
+   "explica": "Ese curso solo da puntos a quien tiene saldo positivo. Con cero puntos has perdido el permiso y necesitas el curso de sensibilización y reeducación vial, más el examen.",
+   "ley": [
+    "ltsv:a63",
+    "ltsv:a71"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-78",
+   "p": "Te quitaron 6 de tus 12 puntos. Llevas dos años sin más sanciones que quiten puntos y sin hacer cursos. ¿Cuántos tienes?",
+   "o": [
+    "8 puntos",
+    "12 puntos",
+    "6 puntos"
+   ],
+   "c": 1,
+   "explica": "Tras dos años sin sanciones firmes que quiten puntos recuperas los 12, sin hacer ningún curso. El curso solo sirve para no esperar tanto.",
+   "ley": [
+    "ltsv:a65"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "saldo"
+  },
+  {
+   "id": "permiso-79",
+   "p": "No eres conductor profesional y te quedas sin puntos por primera vez. Superas el curso al mes siguiente. ¿Cuándo podrás tener permiso?",
+   "o": [
+    "En cuanto apruebes el examen",
+    "Pasados seis meses y con el examen aprobado",
+    "Pasados tres meses y con el examen aprobado"
+   ],
+   "c": 1,
+   "explica": "Hacen falta las tres cosas: seis meses desde la notificación, el curso y el examen. Hacer pronto el curso no acorta la espera. Los tres meses son para profesionales.",
+   "ley": [
+    "ltsv:a71",
+    "rgcond:a38"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "recuperar"
+  },
+  {
+   "id": "permiso-80",
+   "p": "Tienes el permiso B. ¿Puedes llevar por la carretera un tractor agrícola de medidas normales?",
+   "o": [
+    "Sí, basta con el B",
+    "No, hace falta otra licencia",
+    "No, hace falta el permiso C"
+   ],
+   "c": 0,
+   "explica": "El B sirve para los vehículos agrícolas. Existe una licencia para llevarlos, pero no se exige a quien ya tiene el B.",
+   "ley": [
+    "rgcond:a5",
+    "rgcond:a6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-81",
+   "p": "Te ofrecen llevar una máquina de obras de 5.000 kg de MMA que no pasa de 30 km/h. ¿Te basta el B?",
+   "o": [
+    "Sí, porque no pasa de 40 km/h",
+    "Sí, el B vale para cualquier máquina",
+    "No, pasa de 3.500 kg de MMA"
+   ],
+   "c": 2,
+   "explica": "Con el B, estas máquinas no pueden pasar ni de 40 km/h ni de 3.500 kg. Si superan uno de los dos límites, se exige el permiso que corresponde a su MMA.",
+   "ley": [
+    "rgcond:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "vehiculos"
+  },
+  {
+   "id": "permiso-82",
+   "p": "Tu hermano quiere conducir un cuadriciclo ligero con el permiso AM. ¿Qué edad mínima debe haber cumplido?",
+   "o": [
+    "15 años",
+    "16 años",
+    "18 años"
+   ],
+   "c": 0,
+   "explica": "El AM se obtiene desde los 15 años y autoriza ciclomotores y cuadriciclos ligeros. Los 16 son la edad del A1 y los 18, la del B.",
+   "ley": [
+    "rgcond:a4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "vehiculos"
   }
  ]
 }

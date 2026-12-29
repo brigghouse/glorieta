@@ -1,213 +1,34 @@
 {
  "apartados": [],
  "bloques": {
-  "donde": [
-   {
-    "t": "texto",
-    "v": "Los 3 metros se miden hasta el borde contrario si puedes cruzar la línea del centro. Si es **continua**, se miden hasta la línea."
-   },
-   {
-    "t": "texto",
-    "v": "En una calle de **plataforma única**, con calzada y acera al mismo nivel, vas a 20 km/h como máximo y el peatón pasa primero en cualquier punto."
-   }
-  ],
-  "no-parar": [
-   {
-    "t": "texto",
-    "v": "En una **carretera**, junto a un cruce, tampoco paras si quitas visibilidad y creas peligro, aunque todos puedan girar."
-   },
-   {
-    "t": "texto",
-    "v": "Si la línea de un carril reservado es discontinua, puedes entrar para una maniobra como girar, cediendo el paso. No para parar, estacionar, adelantar ni cambiar de sentido."
-   }
-  ],
   "no-estacionar": [
    {
     "t": "texto",
-    "v": "El ayuntamiento puede permitir en su ordenanza que los vehículos de **dos ruedas** aparquen en la acera. Los coches, no."
-   },
-   {
-    "t": "senales",
-    "v": [
-     "S-28",
-     "S-47"
-    ]
-   },
-   {
-    "t": "texto",
-    "v": "En estas dos zonas solo se estaciona en los lugares señalizados o marcados."
-   }
-  ],
-  "senales": [
-   {
-    "t": "senales",
-    "v": [
-     "R-308f"
-    ]
-   },
-   {
-    "t": "texto",
-    "v": "Con dos flechas, la prohibición vale hacia los dos lados de la señal: también antes de llegar a ella."
+    "v": "Tampoco impidas **salir** a un vehículo bien aparcado. Es infracción grave aunque solo pares un momento."
    }
   ],
   "dejar": [
    {
-    "t": "texto",
-    "v": "Parar el motor, desconectar el arranque y poner el freno es obligatorio siempre que dejas tu asiento, aunque no te alejes."
+    "t": "ojo",
+    "v": "Si solo sales un momento y no te alejas, no tienes que cerrar el coche. Parar el motor, desconectar el arranque y poner el freno, sí, aunque se quede alguien dentro."
    },
    {
     "t": "texto",
-    "v": "Con **remolque**, en una cuesta fuerte, además hay que calzar: con calzos hechos para eso, nunca piedras, o apoyando una rueda delantera en el bordillo. Cuesta arriba se giran las ruedas hacia el centro de la calzada; cuesta abajo, hacia la acera. Los calzos se retiran al irte."
-   },
-   {
-    "t": "texto",
-    "v": "Lo mismo vale para vehículos de más de 3.500 kg y autobuses."
-   }
-  ],
-  "retirada": [
-   {
-    "t": "texto",
-    "v": "**Doble fila sin conductor** también es infracción grave: 200 euros, sin pérdida de puntos. Si pagas en 20 días naturales, la mitad."
-   },
-   {
-    "t": "texto",
-    "v": "Sin tique, la grúa puede venir desde el principio. El triple del tiempo solo cuenta si pagaste."
-   },
-   {
-    "t": "texto",
-    "v": "Para recuperar el coche pagas primero los gastos de la grúa. Después puedes recurrir."
-   },
-   {
-    "t": "texto",
-    "v": "Un coche sin matrículas, o tan dañado que no puede moverse, puede acabar en el desguace si pasa **más de un mes** en el mismo sitio. Antes avisan al titular."
+    "v": "La obligación de **calzar** no alcanza a un vehículo solo de 3.500 kg de MMA o menos, salvo que sea un autobús. Con remolque sí, aunque el conjunto pese poco."
    }
   ]
  },
  "preguntas": [
   {
-   "id": "parar-51",
-   "p": "Entras en una zona con esta señal y no hay plazas marcadas. ¿Puedes esperar a alguien cinco minutos, sentado al volante?",
-   "o": [
-    "Sí, porque no dejas el coche",
-    "No, porque eso ya es estacionar",
-    "Sí, si dejas 3 metros libres"
-   ],
-   "c": 1,
-   "explica": "Cinco minutos es estacionar, aunque sigas al volante. En esta zona solo se estaciona en los lugares señalizados o marcados, y aquí no hay ninguno.",
-   "ley": [
-    "rgc:A5",
-    "ltsv:ani"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "no-estacionar",
-   "imagen": {
-    "senal": "S-28"
-   }
-  },
-  {
-   "id": "parar-52",
-   "p": "Buscas sitio en una calle de plataforma única, sin señales. Un peatón cruza lejos de cualquier paso. ¿Qué haces?",
-   "o": [
-    "Voy a 20 km/h como máximo y le cedo el paso",
-    "Voy a 30 km/h como máximo y le cedo el paso",
-    "Voy a 20 km/h como máximo y él espera"
-   ],
-   "c": 0,
-   "explica": "En plataforma única el límite genérico es 20 km/h y el peatón tiene prioridad en cualquier punto. Los 30 km/h son para calles de un carril por sentido con acera aparte.",
-   "ley": [
-    "rgc:a50",
-    "ltsv:ani"
-   ],
-   "fuente": null,
-   "dif": 2,
-   "ap": "donde"
-  },
-  {
-   "id": "parar-54",
-   "p": "En una carretera, paras fuera de la calzada junto a un cruce. Todos pueden girar, pero tapas la vista a quien llega. ¿Está permitido?",
-   "o": [
-    "No, porque creas peligro al quitar visibilidad",
-    "Sí, porque estás fuera de la calzada",
-    "Sí, porque nadie tiene problemas para girar"
-   ],
-   "c": 0,
-   "explica": "Cerca de una intersección, en vía interurbana, está prohibido parar si se genera peligro por falta de visibilidad. Estar fuera de la calzada no basta.",
-   "ley": [
-    "rgc:a94",
-    "ltsv:a40"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "no-parar"
-  },
-  {
-   "id": "parar-55",
-   "p": "Cada carril mide 3,5 metros. Aparcado junto al borde derecho, tu coche (A) ocuparía 1,8. ¿Respetas la distancia mínima?",
-   "o": [
-    "Sí, hasta el borde contrario quedan 5,2 metros",
-    "No, hasta la línea quedan 1,7 metros",
-    "No, hasta el borde contrario hacen falta 6 metros"
-   ],
-   "c": 1,
-   "explica": "La línea continua no se puede atravesar, así que los 3 metros se miden hasta ella. Medir hasta el borde contrario solo vale si la línea se puede cruzar.",
-   "ley": [
-    "rgc:a91"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "donde",
-   "imagen": {
-    "escena": {
-     "tipo": "recta",
-     "carriles": [
-      "b",
-      "s"
-     ],
-     "lineas": [
-      "continua"
-     ],
-     "arcen": false,
-     "mediana": 0,
-     "vehiculos": [
-      {
-       "id": "A",
-       "carril": 2,
-       "pos": 0.35,
-       "lado": "der"
-      }
-     ],
-     "poblado": true
-    }
-   }
-  },
-  {
-   "id": "parar-56",
-   "p": "Dejas tu turismo con remolque en una cuesta fuerte, con el freno y la marcha puestos. ¿Falta algo?",
-   "o": [
-    "No, calzar es solo para más de 3.500 kg",
-    "Sí, calzarlo con una piedra grande",
-    "Sí, usar calzos o apoyar una rueda en el bordillo"
-   ],
-   "c": 2,
-   "explica": "Un conjunto de vehículos en una pendiente fuerte se calza siempre, pese lo que pese. Las piedras están prohibidas: valen calzos hechos para eso o una rueda directriz contra el bordillo.",
-   "ley": [
-    "rgc:a92"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "dejar"
-  },
-  {
-   "id": "parar-57",
-   "p": "Aparcas un turismo con remolque cuesta abajo, junto al bordillo derecho y sin calzos. ¿Hacia dónde giras las ruedas delanteras?",
+   "id": "parar-71",
+   "p": "Aparcas un turismo con remolque cuesta arriba, junto al bordillo derecho y sin calzos. ¿Hacia dónde giras las ruedas delanteras?",
    "o": [
     "Hacia el centro de la calzada",
     "Hacia la acera",
     "Hacia ningún lado, las dejo rectas"
    ],
-   "c": 1,
-   "explica": "Cuesta abajo se giran hacia fuera, con una rueda apoyada en el bordillo: si el coche se mueve, el bordillo lo frena. Hacia el centro de la calzada se giran cuesta arriba.",
+   "c": 0,
+   "explica": "Cuesta arriba se inclinan hacia el centro, para que el bordillo frene la rueda si el coche se va hacia atrás. Hacia la acera es para la cuesta abajo.",
    "ley": [
     "rgc:a92"
    ],
@@ -216,15 +37,15 @@
    "ap": "dejar"
   },
   {
-   "id": "parar-58",
-   "p": "Te bajas medio minuto a abrir la puerta del garaje, al lado del coche. ¿Qué es obligatorio?",
+   "id": "parar-72",
+   "p": "Dejaste tu coche con remolque calzado en una cuesta. Vuelves y te marchas. ¿Qué haces con los calzos?",
    "o": [
-    "Parar el motor y poner el freno de estacionamiento",
-    "Solo poner el freno, si vuelves enseguida",
-    "Encender las luces de emergencia, con el motor en marcha"
+    "Los dejo junto al bordillo para otro",
+    "Los dejo si no estorban a los coches",
+    "Los retiro de la vía"
    ],
-   "c": 0,
-   "explica": "Siempre que dejas tu puesto paras el motor, desconectas el arranque y pones el freno. Que sea un momento no cambia la regla.",
+   "c": 2,
+   "explica": "Al reanudar la marcha hay que quitar los calzos de la vía. Un calzo abandonado es un obstáculo, aunque parezca que no estorba.",
    "ley": [
     "rgc:a92"
    ],
@@ -233,248 +54,108 @@
    "ap": "dejar"
   },
   {
-   "id": "parar-59",
-   "p": "Dejas el coche en doble fila y te vas a comprar. ¿Qué infracción cometes?",
+   "id": "parar-73",
+   "p": "Dejas en una cuesta fuerte una furgoneta de 3.500 kg de MMA, sin remolque, con freno y marcha puestos. ¿Es obligatorio calzarla?",
    "o": [
-    "Leve, sin pérdida de puntos",
-    "Grave, con pérdida de 3 puntos",
-    "Grave, sin pérdida de puntos"
-   ],
-   "c": 2,
-   "explica": "Estacionar en doble fila sin conductor es infracción grave. Pero no está en la lista de las que quitan puntos: grave no significa siempre perderlos.",
-   "ley": [
-    "rgc:a91",
-    "ltsv:a76",
-    "ltsv:anii"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "retirada"
-  },
-  {
-   "id": "parar-60",
-   "p": "Te multan por parar en un carril bici, sin agravantes. Pagas diez días después de recibir la notificación. ¿Cuánto pagas?",
-   "o": [
-    "100 euros",
-    "200 euros",
-    "50 euros"
-   ],
-   "c": 0,
-   "explica": "Es infracción grave, de 200 euros. Al pagar dentro de los 20 días naturales se reduce a la mitad. Quien dice 50 la toma por leve.",
-   "ley": [
-    "ltsv:a76",
-    "ltsv:a80",
-    "ltsv:a94"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "retirada"
-  },
-  {
-   "id": "parar-61",
-   "p": "Aparcas junto a esta señal el día 15 a las diez de la noche. Recoges el coche el 16 a mediodía. ¿Cumples?",
-   "o": [
-    "Sí, porque lo dejé el día 15",
-    "No, desde las 9 del día 16 está prohibido",
-    "No, está prohibido desde que lo dejé"
+    "Sí, en toda cuesta fuerte",
+    "No, solo si pasa de 3.500 kg",
+    "Sí, porque transporta mercancías"
    ],
    "c": 1,
-   "explica": "La prohibición va de las 9 horas del día 16 a las 9 del día 1. Al aparcar cumplías, pero desde las 9 de la mañana ya no. Cuenta todo el tiempo que el coche está ahí.",
+   "explica": "Se calzan los vehículos de más de 3.500 kg de MMA, los autobuses y los conjuntos. Con 3.500 justos y sin remolque basta con el freno y la marcha.",
    "ley": [
-    "rgc:A5"
+    "rgc:a92"
    ],
    "fuente": null,
    "dif": 3,
-   "ap": "senales",
-   "imagen": {
-    "senal": "R-308d"
-   }
+   "ap": "dejar"
   },
   {
-   "id": "parar-62",
-   "p": "Encuentras un hueco unos metros antes de llegar a esta señal, en su mismo lado y sin cruces por medio. ¿Puedes estacionar?",
+   "id": "parar-74",
+   "p": "Llevas cinco minutos en doble fila, sentado al volante, con el motor en marcha. ¿Está permitido?",
    "o": [
-    "Sí, la prohibición empieza en la señal",
-    "No, y tampoco puedes parar",
-    "No, afecta a los dos lados de la señal"
-   ],
-   "c": 2,
-   "explica": "Las dos flechas extienden la prohibición antes y después de la señal. Sin flechas empezaría en ella. Parar sí se puede, porque solo prohíbe estacionar.",
-   "ley": [
-    "rgc:A5"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "senales",
-   "imagen": {
-    "senal": "R-308f"
-   }
-  },
-  {
-   "id": "parar-63",
-   "p": "Cada carril mide 3,5 metros y no viene nadie. Aparcado junto al borde derecho, tu coche (A) ocuparía 1,8. ¿Respetas la distancia mínima?",
-   "o": [
-    "Sí, hasta el borde contrario quedan 5,2 metros",
-    "No, hasta la línea quedan 1,7 metros",
-    "No, hasta el borde contrario hacen falta 6 metros"
-   ],
-   "c": 0,
-   "explica": "La línea discontinua se puede atravesar, así que cuenta la distancia hasta el borde contrario, que supera los 3 metros. Con una línea continua se mediría hasta ella y no cumplirías.",
-   "ley": [
-    "rgc:a91"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "donde",
-   "imagen": {
-    "escena": {
-     "tipo": "recta",
-     "carriles": [
-      "b",
-      "s"
-     ],
-     "lineas": [
-      "discontinua"
-     ],
-     "arcen": false,
-     "mediana": 0,
-     "vehiculos": [
-      {
-       "id": "A",
-       "carril": 2,
-       "pos": 0.35,
-       "lado": "der"
-      }
-     ],
-     "poblado": true
-    }
-   }
-  },
-  {
-   "id": "parar-64",
-   "p": "Aparcas en zona de pago y no pones tique. ¿Desde cuándo puede la grúa retirar el coche por ese motivo?",
-   "o": [
-    "Desde que pasa el triple del tiempo máximo",
-    "Desde que lleva allí más de una hora",
-    "Desde el principio, por no tener tique"
-   ],
-   "c": 2,
-   "explica": "La ley permite retirar el coche que está sin el distintivo, sin esperar. El triple del tiempo se aplica a quien sí pagó y se pasó.",
-   "ley": [
-    "ltsv:a105"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "retirada"
-  },
-  {
-   "id": "parar-65",
-   "p": "La grúa se ha llevado tu coche y crees que es injusto. ¿Qué haces para recuperarlo?",
-   "o": [
-    "Recurro primero y pago solo si pierdo",
-    "Pago los gastos y después puedo recurrir",
-    "Espero 24 horas y lo recojo sin pagar"
+    "Sí, porque puedes quitarte enseguida",
+    "No, porque eso ya es estacionar",
+    "Sí, con las luces de emergencia puestas"
    ],
    "c": 1,
-   "explica": "Los gastos se pagan antes de que te devuelvan el coche, sin perder el derecho a recurrir. Las 24 horas son el plazo que tiene la Administración para avisar al titular.",
+   "explica": "Pasados los dos minutos ya no es parada, sino estacionamiento, y en doble fila está prohibido. Seguir al volante o poner las luces no lo cambia.",
    "ley": [
-    "ltsv:a105"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "retirada"
-  },
-  {
-   "id": "parar-66",
-   "p": "Un coche sin matrículas sigue aparcado en el mismo sitio de la calle. ¿Desde cuándo puede la Administración iniciar su envío al desguace?",
-   "o": [
-    "Cuando pase más de un mes",
-    "Cuando pasen más de dos meses",
-    "Cuando pasen más de tres días"
-   ],
-   "c": 0,
-   "explica": "Con más de un mes en el mismo lugar y sin matrículas puede tramitarse, avisando antes al titular. Los dos meses valen para el coche que ya está en el depósito.",
-   "ley": [
-    "ltsv:a106"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "retirada"
-  },
-  {
-   "id": "parar-67",
-   "p": "Conduces un turismo y la línea que separa este carril es discontinua. ¿Para qué puedes entrar en él?",
-   "o": [
-    "Para que baje un pasajero",
-    "Para girar en el próximo cruce",
-    "Para adelantar a un coche lento"
-   ],
-   "c": 1,
-   "explica": "Con línea discontinua puedes usarlo para una maniobra como girar, dejando pasar a los autorizados. Parar, estacionar, adelantar y cambiar de sentido quedan fuera, aunque sea un momento.",
-   "ley": [
-    "rgc:A5",
-    "rgc:a94"
-   ],
-   "fuente": null,
-   "dif": 3,
-   "ap": "no-parar",
-   "imagen": {
-    "senal": "S-51a"
-   }
-  },
-  {
-   "id": "parar-68",
-   "p": "Junto al bordillo hay una línea amarilla discontinua. ¿Puedes esperar ahí cuatro minutos sin bajarte del coche?",
-   "o": [
-    "Sí, porque esa línea permite parar",
-    "Sí, si dejas el motor en marcha",
-    "No, porque cuatro minutos es estacionar"
-   ],
-   "c": 2,
-   "explica": "La línea discontinua permite la parada, pero una parada dura menos de dos minutos. Con cuatro ya estacionas, y eso es lo que prohíbe.",
-   "ley": [
-    "rgc:A5",
+    "rgc:a94",
     "ltsv:ani"
    ],
    "fuente": null,
    "dif": 2,
-   "ap": "senales"
-  },
-  {
-   "id": "parar-69",
-   "p": "Una zona de carga y descarga está señalizada de 8 a 14 horas. Son las 17 y no hay otra prohibición. ¿Puedes estacionar tu turismo?",
-   "o": [
-    "Sí, fuera de su horario",
-    "No, está reservada todo el día",
-    "No, solo puedes parar"
-   ],
-   "c": 0,
-   "explica": "La reserva vale durante las horas de utilización que marca la señal. A las 17 horas ya no se aplica y la plaza queda para todos.",
-   "ley": [
-    "rgc:a91",
-    "rgc:a94"
-   ],
-   "fuente": null,
-   "dif": 2,
    "ap": "no-estacionar"
   },
   {
-   "id": "parar-70",
-   "p": "La ordenanza permite aparcar motos en una acera ancha. ¿Puedes dejar tu coche al lado, sin molestar a los peatones?",
+   "id": "parar-75",
+   "p": "Paras un minuto, sin bajarte, y tapas la salida a un coche bien aparcado que quiere irse. ¿Qué infracción es?",
    "o": [
-    "Sí, si queda sitio para pasar",
-    "No, la excepción es para vehículos de dos ruedas",
-    "Sí, porque la ordenanza permite aparcar en esa acera"
+    "Grave, porque le impides salir",
+    "Leve, porque es menos de dos minutos",
+    "Ninguna, porque sigues al volante"
    ],
-   "c": 1,
-   "explica": "Los ayuntamientos solo pueden autorizar en las aceras a los vehículos de dos ruedas. Un coche no puede estacionar ahí, aunque quede mucho espacio.",
+   "c": 0,
+   "explica": "Impedir que se incorpore un vehículo bien aparcado obstaculiza gravemente la circulación, y eso es infracción grave. Vale para la parada, no solo para el estacionamiento.",
    "ley": [
-    "ltsv:a40",
-    "rgc:a1-9"
+    "rgc:a91",
+    "ltsv:a76"
    ],
    "fuente": null,
    "dif": 3,
    "ap": "no-estacionar"
+  },
+  {
+   "id": "parar-76",
+   "p": "Aparcas un coche con cambio manual en una cuesta, con el morro hacia arriba. ¿Qué marcha dejas puesta?",
+   "o": [
+    "La marcha atrás",
+    "El punto muerto",
+    "La primera"
+   ],
+   "c": 2,
+   "explica": "Cuesta arriba se deja la primera, que se opone a que el coche caiga hacia atrás. La marcha atrás es para la cuesta abajo.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-77",
+   "p": "Bajas a coger algo del maletero, sin alejarte. ¿Qué precaución se exige solo a quien se aleja del coche?",
+   "o": [
+    "Dejar puesto el freno de estacionamiento",
+    "Impedir que otra persona pueda usarlo",
+    "Desconectar el sistema de arranque"
+   ],
+   "c": 1,
+   "explica": "El freno y el arranque desconectado son obligatorios siempre que dejas tu puesto. Evitar que otro use el coche se exige si te alejas.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
+  },
+  {
+   "id": "parar-78",
+   "p": "Bajas a recoger un paquete y un amigo se queda en el asiento de al lado. ¿Puedes dejar el motor en marcha?",
+   "o": [
+    "No, al dejar tu puesto hay que pararlo",
+    "Sí, porque el coche no se queda solo",
+    "Sí, si dejas puesto el freno"
+   ],
+   "c": 0,
+   "explica": "La obligación nace cuando el conductor deja su puesto, haya o no alguien dentro. El freno hay que ponerlo además de parar el motor, no en su lugar.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dejar"
   }
  ]
 }

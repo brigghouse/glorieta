@@ -184,6 +184,20 @@
     {
      "t": "texto",
      "v": "**Con tres vehículos**, compara de dos en dos: mira quién tiene a alguien a su derecha y quién gira a la izquierda. Pasa primero el que no tiene que ceder a nadie."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-6"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal anuncia un cruce con una línea de tranvía. El **tranvía** pasa antes, llegue por el lado que llegue, y también si giras y cortas su camino."
+    },
+    {
+     "t": "texto",
+     "v": "Si hay semáforos, mandan ellos. El tranvía tiene el suyo: la franja blanca **horizontal** le prohíbe pasar y la **vertical** le deja seguir de frente."
     }
    ]
   },
@@ -324,6 +338,10 @@
     {
      "t": "ojo",
      "v": "La preferencia del que sube solo decide si no hay señales y la cuesta es del 7 % o más. Con una pendiente menor pasa el que entró primero. En la gran pendiente no importa quién maniobra peor, salvo duda."
+    },
+    {
+     "t": "texto",
+     "v": "Los vehículos especiales están en los dos extremos. Si **superan** las masas o medidas normales, tienen preferencia sobre todos. Si no las superan, como un tractor corriente, van **detrás del turismo**, igual que los cuadriciclos, y solo por delante de triciclos, motos, ciclomotores y bicicletas."
     }
    ]
   },
@@ -378,6 +396,10 @@
     {
      "t": "texto",
      "v": "Si el grupo de ciclistas todavía no ha empezado a cruzar, valen las reglas normales entre vehículos, como la de la derecha."
+    },
+    {
+     "t": "ojo",
+     "v": "Fuera de esos tres casos, el vehículo tiene prioridad sobre los animales, aunque los lleve un pastor. Aun así, reduces la velocidad si hay animales en la vía o pueden entrar, y paras si hace falta."
     }
    ]
   },
@@ -2452,6 +2474,189 @@
      }
     }
    }
+  },
+  {
+   "id": "prioridad-71",
+   "p": "Pasas esta señal y llegas al cruce. No hay semáforos ni otras señales. ¿Quién tiene preferencia?",
+   "o": [
+    "El que llegue por la derecha",
+    "Tú, si tu calle está asfaltada",
+    "El tranvía, llegue por donde llegue"
+   ],
+   "c": 2,
+   "explica": "Los vehículos que van por raíles pasan antes que los demás. Con ellos no cuenta la regla de la derecha.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "derecha",
+   "imagen": {
+    "senal": "P-6"
+   }
+  },
+  {
+   "id": "prioridad-72",
+   "p": "Cruce sin señales. Vas a girar a la izquierda cruzando unos raíles. Por detrás llega un tranvía que sigue recto. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque vas por delante",
+    "El tranvía, por ir sobre raíles",
+    "Tú, si ya has puesto el intermitente"
+   ],
+   "c": 1,
+   "explica": "El tranvía tiene prioridad sobre los demás vehículos y tu giro le corta el paso. Ir delante o poner el intermitente no te da preferencia.",
+   "ley": [
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha"
+  },
+  {
+   "id": "prioridad-73",
+   "p": "Tu semáforo está en verde. En la calle que cruzas, el semáforo del tranvía muestra una franja blanca horizontal. ¿Quién pasa?",
+   "o": [
+    "Tú, porque esa franja lo detiene",
+    "El tranvía, que siempre pasa antes",
+    "El que llegue primero al cruce"
+   ],
+   "c": 0,
+   "explica": "La franja horizontal prohíbe pasar al tranvía, como una luz roja. La prioridad de los raíles vale cuando ninguna señal regula el cruce.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a57"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "derecha"
+  },
+  {
+   "id": "prioridad-74",
+   "p": "Tienes el semáforo en verde. Hay cola y te quedarías parado sobre los raíles del tranvía, en medio del cruce. ¿Qué haces?",
+   "o": [
+    "Avanzo, porque lo tengo en verde",
+    "Avanzo, si no veo ningún tranvía",
+    "Espero antes del cruce"
+   ],
+   "c": 2,
+   "explica": "Aunque tengas prioridad, no entras en una intersección si vas a quedarte parado y estorbar a los que cruzan. El verde no cambia eso.",
+   "ley": [
+    "rgc:a59",
+    "rgc:A4"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ceder"
+  },
+  {
+   "id": "prioridad-75",
+   "p": "Sigues recto por una carretera. Un pastor quiere cruzar con su rebaño por un sitio sin señal de cañada. ¿Quién tiene prioridad?",
+   "o": [
+    "Tú, aunque debes moderar la velocidad",
+    "El rebaño, porque lo guía un pastor",
+    "El rebaño, porque los animales van primero"
+   ],
+   "c": 0,
+   "explica": "Como regla general, los vehículos pasan antes que los animales. El rebaño la tiene en una cañada señalizada o si giras. Aun así, reduces por si entran.",
+   "ley": [
+    "rgc:a66",
+    "rgc:a46"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "personas"
+  },
+  {
+   "id": "prioridad-76",
+   "p": "Encuentras esta señal, sin ningún panel debajo. No ves animales. ¿Qué haces?",
+   "o": [
+    "Mantengo la velocidad si no aparece ninguno",
+    "Modero la velocidad, porque pueden aparecer",
+    "Paro siempre, porque es una cañada"
+   ],
+   "c": 1,
+   "explica": "Hay que moderar la velocidad cuando se puede prever que entren animales. Para ser una cañada, la señal lleva debajo un panel que lo dice.",
+   "ley": [
+    "rgc:a46",
+    "rgc:a66"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "personas",
+   "imagen": {
+    "senal": "P-23"
+   }
+  },
+  {
+   "id": "prioridad-77",
+   "p": "Sales de un camino y vas a cruzar el arcén. Por él pasan unos caballos con su cuidador. No hay cañada. ¿Quién pasa primero?",
+   "o": [
+    "Tú, porque los vehículos van antes",
+    "Tú, porque sin cañada no tienen prioridad",
+    "Los caballos, porque atraviesas su arcén"
+   ],
+   "c": 2,
+   "explica": "Los animales que van por un arcén y no disponen de cañada pasan antes que el vehículo que lo cruza. Es una de las tres excepciones a la prioridad de los vehículos.",
+   "ley": [
+    "rgc:a66"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "personas"
+  },
+  {
+   "id": "prioridad-78",
+   "p": "Paso estrecho y llano, sin señales. Se encuentran tu turismo y un tractor de medidas normales. Nadie sabe quién entró antes. ¿Quién retrocede?",
+   "o": [
+    "Tú, porque el tractor maniobra peor",
+    "El tractor, que va detrás en el orden",
+    "El que lleve menos carga"
+   ],
+   "c": 1,
+   "explica": "Un vehículo especial que no supera las medidas normales va detrás del turismo en el orden de preferencia. Solo va el primero si las supera.",
+   "ley": [
+    "rgc:a60",
+    "rgc:a62"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "estrechos"
+  },
+  {
+   "id": "prioridad-79",
+   "p": "Llevas una caravana y encuentras una cosechadora que supera las medidas normales. El paso es estrecho y nadie sabe quién entró antes. ¿Quién retrocede?",
+   "o": [
+    "Tú, porque la cosechadora tiene preferencia",
+    "La cosechadora, porque tú llevas remolque",
+    "La cosechadora, porque es más lenta"
+   ],
+   "c": 0,
+   "explica": "El vehículo especial que supera las medidas es el primero de la lista, por delante de cualquier conjunto. El remolque te da ventaja ante un turismo o un camión, no ante él.",
+   "ley": [
+    "rgc:a60",
+    "rgc:a62"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "estrechos"
+  },
+  {
+   "id": "prioridad-80",
+   "p": "Una moto y un cuadriciclo se encuentran en un paso estrecho sin señales. No se sabe quién entró antes. ¿Quién da marcha atrás?",
+   "o": [
+    "El cuadriciclo",
+    "El que esté más cerca de la salida",
+    "La moto"
+   ],
+   "c": 2,
+   "explica": "La moto es la que mejor maniobra y ocupa el último lugar del orden. La distancia solo decide entre vehículos del mismo tipo.",
+   "ley": [
+    "rgc:a60",
+    "rgc:a62"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "estrechos"
   }
  ]
 }

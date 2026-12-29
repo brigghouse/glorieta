@@ -61,6 +61,18 @@
     {
      "t": "texto",
      "v": "La luz de **gálibo** marca la anchura total. La llevan los vehículos de más de 2,10 metros de ancho."
+    },
+    {
+     "t": "texto",
+     "v": "**Gálibo**: dos luces blancas delante y dos rojas detrás, lo más altas posible. Entre 1,80 y 2,10 metros de ancho son opcionales."
+    },
+    {
+     "t": "clave",
+     "v": "Cuando es obligatorio llevar las de posición, un vehículo de más de 2,10 metros lleva también las de gálibo: de noche, en túneles y con mala visibilidad de día."
+    },
+    {
+     "t": "texto",
+     "v": "La **V-2**, amarilla y visible por todos los lados, avisa de un vehículo que trabaja en la vía, parado o a 40 km/h como máximo. No da prioridad."
     }
    ]
   },
@@ -231,6 +243,10 @@
     {
      "t": "ojo",
      "v": "La señal de fin de obligación de luz de cruce no cambia nada para las **motos**: la llevan siempre."
+    },
+    {
+     "t": "ojo",
+     "v": "El **pórtico de control de gálibo** no mide la anchura. Avisa de que tu vehículo es demasiado **alto** para el puente o el túnel que viene después, o le impide seguir."
     }
    ]
   },
@@ -415,6 +431,10 @@
     {
      "t": "ojo",
      "v": "Dejar solo las luces de un lado vale únicamente si aparcas en línea. En batería, no."
+    },
+    {
+     "t": "texto",
+     "v": "Si el coche inmovilizado lleva luces de gálibo, se encienden junto con las de posición."
     }
    ]
   }
@@ -1801,6 +1821,149 @@
    },
    "dif": 2,
    "ap": "deslumbrar"
+  },
+  {
+   "id": "luces-71",
+   "p": "De noche ves delante dos luces rojas muy altas, además de las de posición. ¿Qué te indican?",
+   "o": [
+    "La anchura total del vehículo",
+    "Que el vehículo está frenando",
+    "Que lleva una carga que sobresale"
+   ],
+   "c": 0,
+   "explica": "Son las luces de gálibo, que van lo más arriba posible y marcan lo ancho que es el vehículo. Las de freno se encienden al frenar.",
+   "ley": [
+    "ltsv:ani",
+    "rgv:A2-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-72",
+   "p": "Se acerca de frente un vehículo muy ancho. ¿De qué color ves sus luces de gálibo?",
+   "o": [
+    "Rojas",
+    "Amarillas",
+    "Blancas"
+   ],
+   "c": 2,
+   "explica": "El gálibo es blanco por delante y rojo por detrás, como las luces de posición. Así sabes si el vehículo viene o va.",
+   "ley": [
+    "rgv:A2-6"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-73",
+   "p": "Tu furgoneta mide 2 metros de ancho. ¿Tiene que llevar luces de gálibo?",
+   "o": [
+    "Sí, desde 1,80 metros",
+    "No, son opcionales",
+    "No, las tiene prohibidas"
+   ],
+   "c": 1,
+   "explica": "Son obligatorias por encima de 2,10 metros. Entre 1,80 y 2,10 se pueden llevar, pero no se exigen.",
+   "ley": [
+    "rgv:A2-6"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-74",
+   "p": "Entras de día en este tramo, bien iluminado, con una autocaravana de 2,30 metros de ancho. ¿Qué luces llevas?",
+   "o": [
+    "Posición, gálibo y cruce",
+    "Posición y cruce",
+    "Gálibo y carretera"
+   ],
+   "c": 0,
+   "explica": "En un túnel iluminado se lleva la de cruce con la de posición a cualquier hora. Al pasar de 2,10 metros de ancho se añade la de gálibo.",
+   "ley": [
+    "rgc:a99",
+    "rgc:a101"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "luces",
+   "imagen": {
+    "senal": "S-5"
+   }
+  },
+  {
+   "id": "luces-75",
+   "p": "De noche, tu autocaravana, de 2,25 metros de ancho, queda averiada en el arcén. Además de las de emergencia, ¿qué luces enciendes?",
+   "o": [
+    "Solo las de posición",
+    "Las de cruce y las de gálibo",
+    "Las de posición y las de gálibo"
+   ],
+   "c": 2,
+   "explica": "Inmovilizado de noche en el arcén, se encienden las de posición y, si el vehículo las lleva, las de gálibo. Con más de 2,10 metros de ancho son obligatorias.",
+   "ley": [
+    "rgc:a105",
+    "rgc:a130"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "averia"
+  },
+  {
+   "id": "luces-76",
+   "p": "Es mediodía y hay niebla densa. Conduces un vehículo de 2,30 metros de ancho. ¿Enciendes las luces de gálibo?",
+   "o": [
+    "No, solo se usan de noche",
+    "Sí, también con mala visibilidad de día",
+    "No, bastan las antiniebla"
+   ],
+   "c": 1,
+   "explica": "Con niebla se encienden posición y gálibo aunque sea de día. Las antiniebla ayudan, pero no marcan lo ancho que es tu vehículo.",
+   "ley": [
+    "rgc:a99",
+    "rgc:a106"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "luces"
+  },
+  {
+   "id": "luces-77",
+   "p": "Antes de un túnel encuentras un pórtico de control de gálibo. ¿Qué dato de tu autocaravana importa ahí?",
+   "o": [
+    "La altura",
+    "La anchura",
+    "La masa"
+   ],
+   "c": 0,
+   "explica": "Ese pórtico detecta a los vehículos demasiado altos para la estructura que viene después. La anchura es lo que señalan las luces de gálibo.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "dia"
+  },
+  {
+   "id": "luces-78",
+   "p": "Ves una luz amarilla en lo alto de un vehículo que ocupa parte de la calzada. ¿Qué te indica?",
+   "o": [
+    "Que es prioritario y va con urgencia",
+    "Que mide más de 2,10 metros de ancho",
+    "Que trabaja en la vía, parado o muy lento"
+   ],
+   "c": 2,
+   "explica": "La señal V-2 marca un vehículo que trabaja en la vía, parado o a 40 km/h como máximo. No le da la prioridad de los vehículos de urgencia.",
+   "ley": [
+    "rgv:v-2"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "luces"
   }
  ]
 }

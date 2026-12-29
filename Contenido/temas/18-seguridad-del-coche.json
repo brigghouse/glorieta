@@ -744,7 +744,7 @@
   },
   {
    "id": "seguridad-17",
-   "p": "Te has quedado sin frenos y bombear el pedal no ha servido. ¿Qué haces ahora?",
+   "p": "Tu coche tiene freno de mano de palanca. Te has quedado sin frenos y bombear el pedal no ha servido. ¿Qué haces ahora?",
    "o": [
     "Poner punto muerto y tirar del freno de mano a fondo",
     "Reducir marchas y usar el freno de mano poco a poco",

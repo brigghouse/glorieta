@@ -530,7 +530,7 @@
   },
   {
    "id": "riesgo-05",
-   "p": "¿En qué tramos de carretera ocurren más siniestros?",
+   "p": "En número total, ¿en qué tramos de carretera ocurren más siniestros?",
    "o": [
     "En las rectas",
     "En las curvas cerradas",
@@ -1030,7 +1030,7 @@
   },
   {
    "id": "riesgo-29",
-   "p": "¿Cuándo empieza a subir el riesgo de quien acaba de sacarse el permiso?",
+   "p": "Según el manual de la DGT, ¿cuándo empieza a subir el riesgo de quien acaba de sacarse el permiso?",
    "o": [
     "Desde el quinto año, al perder reflejos",
     "Desde el segundo año, al ganar confianza",
@@ -1162,14 +1162,14 @@
   },
   {
    "id": "riesgo-36",
-   "p": "¿Entre qué edades corre un niño más riesgo como peatón?",
+   "p": "Según el manual de la DGT, ¿entre qué edades sufren los niños más accidentes como peatones?",
    "o": [
     "Entre 6 y 10 años",
     "Entre 1 y 3 años",
     "Entre 14 y 16 años"
    ],
    "c": 0,
-   "explica": "Es la franja con más riesgo, sobre todo a la salida del colegio. Todavía calculan mal distancias y velocidades.",
+   "explica": "Es la franja con más accidentes, sobre todo a la salida del colegio. Todavía calculan mal distancias y velocidades.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de seguridad vial 2026",

@@ -239,6 +239,10 @@
     {
      "t": "texto",
      "v": "Si un agente te para con la ITV caducada, te denuncia y te da **10 días** para pasarla. Si no lo haces, Tráfico empieza el trámite para dar de baja el coche."
+    },
+    {
+     "t": "texto",
+     "v": "En la ITV también miran la **rueda de repuesto** si va en un soporte. Que esté mal sujeta es un defecto grave, y muy grave si hay un riesgo muy alto de que se desprenda."
     }
    ]
   },
@@ -421,6 +425,43 @@
       "La **caducidad** impresa en la baliza es la de la conexión incluida en la compra.",
       "Una **motocicleta** no tiene que llevarla en su dotación. Sí el chaleco."
      ]
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Vehículo",
+      "Qué lleva"
+     ],
+     "filas": [
+      [
+       "Turismo y furgoneta de hasta 3.500 kg",
+       "V-16, un chaleco y rueda de repuesto o alternativa"
+      ],
+      [
+       "Autobús y camión de más de 3.500 kg",
+       "V-16, un chaleco y un extintor"
+      ],
+      [
+       "Motocicleta",
+       "Un chaleco"
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "v": "La norma pide **un** chaleco por turismo, no uno por ocupante."
+    },
+    {
+     "t": "texto",
+     "v": "Un turismo solo, sin remolque, no está obligado a llevar **extintor**."
+    },
+    {
+     "t": "texto",
+     "v": "La rueda de repuesto o temporal cuenta solo si llevas también las **herramientas** para cambiarla. Con la rueda temporal o con el sistema alternativo respetas las limitaciones propias de cada uno."
+    },
+    {
+     "t": "texto",
+     "v": "Los triciclos y cuadriciclos quedan fuera de esta dotación del turismo."
     }
    ]
   },
@@ -1955,6 +1996,142 @@
    "fuente": null,
    "dif": 2,
    "ap": "itv"
+  },
+  {
+   "id": "coche-71",
+   "p": "Pinchas y montas la rueda de uso temporal. ¿Cómo sigues la marcha?",
+   "o": [
+    "Igual que con una rueda normal",
+    "Respetando las limitaciones de esa rueda",
+    "Solo por el arcén, hasta el taller"
+   ],
+   "c": 1,
+   "explica": "La rueda temporal es legal, pero se circula con las limitaciones propias de ella. No obliga a ir por el arcén.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-72",
+   "p": "Llevas rueda de repuesto completa, pero ninguna herramienta para cambiarla ni otro sistema. ¿Cumples con la dotación obligatoria?",
+   "o": [
+    "Sí, basta con llevar la rueda",
+    "Sí, si tienes asistencia en carretera",
+    "No, faltan las herramientas"
+   ],
+   "c": 2,
+   "explica": "La dotación pide la rueda con las herramientas necesarias para el cambio. La asistencia en carretera no aparece como sustituto de esas herramientas.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-73",
+   "p": "Viajáis cinco personas en tu turismo particular. ¿Cuántos chalecos reflectantes obliga a llevar la norma?",
+   "o": [
+    "Uno",
+    "Cinco, uno por persona",
+    "Dos, para los asientos delanteros"
+   ],
+   "c": 0,
+   "explica": "La dotación obligatoria del turismo es un chaleco. La lista no pide uno para cada ocupante: puedes llevar más, pero no es obligatorio.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-74",
+   "p": "¿Cuál de estos equipos completa la dotación obligatoria de un turismo?",
+   "o": [
+    "Dos triángulos, un chaleco y rueda de repuesto",
+    "V-16, un extintor y rueda de repuesto",
+    "V-16, un chaleco y un kit antipinchazos"
+   ],
+   "c": 2,
+   "explica": "Son obligatorios la V-16, un chaleco y una rueda con sus herramientas o un sistema alternativo, como el kit. Al segundo equipo le falta el chaleco y los triángulos ya no sirven.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-75",
+   "p": "Tu turismo no lleva remolque ni extintor. ¿Incumples la dotación obligatoria?",
+   "o": [
+    "Sí, el extintor es para todos",
+    "No, en un turismo solo no se exige",
+    "Sí, si transportas a más de cuatro personas"
+   ],
+   "c": 1,
+   "explica": "El extintor es obligatorio en autobuses y en vehículos de mercancías de más de 3.500 kg, entre otros. A un turismo solo no se le exige.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-76",
+   "p": "Conduces una furgoneta de mercancías de 3.200 kg de MMA. ¿Qué dotación obligatoria lleva?",
+   "o": [
+    "La misma que un turismo",
+    "La del turismo y además un extintor",
+    "Solo la V-16 y un chaleco"
+   ],
+   "c": 0,
+   "explica": "Hasta 3.500 kg de MMA lleva lo mismo que un turismo, también la rueda de repuesto o su alternativa. El extintor empieza por encima de esa masa.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
+  },
+  {
+   "id": "coche-77",
+   "p": "En la ITV ven tu rueda de repuesto mal sujeta a su soporte, sin riesgo muy grave de que se desprenda. ¿Qué resultado sale?",
+   "o": [
+    "Favorable, con un defecto leve",
+    "Favorable, porque es un repuesto",
+    "Desfavorable"
+   ],
+   "c": 2,
+   "explica": "Una rueda de repuesto mal sujeta es defecto grave, y con uno grave la ITV sale desfavorable. Es leve solo el soporte en mal estado.",
+   "ley": [
+    "itv:ai"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "itv"
+  },
+  {
+   "id": "coche-78",
+   "p": "Tienes un cuadriciclo. ¿Le exige el Reglamento de Vehículos la rueda de repuesto que pide a los turismos?",
+   "o": [
+    "Sí, porque tiene cuatro ruedas",
+    "No, está excluido de esa dotación",
+    "Sí, si circula fuera de poblado"
+   ],
+   "c": 1,
+   "explica": "La lista de accesorios del turismo excluye de forma expresa a los triciclos y cuadriciclos. Tener cuatro ruedas no los convierte en turismos.",
+   "ley": [
+    "rgv:anxii"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "v16"
   }
  ]
 }

@@ -608,14 +608,14 @@
   },
   {
    "id": "auxilios-15",
-   "p": "¿Cómo compruebas si un herido está consciente?",
+   "p": "Hay un herido en un accidente. ¿Cómo compruebas si está consciente?",
    "o": [
     "Moviéndolo por los hombros",
     "Echándole agua en la cara",
     "Hablándole, sin sacudirlo"
    ],
    "c": 2,
-   "explica": "Se le habla y se ve si responde. A un herido no se le sacude.",
+   "explica": "Se le habla y se ve si responde. A un herido en un accidente no se le sacude: puede tener una lesión de cuello.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
@@ -669,7 +669,7 @@
     "En la frente y en el mentón"
    ],
    "c": 2,
-   "explica": "Es la maniobra frente-mentón. Poner las manos en la nuca o en las mejillas no es esa maniobra.",
+   "explica": "Es la maniobra frente-mentón: una mano en la frente y dos dedos bajo el mentón. Sigue las indicaciones del 112.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
@@ -1151,11 +1151,11 @@
    "p": "En una quemadura ya enfriada han salido ampollas. ¿Qué haces?",
    "o": [
     "Pinchar las ampollas y secarla",
-    "Taparla con una gasa húmeda",
+    "Dejarlas como están y taparla",
     "Ponerle pomada y taparla"
    ],
    "c": 1,
-   "explica": "Se cubre con gasa o tela limpia y húmeda. Las ampollas no se rompen y no se usan pomadas.",
+   "explica": "Las ampollas no se rompen y no se usan pomadas. La quemadura se cubre con una gasa o tela limpia.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
@@ -1378,20 +1378,20 @@
   },
   {
    "id": "auxilios-58",
-   "p": "Un herido tiene una raspadura sucia y hay agua y jabón neutro. ¿Cómo la limpias?",
+   "p": "Vas a limpiar y desinfectar una raspadura. ¿Qué producto evitas?",
    "o": [
-    "Desde fuera hacia el centro",
-    "Con un chorro fuerte de agua",
-    "Desde el centro hacia fuera"
+    "El agua con jabón neutro",
+    "El suero fisiológico",
+    "El alcohol"
    ],
    "c": 2,
-   "explica": "De dentro hacia fuera no arrastras la suciedad a la herida. El chorro directo no se usa.",
+   "explica": "El manual de la DGT desaconseja el alcohol y el agua oxigenada. Se lava con agua y jabón neutro o con suero.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
     "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualix.pdf"
    },
-   "dif": 3,
+   "dif": 2,
    "ap": "lesiones"
   },
   {
@@ -1421,7 +1421,7 @@
     "La mojas con agua oxigenada"
    ],
    "c": 1,
-   "explica": "Quitar la primera gasa puede reactivar el sangrado. Se deja puesta y se sigue presionando.",
+   "explica": "Quitar la primera gasa puede reactivar el sangrado. Se deja puesta, se pone otra encima si hace falta y se sigue presionando.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",

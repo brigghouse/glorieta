@@ -393,6 +393,44 @@
     {
      "t": "texto",
      "v": "**Si te quedas parado en la vía:** saca rápido a los ocupantes y deja el paso libre cuanto antes. Si no lo consigues, avisa como puedas a los maquinistas y a los demás conductores."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "P-5"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Un **puente móvil** se levanta o gira y corta la carretera durante un rato. Se aplican las mismas reglas que en un paso a nivel:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Al acercarte, prudencia y velocidad por debajo de la máxima permitida.",
+      "Si está cerrado, o la barrera se mueve, te paras detrás del último, en tu carril, hasta tener el paso libre.",
+      "La luz roja intermitente a la entrada prohíbe pasar mientras está encendida."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Las balizas de franjas valen para los dos: tres franjas, 200 metros; dos, 150; una, 100."
+    },
+    {
+     "t": "texto",
+     "v": "**Si el coche se queda parado, o se te cae la carga**, en un paso a nivel o en un puente móvil, sigues este orden:"
+    },
+    {
+     "t": "lista",
+     "v": [
+      "Sacas enseguida a los ocupantes.",
+      "Intentas dejar el paso libre en el menor tiempo posible.",
+      "Si no puedes, avisas a los maquinistas y a los demás conductores con todo lo que tengas a mano y con antelación."
+     ]
+    },
+    {
+     "t": "ojo",
+     "v": "No lo confundas con un atasco en un túnel: allí os quedáis dentro del coche."
     }
    ]
   },
@@ -2171,6 +2209,219 @@
    "fuente": null,
    "dif": 2,
    "ap": "avisar"
+  },
+  {
+   "id": "maniobras-71",
+   "p": "¿Qué te puede ocurrir después de esta señal?",
+   "o": [
+    "Que el puente sea de un solo carril",
+    "Que el puente se levante y corte el paso",
+    "Que el puente tenga hielo en invierno"
+   ],
+   "c": 1,
+   "explica": "Anuncia un puente móvil, que puede levantarse o girar e interrumpir un rato la circulación. No dice nada de su anchura ni del hielo.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel",
+   "imagen": {
+    "senal": "P-5"
+   }
+  },
+  {
+   "id": "maniobras-72",
+   "p": "Te acercas a un puente móvil. Está abierto al tráfico y no viene nadie. ¿A qué velocidad llegas?",
+   "o": [
+    "A la máxima, para cruzarlo cuanto antes",
+    "A la máxima, si no se mueve la barrera",
+    "Por debajo de la máxima permitida"
+   ],
+   "c": 2,
+   "explica": "Al acercarte a un puente móvil o a un paso a nivel tienes que ir por debajo de la velocidad máxima permitida, aunque esté abierto.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-73",
+   "p": "El puente móvil ya ha bajado y sus barreras empiezan a levantarse. ¿Qué haces?",
+   "o": [
+    "Espero en mi carril hasta tener paso libre",
+    "Avanzo despacio mientras suben",
+    "Paso, porque el puente ya está bajado"
+   ],
+   "c": 0,
+   "explica": "Con la barrera en movimiento hay que seguir detenido, igual que en un paso a nivel. Se arranca cuando el paso está libre.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-74",
+   "p": "Este semáforo está a la entrada de un puente móvil. La barrera está levantada y el puente no se mueve. ¿Qué haces?",
+   "o": [
+    "Paso con precaución, porque es intermitente",
+    "Me detengo mientras siga encendido",
+    "Paso, porque la barrera está levantada"
+   ],
+   "c": 1,
+   "explica": "La luz roja intermitente prohíbe temporalmente el paso antes de un puente móvil. La que deja pasar con precaución es la amarilla intermitente.",
+   "ley": [
+    "rgc:A4",
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel",
+   "imagen": {
+    "escena": {
+     "tipo": "semaforo",
+     "luz": "roja-int"
+    }
+   }
+  },
+  {
+   "id": "maniobras-75",
+   "p": "Tu coche se queda parado en un puente móvil y no arranca. ¿Qué haces primero?",
+   "o": [
+    "Sacar rápido a los ocupantes",
+    "Esperar dentro con el cinturón puesto",
+    "Poner las luces y llamar a la grúa"
+   ],
+   "c": 0,
+   "explica": "Se actúa como en un paso a nivel: primero salen todos y luego se intenta dejar libre el paso cuanto antes. Quedarse dentro es para el atasco en un túnel.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-76",
+   "p": "Se te cae un mueble dentro de un paso a nivel. Tu coche funciona. ¿Qué obligación tienes?",
+   "o": [
+    "Seguir y avisar cuando llegues",
+    "Ninguna, porque el coche no está parado",
+    "Dejar el paso libre cuanto antes"
+   ],
+   "c": 2,
+   "explica": "La caída de la carga se trata igual que un coche parado: hay que despejar el paso cuanto antes. Si no puedes, avisas del peligro a maquinistas y conductores.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-77",
+   "p": "Tu coche está parado sobre la vía. Todos habéis salido y no lográis moverlo. ¿Qué haces ahora?",
+   "o": [
+    "Volver al coche y seguir intentando arrancar",
+    "Avisar a los maquinistas y a los demás conductores",
+    "Esperar junto al coche a que llegue la grúa"
+   ],
+   "c": 1,
+   "explica": "Si no consigues dejar libre el paso, tienes que avisar enseguida, con todos los medios a tu alcance, a los trenes y a los vehículos que se acerquen.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel"
+  },
+  {
+   "id": "maniobras-78",
+   "p": "Has pasado la señal de puente móvil y ves esta baliza. ¿Cuánto falta para el puente?",
+   "o": [
+    "100 metros",
+    "150 metros",
+    "200 metros"
+   ],
+   "c": 0,
+   "explica": "Estas balizas sirven para pasos a nivel y también para puentes móviles. Una franja son 100 metros; dos, 150; tres, 200.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel",
+   "imagen": {
+    "senal": "P-9c"
+   }
+  },
+  {
+   "id": "maniobras-79",
+   "p": "Tú eres A. B y C esperan ante un paso a nivel cerrado y nadie viene de frente. ¿Dónde te colocas?",
+   "o": [
+    "En el otro carril, a la altura de C",
+    "En el arcén, para salir antes",
+    "Detrás de B, en mi carril"
+   ],
+   "c": 2,
+   "explica": "Hay que detenerse uno detrás de otro en el carril que corresponde hasta tener el paso libre. Adelantar a los que esperan bloquea a los que vienen de frente.",
+   "ley": [
+    "rgc:a95"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "paso-nivel",
+   "imagen": {
+    "escena": {
+     "tipo": "recta",
+     "carriles": [
+      "b",
+      "s"
+     ],
+     "lineas": [
+      "discontinua"
+     ],
+     "vehiculos": [
+      {
+       "id": "A",
+       "carril": 2,
+       "pos": 0.15
+      },
+      {
+       "id": "B",
+       "carril": 2,
+       "pos": 0.45
+      },
+      {
+       "id": "C",
+       "carril": 2,
+       "pos": 0.75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "maniobras-80",
+   "p": "Tu coche queda parado. ¿En cuál de estos sitios sacas enseguida a los ocupantes?",
+   "o": [
+    "En un túnel, por un atasco",
+    "En un puente móvil, por una avería",
+    "En una calle, por un semáforo en rojo"
+   ],
+   "c": 1,
+   "explica": "En un puente móvil, como en un paso a nivel, los ocupantes salen rápidamente. En un atasco dentro de un túnel, sin fuego, nadie baja del coche.",
+   "ley": [
+    "rgc:a97"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "paso-nivel"
   }
  ]
 }
