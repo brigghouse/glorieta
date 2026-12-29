@@ -2477,11 +2477,11 @@
   },
   {
    "id": "prioridad-71",
-   "p": "Pasas esta señal y llegas al cruce. No hay semáforos ni otras señales. ¿Quién tiene preferencia?",
+   "p": "Pasas esta señal y llegas al cruce, sin semáforos ni otras señales. Por tu izquierda viene un tranvía. ¿Quién pasa primero?",
    "o": [
-    "El que llegue por la derecha",
+    "Tú, porque llegas por su derecha",
     "Tú, si tu calle está asfaltada",
-    "El tranvía, llegue por donde llegue"
+    "El tranvía, aunque llegue por la izquierda"
    ],
    "c": 2,
    "explica": "Los vehículos que van por raíles pasan antes que los demás. Con ellos no cuenta la regla de la derecha.",
