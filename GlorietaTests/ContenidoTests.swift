@@ -12,8 +12,8 @@ final class ContenidoTests: XCTestCase {
     }()
     private var c: Contenido { Self.contenido }
 
-    func testHayDieciseisTemasConPreguntas() {
-        XCTAssertEqual(c.temas.count, 16)
+    func testEstanTodosLosTemasConPreguntas() {
+        XCTAssertEqual(c.temas.count, 19)
         for t in c.temas {
             XCTAssertGreaterThanOrEqual(t.preguntas.count, 28, t.id)
             XCTAssertGreaterThanOrEqual(t.apartados.count, 5, t.id)
