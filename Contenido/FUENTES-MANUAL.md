@@ -157,3 +157,12 @@ NO está en el manual (no preguntarlo salvo que lo diga una ley de `leyes/` o se
 - Quemaduras: agua fría, tapar con gasa o tela limpia y húmeda; ni pomadas, ni romper ampollas, ni quitar ropa pegada. Persona ardiendo: manta.
 - Fractura: inmovilizar como está. Objeto clavado: no se saca. Amputación: la parte, envuelta y en bolsa, sobre hielo sin tocarlo.
 - Shock: piel pálida o fría, sudor, pulso débil, confusión o pérdida de consciencia. Tumbado en horizontal. Nada de comer, beber ni medicinas. El manual NO dice abrigar ni levantar las piernas.
+
+## Contraste de primeros auxilios con guías sanitarias (29/12/2026)
+Las 60 preguntas y los 9 apuntes se han comparado con las guías de 2025 del Consejo Europeo de Resucitación, en la edición de Resuscitation Council UK. Ninguna las contradice. No las ha leído un sanitario.
+- Soporte vital básico: https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines (100 a 120 por minuto, 5 a 6 cm, solo compresiones si no se sabe más).
+- Primeros auxilios: https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines (presión directa, torniquete 5 a 7 cm por encima y nunca en una articulación, hora anotada, no aflojar, amputación en bolsa sin tocar el hielo, columna en bloque).
+- Quemaduras, 20 minutos de agua corriente: https://www.salisbury.nhs.uk/media/kgklfbxt/british-burn-association-first-aid-clinical-practice-guidelines.pdf
+- Matices cambiados: el torniquete ya no se llama «último recurso»; a un herido de tráfico no se le gira por norma; se añade el tiempo de enfriado.
+- Sin contrastar en esas páginas: fracturas, limpieza de heridas, posición en el shock y retirada del casco. Vienen solo del manual de la DGT.
+- El manual original de la DGT está en sede.dgt.gob.es (MANUAL-IX-Primeros-auxilios.pdf), pero ese servidor no respondía el 29/12/2026.

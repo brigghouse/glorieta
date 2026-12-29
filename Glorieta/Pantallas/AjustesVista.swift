@@ -105,7 +105,7 @@ struct FuentesVista: View {
             Section {
                 ForEach(leyes, id: \.1) { l in Link(l.0, destination: URL(string: "https://www.boe.es/buscar/act.php?id=\(l.1)")!) }
             } header: { Text("Textos oficiales") } footer: {
-                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025). Lo que no está en la ley, como la fatiga, la mecánica o los primeros auxilios, lleva su fuente en cada pregunta: DGT, Ministerio de Sanidad, IDAE y otras. Los manuales de la DGT de 2026 se han consultado en la copia que publica DAC Docencia. En un accidente real, sigue las indicaciones del 112.")
+                Text("Fuente: Agencia Estatal Boletín Oficial del Estado, textos consolidados consultados el 28 de diciembre de 2026. Las señales, sus nombres y definiciones y las láminas de los agentes proceden del anexo I del Reglamento General de Circulación (Real Decreto 465/2025). Lo que no está en la ley, como la fatiga, la mecánica o los primeros auxilios, lleva su fuente en cada pregunta: DGT, Ministerio de Sanidad, IDAE y otras. Los manuales de la DGT de 2026 se han consultado en la copia que publica DAC Docencia. Los primeros auxilios se han contrastado además con las guías del Consejo Europeo de Resucitación de 2025, en la edición de Resuscitation Council UK. No los ha revisado un sanitario. En un accidente real, sigue las indicaciones del 112.")
             }
         }
         .navigationTitle("Contenido").navigationBarTitleDisplayMode(.inline)

@@ -180,7 +180,7 @@
     },
     {
      "t": "texto",
-     "v": "**Posición lateral de seguridad**: de lado. Es para quien está inconsciente, **respira** y tiene vómito o sangre en la boca. En ese caso sí se le gira, moviendo cabeza, cuello y tronco **en bloque**."
+     "v": "**Posición lateral de seguridad**: de lado. Es para quien está inconsciente, **respira** y tiene vómito o sangre en la boca, porque puede ahogarse. A los demás heridos de tráfico no se les gira. En ese caso sí se le gira, moviendo cabeza, cuello y tronco **en bloque**."
     },
     {
      "t": "texto",
@@ -207,7 +207,7 @@
     },
     {
      "t": "texto",
-     "v": "El **torniquete** es el último recurso: solo si peligra la vida y la hemorragia no para."
+     "v": "El **torniquete** es solo para cuando peligra la vida y la presión no para la hemorragia. Entonces, sin esperar."
     },
     {
      "t": "lista",
@@ -244,8 +244,8 @@
       ],
       [
        "Quemadura",
-       "Agua fría y tapar con gasa o tela limpia y húmeda",
-       "Pomadas, romper ampollas, quitar ropa pegada"
+       "Agua fría del grifo. Luego, tapar con gasa o tela limpia y húmeda",
+       "Hielo, pomadas, romper ampollas, quitar ropa pegada"
       ],
       [
        "Fractura",
@@ -265,7 +265,7 @@
     },
     {
      "t": "texto",
-     "v": "**Persona ardiendo**: cúbrela con una manta."
+     "v": "**Persona ardiendo**: cúbrela con una manta. **Cuánto se enfría una quemadura**: el manual de la DGT no da un tiempo; las guías sanitarias piden **20 minutos** de agua corriente."
     },
     {
      "t": "texto",
@@ -993,7 +993,7 @@
     "Siempre que sangre un brazo o una pierna"
    ],
    "c": 0,
-   "explica": "Es el último recurso. Que sangre un brazo o una pierna no basta: primero se presiona la herida.",
+   "explica": "Es para cuando la presión no basta y peligra la vida. Entonces se pone sin esperar. Que sangre un brazo o una pierna no basta: primero se presiona la herida.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
