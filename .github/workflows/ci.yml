@@ -16,7 +16,7 @@ on:
       - ".github/workflows/capturas.yml"
   workflow_dispatch:
     inputs:
-      mac: { description: "macos-15, macos-26, macos-26-intel o ninguno (solo Linux)", default: "macos-26-intel" }
+      mac: { description: "macos-15, macos-26, macos-26-intel o ninguno (solo Linux)", default: "macos-26" }
       forzar: { description: "repetir en el Mac aunque este código ya pasara las pruebas", type: boolean, default: false }
 
 permissions:
@@ -67,8 +67,9 @@ jobs:
     concurrency:
       group: ci-mac-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: ${{ inputs.mac || 'macos-26-intel' }}
-    timeout-minutes: 120
+    # En macos-26 las pruebas tardan unos 35 minutos. En el Intel no les bastaron 120 (dos intentos, 29-12-2026).
+    runs-on: ${{ inputs.mac || 'macos-26' }}
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
