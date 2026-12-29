@@ -190,9 +190,15 @@ final class RecorridoUITests: XCTestCase {
         foto("tienda-2-apuntes")
         toca(app, "apartado.comprobar")
         ve(app, "test.enunciado")
-        for t in ["Esperas a que pase B", "Dejas pasar a los dos"] {
-            let b = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'test.opcion.' AND label CONTAINS %@", t)).firstMatch
-            if b.waitForExistence(timeout: 3) { b.tap(); break }
+        // El orden de las preguntas cambia: se avanza hasta la que se quiere enseñar.
+        let buscadas = NSPredicate(format: "identifier BEGINSWITH 'test.opcion.' AND (label CONTAINS 'Esperas a que pase B' OR label CONTAINS 'Dejas pasar a los dos')")
+        for _ in 0..<12 {
+            let b = app.buttons.matching(buscadas).firstMatch
+            if b.waitForExistence(timeout: 2) { b.tap(); break }
+            toca(app, "test.opcion.0")
+            let sigue = ve(app, "test.siguiente")
+            if sigue.label.contains("Ver") || sigue.label.contains("Terminar") { break }
+            toca(app, "test.siguiente")
         }
         ve(app, "test.veredicto")
         foto("tienda-1-pregunta")
