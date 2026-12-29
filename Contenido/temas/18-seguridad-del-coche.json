@@ -250,6 +250,74 @@
    ]
   },
   {
+   "id": "ver",
+   "titulo": "Ver bien: lunas, limpias, espejos, luces y escape",
+   "ley": [
+    "itv:ai",
+    "itv:a9",
+    "rgcond:ani"
+   ],
+   "bloques": [
+    {
+     "t": "clave",
+     "v": "Si algo te impide ver o que te vean, se arregla antes de salir."
+    },
+    {
+     "t": "tabla",
+     "cab": [
+      "Defecto en la ITV",
+      "Es"
+     ],
+     "filas": [
+      [
+       "El limpiaparabrisas no funciona",
+       "Grave"
+      ],
+      [
+       "Falta la goma de la escobilla",
+       "Grave"
+      ],
+      [
+       "El lavaparabrisas no funciona",
+       "Grave"
+      ],
+      [
+       "Luna agrietada en la zona que barre el limpiaparabrisas",
+       "Grave"
+      ],
+      [
+       "Luna agrietada fuera de esa zona",
+       "Leve"
+      ],
+      [
+       "Un faro de cruce mal orientado",
+       "Grave"
+      ],
+      [
+       "Escape con fugas o mal sujeto",
+       "Grave"
+      ]
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "**Humo del escape dentro del coche**: es un defecto grave, o muy grave si hay peligro para la salud. Para en un sitio seguro, sal y no sigas hasta que lo arreglen."
+    },
+    {
+     "t": "texto",
+     "v": "**Vaho**: dirige el aire de la climatización hacia el cristal. Si no la tienes, límpialo con una gamuza, con el coche parado en un sitio seguro."
+    },
+    {
+     "t": "texto",
+     "v": "**Piloto trasero roto**: por el hueco sale luz blanca, y quien va detrás puede confundirse sobre hacia dónde vas."
+    },
+    {
+     "t": "texto",
+     "v": "**Gafas o lentillas**: si tu permiso lleva el código **01**, tienes que conducir con ellas. El 01.01 pide gafas; el 01.02, lentillas; el 01.06, cualquiera de las dos."
+    }
+   ]
+  },
+  {
    "id": "adas",
    "titulo": "Ayudas a la conducción (ADAS)",
    "ley": [
@@ -1634,6 +1702,149 @@
    "fuente": null,
    "dif": 3,
    "ap": "emergencias"
+  },
+  {
+   "id": "seguridad-66",
+   "p": "Llueve y el limpiaparabrisas no funciona. Si pasaras así la ITV, ¿qué resultado saldría?",
+   "o": [
+    "Favorable, porque es un defecto leve",
+    "Desfavorable, porque es un defecto grave",
+    "Favorable, porque no se comprueba"
+   ],
+   "c": 1,
+   "explica": "Es un defecto grave, y con uno grave el resultado es desfavorable. Sin él no ves en cuanto llueve.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-67",
+   "p": "Tu parabrisas tiene una grieta. ¿Cuándo es un defecto grave en la ITV?",
+   "o": [
+    "Si está en la zona que barre el limpiaparabrisas",
+    "Solo si mide más de un palmo",
+    "Solo si se ve desde fuera"
+   ],
+   "c": 0,
+   "explica": "Cuenta dónde está: en la zona que limpia el limpiaparabrisas es grave. Fuera de ella es leve.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-68",
+   "p": "En la ITV ven que un faro de cruce apunta fuera de los límites. ¿Cómo se califica?",
+   "o": [
+    "Como defecto leve",
+    "Como un simple ajuste, sin defecto",
+    "Como defecto grave"
+   ],
+   "c": 2,
+   "explica": "Un haz mal orientado es defecto grave: deslumbra a los demás o te deja sin ver.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-69",
+   "p": "Huele a humo dentro del coche y crees que entra del escape. ¿Qué haces?",
+   "o": [
+    "Abrir un poco la ventanilla y seguir",
+    "Parar en un sitio seguro y no seguir hasta arreglarlo",
+    "Subir la calefacción para renovar el aire"
+   ],
+   "c": 1,
+   "explica": "El humo del escape en el habitáculo es peligroso para la salud. Por eso en la ITV es un defecto grave, o muy grave.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-70",
+   "p": "El tubo de escape tiene una fuga. ¿Qué resultado da en la ITV?",
+   "o": [
+    "Desfavorable, porque es un defecto grave",
+    "Favorable, porque es un defecto leve",
+    "Negativo, porque es un defecto muy grave"
+   ],
+   "c": 0,
+   "explica": "Un escape con fugas o mal sujeto es defecto grave. Pasa a ser muy grave si el humo entra en el coche y pone en peligro a las personas.",
+   "ley": [
+    "itv:ai",
+    "itv:a9"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-71",
+   "p": "Se empaña el parabrisas mientras conduces y tienes climatización. ¿Qué haces?",
+   "o": [
+    "Abrir el maletero para que corra el aire",
+    "Limpiarlo con la mano sin soltar el acelerador",
+    "Dirigir el aire hacia el cristal"
+   ],
+   "c": 2,
+   "explica": "El aire de la climatización, orientado al cristal, quita el vaho sin que apartes las manos ni la vista.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 1,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-72",
+   "p": "Tienes roto el plástico rojo de un piloto trasero y la bombilla funciona. ¿Qué peligro tiene?",
+   "o": [
+    "Ninguno, porque sigue dando luz",
+    "Por el hueco sale luz blanca y confunde a quien va detrás",
+    "Que se gasta antes la batería"
+   ],
+   "c": 1,
+   "explica": "El blanco se asocia a la parte delantera de un vehículo. Quien va detrás puede entender mal hacia dónde vas.",
+   "ley": [],
+   "fuente": {
+    "nombre": "DGT, Manual de seguridad vial 2026",
+    "url": "https://dacdocencia.com/wp-content/uploads/manualesdgt/profesores/manualii.pdf"
+   },
+   "dif": 3,
+   "ap": "ver"
+  },
+  {
+   "id": "seguridad-73",
+   "p": "Tu permiso lleva el código 01.06. ¿Qué te obliga a hacer?",
+   "o": [
+    "Conducir con gafas o con lentillas",
+    "Conducir solo de día",
+    "Conducir solo coches automáticos"
+   ],
+   "c": 0,
+   "explica": "El 01 trata de la visión, y el 01.06 admite gafas o lentillas. No limita la hora ni el tipo de coche.",
+   "ley": [
+    "rgcond:ani"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "ver"
   }
  ]
 }
