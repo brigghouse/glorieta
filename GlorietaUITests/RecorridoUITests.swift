@@ -70,7 +70,7 @@ final class RecorridoUITests: XCTestCase {
 
     @MainActor
     func testSimulacroEnteroYResultado() {
-        let app = lanzar()
+        let app = lanzar(["-pruebasUI", "-reiniciar", "-relojLento"])
         app.tabBars.buttons["Practicar"].tap()
         foto("10-practicar")
         toca(app, "practicar.simulacro")

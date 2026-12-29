@@ -114,7 +114,13 @@ final class Estudio {
         guardarSesion()
     }
 
-    func sumar(segundos: Double) { sesion?.gastado += segundos }
+    func sumar(segundos: Double) {
+        #if DEBUG
+        // En un Mac lento, contestar 30 preguntas pasa de la media hora y el examen se cierra solo.
+        if ProcessInfo.processInfo.arguments.contains("-relojLento") { sesion?.gastado += segundos / 10; return }
+        #endif
+        sesion?.gastado += segundos
+    }
 
     /// Cierra el test. Del simulacro deja constancia; en la práctica ya se anotó cada respuesta.
     @discardableResult
