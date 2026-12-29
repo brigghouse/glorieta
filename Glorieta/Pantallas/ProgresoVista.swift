@@ -28,7 +28,7 @@ struct ProgresoVista: View {
                         .padding(.vertical, 4)
                         ForEach(e.flojos.compactMap(estudio.tema)) { t in
                             NavigationLink { TemaVista(tema: t) } label: {
-                                HStack(spacing: 12) { PlacaSenal(codigo: t.senal, lado: 36); Text("Refuerza: \(t.titulo)") }
+                                FilaConPlaca(codigo: t.senal, lado: 36, hueco: 12) { Text("Refuerza: \(t.titulo)") } cola: { EmptyView() }
                             }
                         }
                     }
@@ -64,12 +64,12 @@ struct ProgresoVista: View {
                 Section("Por tema") {
                     ForEach(estudio.contenido.temas) { t in
                         let n = p.dominadas(t.preguntas)
-                        HStack(spacing: 12) {
-                            PlacaSenal(codigo: t.senal, lado: 36)
+                        FilaConPlaca(codigo: t.senal, lado: 36, hueco: 12) {
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(t.titulo).font(.subheadline)
                                 ProgressView(value: Double(n), total: Double(max(1, t.preguntas.count))).tint(n == t.preguntas.count ? .bien : .tinta)
                             }
+                        } cola: {
                             Text("\(n)").font(.subheadline).monospacedDigit().foregroundStyle(.secondary).frame(minWidth: 24, alignment: .trailing)
                         }
                         .accessibilityElement(children: .ignore)

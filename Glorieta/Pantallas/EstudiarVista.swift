@@ -12,13 +12,12 @@ struct EstudiarVista: View {
                 Section {
                     if let t = estudio.siguiente {
                         NavigationLink(value: t) {
-                            HStack(spacing: 14) {
-                                PlacaSenal(codigo: t.senal, lado: 64)
+                            FilaConPlaca(codigo: t.senal, lado: 64) {
                                 VStack(alignment: .leading, spacing: 3) {
                                     Text(estudio.progreso.leidos.isEmpty ? "Empieza por aquí" : "Sigue por aquí").font(.subheadline).foregroundStyle(.secondary)
                                     Text(t.titulo).font(.title3.weight(.semibold))
                                 }
-                            }
+                            } cola: { EmptyView() }
                             .padding(.vertical, 6)
                         }
                         .accessibilityIdentifier("estudiar.seguir")
@@ -64,13 +63,12 @@ struct FilaTema: View {
 
     var body: some View {
         let n = estudio.progreso.dominadas(tema.preguntas)
-        HStack(spacing: 12) {
-            PlacaSenal(codigo: tema.senal, lado: 44)
+        FilaConPlaca(codigo: tema.senal, lado: 44, hueco: 12) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(tema.titulo).font(.body.weight(.medium))
                 Text(estado(n)).font(.footnote).foregroundStyle(.secondary)
             }
-            Spacer(minLength: 4)
+        } cola: {
             Anillo(valor: tema.preguntas.isEmpty ? 0 : Double(n) / Double(tema.preguntas.count))
         }
         .padding(.vertical, 2)
@@ -89,13 +87,15 @@ struct FilaTema: View {
 
 struct TemaVista: View {
     @Environment(Estudio.self) private var estudio
+    @Environment(\.dynamicTypeSize) private var letra
     let tema: Tema
     @State private var enTest = false
 
     var body: some View {
         List {
             Section {
-                HStack(alignment: .top, spacing: 14) {
+                let fila = letra.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10)) : AnyLayout(HStackLayout(alignment: .top, spacing: 14))
+                fila {
                     PlacaSenal(codigo: tema.senal, lado: 72)
                     Text(tema.resumen).font(.body).foregroundStyle(.secondary)
                 }

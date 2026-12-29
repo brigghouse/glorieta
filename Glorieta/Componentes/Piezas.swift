@@ -60,6 +60,37 @@ struct Lamina: View {
     }
 }
 
+/// Placa y texto en una fila. Con letra enorme el texto va debajo, a todo el ancho: al lado de la placa no cabe ni una palabra.
+struct FilaConPlaca<Texto: View, Cola: View>: View {
+    @Environment(\.dynamicTypeSize) private var letra
+    let codigo: String
+    let lado: CGFloat
+    var hueco: CGFloat = 14
+    @ViewBuilder let texto: Texto
+    @ViewBuilder let cola: Cola
+
+    var body: some View {
+        if letra.isAccessibilitySize {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: hueco) {
+                    PlacaSenal(codigo: codigo, lado: lado)
+                    Spacer(minLength: 0)
+                    cola
+                }
+                texto
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        } else {
+            HStack(spacing: hueco) {
+                PlacaSenal(codigo: codigo, lado: lado)
+                texto
+                Spacer(minLength: 0)
+                cola
+            }
+        }
+    }
+}
+
 struct Anillo: View {
     let valor: Double
     var lado: CGFloat = 30

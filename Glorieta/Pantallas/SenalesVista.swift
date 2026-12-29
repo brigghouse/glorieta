@@ -47,13 +47,12 @@ struct SenalesVista: View {
                     Section {
                         ForEach(Senal.Familia.allCases, id: \.self) { f in
                             NavigationLink { FamiliaVista(familia: f) } label: {
-                                HStack(spacing: 14) {
-                                    PlacaSenal(codigo: f.muestra, lado: 48)
+                                FilaConPlaca(codigo: f.muestra, lado: 48) {
                                     VStack(alignment: .leading, spacing: 2) {
                                         Text(f.titulo).font(.body.weight(.medium))
                                         Text("\(estudio.contenido.senales.count { $0.familia == f }) señales").font(.footnote).foregroundStyle(.secondary)
                                     }
-                                }
+                                } cola: { EmptyView() }
                                 .accessibilityElement(children: .combine)
                             }
                             .accessibilityIdentifier("familia.\(f.rawValue)")
@@ -87,14 +86,12 @@ struct FilaSenal: View {
 
     var body: some View {
         Button { ficha = true } label: {
-            HStack(spacing: 14) {
-                PlacaSenal(codigo: senal.codigo, lado: 64)
+            FilaConPlaca(codigo: senal.codigo, lado: 64) {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(senal.nombre).multilineTextAlignment(.leading)
                     Text(senal.codigo).font(.footnote).foregroundStyle(.secondary)
                 }
-                Spacer(minLength: 0)
-            }
+            } cola: { EmptyView() }
             .contentShape(.rect)
             .accessibilityElement(children: .combine)
         }
