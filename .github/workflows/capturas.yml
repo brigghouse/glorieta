@@ -97,7 +97,7 @@ jobs:
                   assert ancho in datos and alto in datos, datos
                   hechas += 1
           print(medida, hechas, "capturas")
-          assert hechas >= 6, "faltan capturas"
+          assert hechas >= 7, "faltan capturas"
           PY
           done
 

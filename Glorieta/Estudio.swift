@@ -42,7 +42,11 @@ final class Estudio {
         }
         let pruebas = arg.contains("-pruebasUI")
         let e = Estudio(contenido: c, almacen: Almacen(carpeta: carpeta), semilla: pruebas ? 7 : nil, sinBienvenida: pruebas)
-        if arg.contains("-sembrar") { e.sembrar() }
+        if arg.contains("-sembrar") { e.sembrar(tienda: arg.contains("-tienda")) }
+        // Deja a medias un test con esa pregunta: así las capturas de la ficha enseñan siempre la misma.
+        if let i = arg.firstIndex(of: "-pregunta"), i + 1 < arg.count, let p = e.porId[arg[i + 1]] {
+            e.empezar(.practica, titulo: "Test rápido", [p])
+        }
         #else
         let e = Estudio(contenido: c, almacen: Almacen(carpeta: carpeta))
         #endif
@@ -176,14 +180,16 @@ final class Estudio {
 
     #if DEBUG
     /// Progreso inventado para capturas y pruebas.
-    func sembrar() {
+    /// Con `tienda`, el progreso de alguien que va bien: que lo que dice cada tarjeta cuadre con las demás.
+    func sembrar(tienda: Bool = false) {
         guard progreso == Progreso() else { return }
         for (i, t) in contenido.temas.enumerated() {
-            let hechas = max(0, 30 - i * 3)
-            for a in t.apartados.prefix(max(0, t.apartados.count - i / 2)) where i < 9 { progreso.leidos.insert(t.id + "/" + a.id) }
+            let hechas = tienda ? 26 - i : max(0, 30 - i * 3)
+            for a in t.apartados.prefix(max(0, t.apartados.count - i / 2)) where i < 9 || tienda { progreso.leidos.insert(t.id + "/" + a.id) }
             for (j, p) in t.preguntas.prefix(hechas).enumerated() {
                 for d in 0..<3 {
-                    progreso.anotar(p.id, acierto: j % 7 != 3 || d == 1, ahora: .now.addingTimeInterval(Double(d - 5) * 86_400 * 1.4))
+                    let hace = tienda ? [9.0, 4.0, 0.2][d] : Double(5 - d) * 1.4
+                    progreso.anotar(p.id, acierto: tienda ? j % 12 != 5 || d > 0 : j % 7 != 3 || d == 1, ahora: .now.addingTimeInterval(-hace * 86_400))
                 }
             }
         }

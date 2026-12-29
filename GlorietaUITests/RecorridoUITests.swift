@@ -193,27 +193,27 @@ final class RecorridoUITests: XCTestCase {
     @MainActor
     func testTienda() throws {
         try XCTSkipUnless(ProcessInfo.processInfo.environment["CAPTURAS_TIENDA"] == "1", "Solo para la ficha")
-        let app = lanzar(["-pruebasUI", "-reiniciar", "-sembrar"])
-        toca(app, "tema.6")
-        toca(app, "apartado.4")
-        foto("tienda-2-apuntes")
-        toca(app, "apartado.comprobar")
-        ve(app, "test.enunciado")
-        // El orden de las preguntas cambia: se avanza hasta la que se quiere enseñar.
-        let buscadas = NSPredicate(format: "identifier BEGINSWITH 'test.opcion.' AND (label CONTAINS 'Esperas a que pase B' OR label CONTAINS 'Dejas pasar a los dos')")
-        for _ in 0..<12 {
-            let b = app.buttons.matching(buscadas).firstMatch
-            if b.waitForExistence(timeout: 2) { b.tap(); break }
-            toca(app, "test.opcion.0")
-            let sigue = ve(app, "test.siguiente")
-            if sigue.label.contains("Ver") || sigue.label.contains("Terminar") { break }
-            toca(app, "test.siguiente")
-        }
+        let datos = ["-pruebasUI", "-reiniciar", "-sembrar", "-tienda"]
+        let app = lanzar(datos + ["-pregunta", "prioridad-10"])
+        app.tabBars.buttons["Practicar"].tap()
+        toca(app, "practicar.seguir")
+        let buena = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'test.opcion.' AND label CONTAINS 'Esperas a que pase B'")).firstMatch
+        XCTAssertTrue(buena.waitForExistence(timeout: 20), "No sale la pregunta de la ficha")
+        buena.tap()
         ve(app, "test.veredicto")
         foto("tienda-1-pregunta")
         app.terminate()
 
-        let otra = lanzar(["-pruebasUI", "-reiniciar", "-sembrar"])
+        let otra = lanzar(datos)
+        toca(otra, "tema.6")
+        toca(otra, "apartado.4")
+        foto("tienda-2-apuntes")
+        otra.navigationBars.buttons.firstMatch.tap()
+        otra.navigationBars.buttons.firstMatch.tap()
+        toca(otra, "tema.19")
+        foto("tienda-7-auxilios")
+        otra.navigationBars.buttons.firstMatch.tap()
+        for _ in 0..<6 { otra.swipeDown() }
         toca(otra, "estudiar.novedades")
         foto("tienda-6-novedades")
         otra.tabBars.buttons["Señales"].tap()
