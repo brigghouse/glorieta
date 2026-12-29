@@ -1777,7 +1777,7 @@
   },
   {
    "id": "seguridad-70",
-   "p": "El tubo de escape tiene una fuga. ¿Qué resultado da en la ITV?",
+   "p": "El tubo de escape tiene una fuga, pero el humo no entra en el coche. ¿Qué resultado da en la ITV?",
    "o": [
     "Desfavorable, porque es un defecto grave",
     "Favorable, porque es un defecto leve",

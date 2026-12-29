@@ -1030,14 +1030,14 @@
   },
   {
    "id": "riesgo-29",
-   "p": "Según el manual de la DGT, ¿cuándo empieza a subir el riesgo de quien acaba de sacarse el permiso?",
+   "p": "Según el manual de la DGT, ¿qué pasa con el riesgo de un conductor nuevo a partir del segundo año de permiso?",
    "o": [
-    "Desde el quinto año, al perder reflejos",
-    "Desde el segundo año, al ganar confianza",
-    "Desde el décimo año, al perder interés"
+    "Baja, porque ya no es novel",
+    "Sube, porque se confía",
+    "No cambia"
    ],
    "c": 1,
-   "explica": "El riesgo crece cuando llega la confianza y todavía falta experiencia.",
+   "explica": "El primer año ya hay riesgo por la inexperiencia. Desde el segundo crece, porque llega la confianza y todavía falta experiencia.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de seguridad vial 2026",

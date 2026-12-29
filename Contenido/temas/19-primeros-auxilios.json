@@ -610,7 +610,7 @@
    "id": "auxilios-15",
    "p": "Hay un herido en un accidente. ¿Cómo compruebas si está consciente?",
    "o": [
-    "Moviéndolo por los hombros",
+    "Sacudiéndolo con fuerza",
     "Echándole agua en la cara",
     "Hablándole, sin sacudirlo"
    ],
@@ -669,7 +669,7 @@
     "En la frente y en el mentón"
    ],
    "c": 2,
-   "explica": "Es la maniobra frente-mentón: una mano en la frente y dos dedos bajo el mentón. Sigue las indicaciones del 112.",
+   "explica": "Es la maniobra frente-mentón: una mano en la frente y dos dedos bajo el mentón. En un accidente, mueve el cuello lo mínimo y sigue las indicaciones del 112.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
@@ -903,7 +903,7 @@
     "Abrir la visera y esperar"
    ],
    "c": 0,
-   "explica": "El casco no se quita, salvo que dificulte la respiración o haya que reanimar. Entonces se retira entre dos personas.",
+   "explica": "El casco no se quita, salvo que dificulte la respiración o haya que reanimar. Uno sujeta el casco y la cabeza sin moverla; el otro, el cuello y la mandíbula. Después, RCP con el 112 avisado.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
@@ -1417,11 +1417,11 @@
    "p": "La gasa con la que presionas una herida se ha empapado de sangre. ¿Qué haces con ella?",
    "o": [
     "La quitas y pones una limpia",
-    "La dejas y sigues presionando",
+    "La dejas, pones otra encima y presionas",
     "La mojas con agua oxigenada"
    ],
    "c": 1,
-   "explica": "Quitar la primera gasa puede reactivar el sangrado. Se deja puesta, se pone otra encima si hace falta y se sigue presionando.",
+   "explica": "Quitar la primera gasa puede reactivar el sangrado. Se deja puesta, se añade otra encima y se sigue presionando.",
    "ley": [],
    "fuente": {
     "nombre": "DGT, Manual de primeros auxilios 2026",
