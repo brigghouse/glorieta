@@ -1,0 +1,3 @@
+module Nucleo {
+    header "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/include/Nucleo-Swift.h"
+}

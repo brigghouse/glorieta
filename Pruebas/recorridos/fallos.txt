@@ -1,0 +1,9 @@
+abre -pruebasUI -reiniciar -sembrar
+toca Practicar
+toca practicar.fallos
+toca test.opcion.0
+espera test.veredicto
+captura tus fallos
+toca test.salir
+toca test.guardar
+espera practicar.seguir

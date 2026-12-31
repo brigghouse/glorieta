@@ -48,6 +48,10 @@ public struct Simulacro: Codable, Sendable, Identifiable, Equatable {
         self.preguntas = preguntas; self.elegidas = elegidas; self.fallos = fallos; self.exigente = exigente
     }
     public var apto: Bool { fallos <= Examen.fallosMaximos }
+
+    /// Media por pregunta y la que permite el reloj.
+    public var segundosPorPregunta: Int { segundos / max(1, preguntas.count) }
+    public var segundosDisponibles: Int { (exigente == true ? Examen.segundosExigente : Examen.segundos) / Examen.preguntas }
 }
 
 public struct Progreso: Codable, Sendable, Equatable {
@@ -100,6 +104,15 @@ public struct Progreso: Codable, Sendable, Equatable {
             .sorted { a, b in
                 let x = fichas[a.id]!, y = fichas[b.id]!
                 return (x.caja, -x.fallos, x.toca, a.id) < (y.caja, -y.fallos, y.toca, b.id)
+            }
+    }
+
+    /// Falladas alguna vez y aún sin dominar, primero las que peor van. No espera a que les toque el repaso.
+    public func falladas(_ preguntas: [Pregunta]) -> [Pregunta] {
+        preguntas.filter { p in fichas[p.id].map { $0.fallos > 0 && $0.caja < Ficha.cajaDominada } ?? false }
+            .sorted { a, b in
+                let x = fichas[a.id]!, y = fichas[b.id]!
+                return (x.caja, -x.fallos, x.ultima, a.id) < (y.caja, -y.fallos, y.ultima, b.id)
             }
     }
 

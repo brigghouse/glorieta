@@ -97,6 +97,8 @@ struct TemaVista: View {
                 let fila = letra.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10)) : AnyLayout(HStackLayout(alignment: .top, spacing: 14))
                 fila {
                     PlacaSenal(codigo: tema.senal, lado: 72)
+                    // El título grande de la barra se corta con letra enorme: ahí va dentro de la lista.
+                    if letra.isAccessibilitySize { Text(tema.titulo).font(.title.bold()).accessibilityAddTraits(.isHeader) }
                     Text(tema.resumen).font(.body).foregroundStyle(.secondary)
                 }
                 .listRowBackground(Color.clear)
@@ -129,7 +131,7 @@ struct TemaVista: View {
                 Text("Dominas \(estudio.progreso.dominadas(tema.preguntas)) de \(tema.preguntas.count). Una pregunta cuenta como dominada cuando la aciertas en dos días distintos.")
             }
         }
-        .navigationTitle(tema.titulo)
+        .navigationTitle(tema.titulo).navigationBarTitleDisplayMode(letra.isAccessibilitySize ? .inline : .automatic)
         .fullScreenCover(isPresented: $enTest) { TestVista() }
     }
 

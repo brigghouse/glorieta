@@ -205,6 +205,41 @@ func tema(_ i: Int, _ n: Int = 30) -> Tema {
     #expect(!p.guardada("x") && p == Progreso())
 }
 
+@Test func tusFallosTraeLoFalladoHastaDominarlo() {
+    let q = preguntas("t", 4)
+    var p = Progreso()
+    p.anotar("t-0", acierto: true, ahora: hoy)
+    p.anotar("t-1", acierto: false, ahora: hoy)
+    for _ in 0..<2 { p.anotar("t-2", acierto: false, ahora: hoy) }
+    #expect(p.falladas(q).map(\.id) == ["t-2", "t-1"])
+    p.anotar("t-2", acierto: true, ahora: hoy.addingTimeInterval(60))
+    #expect(p.falladas(q).map(\.id) == ["t-1", "t-2"], "acertarla una vez la baja, pero no la quita")
+    p.anotar("t-2", acierto: true, ahora: hoy.addingTimeInterval(2 * dia))
+    #expect(p.falladas(q).map(\.id) == ["t-1"])
+}
+
+@Test func marcarParaRevisarSeGuardaYNoRompeUnTestAntiguo() throws {
+    var a = Azar(s: 8)
+    var s = Sesion(modo: .examen, titulo: "x", preguntas: preguntas("t", 3), azar: &a)
+    let antiguo = try JSONEncoder().encode(s)
+    #expect(!String(decoding: antiguo, as: UTF8.self).contains("dudosas"))
+    #expect(try JSONDecoder().decode(Sesion.self, from: antiguo).dudosas == nil)
+    s.actual = 2
+    s.alternarDudosa()
+    #expect(s.dudosa(2) && !s.dudosa(0))
+    #expect(try JSONDecoder().decode(Sesion.self, from: JSONEncoder().encode(s)) == s)
+    s.alternarDudosa()
+    #expect(s.dudosas == nil)
+}
+
+@Test func elRitmoSeComparaConElDelExamen() {
+    let ids = (0..<30).map { "\($0)" }
+    let s = Simulacro(fecha: hoy, segundos: 1320, preguntas: ids, elegidas: [], fallos: 0)
+    #expect(s.segundosPorPregunta == 44)
+    #expect(s.segundosDisponibles == 60)
+    #expect(Simulacro(fecha: hoy, segundos: 0, preguntas: [], elegidas: [], fallos: 0, exigente: true).segundosDisponibles == 40)
+}
+
 @Test func elPlanReparteLoNuevoHastaElExamen() {
     let ps = preguntas("t", 200)
     var c = Calendar(identifier: .gregorian)

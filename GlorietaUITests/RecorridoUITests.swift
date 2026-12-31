@@ -77,14 +77,25 @@ final class RecorridoUITests: XCTestCase {
         for i in 0..<30 {
             ve(app, "test.enunciado")
             if i % 5 != 4 { toca(app, "test.opcion.\(i % 3)") }
-            if i == 2 { foto("11-examen") }
+            if i == 2 { toca(app, "test.marcar"); foto("11-examen") }
             toca(app, "test.siguiente")
         }
+        XCTAssertTrue(app.alerts.buttons["Ver la lista"].waitForExistence(timeout: 20))
+        app.alerts.buttons["Ver la lista"].tap()
+        let marcada = app.buttons["Pregunta 3, contestada, marcada para revisar"]
+        XCTAssertTrue(marcada.waitForExistence(timeout: 20))
+        foto("11b-lista")
+        app.buttons["Cerrar"].firstMatch.tap()
+        toca(app, "test.siguiente")
         app.alerts.buttons["Entregar"].tap()
         ve(app, "resultado.veredicto")
         foto("12-resultado")
-        toca(app, "resultado.listo")
+        toca(app, "resultado.repasar")
+        ve(app, "test.enunciado")
+        toca(app, "test.salir")
         ve(app, "practicar.hoy")
+        ve(app, "practicar.fallos")
+        foto("12b-tus-fallos")
         app.tabBars.buttons["Progreso"].tap()
         foto("13-progreso")
     }

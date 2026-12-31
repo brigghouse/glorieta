@@ -4,6 +4,7 @@ toca practicar.simulacro
 toca test.opcion.0
 toca test.siguiente
 toca test.opcion.1
+toca test.marcar
 captura examen
 fondo 5
 espera test.enunciado

@@ -21,7 +21,7 @@ struct TestVista: View {
         NavigationStack {
             Group {
                 if let r = resultado {
-                    ResultadoVista(simulacro: r) { cerrar() }
+                    ResultadoVista(simulacro: r, repasar: { estudio.empezar(.practica, titulo: "Las que has fallado", $0); resultado = nil }) { cerrar() }
                 } else if let r = resumen {
                     FinPracticaVista(resumen: r, repetir: { estudio.empezar(.practica, titulo: "Las que has fallado", r.falladas); resumen = nil }, cerrar: { cerrar() })
                 } else if let s = estudio.sesion {
@@ -73,6 +73,15 @@ struct TestVista: View {
                         }
                     }
                     .id("arriba")
+                    if s.modo == .examen {
+                        let d = s.dudosa(s.actual)
+                        Button { estudio.alternarDudosa() } label: {
+                            Label(d ? "Marcada para revisar" : "Marcar para revisar", systemImage: d ? "flag.fill" : "flag").font(.subheadline.weight(.medium))
+                                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("test.marcar")
+                    }
                     if let e = vista { ExplicaVista(pregunta: p, acierto: e == p.correcta).id("explica") }
                 }
                 .padding(20)
@@ -134,11 +143,23 @@ struct TestVista: View {
         }
         .alert("¿Entregar el examen?", isPresented: $entregar) {
             Button("Entregar") { acabar() }
+            if s.contestadas < s.preguntas.count || s.dudosas != nil {
+                Button("Ver la lista") {
+                    // La lista no se abre hasta que el aviso se ha ido.
+                    Task { try? await Task.sleep(for: .milliseconds(400)); indice = true }
+                }
+            }
             Button("Seguir", role: .cancel) {}
         } message: {
-            let b = s.preguntas.count - s.contestadas
-            Text(b == 0 ? "Has contestado todas." : b == 1 ? "Queda 1 en blanco y cuenta como fallo." : "Quedan \(b) en blanco y cuentan como fallos.")
+            Text(avisoAlEntregar(s))
         }
+    }
+
+    private func avisoAlEntregar(_ s: Sesion) -> String {
+        let b = s.preguntas.count - s.contestadas, d = s.dudosas?.count ?? 0
+        var t = b == 0 ? "Has contestado todas." : b == 1 ? "Queda 1 en blanco y cuenta como fallo." : "Quedan \(b) en blanco y cuentan como fallos."
+        if d > 0 { t += d == 1 ? " Tienes 1 marcada para revisar." : " Tienes \(d) marcadas para revisar." }
+        return t
     }
 
     private func mover(_ d: Int, _ lector: ScrollViewProxy) {
@@ -294,9 +315,12 @@ struct IndiceVista: View {
                                     .foregroundStyle(hecha ? Color.fondoTinta : .primary)
                                     .background(hecha ? Color.tinta : Color(.secondarySystemFill), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
                                     .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).strokeBorder(i == s.actual ? Color.blue : .clear, lineWidth: 3))
+                                    .overlay(alignment: .topTrailing) {
+                                        if s.dudosa(i) { Image(systemName: "flag.fill").font(.caption2).foregroundStyle(hecha ? Color.fondoTinta : .primary).padding(6) }
+                                    }
                             }
                             .buttonStyle(.plain)
-                            .accessibilityLabel("Pregunta \(i + 1), \(hecha ? "contestada" : "en blanco")")
+                            .accessibilityLabel("Pregunta \(i + 1), \(hecha ? "contestada" : "en blanco")\(s.dudosa(i) ? ", marcada para revisar" : "")")
                         }
                     }
                     .padding(20)
@@ -360,6 +384,7 @@ struct FallaVista: View {
 struct ResultadoVista: View {
     @Environment(Estudio.self) private var estudio
     let simulacro: Simulacro
+    var repasar: (([Pregunta]) -> Void)?
     var cerrar: (() -> Void)?
 
     var body: some View {
@@ -371,7 +396,7 @@ struct ResultadoVista: View {
                     Text(simulacro.apto ? "Apto" : "No apto").font(.system(size: 52, weight: .bold, design: .rounded)).foregroundStyle(simulacro.apto ? .bien : .red).minimumScaleFactor(0.5)
                         .accessibilityIdentifier("resultado.veredicto")
                     Text(simulacro.fallos == 0 ? "Sin fallos" : simulacro.fallos == 1 ? "1 fallo" : "\(simulacro.fallos) fallos").font(.title3.weight(.semibold))
-                    Text("\(simulacro.exigente == true ? "Simulacro exigente. " : "")Se aprueba con 3 fallos o menos. Has tardado \(max(1, simulacro.segundos / 60)) min.").foregroundStyle(.secondary)
+                    Text("\(simulacro.exigente == true ? "Simulacro exigente. " : "")Se aprueba con 3 fallos o menos. Has tardado \(max(1, simulacro.segundos / 60)) min, a \(simulacro.segundosPorPregunta) segundos por pregunta. El reloj te deja \(simulacro.segundosDisponibles).").foregroundStyle(.secondary)
                 }
                 if !falladas.isEmpty {
                     let porTema = Dictionary(grouping: falladas, by: \.0.tema)
@@ -395,14 +420,21 @@ struct ResultadoVista: View {
         }
         .background(Color(.systemGroupedBackground))
         .navigationTitle(cerrar == nil ? simulacro.fecha.formatted(.dateTime.day().month(.wide)) : "Resultado").navigationBarTitleDisplayMode(.inline)
-        .modifier(PieListo(cerrar: cerrar))
+        .modifier(PieListo(falladas: falladas.map(\.0), repasar: repasar, cerrar: cerrar))
     }
 
     private struct PieListo: ViewModifier {
+        let falladas: [Pregunta]
+        let repasar: (([Pregunta]) -> Void)?
         let cerrar: (() -> Void)?
         func body(content: Content) -> some View {
             if let cerrar {
-                content.barraInferior { Button("Listo", action: cerrar).buttonStyle(BotonPrincipal()).accessibilityIdentifier("resultado.listo") }
+                content.barraInferior {
+                    VStack(spacing: 8) {
+                        if let repasar, !falladas.isEmpty { Button("Repasar las falladas") { repasar(falladas) }.buttonStyle(BotonSecundario()).accessibilityIdentifier("resultado.repasar") }
+                        Button("Listo", action: cerrar).buttonStyle(BotonPrincipal()).accessibilityIdentifier("resultado.listo")
+                    }
+                }
             } else { content }
         }
     }

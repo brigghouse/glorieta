@@ -1,0 +1,164 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "Nucleo-x86_64-unknown-linux-gnu-debug.module": ["<Nucleo-x86_64-unknown-linux-gnu-debug.module>"]
+  "NucleoPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module": ["<NucleoPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module>"]
+  "NucleoPackageTests-x86_64-unknown-linux-gnu-debug.module": ["<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.module>"]
+  "NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test": ["<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test>"]
+  "NucleoTests-x86_64-unknown-linux-gnu-debug.module": ["<NucleoTests-x86_64-unknown-linux-gnu-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<Nucleo-x86_64-unknown-linux-gnu-debug.module>"]
+  "test": ["<Nucleo-x86_64-unknown-linux-gnu-debug.module>","<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test>","<NucleoTests-x86_64-unknown-linux-gnu-debug.module>"]
+default: "main"
+nodes:
+  "/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Nucleo.swiftmodule.o":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Nucleo.swiftmodule.o"]
+    description: "Wrapping AST for Nucleo for debugging"
+    args: ["/opt/swift-623/usr/bin/swiftc","-modulewrap","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule","-o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Nucleo.swiftmodule.o","-target","x86_64-unknown-linux-gnu"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Almacen.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Examen.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Modelo.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Plan.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Progreso.swift"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/sources"]
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/sources"
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoPackageDiscoveredTests.swiftmodule.o":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoPackageDiscoveredTests.swiftmodule.o"]
+    description: "Wrapping AST for NucleoPackageDiscoveredTests for debugging"
+    args: ["/opt/swift-623/usr/bin/swiftc","-modulewrap","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule","-o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoPackageDiscoveredTests.swiftmodule.o","-target","x86_64-unknown-linux-gnu"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/NucleoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/all-discovered-tests.swift"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/sources"]
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/sources"
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/all-discovered-tests.swift":
+    tool: test-discovery-tool
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/NucleoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/all-discovered-tests.swift"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/NucleoPackageTests.swiftmodule.o":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageTests.swiftmodule"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/NucleoPackageTests.swiftmodule.o"]
+    description: "Wrapping AST for NucleoPackageTests for debugging"
+    args: ["/opt/swift-623/usr/bin/swiftc","-modulewrap","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageTests.swiftmodule","-o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/NucleoPackageTests.swiftmodule.o","-target","x86_64-unknown-linux-gnu"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.derived/runner.swift"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/sources"]
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/sources"
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.derived/runner.swift":
+    tool: test-entry-point-tool
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.derived/runner.swift"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Almacen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Examen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Modelo.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Nucleo.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Plan.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Progreso.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoPackageDiscoveredTests.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/all-discovered-tests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/NucleoPackageTests.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftmodule.o"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.product/Objects.LinkFileList"
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftmodule.o":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftmodule.o"]
+    description: "Wrapping AST for NucleoTests for debugging"
+    args: ["/opt/swift-623/usr/bin/swiftc","-modulewrap","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule","-o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftmodule.o","-target","x86_64-unknown-linux-gnu"]
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/ContenidoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/NucleoTests.swift"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/sources"]
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/sources"
+
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/opt/swift-623/usr/bin/swiftc"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt"
+
+  "<Nucleo-x86_64-unknown-linux-gnu-debug.module>":
+    tool: phony
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Almacen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Examen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Modelo.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Plan.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Progreso.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule"]
+    outputs: ["<Nucleo-x86_64-unknown-linux-gnu-debug.module>"]
+
+  "<NucleoPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module>":
+    tool: phony
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/all-discovered-tests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule"]
+    outputs: ["<NucleoPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module>"]
+
+  "<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.module>":
+    tool: phony
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageTests.swiftmodule"]
+    outputs: ["<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.module>"]
+
+  "<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test>":
+    tool: phony
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.xctest"]
+    outputs: ["<NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test>"]
+
+  "<NucleoTests-x86_64-unknown-linux-gnu-debug.module>":
+    tool: phony
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule"]
+    outputs: ["<NucleoTests-x86_64-unknown-linux-gnu-debug.module>"]
+
+  "C.Nucleo-x86_64-unknown-linux-gnu-debug.module":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Almacen.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Examen.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Modelo.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Plan.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/Progreso.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/sources"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Almacen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Examen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Modelo.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Plan.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Progreso.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule"]
+    description: "Compiling Swift Module 'Nucleo' (5 sources)"
+    args: ["/opt/swift-623/usr/bin/swiftc","-module-name","Nucleo","-emit-dependencies","-emit-module","-emit-module-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule","-output-file-map","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/output-file-map.json","-parse-as-library","-incremental","-c","@/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/sources","-I","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules","-target","x86_64-unknown-linux-gnu","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/index/store","-Onone","-enable-testing","-j2","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/include/Nucleo-Swift.h","-swift-version","6","-g","-Xcc","-fPIC","-Xcc","-g","-package-name","nucleo","-Xcc","-fno-omit-frame-pointer"]
+
+  "C.NucleoPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/NucleoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.derived/all-discovered-tests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/sources"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/all-discovered-tests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule"]
+    description: "Compiling Swift Module 'NucleoPackageDiscoveredTests' (2 sources)"
+    args: ["/opt/swift-623/usr/bin/swiftc","-module-name","NucleoPackageDiscoveredTests","-emit-dependencies","-emit-module","-emit-module-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule","-output-file-map","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/sources","-I","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules","-target","x86_64-unknown-linux-gnu","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j2","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/include/NucleoPackageDiscoveredTests-Swift.h","-g","-Xcc","-fPIC","-Xcc","-g","-package-name","nucleo","-Xcc","-fno-omit-frame-pointer"]
+
+  "C.NucleoPackageTests-x86_64-unknown-linux-gnu-debug.module":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.derived/runner.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageDiscoveredTests.swiftmodule","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/sources"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageTests.swiftmodule"]
+    description: "Compiling Swift Module 'NucleoPackageTests' (1 sources)"
+    args: ["/opt/swift-623/usr/bin/swiftc","-module-name","NucleoPackageTests","-emit-dependencies","-emit-module","-emit-module-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoPackageTests.swiftmodule","-output-file-map","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/sources","-I","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules","-target","x86_64-unknown-linux-gnu","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j2","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/include/NucleoPackageTests-Swift.h","-g","-Xcc","-fPIC","-Xcc","-g","-package-name","nucleo","-Xcc","-fno-omit-frame-pointer"]
+
+  "C.NucleoPackageTests-x86_64-unknown-linux-gnu-debug.test":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Almacen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Examen.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Modelo.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Nucleo.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Plan.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Nucleo.build/Progreso.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoPackageDiscoveredTests.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageDiscoveredTests.build/all-discovered-tests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/NucleoPackageTests.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftmodule.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.product/Objects.LinkFileList"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.xctest"]
+    description: "Linking ./.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.xctest"
+    args: ["/opt/swift-623/usr/bin/swiftc","-L","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug","-o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.xctest","-module-name","NucleoPackageTests","-emit-executable","-Xlinker","-rpath=$ORIGIN","@/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.product/Objects.LinkFileList","-target","x86_64-unknown-linux-gnu","-g"]
+
+  "C.NucleoTests-x86_64-unknown-linux-gnu-debug.module":
+    tool: shell
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/ContenidoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/NucleoTests.swift","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/swift-version-349FC4830BF0F473.txt","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/Nucleo.swiftmodule","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/sources"]
+    outputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule"]
+    description: "Compiling Swift Module 'NucleoTests' (2 sources)"
+    args: ["/opt/swift-623/usr/bin/swiftc","-module-name","NucleoTests","-emit-dependencies","-emit-module","-emit-module-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules/NucleoTests.swiftmodule","-output-file-map","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/sources","-I","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/Modules","-target","x86_64-unknown-linux-gnu","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j2","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/ModuleCache","-parseable-output","-parse-as-library","-swift-version","6","-g","-Xcc","-fPIC","-Xcc","-g","-package-name","nucleo","-Xcc","-fno-omit-frame-pointer"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/home/claude/glorieta-11/Paquetes/Nucleo/Sources/Nucleo/","/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/","/home/claude/glorieta-11/Paquetes/Nucleo/Package.swift","/home/claude/glorieta-11/Paquetes/Nucleo/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

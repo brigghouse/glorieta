@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/master.swiftdeps"
+  },
+  "/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/ContenidoTests.swift": {
+    "dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.d",
+    "object": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swift.o",
+    "swiftmodule": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.swiftdeps",
+    "diagnostics": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/ContenidoTests.dia"
+  },
+  "/home/claude/glorieta-11/Paquetes/Nucleo/Tests/NucleoTests/NucleoTests.swift": {
+    "dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.d",
+    "object": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swift.o",
+    "swiftmodule": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.swiftdeps",
+    "diagnostics": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoTests.build/NucleoTests.dia"
+  }
+}

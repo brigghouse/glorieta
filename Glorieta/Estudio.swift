@@ -58,6 +58,7 @@ final class Estudio {
     func tema(_ id: String) -> Tema? { contenido.temas.first { $0.id == id } }
 
     var pendientes: [Pregunta] { progreso.pendientes(todas, ahora: .now) }
+    var falladas: [Pregunta] { progreso.falladas(todas) }
     var guardadas: [Pregunta] { todas.filter { progreso.guardada($0.id) } }
     var plan: Plan { Plan(todas, progreso: progreso, ahora: .now) }
     var estimacion: Estimacion? { Estimacion(contenido.temas, progreso: progreso) }
@@ -105,6 +106,11 @@ final class Estudio {
         }
         s.elegidas[i] = s.elegidas[i] == opcion ? nil : opcion
         sesion = s
+        guardarSesion()
+    }
+
+    func alternarDudosa() {
+        sesion?.alternarDudosa()
         guardarSesion()
     }
 

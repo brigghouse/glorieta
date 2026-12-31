@@ -69,6 +69,8 @@ public struct Sesion: Codable, Sendable, Equatable {
     public var limite: Int?
     /// Se acaba con el primer fallo.
     public var hastaFallar: Bool?
+    /// Preguntas del simulacro marcadas para volver a ellas antes de entregar.
+    public var dudosas: Set<Int>?
 
     public init(modo: Modo, titulo: String, preguntas: [Pregunta], azar: inout some RandomNumberGenerator) {
         self.modo = modo
@@ -79,6 +81,14 @@ public struct Sesion: Codable, Sendable, Equatable {
     }
 
     public var contestadas: Int { elegidas.count { $0 != nil } }
+    public func dudosa(_ i: Int) -> Bool { dudosas?.contains(i) ?? false }
+
+    public mutating func alternarDudosa() {
+        var d = dudosas ?? []
+        if d.remove(actual) == nil { d.insert(actual) }
+        dudosas = d.isEmpty ? nil : d
+    }
+
     public var restante: Double { max(0, Double(limite ?? Examen.segundos) - gastado) }
 }
 

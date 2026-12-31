@@ -16,6 +16,13 @@ struct PracticarVista: View {
                     if let s = estudio.sesion { continuar(s) }
                     hoy
                     simulacro
+                    let f = estudio.falladas
+                    if !f.isEmpty {
+                        opcion("Tus fallos", f.count == 1 ? "1 pregunta que has fallado y aún no dominas." : "\(f.count) preguntas que has fallado y aún no dominas. Salen antes las que peor llevas.", "S-22", "practicar.fallos") {
+                            estudio.empezar(.practica, titulo: "Tus fallos", Array(f.prefix(20)))
+                            enTest = true
+                        }
+                    }
                     opcion("Test rápido", "10 preguntas de todos los temas, con la explicación al momento.", "R-402", "practicar.rapido") {
                         practica("Test rápido", estudio.todas, 10)
                     }

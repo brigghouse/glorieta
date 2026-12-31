@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/master.swiftdeps"
+  },
+  "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.derived/runner.swift": {
+    "dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.d",
+    "object": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swift.o",
+    "swiftmodule": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/home/claude/glorieta-11/Paquetes/Nucleo/.build/x86_64-unknown-linux-gnu/debug/NucleoPackageTests.build/runner.dia"
+  }
+}
