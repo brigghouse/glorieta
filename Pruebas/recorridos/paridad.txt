@@ -1,0 +1,6 @@
+abre -pruebasUI -reiniciar
+captura estudiar
+toca Señales
+captura señales
+toca Practicar
+captura practicar
