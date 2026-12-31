@@ -7,3 +7,4 @@ Contenido/leyes/*.xml
 __pycache__/
 Contenido/escenas/
 tmp/
+.build/
