@@ -2096,7 +2096,7 @@
     "Para medir la velocidad de cada coche"
    ],
    "c": 1,
-   "explica": "El ámbar marca la vía y el rojo indica que ha pasado un vehículo, para que ajustes la distancia. La luz roja que cierra la calzada es fija y está siempre encendida.",
+   "explica": "El ámbar marca la vía y el rojo indica que ha pasado un vehículo, para que ajustes la distancia. No es la luz roja fija que cierra la calzada al tránsito.",
    "ley": [
     "rgc:A3"
    ],
