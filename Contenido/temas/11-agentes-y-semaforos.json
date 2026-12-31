@@ -491,6 +491,19 @@
     {
      "t": "texto",
      "v": "La **manga de viento** muestra si hay viento lateral, hacia dónde sopla y con qué fuerza."
+    },
+    {
+     "t": "lista",
+     "v": [
+      "**Hito de vértice**: con triángulos a los dos lados, marca el punto donde se separan dos corrientes de tráfico.",
+      "**Jalones de nieve**: enseñan por dónde va la carretera cuando la nieve la tapa.",
+      "**Balizas luminosas de niebla**: luz ámbar para marcar la vía y luz roja cuando pasa un vehículo. Sirven para guardar la distancia.",
+      "**Pórtico de control de gálibo**: avisa o impide el paso a quien es más alto que el puente o el túnel que viene."
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Los **paneles verticales** señalan un estrechamiento o un obstáculo junto a la carretera, como la entrada de un túnel."
     }
    ]
   }
@@ -2056,6 +2069,91 @@
    "imagen": {
     "agente": "brazo-abajo-arriba"
    }
+  },
+  {
+   "id": "agentes-70",
+   "p": "Una nevada ha tapado la carretera y a los lados asoman unos postes. ¿Para qué te sirven?",
+   "o": [
+    "Para saber por dónde va la carretera",
+    "Para saber si necesitas cadenas",
+    "Para saber dónde puedes parar"
+   ],
+   "c": 0,
+   "explica": "Son jalones de nieve: delimitan la carretera cuando no se ve. No dicen nada sobre las cadenas, que se indican con su propia señal.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "balizas"
+  },
+  {
+   "id": "agentes-71",
+   "p": "En un tramo con niebla hay balizas luminosas a los lados. Son ámbar y, cuando pasa un coche, también se encienden en rojo. ¿Para qué sirven?",
+   "o": [
+    "Para avisar de que la calzada está cerrada",
+    "Para ayudarte a guardar la distancia",
+    "Para medir la velocidad de cada coche"
+   ],
+   "c": 1,
+   "explica": "El ámbar marca la vía y el rojo indica que ha pasado un vehículo, para que ajustes la distancia. La luz roja que cierra la calzada es fija y está siempre encendida.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "balizas"
+  },
+  {
+   "id": "agentes-72",
+   "p": "Tu furgoneta toca las barras que cuelgan de un pórtico de control de gálibo. ¿Qué significa?",
+   "o": [
+    "Que debes pasar despacio y por el centro",
+    "Que tu carga pesa demasiado",
+    "Que eres demasiado alto para lo que viene"
+   ],
+   "c": 2,
+   "explica": "El pórtico avisa a los vehículos más altos que el puente o el túnel que hay después. Ir despacio no lo arregla: tienes que buscar otro camino.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "balizas"
+  },
+  {
+   "id": "agentes-73",
+   "p": "En una salida de autovía ves un hito redondeado por delante, con un triángulo a cada lado. ¿Qué marca?",
+   "o": [
+    "El punto en que se separan los dos caminos",
+    "El final del carril de aceleración",
+    "El lugar donde puedes parar en una emergencia"
+   ],
+   "c": 0,
+   "explica": "Es un hito de vértice: señala dónde se separan dos corrientes de tráfico. Decide antes de llegar: pasar de un lado a otro en el último momento es peligroso.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "balizas"
+  },
+  {
+   "id": "agentes-74",
+   "p": "Llegas a un puente estrecho y en su borde hay un panel vertical. ¿De qué te avisa?",
+   "o": [
+    "De una curva muy cerrada",
+    "De un estrechamiento o un obstáculo próximo",
+    "De un tramo con riesgo de hielo"
+   ],
+   "c": 1,
+   "explica": "Los paneles verticales indican un estrechamiento o un obstáculo junto a la carretera, como un pretil o la entrada de un túnel. Las curvas se marcan con paneles direccionales.",
+   "ley": [
+    "rgc:A3"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "balizas"
   }
  ]
 }

@@ -292,6 +292,10 @@
     {
      "t": "clave",
      "v": "No respetar la zona es infracción grave: 200 euros."
+    },
+    {
+     "t": "texto",
+     "v": "Las **furgonetas** de hasta 3.500 kg siguen los mismos criterios que los turismos. A un coche **sin matrícula española** también se le puede clasificar con ellos."
     }
    ]
   },
@@ -345,6 +349,14 @@
     {
      "t": "texto",
      "v": "Si conduces **bebido o drogado**, la aseguradora paga a la víctima, pero después puede reclamarte ese dinero. También puede hacerlo si causaste el daño a propósito."
+    },
+    {
+     "t": "texto",
+     "v": "Si prestas el coche y quien lo conduce causa el accidente, el seguro obligatorio no cubre **sus** lesiones, pero sí las de sus pasajeros."
+    },
+    {
+     "t": "texto",
+     "v": "Si el coche causante era **robado**, no paga su seguro: a la víctima la indemniza el **Consorcio de Compensación de Seguros**."
     }
    ]
   },
@@ -385,6 +397,14 @@
     {
      "t": "texto",
      "v": "Por debajo de esos límites, un patinete es un **vehículo personal ligero**. Tiene su propio seguro obligatorio, creado por la Ley 5/2025, y se inscribe en un registro de Tráfico."
+    },
+    {
+     "t": "texto",
+     "v": "El Consorcio también indemniza las lesiones cuando el causante huye y **no se sabe qué coche era**. En cambio, no cubre a quien subió al coche sabiendo que no tenía seguro o que era robado, si se prueba que lo sabía."
+    },
+    {
+     "t": "texto",
+     "v": "Los remolques de hasta **750 kg** de masa máxima autorizada no necesitan un seguro propio. Los de más, sí."
     }
    ]
   }
@@ -1292,6 +1312,180 @@
    "fuente": null,
    "dif": 2,
    "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-51",
+   "p": "Te roban el coche, que está asegurado, y el ladrón atropella a un peatón. ¿Quién indemniza al peatón?",
+   "o": [
+    "Tu aseguradora, con el seguro obligatorio",
+    "El Consorcio de Compensación de Seguros",
+    "Tú, como propietario del coche"
+   ],
+   "c": 1,
+   "explica": "El seguro obligatorio no cubre los daños que causa un coche robado. De esas víctimas se ocupa el Consorcio, que después puede reclamar al ladrón.",
+   "ley": [
+    "seguro:a5",
+    "seguro:a11"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-52",
+   "p": "Prestas el coche a un amigo y causa un accidente. Él y su pasajera resultan heridos. Solo hay seguro obligatorio. ¿Quién queda sin cubrir?",
+   "o": [
+    "La pasajera",
+    "Los dos",
+    "Tu amigo"
+   ],
+   "c": 2,
+   "explica": "Quedan fuera las lesiones de quien conducía el vehículo causante, sea o no el dueño. Las de sus pasajeros sí se cubren.",
+   "ley": [
+    "seguro:a5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "seguro"
+  },
+  {
+   "id": "mecanica-53",
+   "p": "Un coche te atropella, huye y nadie consigue saber cuál era. ¿Quién te indemniza por las lesiones?",
+   "o": [
+    "El Consorcio de Compensación de Seguros",
+    "Nadie, hasta que aparezca el coche",
+    "El ayuntamiento donde ocurrió"
+   ],
+   "c": 0,
+   "explica": "El Consorcio indemniza los daños a las personas cuando no se conoce el vehículo causante. No hace falta esperar a que lo encuentren.",
+   "ley": [
+    "seguro:a11"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-54",
+   "p": "Subes a un coche sabiendo que no tiene seguro. Su conductor causa un accidente y te hieres. ¿Te indemniza el Consorcio?",
+   "o": [
+    "Sí, a los pasajeros siempre se les cubre",
+    "No, si prueba que tú lo sabías",
+    "Sí, pero solo los gastos médicos"
+   ],
+   "c": 1,
+   "explica": "El Consorcio responde por los coches sin seguro, pero excluye a quien subió por voluntad propia conociendo esa falta, si puede probarlo.",
+   "ley": [
+    "seguro:a11"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-55",
+   "p": "Tu coche está en un depósito por circular sin seguro. ¿Quién paga los gastos del depósito?",
+   "o": [
+    "La aseguradora que contrates después",
+    "La Jefatura de Tráfico",
+    "El propietario del coche"
+   ],
+   "c": 2,
+   "explica": "Los gastos son del propietario, y hay que pagarlos o garantizar el pago para recuperar el coche. Además debe demostrar que ya está asegurado.",
+   "ley": [
+    "seguro:a3"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-56",
+   "p": "Llevas enganchado un remolque de 600 kg de masa máxima autorizada. ¿Necesita su propio seguro obligatorio?",
+   "o": [
+    "No, porque no pasa de 750 kg",
+    "Sí, porque todo remolque lo necesita",
+    "No, porque ningún remolque lo necesita"
+   ],
+   "c": 0,
+   "explica": "Los remolques de hasta 750 kg están exceptuados. Los que pasan de esa masa cuentan como vehículo a motor para la ley del seguro y sí necesitan el suyo.",
+   "ley": [
+    "seguro:a2",
+    "seguro:a1-2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "sin-seguro"
+  },
+  {
+   "id": "mecanica-57",
+   "p": "Tienes una furgoneta de reparto de 3.200 kg, diésel Euro 6 y sin sistema híbrido. ¿Qué distintivo le corresponde?",
+   "o": [
+    "B",
+    "ECO",
+    "C"
+   ],
+   "c": 2,
+   "explica": "Las furgonetas de hasta 3.500 kg siguen el criterio de los turismos: diésel Euro 6 es C. El B sería para un diésel Euro 4 o 5.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-58",
+   "p": "Un turismo con matrícula francesa llega a una zona de bajas emisiones. ¿Se le puede clasificar por sus emisiones?",
+   "o": [
+    "No, solo a los de matrícula española",
+    "Sí, con los mismos criterios",
+    "Solo si pasa aquí más de seis meses"
+   ],
+   "c": 1,
+   "explica": "El reglamento permite clasificar a los vehículos sin matrícula española con los mismos parámetros, para aplicarles las normas de circulación de la zona.",
+   "ley": [
+    "rgv:ie"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "zbe"
+  },
+  {
+   "id": "mecanica-59",
+   "p": "Bajas un puerto a 60 km/h, con la cuarta metida y sin pisar el acelerador. ¿Cuánto carburante gasta el motor?",
+   "o": [
+    "Prácticamente nada",
+    "Lo mismo que al ralentí",
+    "Más que en punto muerto"
+   ],
+   "c": 0,
+   "explica": "Con una marcha metida, sin acelerar y por encima de unos 20 km/h no se gasta carburante. En punto muerto sí, para que el motor no se pare.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 3,
+   "ap": "eficiente"
+  },
+  {
+   "id": "mecanica-60",
+   "p": "Vas en llano con un coche de gasolina, en tercera y a 3.500 rpm, con el tráfico fluido. ¿Cómo gastas menos a esa velocidad?",
+   "o": [
+    "Seguir en tercera, porque el motor va más suelto",
+    "Poner punto muerto a ratos",
+    "Subir de marcha"
+   ],
+   "c": 2,
+   "explica": "En gasolina conviene cambiar entre 2.000 y 2.500 rpm y llevar la marcha más larga posible. El punto muerto gasta y te deja sin freno motor.",
+   "ley": [],
+   "fuente": {
+    "nombre": "IDAE, conducción eficiente",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/programas-de-educacion-ambiental/hogares-verdes/conduccion_eficiente_idae_tcm30-171577.pdf"
+   },
+   "dif": 2,
+   "ap": "eficiente"
   }
  ]
 }

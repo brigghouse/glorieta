@@ -79,6 +79,10 @@
     {
      "t": "texto",
      "v": "Una señal de prohibición o de obligación colocada junto al **nombre de un pueblo** vale para todo el pueblo, salvo donde otra señal diga otra cosa."
+    },
+    {
+     "t": "texto",
+     "v": "Las señales de **prioridad**, como el STOP o el ceda el paso, también son de reglamentación: obligan, no aconsejan."
     }
    ]
   },
@@ -2050,6 +2054,57 @@
    "imagen": {
     "senal": "R-501"
    }
+  },
+  {
+   "id": "senales-72",
+   "p": "El triángulo con la punta hacia abajo y el octógono rojo son señales de prioridad. ¿A qué grupo pertenecen?",
+   "o": [
+    "A las de reglamentación, porque obligan",
+    "A las de advertencia de peligro",
+    "A las de indicación, porque informan"
+   ],
+   "c": 0,
+   "explica": "Las de prioridad son un tipo de señal de reglamentación. El ceda el paso es un triángulo, pero no avisa sin más de un peligro: te obliga.",
+   "ley": [
+    "rgc:a145"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "leer"
+  },
+  {
+   "id": "senales-73",
+   "p": "Bajo una señal de velocidad máxima no hay ningún panel. ¿Desde dónde tienes que cumplirla?",
+   "o": [
+    "Desde que la ves",
+    "Desde 100 metros después",
+    "Desde el punto en que está colocada"
+   ],
+   "c": 2,
+   "explica": "Las señales de reglamentación rigen desde donde están puestas, salvo que un panel indique a qué distancia empiezan. Al llegar a ella ya debes ir a esa velocidad.",
+   "ley": [
+    "rgc:a145"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "leer"
+  },
+  {
+   "id": "senales-74",
+   "p": "Se han acabado las obras y han retirado las señales amarillas. ¿Qué señales mandan ahora?",
+   "o": [
+    "Las amarillas, hasta el próximo cruce",
+    "Las habituales, que vuelven a regir",
+    "Ninguna, hasta que pongan señales nuevas"
+   ],
+   "c": 1,
+   "explica": "La señalización circunstancial deja de valer cuando ella misma lo indica o cuando desaparece la causa. Desde ese momento vuelven a regir las señales de siempre.",
+   "ley": [
+    "rgc:a142"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "leer"
   }
  ]
 }

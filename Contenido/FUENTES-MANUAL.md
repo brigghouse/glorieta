@@ -166,3 +166,9 @@ Las 60 preguntas y los 9 apuntes se han comparado con las guías de 2025 del Con
 - Matices cambiados: el torniquete ya no se llama «último recurso»; a un herido de tráfico no se le gira por norma; se añade el tiempo de enfriado.
 - Sin contrastar en esas páginas: fracturas, limpieza de heridas, posición en el shock y retirada del casco. Vienen solo del manual de la DGT.
 - El manual original de la DGT está en sede.dgt.gob.es (MANUAL-IX-Primeros-auxilios.pdf), pero ese servidor no respondía el 29/12/2026.
+
+## Versión 1.3 (31/12/2026)
+- Las ocho normas de `leyes/` se han vuelto a bajar del BOE: texto idéntico al de `leyes/`. Única redacción futura: artículo 5 del Real Decreto de zonas de bajas emisiones, desde el 05/06/2028.
+- VMP sin certificado: no pueden circular desde el 22/01/2027. Real Decreto 52/2026, disposición transitoria primera: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2140
+- Nota de Interior sobre el fin de ese plazo, la inscripción y el seguro: https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/101226-moratoria-vmp-dgt.aspx
+- Las 30 preguntas nuevas se han escrito directamente en `temas/`. No vuelvas a pasar `fusionar.py` con lo de `nuevas/`: pisaría correcciones posteriores.

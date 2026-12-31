@@ -370,6 +370,20 @@
     {
      "t": "texto",
      "v": "En las calles, el ayuntamiento regula el estacionamiento con su ordenanza: horarios, zonas de pago y tarifas. Puede cobrar según el tamaño del vehículo y su clasificación ambiental."
+    },
+    {
+     "t": "texto",
+     "v": "Las mismas condiciones valen para una **furgoneta acondicionada como vivienda**. Que haya alguien dentro no cambia nada."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-128"
+     ]
+    },
+    {
+     "t": "texto",
+     "v": "Esa señal indica un **punto de vaciado** de aguas residuales para caravanas y autocaravanas."
     }
    ]
   },
@@ -2000,6 +2014,77 @@
    "fuente": null,
    "dif": 3,
    "ap": "dejar"
+  },
+  {
+   "id": "parar-79",
+   "p": "Aparcas la autocaravana en una calle llana y bajas las patas de estabilización. No sobresale nada. ¿Cumples las condiciones para estacionar?",
+   "o": [
+    "Sí, porque no sobresale nada",
+    "Sí, si las patas pisan sobre calzos",
+    "No, solo puede apoyarse en los neumáticos"
+   ],
+   "c": 2,
+   "explica": "Además de no sobresalir, tiene que descansar solo sobre los neumáticos. Se admiten calzos o cuñas en las ruedas, no patas.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "autocaravanas"
+  },
+  {
+   "id": "parar-80",
+   "p": "Duermes en tu autocaravana, bien estacionada, sin sacar nada ni verter líquidos. Según el Reglamento General de Circulación, ¿cumples las condiciones?",
+   "o": [
+    "Sí, que estés dentro no las incumple",
+    "No, dormir dentro ya es acampar",
+    "No, tiene que quedar vacía"
+   ],
+   "c": 0,
+   "explica": "El reglamento mira tres cosas: que nada sobresalga, que se apoye en los neumáticos y que no vierta líquidos. No exige que esté vacía.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "autocaravanas"
+  },
+  {
+   "id": "parar-81",
+   "p": "Tienes una furgoneta preparada como vivienda. La estacionas en la calle y sacas una mesa por el lateral. ¿Está permitido?",
+   "o": [
+    "Sí, eso solo se prohíbe a las autocaravanas",
+    "No, se le aplican las mismas condiciones",
+    "Sí, si dejas sitio para los peatones"
+   ],
+   "c": 1,
+   "explica": "Las condiciones valen para las autocaravanas y para otros vehículos acondicionados como vivienda. Nada puede sobresalir del perímetro.",
+   "ley": [
+    "rgc:a92"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "autocaravanas"
+  },
+  {
+   "id": "parar-82",
+   "p": "Viajas en autocaravana. ¿Para qué te sirve el lugar que indica esta señal?",
+   "o": [
+    "Para lavar el vehículo por fuera",
+    "Para pasar la noche",
+    "Para vaciar las aguas residuales"
+   ],
+   "c": 2,
+   "explica": "Es un punto de vaciado de aguas residuales para caravanas y autocaravanas. No es un campamento ni una zona de estacionamiento.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "autocaravanas",
+   "imagen": {
+    "senal": "S-128"
+   }
   }
  ]
 }

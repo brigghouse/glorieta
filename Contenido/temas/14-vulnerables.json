@@ -515,6 +515,14 @@
     {
      "t": "texto",
      "v": "Los que no llegan a esos límites se llaman **vehículos personales ligeros** y también necesitan un seguro de responsabilidad civil, propio para ellos. Lo creó la Ley 5/2025."
+    },
+    {
+     "t": "nuevo",
+     "v": "Desde el **22/01/2027** no puede circular ningún VMP sin certificado, aunque se comprara antes de 2024, esté inscrito y tenga seguro. Hasta esa fecha se toleraban los vendidos antes del 22/01/2024."
+    },
+    {
+     "t": "texto",
+     "v": "Si compras uno usado y ya inscrito, tienes **30 días** para pedir el cambio de titular. La etiqueta va **detrás**, bajo la luz trasera."
     }
    ]
   }
@@ -2015,6 +2023,99 @@
      ]
     }
    }
+  },
+  {
+   "id": "vulnerables-71",
+   "p": "Es febrero de 2027. Tu patinete eléctrico, comprado en 2022, no tiene certificado, pero está inscrito y asegurado. ¿Puedes circular con él?",
+   "o": [
+    "Sí, porque está inscrito y asegurado",
+    "No, ya no puede circular",
+    "Sí, hasta que cumpla cinco años"
+   ],
+   "c": 1,
+   "explica": "El plazo para los VMP sin certificado acabó el 22/01/2027. La inscripción y el seguro son obligatorios, pero no sustituyen al certificado.",
+   "ley": [
+    "rgv:a2-2"
+   ],
+   "fuente": {
+    "nombre": "BOE, Real Decreto 52/2026",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2140"
+   },
+   "dif": 3,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-72",
+   "p": "Compras un patinete eléctrico usado, con certificado y ya inscrito. ¿Qué plazo tienes para pedir el cambio de titular?",
+   "o": [
+    "10 días",
+    "2 meses",
+    "30 días"
+   ],
+   "c": 2,
+   "explica": "El cambio de titular se pide en 30 días y el patinete conserva su número. El plazo de 10 días es el que da un agente para pasar una ITV caducada.",
+   "ley": [
+    "rgv:ax-2"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-73",
+   "p": "¿Dónde lleva un patinete eléctrico la etiqueta con su número de identificación?",
+   "o": [
+    "Detrás, bajo la luz trasera",
+    "Delante, en el manillar",
+    "Debajo de la tabla, junto a la batería"
+   ],
+   "c": 0,
+   "explica": "Va en la parte trasera, debajo de la luz, para que se pueda leer. Es distinta de la placa de marcaje que pone el fabricante.",
+   "ley": [
+    "rgv:ax-2",
+    "rgv:a2-2"
+   ],
+   "fuente": null,
+   "dif": 2,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-74",
+   "p": "Tu patinete eléctrico pesa 18 kg y alcanza 22 km/h de fábrica. ¿Necesita un seguro de responsabilidad civil?",
+   "o": [
+    "No, porque no es un vehículo a motor",
+    "Sí, el de los vehículos personales ligeros",
+    "Sí, el mismo seguro obligatorio que un coche"
+   ],
+   "c": 1,
+   "explica": "No llega a los límites de vehículo a motor, pero es un vehículo personal ligero y también tiene que ir asegurado, con un seguro propio para ellos.",
+   "ley": [
+    "rgv:iia",
+    "seguro:a1-2"
+   ],
+   "fuente": {
+    "nombre": "Ministerio del Interior, fin de la moratoria de los VMP",
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/101226-moratoria-vmp-dgt.aspx"
+   },
+   "dif": 3,
+   "ap": "patinete-papeles"
+  },
+  {
+   "id": "vulnerables-75",
+   "p": "Un aparato eléctrico de una plaza alcanza 40 km/h de fábrica. Su dueño promete no pasar de 25. ¿Es un VMP?",
+   "o": [
+    "Sí, mientras no pase de 25 km/h",
+    "Sí, porque tiene una sola plaza",
+    "No, por su velocidad de fábrica"
+   ],
+   "c": 2,
+   "explica": "Un VMP no pasa de 25 km/h por diseño. Cuenta lo que puede alcanzar de fábrica, no la velocidad a la que decidas ir.",
+   "ley": [
+    "rgv:iia"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "patinetes"
   }
  ]
 }

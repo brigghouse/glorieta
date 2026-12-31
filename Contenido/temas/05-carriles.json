@@ -464,6 +464,17 @@
     {
      "t": "ojo",
      "v": "Entrar de uno en uno, «en cremallera», ayuda en un atasco, pero el reglamento no lo recoge con ese nombre ni te da prioridad por ello."
+    },
+    {
+     "t": "texto",
+     "v": "Cuenta las flechas de la señal: la que se tuerce es el carril que desaparece. Si va por la izquierda, el que cambia es el carril **izquierdo**."
+    },
+    {
+     "t": "senales",
+     "v": [
+      "S-52e",
+      "S-52f"
+     ]
     }
    ]
   }
@@ -2136,6 +2147,68 @@
    "fuente": null,
    "dif": 2,
    "ap": "derecha"
+  },
+  {
+   "id": "carriles-71",
+   "p": "Vas por el carril izquierdo de una calzada de tres carriles y encuentras esta señal. ¿Qué haces?",
+   "o": [
+    "Pasar al central, cediendo a los que van por él",
+    "Seguir, porque el carril que se acaba es el derecho",
+    "Pasar al central, donde tengo prioridad"
+   ],
+   "c": 0,
+   "explica": "La flecha que se tuerce es la de la izquierda: desaparece tu carril. Al cambiar, respetas la prioridad de quien ya circula por el central.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a74"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fin",
+   "imagen": {
+    "senal": "S-52e"
+   }
+  },
+  {
+   "id": "carriles-72",
+   "p": "Circulas por el carril derecho de una calzada con esta señal. ¿Tienes que cambiar de carril?",
+   "o": [
+    "Sí, al de mi izquierda",
+    "No, desaparece el carril izquierdo",
+    "Sí, porque se acaban los dos de los extremos"
+   ],
+   "c": 1,
+   "explica": "De los cuatro carriles desaparece el de la izquierda, y esos conductores pasan al siguiente. Tú puedes seguir por el derecho.",
+   "ley": [
+    "rgc:A5"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fin",
+   "imagen": {
+    "senal": "S-52f"
+   }
+  },
+  {
+   "id": "carriles-73",
+   "p": "Tu calzada tiene dos carriles y esta señal anuncia un cambio. ¿Por dónde circulas normalmente después, fuera de poblado?",
+   "o": [
+    "Por el carril central, para no molestar",
+    "Por el mismo carril que llevaba",
+    "Por el nuevo carril de la derecha"
+   ],
+   "c": 2,
+   "explica": "Se abre un tercer carril por la derecha. Fuera de poblado lo normal es ir por el de más a la derecha y dejar los otros para adelantar o si el tráfico lo aconseja.",
+   "ley": [
+    "rgc:A5",
+    "rgc:a31"
+   ],
+   "fuente": null,
+   "dif": 3,
+   "ap": "fin",
+   "imagen": {
+    "senal": "S-53b"
+   }
   }
  ]
 }
