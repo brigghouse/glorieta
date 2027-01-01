@@ -101,6 +101,8 @@ schemes:
       config: Debug
     test:
       config: Debug
+      # Grabar vídeo de cada prueba ocupa el Mac y las alarga.
+      preferredScreenCaptureFormat: screenshots
       targets:
         - GlorietaTests
         - GlorietaUITests
