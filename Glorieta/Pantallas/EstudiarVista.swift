@@ -91,15 +91,19 @@ struct TemaVista: View {
     let tema: Tema
     @State private var enTest = false
 
+    private var numero: Int { (estudio.contenido.temas.firstIndex(of: tema) ?? 0) + 1 }
+
     var body: some View {
         List {
             Section {
                 let fila = letra.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10)) : AnyLayout(HStackLayout(alignment: .top, spacing: 14))
-                fila {
-                    PlacaSenal(codigo: tema.senal, lado: 72)
-                    // El título grande de la barra se corta con letra enorme: ahí va dentro de la lista.
-                    if letra.isAccessibilitySize { Text(tema.titulo).font(.title.bold()).accessibilityAddTraits(.isHeader) }
-                    Text(tema.resumen).font(.body).foregroundStyle(.secondary)
+                // El título va dentro de la lista: el grande de la barra solo tiene una línea y se corta.
+                VStack(alignment: .leading, spacing: 14) {
+                    Text(tema.titulo).font(.title.bold()).accessibilityAddTraits(.isHeader).accessibilityIdentifier("tema.titulo")
+                    fila {
+                        PlacaSenal(codigo: tema.senal, lado: 72)
+                        Text(tema.resumen).font(.body).foregroundStyle(.secondary)
+                    }
                 }
                 .listRowBackground(Color.clear)
                 .listRowInsets(EdgeInsets(top: 0, leading: 4, bottom: 4, trailing: 4))
@@ -131,7 +135,7 @@ struct TemaVista: View {
                 Text("Dominas \(estudio.progreso.dominadas(tema.preguntas)) de \(tema.preguntas.count). Una pregunta cuenta como dominada cuando la aciertas en dos días distintos.")
             }
         }
-        .navigationTitle(tema.titulo).navigationBarTitleDisplayMode(letra.isAccessibilitySize ? .inline : .automatic)
+        .navigationTitle("Tema \(numero) de \(estudio.contenido.temas.count)").navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(isPresented: $enTest) { TestVista() }
     }
 

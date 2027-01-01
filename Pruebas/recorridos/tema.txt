@@ -1,0 +1,4 @@
+abre -pruebasUI -reiniciar
+toca tema.11
+espera tema.titulo
+captura tema titulo largo
