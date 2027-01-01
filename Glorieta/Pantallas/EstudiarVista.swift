@@ -99,10 +99,10 @@ struct TemaVista: View {
                 let fila = letra.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10)) : AnyLayout(HStackLayout(alignment: .top, spacing: 14))
                 // El título va dentro de la lista: el grande de la barra solo tiene una línea y se corta.
                 VStack(alignment: .leading, spacing: 14) {
-                    Text(tema.titulo).font(.title.bold()).accessibilityAddTraits(.isHeader).accessibilityIdentifier("tema.titulo")
+                    Text(tema.titulo).font(.title.bold()).fixedSize(horizontal: false, vertical: true).accessibilityAddTraits(.isHeader).accessibilityIdentifier("tema.titulo")
                     fila {
                         PlacaSenal(codigo: tema.senal, lado: 72)
-                        Text(tema.resumen).font(.body).foregroundStyle(.secondary)
+                        Text(tema.resumen).font(.body).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .listRowBackground(Color.clear)
