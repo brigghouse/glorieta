@@ -24,8 +24,8 @@ def dist(a, b):
     return d[-1] / max(1, len(a))
 def nota(ruta, dicho, lengua, w):
     import librosa
-    x, sr = sf.read(ruta, dtype="float32"); s, _ = w.transcribe(str(ruta), language=lengua, beam_size=5, condition_on_previous_text=False); o = " ".join(q.text for q in s)
-    y = librosa.resample(x, orig_sr=sr, target_sr=16000); f0 = librosa.yin(y, fmin=70, fmax=500, sr=16000, frame_length=1024, hop_length=160); e = librosa.feature.rms(y=y, frame_length=1024, hop_length=160)[0]
+    x, sr = sf.read(ruta, dtype="float32"); y = librosa.resample(x, orig_sr=sr, target_sr=16000); s, _ = w.transcribe(y, language=lengua, beam_size=5, condition_on_previous_text=False); o = " ".join(q.text for q in s)
+    f0 = librosa.yin(y, fmin=70, fmax=500, sr=16000, frame_length=1024, hop_length=160); e = librosa.feature.rms(y=y, frame_length=1024, hop_length=160)[0]
     n = min(len(f0), len(e)); v = f0[:n][e[:n] > .15 * e.max()]; v = v[(v > 75) & (v < 480)]; st = 12 * np.log2(v / np.median(v)) if len(v) > 8 else np.zeros(2); st = st[abs(st) < 12]
     return dict(oido=o.strip(), fallo=round(dist(limpia(dicho), limpia(o)), 3), tono=round(float(st.std()), 2), hz=round(float(np.median(v))) if len(v) else 0, dur=round(len(x) / sr, 2))
 def oreja():
