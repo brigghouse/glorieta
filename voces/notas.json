@@ -1,0 +1,98 @@
+{
+"ceda-26": {
+"oido": "Bueno, yo es que siempre dejo pasar a los demás en el cruce.  Gracias de verdad.  Parece que hace 10 años que no me toca.",
+"fallo": 0.043,
+"tono": 3.63,
+"hz": 157,
+"dur": 6.88,
+"z": 1
+},
+"ceda-19": {
+"oido": "Bueno, yo es que siempre dejo pasar a los demás en el cruce. Gracias, de verdad. Parece que hace 10 años que no me toca.",
+"fallo": 0.043,
+"tono": 4.55,
+"hz": 198,
+"dur": 6.56,
+"z": 1
+},
+"ceda-13": {
+"oido": "Bueno, yo es que siempre dejo pasar a los demás en el cruce.  Gracias de verdad, parece que hace 10 años que no me toca.",
+"fallo": 0.043,
+"tono": 2.66,
+"hz": 100,
+"dur": 7.2,
+"z": 1
+},
+"stop-1": {
+"oido": "A mí nadie me deja plantada en un cruce.  Conmigo separa diez veces si hace falta.  ¿Me has oído corazón?",
+"fallo": 0.0,
+"tono": 2.69,
+"hz": 312,
+"dur": 7.36,
+"z": 0.8
+},
+"rotonda-21": {
+"oido": "En esta plaza todo gira a mi alrededor y aquí se hace lo que yo digo desde hace 12 años, ¿estamos?",
+"fallo": 0.052,
+"tono": 5.09,
+"hz": 195,
+"dur": 5.92,
+"z": 1
+},
+"ele-26": {
+"oido": "Hola, gracias, que soy nueva en esto y empecé hace 11 días.  ¿Alguien me lo puede explicar otra vez?",
+"fallo": 0.051,
+"tono": 2.57,
+"hz": 259,
+"dur": 5.12,
+"z": 1
+},
+"ele-10": {
+"oido": "Hola, gracias. Soy nueva en esto y empecé hace 11 días.  ¿Alguien me lo puede explicar otra vez?",
+"fallo": 0.09,
+"tono": 3.0,
+"hz": 304,
+"dur": 5.44,
+"z": 1
+},
+"agente-22": {
+"oido": "A ver, circulen hacia la plaza, que no me lo hagan decir otra vez, que llevo aquí desde las cinco.",
+"fallo": 0.0,
+"tono": 4.63,
+"hz": 228,
+"dur": 6.24,
+"z": 0.83
+},
+"narrador-10": {
+"oido": "En una plaza donde nadie conoce la preferencia, comienza la historia de un corazón sin dirección.",
+"fallo": 0.0,
+"tono": 1.99,
+"hz": 114,
+"dur": 5.76,
+"z": 1
+},
+"es-0": {
+"oido": "Pues resulta que hace 11 días me pasó una cosa graciosísima.  Y oye, yo tan feliz que podía salir mal otra vez.",
+"fallo": 0.045,
+"tono": 2.32,
+"hz": 141,
+"dur": 6.08,
+"z": 1
+},
+"en-1": {
+"oido": "So this happened to me last week and honestly I was perfectly calm, what could possibly go wrong?",
+"fallo": 0.0,
+"tono": 4.16,
+"hz": 131,
+"dur": 5.28,
+"z": null
+},
+"sms_en-0": {
+"oido": "Well, hello there, my darling. You can trust me. I only want to help you. Cross my heart.",
+"fallo": 0.0,
+"tono": 4.06,
+"hz": 125,
+"dur": 5.6,
+"z": null
+}
+}

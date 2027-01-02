@@ -64,7 +64,7 @@ elif orden == "tomas":
             for k in range(n):
                 f = T / f"{c}-{k}.wav"
                 if f.exists(): continue
-                torch.manual_seed(101 * k + 7); t0 = time.time(); sf.write(f, np.asarray(m.generate(text=f"({modo}){t}", reference_wav_path=str(V / f"{q}-{E[q]}.wav"), cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, q, round(time.time() - t0), "s", flush=True)
+                torch.manual_seed(101 * k + 7); t0 = time.time(); sf.write(f, np.asarray(m.generate(text=f"({modo}){t}", reference_wav_path=str(V / f"{E[q]}.wav"), cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, q, round(time.time() - t0), "s", flush=True)
         print("grupo", G, flush=True)
 if orden in ("tomas", "notas"):
     if orden == "tomas": del m; torch.cuda.is_available() and torch.cuda.empty_cache()
@@ -78,10 +78,10 @@ if orden == "elige":  # una toma por frase: que se entienda, con vida, sin prisa
     R = json.loads((T / "notas.json").read_text(encoding="utf-8")); E = json.loads((A / "elegidas.json").read_text(encoding="utf-8")); N = json.loads((V / "notas.json").read_text(encoding="utf-8")); S = A / "elegidas"; S.mkdir(exist_ok=True); ind = {}
     for G, L in FRASES.items():
         for q, corto, t, modo in L:
-            ref = N[f"{q}-{E[q]}"]; letras = len(limpia(t)); op = []
+            ref = N[E[q]]; letras = len(limpia(t)); op = []
             for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
                 r = R[f.stem]; ritmo = letras / max(.1, r["dur"]); lejos = abs(12 * np.log2(max(60, r["hz"]) / max(60, ref["hz"])))
-                op.append((.35 * ((r.get("z") if r.get("z") is not None else 1) - 1) - 3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
+                op.append((.6 * ((r.get("z") if r.get("z") is not None else 1) - 1) - 3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
             n, f, r = max(op, key=lambda o: o[0]); x, sr = sf.read(f, dtype="float32"); c = clave(q, t, modo); sf.write(S / f"{c}.ogg", x, sr, format="OGG", subtype="VORBIS"); ind[f"{q}|{corto}"] = dict(f=c, dicho=t, **r, nota=round(n, 2)); print(G, q, r["fallo"], r["tono"], r["hz"], r["dur"], "|", t, "|", r["oido"] if r["fallo"] > .08 else "")
     (S / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=0), encoding="utf-8")
 print("FIN", flush=True)
