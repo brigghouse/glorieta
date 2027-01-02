@@ -28,6 +28,17 @@ def nota(ruta, dicho, lengua, w):
     f0 = librosa.yin(y, fmin=70, fmax=500, sr=16000, frame_length=1024, hop_length=160); e = librosa.feature.rms(y=y, frame_length=1024, hop_length=160)[0]
     n = min(len(f0), len(e)); v = f0[:n][e[:n] > .15 * e.max()]; v = v[(v > 75) & (v < 480)]; st = 12 * np.log2(v / np.median(v)) if len(v) > 8 else np.zeros(2); st = st[abs(st) < 12]
     return dict(oido=o.strip(), fallo=round(dist(limpia(dicho), limpia(o)), 3), tono=round(float(st.std()), 2), hz=round(float(np.median(v))) if len(v) else 0, dur=round(len(x) / sr, 2))
+def zetas(ruta, dicho):
+    """Parte de las ces y zetas que suenan castellanas (θ), con un modelo de fonemas."""
+    import librosa, torch; n = len(re.findall(r"z|c[eiéí]", dicho.lower()))
+    if not n: return None
+    if "f" not in _F:
+        from transformers import Wav2Vec2ForCTC, Wav2Vec2FeatureExtractor; from huggingface_hub import hf_hub_download
+        N = "facebook/wav2vec2-lv-60-espeak-cv-ft"; _F["f"] = (Wav2Vec2FeatureExtractor.from_pretrained(N), Wav2Vec2ForCTC.from_pretrained(N).eval(), {v: k for k, v in json.load(open(hf_hub_download(N, "vocab.json"), encoding="utf-8")).items()})
+    e, m, voc = _F["f"]; x, _ = librosa.load(ruta, sr=16000)
+    with torch.no_grad(): i = m(e(x, sampling_rate=16000, return_tensors="pt").input_values).logits[0].argmax(-1).tolist()
+    t = "".join(voc[k] for a, k in zip([-1] + i, i) if k != a and voc[k] not in ("<pad>", "<s>", "</s>", "|")); return round(min(1, t.count("θ") / n), 2)
+_F = {}
 def oreja():
     from faster_whisper import WhisperModel; return WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
 import os, time; TROZO, TROZOS = int(os.environ.get("TROZO", 0)), int(os.environ.get("TROZOS", 1)); orden = sys.argv[1]; SOLO = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and orden == "voces" else set(REPARTO)
@@ -35,11 +46,11 @@ for q in set(REPARTO) - SOLO: del REPARTO[q]
 if orden == "voces":
     import torch; m, sr = motor()
     for q, (l, d, t) in REPARTO.items():
-        for k in range(5):
+        for k in range(6):
             f = V / f"{q}-{k}.wav"
             if f.exists(): continue
             torch.manual_seed(17 * k + 5); sf.write(f, np.asarray(m.generate(text=f"({d}){t}", cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, flush=True)
-    del m; torch.cuda.is_available() and torch.cuda.empty_cache(); w = oreja(); R = {f"{q}-{k}": nota(V / f"{q}-{k}.wav", t, l, w) for q, (l, d, t) in REPARTO.items() for k in range(5)}
+    del m; torch.cuda.is_available() and torch.cuda.empty_cache(); w = oreja(); R = {f"{q}-{k}": dict(nota(V / f"{q}-{k}.wav", t, l, w), z=zetas(V / f"{q}-{k}.wav", t) if l == "es" else None) for q, (l, d, t) in REPARTO.items() for k in range(6)}
     (V / "notas.json").write_text(json.dumps(R, ensure_ascii=False, indent=0), encoding="utf-8")
 elif orden == "tomas":
     import torch; g = [a for a in sys.argv[2:] if not a.isdigit()]; n = ([int(a) for a in sys.argv[2:] if a.isdigit()] or [3])[0]; g = list(FRASES) if g == ["todo"] else g
@@ -59,7 +70,7 @@ if orden in ("tomas", "notas"):
     for G, L in FRASES.items():
         for q, _, t, modo in L:
             for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
-                if f.stem not in R: R[f.stem] = nota(f, t, REPARTO[q][0], w)
+                if f.stem not in R: R[f.stem] = dict(nota(f, t, REPARTO[q][0], w), z=zetas(f, t) if REPARTO[q][0] == "es" else None)
     p.write_text(json.dumps(R, ensure_ascii=False, indent=0), encoding="utf-8")
 if orden == "elige":  # una toma por frase: que se entienda, con vida, sin prisas raras y con el timbre del personaje
     R = json.loads((T / "notas.json").read_text(encoding="utf-8")); E = json.loads((A / "elegidas.json").read_text(encoding="utf-8")); N = json.loads((V / "notas.json").read_text(encoding="utf-8")); S = A / "elegidas"; S.mkdir(exist_ok=True); ind = {}
@@ -68,7 +79,7 @@ if orden == "elige":  # una toma por frase: que se entienda, con vida, sin prisa
             ref = N[f"{q}-{E[q]}"]; letras = len(limpia(t)); op = []
             for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
                 r = R[f.stem]; ritmo = letras / max(.1, r["dur"]); lejos = abs(12 * np.log2(max(60, r["hz"]) / max(60, ref["hz"])))
-                op.append((-3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
+                op.append((.35 * ((r.get("z") if r.get("z") is not None else 1) - 1) - 3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
             n, f, r = max(op, key=lambda o: o[0]); x, sr = sf.read(f, dtype="float32"); c = clave(q, t, modo); sf.write(S / f"{c}.ogg", x, sr, format="OGG", subtype="VORBIS"); ind[f"{q}|{corto}"] = dict(f=c, dicho=t, **r, nota=round(n, 2)); print(G, q, r["fallo"], r["tono"], r["hz"], r["dur"], "|", t, "|", r["oido"] if r["fallo"] > .08 else "")
     (S / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=0), encoding="utf-8")
 print("FIN", flush=True)

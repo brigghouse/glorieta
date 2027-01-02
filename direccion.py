@@ -2,16 +2,16 @@
 E = "Castilian Spanish accent from Madrid, Spain. "
 B = "Southern British English accent. "
 REPARTO = {
- "ceda": ("es", E + "Shy man in his thirties, soft slightly high voice, insecure and good-natured, comedy acting", "Bueno, yo es que siempre dejo pasar a los demás. No pasa nada, de verdad. Pase usted primero."),
- "stop": ("es", E + "Woman in her forties, powerful low voice, passionate telenovela diva, dramatic and bossy", "¡A mí nadie me deja plantada! Conmigo se para del todo, ¿me oyes? ¡Del todo!"),
- "ambar": ("es", E + "Theatrical man around thirty, bright expressive voice, nervous and indecisive, comedy acting", "¡Ay, no lo sé! Un momento sí, un momento no. ¡Es que es muy difícil decidirse!"),
- "rotonda": ("es", E + "Haughty lady in her late sixties, raspy deep voice, bossy theatrical mother-in-law, comedy acting", "En esta familia todo gira a mi alrededor. Y aquí se hace lo que yo digo, ¿estamos?"),
- "ele": ("es", E + "Cheerful woman of twenty, fresh light voice, clumsy and curious, natural", "Hola, perdón, que soy nueva en esto. ¿Alguien me lo puede explicar otra vez?"),
- "mini": ("es", E + "Anxious bride of twenty five, thin high voice, overwhelmed, comedy acting", "¡Ay, mamá! ¡Que me estoy mareando! ¡Que llevo un montón de vueltas ya!"),
- "agente": ("es", E + "Police woman in her fifties, firm deep commanding voice, tired of everyone, dry humour", "A ver, circulen. Que no me lo tengáis que hacer repetir, que llevo aquí desde las seis."),
- "narrador": ("es", E + "Man of fifty, deep velvety movie trailer narrator, solemn and mysterious", "En un lugar donde nadie sabe quién pasa primero, el amor también tiene preferencia."),
- "es": ("es", E + "Man of thirty, warm natural voice, dry ironic stand-up comedian telling a story to a friend", "Pues resulta que me pasó una cosa la semana pasada. Y oye, yo tan tranquilo. Qué podía salir mal."),
- "sms_es": ("es", E + "Smarmy man of forty, syrupy overly sweet voice, flirty con artist, comedy acting", "Hola, qué tal, guapo. Tú confía en mí, que yo solo quiero ayudarte. De verdad de la buena."),
+ "ceda": ("es", E + "Shy man in his thirties, soft slightly high voice, insecure and good-natured, comedy acting", "Bueno, yo es que siempre dejo pasar a los demás en el cruce. Gracias, de verdad. Parece que hace diez años que no me toca."),
+ "stop": ("es", E + "Woman in her forties, powerful low voice, passionate telenovela diva, dramatic and bossy", "¡A mí nadie me deja plantada en un cruce! ¡Conmigo se para diez veces, si hace falta! ¿Me has oído, corazón?"),
+ "ambar": ("es", E + "Theatrical man around thirty, bright expressive voice, nervous and indecisive, comedy acting", "¡Ay, no lo sé! Una vez sí, y otra vez no. ¡Es que es dificilísimo decidirse! ¡Qué cabeza la mía!"),
+ "rotonda": ("es", E + "Haughty lady in her late sixties, raspy deep voice, bossy theatrical mother-in-law, comedy acting", "En esta plaza todo gira a mi alrededor. Y aquí se hace lo que yo digo desde hace doce años, ¿estamos?"),
+ "ele": ("es", E + "Cheerful woman of twenty, fresh light voice, clumsy and curious, natural", "Hola, gracias, que soy nueva en esto y empecé hace once días. ¿Alguien me lo puede explicar otra vez?"),
+ "mini": ("es", E + "Anxious bride of twenty five, thin high voice, overwhelmed, comedy acting", "¡Ay, mamá! ¡Que me da vueltas la cabeza! ¡Que llevo diez vueltas a la plaza! ¡Haz algo, por favor!"),
+ "agente": ("es", E + "Police woman in her fifties, firm deep commanding voice, tired of everyone, dry humour", "A ver, circulen hacia la plaza. Que no me lo hagan decir otra vez, que llevo aquí desde las cinco."),
+ "narrador": ("es", E + "Man of fifty, deep velvety movie trailer narrator, solemn and mysterious", "En una plaza donde nadie conoce la preferencia, comienza la historia de un corazón sin dirección."),
+ "es": ("es", E + "Man of thirty, warm natural voice, dry ironic stand-up comedian telling a story to a friend", "Pues resulta que hace once días me pasó una cosa graciosísima. Y oye, yo tan feliz. Qué podía salir mal otra vez."),
+ "sms_es": ("es", E + "Smarmy man of forty, syrupy overly sweet voice, flirty con artist, comedy acting", "Hola, corazón. Tú haz clic aquí, confía en mí, que yo solo quiero hacerte feliz. Gracias, cielo."),
  "en": ("en", B + "Man in his thirties, warm natural voice, dry deadpan stand-up comedian telling a story to a mate", "So this happened to me last week. And honestly, I was perfectly calm. What could possibly go wrong?"),
  "sms_en": ("en", B + "Smarmy man of forty, syrupy overly sweet voice, flirty con artist, comedy acting", "Well hello there, my darling. You can trust me, I only want to help you. Cross my heart.")}
 CALMA, SECO = "calm, matter of fact", "deadpan, dry, with a tiny pause before the last word"
