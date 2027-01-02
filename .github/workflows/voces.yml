@@ -5,7 +5,7 @@ jobs:
   voces:
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    strategy: { fail-fast: false, matrix: { quien: [ceda, stop, ambar, rotonda, ele, mini, agente, narrador, es, sms_es, en, sms_en] } }
+    strategy: { fail-fast: false, matrix: { quien: [ceda, ambar, rotonda, ele, mini, agente, narrador, sms_es], de: [6, 18] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -13,7 +13,7 @@ jobs:
       - run: |
           pip install -q torch==2.11.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 librosa soundfile
-      - run: lscpu | grep -i "model name\|flags" | grep -o "Model name.*\|avx512_bf16\|amx_bf16"; time python -u actores.py voces ${{ matrix.quien }}
+      - run: lscpu | grep -i "model name\|flags" | grep -o "Model name.*\|avx512_bf16\|amx_bf16"; export DE=${{ matrix.de }} A=$(( ${{ matrix.de }} + 12 )); time python -u actores.py voces ${{ matrix.quien }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "voces-${{ matrix.quien }}", path: voces, retention-days: 7 }
+        with: { name: "voces-${{ matrix.quien }}-${{ matrix.de }}", path: voces, retention-days: 7 }

@@ -43,14 +43,16 @@ def oreja():
     from faster_whisper import WhisperModel; return WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
 import os, time; TROZO, TROZOS = int(os.environ.get("TROZO", 0)), int(os.environ.get("TROZOS", 1)); orden = sys.argv[1]; SOLO = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and orden == "voces" else set(REPARTO)
 for q in set(REPARTO) - SOLO: del REPARTO[q]
+ACENTO = ["Castilian Spanish accent from Madrid, Spain. ", "Native speaker from Valladolid, Spain, European Spanish with strong Castilian lisp (c and z pronounced like English th). ", "Español de España, acento castellano de Burgos, con ceceo de ce y zeta. ", "European Spanish from Spain, radio drama actor. "]
+DE, A_ = int(os.environ.get("DE", 0)), int(os.environ.get("A", 6))
 if orden == "voces":
     import torch; m, sr = motor()
     for q, (l, d, t) in REPARTO.items():
-        for k in range(6):
+        for k in range(DE, A_):
             f = V / f"{q}-{k}.wav"
             if f.exists(): continue
-            torch.manual_seed(17 * k + 5); sf.write(f, np.asarray(m.generate(text=f"({d}){t}", cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, flush=True)
-    del m; torch.cuda.is_available() and torch.cuda.empty_cache(); w = oreja(); R = {f"{q}-{k}": dict(nota(V / f"{q}-{k}.wav", t, l, w), z=zetas(V / f"{q}-{k}.wav", t) if l == "es" else None) for q, (l, d, t) in REPARTO.items() for k in range(6)}
+            torch.manual_seed(17 * k + 5); dd = d.replace(ACENTO[0], ACENTO[k % 4]) if l == "es" and k >= 6 else d; sf.write(f, np.asarray(m.generate(text=f"({dd}){t}", cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, flush=True)
+    del m; torch.cuda.is_available() and torch.cuda.empty_cache(); w = oreja(); R = {f"{q}-{k}": dict(nota(V / f"{q}-{k}.wav", t, l, w), z=zetas(V / f"{q}-{k}.wav", t) if l == "es" else None) for q, (l, d, t) in REPARTO.items() for k in range(DE, A_)}
     (V / "notas.json").write_text(json.dumps(R, ensure_ascii=False, indent=0), encoding="utf-8")
 elif orden == "tomas":
     import torch; g = [a for a in sys.argv[2:] if not a.isdigit()]; n = ([int(a) for a in sys.argv[2:] if a.isdigit()] or [3])[0]; g = list(FRASES) if g == ["todo"] else g
