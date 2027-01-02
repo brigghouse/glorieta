@@ -84,7 +84,7 @@ FRASES = {
  ("es", "El casero te pide el de ene i, y la nómina.", "El casero te pide el DNI, y la nómina.", "casual, innocent"), ("es", "Se los mandas.", "Se los mandas.", "innocent, ironic"),
  ("es", "Día cuatro.", "Día cuatro.", CALMA), ("es", "El casero ya no contesta.", "El casero... ya no contesta.", "worried, slower"),
  ("es", "Día diecinueve.", "Día diecinueve.", CALMA), ("es", "Tu de ene i ha pedido un préstamo.", "Tu DNI... ha pedido un préstamo.", "deadpan disbelief"),
- ("es", "Día veintitrés.", "Día veintitrés.", CALMA), ("es", "Tu de ene i tiene coche.", "¡Tu DNI tiene coche!", "indignant, incredulous, laughing a little"), ("es", "Tú esperas el bus.", "Tú... esperas el bus.", "defeated, flat"),
+ ("es", "Día veintitrés.", "Día veintitrés.", CALMA), ("es", "Tu de ene i tiene coche.", "¡Tu de ene í tiene coche!", "indignant, incredulous, laughing a little"), ("es", "Tú esperas el bus.", "Tú... esperas el bus.", "defeated, flat"),
  ("es", "Día uno, otra vez.", "Día uno... otra vez.", "determined, hopeful"), ("es", "Pero antes, le escribes encima para quién es.", "Pero antes, le escribes encima para quién es.", "clever, emphasising the key words"),
  ("es", "Ahora ya no cuela tan fácil.", "¡Ahora ya no cuela tan fácil!", "satisfied, smug smile"), ("es", "¿A quién le has mandado tú el de ene i?", "¿A quién le has mandado tú... el DNI?", "teasing, confidential, real question")],
 "celosia_es": [
@@ -97,7 +97,7 @@ FRASES = {
  ("es", "Ve tres rectángulos negros. Qué emoción.", "Ve tres rectángulos negros. ...Qué emoción.", "deadpan, heavy sarcasm"), ("es", "Vas en la fila treinta y cuatro, junto al baño.", "Vas en la fila treinta y cuatro, junto al baño.", "resigned"),
  ("es", "Pero esta vez, por tacaño.", "Pero esta vez... ¡por tacaño!", "teasing, laughing a little"), ("es", "Y la tuya, ¿sigue subida?", "Y la tuya... ¿sigue subida?", "teasing, confidential, real question")],
 "cyber_es": [
- ("es", "Día uno.", "Día uno.", CALMA), ("es", "Un mensaje tiene tu paquete.", "Un mensaje tiene tu paquete.", "intrigued"), ("sms_es", "Hola, estimado.", "Hooola... estimado.", "seductive, syrupy, slow"), ("es", "Tú no has pedido nada.", "Tú no has pedido nada.", "puzzled, dry"),
+ ("es", "Día uno.", "Día uno.", CALMA), ("es", "Un mensaje tiene tu paquete.", "Un mensaje tiene tu paquete.", "intrigued"), ("sms_es", "Hola, estimado.", "Hola... estimado.", "seductive, syrupy, slow"), ("es", "Tú no has pedido nada.", "Tú no has pedido nada.", "puzzled, dry"),
  ("es", "Solo quiere uno con noventa y nueve.", "Solo quiere uno con noventa y nueve.", "innocent, no big deal"), ("es", "Lo pagas. Por educación.", "Lo pagas... Por educación.", SECO),
  ("es", "Día tres.", "Día tres.", CALMA), ("es", "Ni paquete, ni estimado.", "Ni paquete... ni estimado.", "hurt, dry"),
  ("es", "Día cinco.", "Día cinco.", CALMA), ("es", "Te llama tu banco.", "¡Te llama tu banco!", "surprised"), ("es", "Es el mensaje, con bigote.", "Es el mensaje... ¡con bigote!", "suspicious, then incredulous"), ("es", "Te pide un código. Y se lo das.", "Te pide un código. ...Y se lo das.", "warning, then defeated"),

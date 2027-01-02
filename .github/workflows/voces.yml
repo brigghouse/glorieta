@@ -5,7 +5,7 @@ jobs:
   voces:
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    strategy: { fail-fast: false, matrix: { g: [glorieta1, glorieta2, glorieta3, glorieta4, trasluz_es, celosia_es, cyber_es, trasluz_en, celosia_en, cyber_en], parte: [0, 1] } }
+    strategy: { fail-fast: false, matrix: { g: [todo], parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -13,7 +13,7 @@ jobs:
       - run: |
           pip install -q torch==2.11.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 librosa soundfile
-      - run: lscpu | grep -i "model name\|flags" | grep -o "Model name.*\|avx512_bf16\|amx_bf16"; export TROZOS=2 TROZO=${{ matrix.parte }}; time python -u actores.py tomas ${{ matrix.g }} 5
+      - run: lscpu | grep -i "model name\|flags" | grep -o "Model name.*\|avx512_bf16\|amx_bf16"; export TROZOS=15 TROZO=${{ matrix.parte }}; time python -u actores.py tomas ${{ matrix.g }} 4
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "tomas-${{ matrix.g }}-${{ matrix.parte }}", path: tomas, retention-days: 7 }

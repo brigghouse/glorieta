@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np, soundfile as sf
 A = Path(__file__).parent; sys.path.insert(0, str(A)); from direccion import REPARTO, FRASES
 V, T = A / "voces", A / "tomas"; V.mkdir(exist_ok=True); T.mkdir(exist_ok=True)
+PENDIENTES = (A / "pendientes.txt").read_text().split() if (A / "pendientes.txt").exists() else []
 def clave(q, t, modo): return hashlib.sha1(f"{q}|{t}|{modo}".encode()).hexdigest()[:12]
 def turno():
     import torch
@@ -15,7 +16,12 @@ def turno():
         print("gráfica ocupada, espero", libre, flush=True); time.sleep(20)
 def motor():
     turno(); from voxcpm import VoxCPM; m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False); return m, m.tts_model.sample_rate
-def limpia(t): t = unicodedata.normalize("NFD", re.sub(r"\[.*?\]", "", t).lower()); return re.sub(r"[^a-z0-9]", "", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+CIFRAS = {"uno con noventa y nueve": "199", "con noventa y nueve": "99", "con 99": "99", "forty-nine": "49", "one 49": "149", "cuatrocientos": "400", "four hundred": "400", "treinta y cuatro": "34", "thirty-four": "34", "twenty-three": "23", "veintitres": "23", "diecinueve": "19", "nineteen": "19", "tres": "3", "three": "3", "cuatro": "4", "four": "4", "cinco": "5", "five": "5", "seis": "6", "six": "6", "siete": "7", "seven": "7", "dos": "2", "two": "2", "zum": "zoom"}
+def numeros(t):
+    t = "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
+    for a, b in CIFRAS.items(): t = re.sub(rf"\b{a}\b", b, t)
+    return t
+def limpia(t): t = numeros(t); t = unicodedata.normalize("NFD", re.sub(r"\[.*?\]", "", t).lower()); return re.sub(r"[^a-z0-9]", "", "".join(c for c in t if unicodedata.category(c) != "Mn"))
 def dist(a, b):
     d = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
@@ -59,8 +65,8 @@ elif orden == "tomas":
     E = json.loads((A / "elegidas.json").read_text(encoding="utf-8")); m, sr = motor()
     for G in g:
         for i, (q, _, t, modo) in enumerate(FRASES[G]):
-            if i % TROZOS != TROZO: continue
             c = clave(q, t, modo)
+            if (PENDIENTES and c not in PENDIENTES[TROZO::TROZOS]) or (not PENDIENTES and i % TROZOS != TROZO): continue
             for k in range(n):
                 f = T / f"{c}-{k}.wav"
                 if f.exists(): continue
@@ -80,8 +86,9 @@ if orden == "elige":  # una toma por frase: que se entienda, con vida, sin prisa
         for q, corto, t, modo in L:
             ref = N[E[q]]; letras = len(limpia(t)); op = []
             for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
-                r = R[f.stem]; ritmo = letras / max(.1, r["dur"]); lejos = abs(12 * np.log2(max(60, r["hz"]) / max(60, ref["hz"])))
+                r = dict(R[f.stem]); r["fallo"] = round(dist(limpia(t), limpia(r["oido"])), 3); ritmo = letras / max(.1, r["dur"]); lejos = abs(12 * np.log2(max(60, r["hz"]) / max(60, ref["hz"])))
                 op.append((.6 * ((r.get("z") if r.get("z") is not None else 1) - 1) - 3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
-            n, f, r = max(op, key=lambda o: o[0]); x, sr = sf.read(f, dtype="float32"); c = clave(q, t, modo); sf.write(S / f"{c}.ogg", x, sr, format="OGG", subtype="VORBIS"); ind[f"{q}|{corto}"] = dict(f=c, dicho=t, **r, nota=round(n, 2)); print(G, q, r["fallo"], r["tono"], r["hz"], r["dur"], "|", t, "|", r["oido"] if r["fallo"] > .08 else "")
+            if not op: print("SIN TOMAS", G, q, corto); continue
+            n, f, r = max(op, key=lambda o: o[0]); x, sr = sf.read(f, dtype="float32"); c = clave(q, t, modo); sf.write(S / f"{c}.ogg", x, sr, format="OGG", subtype="VORBIS"); ind[f"{q}|{corto}"] = dict(f=c, dicho=t, **r, nota=round(n, 2)); print(G, q, "f", r["fallo"], "z", r.get("z"), "v", r["tono"], r["hz"], r["dur"], "|", t, "|", r["oido"] if r["fallo"] > .08 else "")
     (S / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=0), encoding="utf-8")
 print("FIN", flush=True)
