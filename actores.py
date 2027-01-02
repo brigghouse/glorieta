@@ -1,0 +1,74 @@
+"""Graba las voces con VoxCPM2 (Apache 2.0) y puntúa cada toma. uso: python actores.py voces | python actores.py tomas <grupo...|todo> [n] | python actores.py elige
+Espera a que la gráfica esté libre: no molesta a otras grabaciones."""
+import hashlib, json, subprocess, sys, time, unicodedata, re
+from pathlib import Path
+import numpy as np, soundfile as sf
+A = Path(__file__).parent; sys.path.insert(0, str(A)); from direccion import REPARTO, FRASES
+V, T = A / "voces", A / "tomas"; V.mkdir(exist_ok=True); T.mkdir(exist_ok=True)
+def clave(q, t, modo): return hashlib.sha1(f"{q}|{t}|{modo}".encode()).hexdigest()[:12]
+def turno():
+    import torch
+    if not torch.cuda.is_available(): return
+    while True:
+        libre = int(subprocess.run(["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"], capture_output=True, text=True).stdout.split()[0])
+        if libre > 6300: return
+        print("gráfica ocupada, espero", libre, flush=True); time.sleep(20)
+def motor():
+    turno(); from voxcpm import VoxCPM; m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False); return m, m.tts_model.sample_rate
+def limpia(t): t = unicodedata.normalize("NFD", re.sub(r"\[.*?\]", "", t).lower()); return re.sub(r"[^a-z0-9]", "", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+def dist(a, b):
+    d = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        p, d[0] = d[0], i
+        for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
+    return d[-1] / max(1, len(a))
+def nota(ruta, dicho, lengua, w):
+    import librosa
+    x, sr = sf.read(ruta, dtype="float32"); s, _ = w.transcribe(str(ruta), language=lengua, beam_size=5, condition_on_previous_text=False); o = " ".join(q.text for q in s)
+    y = librosa.resample(x, orig_sr=sr, target_sr=16000); f0 = librosa.yin(y, fmin=70, fmax=500, sr=16000, frame_length=1024, hop_length=160); e = librosa.feature.rms(y=y, frame_length=1024, hop_length=160)[0]
+    n = min(len(f0), len(e)); v = f0[:n][e[:n] > .15 * e.max()]; v = v[(v > 75) & (v < 480)]; st = 12 * np.log2(v / np.median(v)) if len(v) > 8 else np.zeros(2); st = st[abs(st) < 12]
+    return dict(oido=o.strip(), fallo=round(dist(limpia(dicho), limpia(o)), 3), tono=round(float(st.std()), 2), hz=round(float(np.median(v))) if len(v) else 0, dur=round(len(x) / sr, 2))
+def oreja():
+    from faster_whisper import WhisperModel; return WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
+import os, time; TROZO, TROZOS = int(os.environ.get("TROZO", 0)), int(os.environ.get("TROZOS", 1)); orden = sys.argv[1]; SOLO = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and orden == "voces" else set(REPARTO)
+for q in set(REPARTO) - SOLO: del REPARTO[q]
+if orden == "voces":
+    import torch; m, sr = motor()
+    for q, (l, d, t) in REPARTO.items():
+        for k in range(5):
+            f = V / f"{q}-{k}.wav"
+            if f.exists(): continue
+            torch.manual_seed(17 * k + 5); sf.write(f, np.asarray(m.generate(text=f"({d}){t}", cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, flush=True)
+    del m; torch.cuda.is_available() and torch.cuda.empty_cache(); w = oreja(); R = {f"{q}-{k}": nota(V / f"{q}-{k}.wav", t, l, w) for q, (l, d, t) in REPARTO.items() for k in range(5)}
+    (V / "notas.json").write_text(json.dumps(R, ensure_ascii=False, indent=0), encoding="utf-8")
+elif orden == "tomas":
+    import torch; g = [a for a in sys.argv[2:] if not a.isdigit()]; n = ([int(a) for a in sys.argv[2:] if a.isdigit()] or [3])[0]; g = list(FRASES) if g == ["todo"] else g
+    E = json.loads((A / "elegidas.json").read_text(encoding="utf-8")); m, sr = motor()
+    for G in g:
+        for i, (q, _, t, modo) in enumerate(FRASES[G]):
+            if i % TROZOS != TROZO: continue
+            c = clave(q, t, modo)
+            for k in range(n):
+                f = T / f"{c}-{k}.wav"
+                if f.exists(): continue
+                torch.manual_seed(101 * k + 7); t0 = time.time(); sf.write(f, np.asarray(m.generate(text=f"({modo}){t}", reference_wav_path=str(V / f"{q}-{E[q]}.wav"), cfg_value=2.0, inference_timesteps=12)), sr); print(f.name, q, round(time.time() - t0), "s", flush=True)
+        print("grupo", G, flush=True)
+if orden in ("tomas", "notas"):
+    if orden == "tomas": del m; torch.cuda.is_available() and torch.cuda.empty_cache()
+    p = T / "notas.json"; R = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}; w = oreja()
+    for G, L in FRASES.items():
+        for q, _, t, modo in L:
+            for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
+                if f.stem not in R: R[f.stem] = nota(f, t, REPARTO[q][0], w)
+    p.write_text(json.dumps(R, ensure_ascii=False, indent=0), encoding="utf-8")
+if orden == "elige":  # una toma por frase: que se entienda, con vida, sin prisas raras y con el timbre del personaje
+    R = json.loads((T / "notas.json").read_text(encoding="utf-8")); E = json.loads((A / "elegidas.json").read_text(encoding="utf-8")); N = json.loads((V / "notas.json").read_text(encoding="utf-8")); S = A / "elegidas"; S.mkdir(exist_ok=True); ind = {}
+    for G, L in FRASES.items():
+        for q, corto, t, modo in L:
+            ref = N[f"{q}-{E[q]}"]; letras = len(limpia(t)); op = []
+            for f in sorted(T.glob(clave(q, t, modo) + "-*.wav")):
+                r = R[f.stem]; ritmo = letras / max(.1, r["dur"]); lejos = abs(12 * np.log2(max(60, r["hz"]) / max(60, ref["hz"])))
+                op.append((-3 * r["fallo"] + .09 * min(r["tono"], 5) - .07 * max(0, lejos - 4) - .12 * max(0, 7 - ritmo) - .12 * max(0, ritmo - 19), f, r))
+            n, f, r = max(op, key=lambda o: o[0]); x, sr = sf.read(f, dtype="float32"); c = clave(q, t, modo); sf.write(S / f"{c}.ogg", x, sr, format="OGG", subtype="VORBIS"); ind[f"{q}|{corto}"] = dict(f=c, dicho=t, **r, nota=round(n, 2)); print(G, q, r["fallo"], r["tono"], r["hz"], r["dur"], "|", t, "|", r["oido"] if r["fallo"] > .08 else "")
+    (S / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=0), encoding="utf-8")
+print("FIN", flush=True)

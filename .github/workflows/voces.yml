@@ -1,0 +1,19 @@
+name: voces
+on: { push: { branches: [voces] } }
+permissions: { contents: read }
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { quien: [ceda, stop, ambar, rotonda, ele, mini, agente, narrador, es, sms_es, en, sms_en] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q voxcpm==2.0.3 faster-whisper==1.2.1 librosa soundfile
+      - run: lscpu | grep -i "model name\|flags" | grep -o "Model name.*\|avx512_bf16\|amx_bf16"; time python -u actores.py voces ${{ matrix.quien }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "voces-${{ matrix.quien }}", path: voces, retention-days: 7 }
